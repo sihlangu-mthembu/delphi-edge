@@ -1,0 +1,81 @@
+# Research playbook
+
+How a research session (Claude, or any agent working in this repo) turns a market into one queue
+item worth one of our 3 submissions. Gensyn's own guide is in
+`vendor/gensyn-delphi-skills/reference/evidence.md`; this playbook applies it. If the live guide at
+the competition site differs, the live guide wins.
+
+## 0. Before a session
+
+1. `git pull`, then read `state/BOARD.md` (ranked markets), `state/positions.json` (our side, slots
+   and facts per market) and `state/submissions.json` (our verdicts). These are written by the runner.
+2. Re-read `vendor/gensyn-delphi-skills/reference/competition.md` if the runner's snapshot shows
+   new terms or the site posts a changelog.
+3. Look at our last verdicts. An *Unverifiable* means the next item for that market needs the
+   document attached. *Duplicate* or *Accepted, no reward* means move to a different fact or market.
+
+## 1. Pick the market
+
+- Top of the board first: odds 20–80%, open, our slots left, judgment pot not empty, cutoff not
+  within 2 hours.
+- Read the **resolution criteria** and `dataSources`, not just the question. Evidence is judged
+  against the criteria.
+- If we already hold a position, we keep its side. We never argue both sides of one market.
+- Spread across markets: the activity minimum is 10 judged submissions on 3+ markets.
+
+## 2. Find a fact that takes work (in this order of value)
+
+1. **A calculation on official data.** Get the primary series (statistics office, central bank,
+   regulator, exchange filing, standards tracker), do the arithmetic the criteria need (threshold
+   check, required next reading, base rate over N periods) and show inputs and working. Attach the
+   rows as a CSV.
+2. **Fresh state of a primary record.** A docket entry, gazette notice, regulator register, committee
+   agenda, release pipeline, ballot tracker: newer than the market's listed sources.
+3. **Local-language or niche source.** Regional press, official gazettes, sector mailing lists.
+   Quote the original language and give the translation in the note.
+4. **A connection.** A dated fact from elsewhere that bears on this market, with one sentence on why.
+
+Not evidence: other prediction markets or bookmaker odds (the gate refuses them), widely reported
+news already in the listed sources, "nothing changed", a scheduled event everyone knows about, a live
+public feed everyone can poll, our own fact again in new words. **Never race** a public update.
+
+## 3. Write the item
+
+```
+npm run edge -- new <short-id> --market 0x… --side yes|no --fact <normalized-fact-key>
+```
+
+Then fill `queue/pending/<id>/`:
+
+- `note.md`, at most 8,000 characters, in this order:
+  1. **The fact**, with its number or state and its date.
+  2. **The source**: who published it and when; the original is linked.
+  3. **Why it matters**: which part of the resolution criteria, and which direction.
+  4. **The working**, if computed: inputs, formula, result. Rows in the attached CSV.
+  Plain statements only. Never address the judge or tell it what to conclude.
+- `item.json`:
+  - `links`: the original record (always at least one).
+  - `files`: CSV with rows and working, or the PDF/document when the judge may not open the link.
+  - `captures`: `{ "url": …, "file": "page.png" }` for a public page the judge can't fetch (JS-only,
+    bot-blocked). The runner renders it with the URL and UTC time stamped on top.
+  - `quotes`: 1–3 exact excerpts, each with `in` = the link or file it comes from. The runner
+    fetches the sources and refuses the item if a quote isn't there.
+  - `factKey`: one normalized key per fact, e.g. `za-cpi-2026-10=3.1`. Same key = same fact.
+  - At most 3 items in total: note + links + files + captures.
+- Run `npm run edge -- check` (or `check --offline` where the sources can't be fetched).
+
+## 4. Approve and ship
+
+Set `"approved": true` in `item.json` only after the person approves the item (or a standing
+approval they gave for this session), then commit and push. The push triggers the runner, which
+re-checks everything against live entry state and submits. Results land in `state/submissions.json`
+within minutes.
+
+## 5. After the verdict
+
+- Record what the verdict teaches in `state/LESSONS.md` (one line: market, verdict, reason, lesson).
+- A blocking problem (judge can't read a source, an unclear verdict, a confusing error) → write a
+  feedback draft in `feedback/pending/<date>-<slug>.json` (`area`, `title`, `text`, optional
+  `marketId`/`submissionId`, `approved`). The 5 most useful feedback entries win USD 250 each.
+- To dispute a verdict: area `judging`, with `marketId` and `submissionId`, saying which verdict was
+  expected and why.

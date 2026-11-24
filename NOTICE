@@ -1,0 +1,6 @@
+delphi-edge
+Copyright (c) 2026 Sihlangu Mthembu. All rights reserved.
+
+This repository includes, under vendor/gensyn-delphi-skills/, reference documentation from
+https://github.com/gensyn-ai/gensyn-delphi-skills (commit fbda09ef861d62afac9395632b5423394a83d18c),
+licensed under the MIT License; see vendor/gensyn-delphi-skills/LICENSE.TXT.

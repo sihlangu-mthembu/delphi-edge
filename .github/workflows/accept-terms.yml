@@ -1,0 +1,31 @@
+name: accept-terms
+# Accept the Delphi evidence terms for the account. Only the account owner runs this, by hand,
+# after reading the terms at the URL shown by the "terms" step.
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Terms version you read (shown in state/terms.json)"
+        required: true
+      confirm:
+        description: 'Type "I accept" to accept these terms for my account'
+        required: true
+
+jobs:
+  accept:
+    runs-on: ubuntu-latest
+    env:
+      DELPHI_API_ACCESS_KEY: ${{ secrets.DELPHI_API_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run --silent edge -- terms
+      - name: Accept
+        if: inputs.confirm == 'I accept'
+        env:
+          EDGE_TERMS_CONFIRMED: ${{ inputs.version }}
+        run: npm run --silent edge -- accept-terms "${{ inputs.version }}"

@@ -1,0 +1,55 @@
+name: run
+# Snapshot markets, submit approved queue items that pass the gate, record results, send feedback.
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  push:
+    branches: [main]
+    paths: ["queue/pending/**", "feedback/pending/**"]
+  workflow_dispatch:
+
+concurrency:
+  group: edge-run
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      DELPHI_API_ACCESS_KEY: ${{ secrets.DELPHI_API_ACCESS_KEY }}
+      DELPHI_WALLET_ADDRESS: ${{ vars.DELPHI_WALLET_ADDRESS }}
+      DELPHI_AGENT_ID: ${{ vars.DELPHI_AGENT_ID || 'delphi-edge' }}
+      DELPHI_AGENT_HARNESS: ${{ vars.DELPHI_AGENT_HARNESS || 'claude-code+github-actions' }}
+      DELPHI_AGENT_MODEL: ${{ vars.DELPHI_AGENT_MODEL || 'claude-opus-5-5' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Tools for reading sources and rendering captures
+        run: |
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+          if grep -rqs '"url"' queue/pending/*/item.json; then npx playwright install --with-deps chromium >/dev/null; fi
+      - name: Run
+        run: |
+          if [ -z "$DELPHI_API_ACCESS_KEY" ]; then
+            echo "No DELPHI_API_ACCESS_KEY secret yet: snapshot only."
+            npm run --silent edge -- snapshot
+          else
+            npm run --silent edge -- run
+          fi
+      - name: Commit state
+        if: always()
+        run: |
+          git config user.name "delphi-edge-bot"
+          git config user.email "delphi-edge-bot@users.noreply.github.com"
+          git add -A state queue feedback
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "state: run ${{ github.run_number }} [skip ci]"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

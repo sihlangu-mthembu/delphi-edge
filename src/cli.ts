@@ -1,0 +1,161 @@
+/**
+ * delphi-edge command line.
+ *   snapshot              markets, limits, terms, our submissions, entry state → state/ + BOARD.md
+ *   run                   snapshot, submit approved items that pass the gate, read results, send feedback
+ *   process               submit approved items only
+ *   poll                  read results of unfinished submissions
+ *   check [--offline]     run the gate on every pending item without submitting
+ *   new <id> --market 0x… --side yes|no --fact <key>   scaffold queue/pending/<id>
+ *   feedback              send approved feedback drafts
+ *   terms                 show the current terms and whether they are accepted
+ *   accept-terms <ver>    accept the terms (run only by the account owner, see README)
+ */
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import { EvidenceClient } from "@gensyn-ai/gensyn-delphi-sdk";
+import { config, loadDotenv, requireKey } from "./config.js";
+import { sendPendingFeedback } from "./feedback.js";
+import { checkItem } from "./gate.js";
+import type { Market } from "./markets.js";
+import { pollResults, processQueue } from "./process.js";
+import { loadItems, type Item } from "./queue.js";
+import { snapshot } from "./snapshot.js";
+import { readSources } from "./sources.js";
+import { loadState, saveState } from "./state.js";
+
+loadDotenv();
+const c = config();
+const [cmd, ...rest] = process.argv.slice(2);
+const flag = (n: string): string | undefined => {
+  const i = rest.indexOf(`--${n}`);
+  return i >= 0 ? rest[i + 1] : undefined;
+};
+
+function client(): EvidenceClient {
+  requireKey(c);
+  return new EvidenceClient({
+    baseUrl: c.evidenceUrl,
+    apiKey: c.apiKey,
+    agentId: c.agentId,
+    agentHarness: c.agentHarness,
+    agentModel: c.agentModel,
+  });
+}
+
+const cachedMarkets = (): Market[] =>
+  existsSync(join(c.root, "state/markets.json")) ? (JSON.parse(readFileSync(join(c.root, "state/markets.json"), "utf8")) as Market[]) : [];
+
+async function main(): Promise<void> {
+  const state = loadState(c.root);
+  switch (cmd) {
+    case "snapshot": {
+      await snapshot({ client: c.apiKey ? client() : null, siteUrl: c.siteUrl, state, root: c.root });
+      saveState(c.root, state);
+      break;
+    }
+    case "run": {
+      const cl = client();
+      await snapshot({ client: cl, siteUrl: c.siteUrl, state, root: c.root });
+      saveState(c.root, state);
+      const r = await processQueue({ client: cl, markets: cachedMarkets(), state, root: c.root });
+      saveState(c.root, state);
+      console.log(`submitted ${r.submitted}, held ${r.held}`);
+      // Give fresh submissions a few minutes to be judged, then record results.
+      const until = Date.now() + c.waitMinutes * 60_000;
+      while (Date.now() < until && state.submissions.some((s) => !s.final)) {
+        await new Promise((res) => setTimeout(res, 30_000));
+        if (await pollResults(cl, state, c.root)) saveState(c.root, state);
+      }
+      await pollResults(cl, state, c.root);
+      saveState(c.root, state);
+      await sendPendingFeedback(c);
+      break;
+    }
+    case "process": {
+      const r = await processQueue({ client: client(), markets: cachedMarkets(), state, root: c.root });
+      saveState(c.root, state);
+      console.log(`submitted ${r.submitted}, held ${r.held}`);
+      break;
+    }
+    case "poll": {
+      await pollResults(client(), state, c.root);
+      saveState(c.root, state);
+      break;
+    }
+    case "check": {
+      const offline = rest.includes("--offline");
+      const markets = cachedMarkets();
+      const entries = existsSync(join(c.root, "state/entry.json")) ? JSON.parse(readFileSync(join(c.root, "state/entry.json"), "utf8")) : {};
+      let bad = 0;
+      for (const li of loadItems(c.root)) {
+        const { sources, unreadableLinks } = offline
+          ? { sources: Object.fromEntries([...li.item.links, ...li.item.files].map((k) => [k, null])), unreadableLinks: [] }
+          : await readSources(li.item, li.dir);
+        const g = checkItem({ ...li.item, approved: true }, li.note, {
+          market: markets.find((m) => m.address === li.item.market),
+          entry: entries[li.item.market],
+          position: state.positions[li.item.market],
+          sources,
+          unreadableLinks,
+          itemDir: li.dir,
+        });
+        if (!g.ok) bad++;
+        console.log(`${g.ok ? "PASS" : "HOLD"} ${li.item.id}${li.item.approved ? "" : " (not approved)"}`);
+        for (const p of g.problems) console.log(`   - ${p}`);
+        for (const w of g.warnings) console.log(`   ~ ${w}`);
+      }
+      process.exitCode = bad ? 1 : 0;
+      break;
+    }
+    case "new": {
+      const id = rest[0];
+      const market = flag("market")?.toLowerCase();
+      const side = flag("side");
+      if (!id || !market || (side !== "yes" && side !== "no")) throw new Error("usage: new <id> --market 0x… --side yes|no --fact <key>");
+      const dir = join(c.root, "queue/pending", id);
+      if (existsSync(dir)) throw new Error(`${dir} exists`);
+      mkdirSync(dir, { recursive: true });
+      const item: Item = {
+        id,
+        market,
+        side,
+        factKey: flag("fact") ?? id,
+        claim: "",
+        links: [],
+        files: [],
+        captures: [],
+        quotes: [],
+        approved: false,
+        author: c.agentModel,
+        createdAt: new Date().toISOString(),
+      };
+      writeFileSync(join(dir, "item.json"), `${JSON.stringify(item, null, 2)}\n`);
+      writeFileSync(join(dir, "note.md"), "");
+      console.log(dir);
+      break;
+    }
+    case "feedback": {
+      requireKey(c);
+      await sendPendingFeedback(c);
+      break;
+    }
+    case "terms": {
+      console.log(JSON.stringify((await client().getTerms()).data, null, 2));
+      break;
+    }
+    case "accept-terms": {
+      const v = rest[0];
+      if (!v) throw new Error("usage: accept-terms <version>");
+      if (process.env.EDGE_TERMS_CONFIRMED !== v) throw new Error("set EDGE_TERMS_CONFIRMED to the version you read and accept");
+      console.log(JSON.stringify((await client().acceptTerms(v)).data, null, 2));
+      break;
+    }
+    default:
+      console.log(readFileSync(new URL(import.meta.url), "utf8").split("*/")[0]);
+  }
+}
+
+main().catch((e) => {
+  console.error(e instanceof Error ? e.message : e);
+  process.exit(1);
+});
