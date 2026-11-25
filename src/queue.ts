@@ -41,6 +41,12 @@ export interface Item {
   createdAt: string;
   /** What kind of evidence this is and how sure we are of the direction (0.6-0.99). */
   tags?: { evidenceType: EvidenceType; confidence: number };
+  /** Why the forecaster is unlikely to have this already (source type, visibility, timing). */
+  novelty?: string;
+  /** Our own forecast of P(YES) without and with this evidence: the move we expect it to cause. */
+  forecast?: { without: number; with: number };
+  /** Required for a 2nd/3rd submission on a market: the new dated event that justifies it. */
+  newEvent?: { date: string; what: string };
   /** Do not submit before this time (e.g. a slot reserved for a pre-cutoff catalyst). */
   notBefore?: string;
 }

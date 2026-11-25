@@ -70,10 +70,16 @@ export interface GateContext {
   itemDir: string;
   /** research/<market>.md (null when missing). Undefined skips the check (tests). */
   card?: string | null;
+  /** When we last sent a submission on this market (for the second-submission rule). */
+  lastSentAt?: string | null;
   now?: number;
 }
 
 export const MIN_CONFIDENCE = 0.6;
+export const MIN_MOVE = 0.05;
+
+/** Wire and general-news sites: facts found only there are usually already priced. */
+const HEADLINE_NEWS = /\b(reuters|bloomberg|apnews|afp|cnbc|ft\.com|wsj|bbc|cnn|swissinfo|bluewin|theguardian|nytimes|yahoo|marketwatch|investing\.com|tradingeconomics|aljazeera|euronews|dw\.com)\b/i;
 
 export interface GateResult {
   ok: boolean;
@@ -133,6 +139,26 @@ export function checkItem(item: Item, note: string, ctx: GateContext): GateResul
   else if (typeof ctx.card === "string") {
     const miss = missingCardFields(ctx.card);
     if (miss.length) problems.push(`resolution card incomplete: ${miss.join(", ")}`);
+  }
+
+  // Novelty: the forecaster reads the news; say why it does not have this
+  if (!item.novelty || item.novelty.trim().length < 40)
+    problems.push("no novelty statement: say in item.novelty why the forecaster is unlikely to have this (source type, visibility, timing)");
+  if (item.links.length > 0 && item.links.every((l) => HEADLINE_NEWS.test(l)) && allFiles(item).length === 0)
+    warnings.push("only wire/general-news sources: high duplicate risk; prefer the primary record or a less visible source");
+  const fc = item.forecast;
+  if (!fc || typeof fc.without !== "number" || typeof fc.with !== "number") problems.push("no forecast: set forecast.without and forecast.with (our P(YES) without and with this evidence)");
+  else {
+    const move = fc.with - fc.without;
+    if ((item.side === "yes" && move <= 0) || (item.side === "no" && move >= 0)) problems.push(`forecast moves the wrong way for side ${item.side}`);
+    else if (Math.abs(move) < MIN_MOVE) problems.push(`expected move ${(Math.abs(move) * 100).toFixed(1)} pts is below ${MIN_MOVE * 100}: not worth a slot`);
+  }
+
+  // Second/third submission on a market: only for a new dated event after our last one
+  if (ctx.position && ctx.position.slotsUsed > 0) {
+    const ne = item.newEvent;
+    if (!ne || !ne.what || !ne.date) problems.push("second submission on this market: set newEvent {date, what} (a new event after our last submission)");
+    else if (ctx.lastSentAt && Date.parse(ne.date) <= Date.parse(ctx.lastSentAt)) problems.push(`newEvent ${ne.date} is not after our last submission here (${ctx.lastSentAt})`);
   }
 
   // Market and account

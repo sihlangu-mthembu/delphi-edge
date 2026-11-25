@@ -7,8 +7,8 @@ import { checkItem, similarity } from "../src/gate.js";
 import { normalizeMarket, parseMarketList, priority, type Market } from "../src/markets.js";
 import { idempotencyKeyFor, processQueue } from "../src/process.js";
 import { potLabel, potSignals } from "../src/history.js";
+import { momNeeded, trend, undecidedSplit, yoyNext } from "../src/calc.js";
 import { dueEvents, eventLabel, nextEvent } from "../src/calendar.js";
-import { priority } from "../src/markets.js";
 import { appendLessons, logSlowJudging, renderScorecard } from "../src/scorecard.js";
 import { loadItems, type Item } from "../src/queue.js";
 import { reconcilePositions, renderBoard } from "../src/snapshot.js";
@@ -44,6 +44,8 @@ const item = (over: Partial<Item> = {}): Item => ({
   quotes: [{ text: "headline consumer price inflation was 3,1%", in: SRC }],
   approved: true,
   tags: { evidenceType: "official-data", confidence: 0.8 },
+  novelty: "Table 1 of the P0141 PDF, published this morning; not yet in wire coverage.",
+  forecast: { without: 0.4, with: 0.25 },
   author: "test",
   createdAt: "2026-11-26T10:00:00Z",
   ...over,
@@ -259,5 +261,35 @@ describe("phase 2 additions", () => {
     expect(priority(m, { now: T, untouched: true })).toBe(base + 8);
     expect(priority(m, { now: T, weSubmitted: true })).toBe(base - 15);
     expect(priority(m, { now: T, skipped: true })).toBe(base - 30);
+  });
+});
+
+describe("phase 3 gate", () => {
+  it("needs novelty and a forecast that moves our way by at least 5 points", () => {
+    expect(checkItem(item({ novelty: undefined }), NOTE, ctx()).problems.join()).toMatch(/novelty/);
+    expect(checkItem(item({ forecast: { without: 0.4, with: 0.5 } }), NOTE, ctx()).problems.join()).toMatch(/wrong way/);
+    expect(checkItem(item({ forecast: { without: 0.4, with: 0.38 } }), NOTE, ctx()).problems.join()).toMatch(/below 5/);
+  });
+  it("second submission needs a new event after our last one", () => {
+    const position = { side: "no" as const, slotsUsed: 1, factKeys: ["other"], notes: ["x"], submissionIds: ["s0"] };
+    expect(checkItem(item(), NOTE, ctx({ position, lastSentAt: "2026-11-25T10:00:00Z" })).problems.join()).toMatch(/newEvent/);
+    const ok = checkItem(item({ newEvent: { date: "2026-11-26T08:00:00Z", what: "ITO Nov prices" } }), NOTE, ctx({ position, lastSentAt: "2026-11-25T10:00:00Z" }));
+    expect(ok.problems.join()).not.toMatch(/newEvent/);
+  });
+  it("warns when every link is wire news", () => {
+    expect(checkItem(item({ links: ["https://www.reuters.com/x"], quotes: [] }), NOTE, ctx()).warnings.join()).toMatch(/duplicate risk/);
+  });
+});
+
+describe("calculators", () => {
+  it("yoy base effects (Turkey Nov 2026)", () => {
+    expect(momNeeded(29.77, 0.87, 30)).toBeCloseTo(1.049, 2);
+    expect(yoyNext(29.77, 0.87, 1.09)).toBeCloseTo(30.05, 1);
+  });
+  it("trend and undecided split", () => {
+    const r = trend([{ t: Date.parse("2026-11-01"), v: 100 }, { t: Date.parse("2026-11-11"), v: 200 }], Date.parse("2026-11-21"));
+    expect(r.value).toBeCloseTo(300);
+    expect(r.perDay).toBeCloseTo(10);
+    expect(undecidedSplit(42, 37, 0.35)).toBeCloseTo(((42 + 21 * 0.35) / 100) * 100, 5);
   });
 });

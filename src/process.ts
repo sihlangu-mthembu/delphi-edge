@@ -12,8 +12,8 @@ import { EvidenceApiError, type EntryState, type EvidenceClient, type Submission
 import { renderCaptures } from "./capture.js";
 import { checkItem } from "./gate.js";
 import type { Market } from "./markets.js";
-import { allFiles, loadItems, moveToDone, type LoadedItem } from "./queue.js";
-import { readSources } from "./sources.js";
+import { allFiles, itemCount, loadItems, moveToDone, type LoadedItem } from "./queue.js";
+import { fileText, readSources } from "./sources.js";
 import { readCard } from "./research.js";
 import { logEvent, type State, type SubmissionRecord } from "./state.js";
 
@@ -44,6 +44,13 @@ export function applyResult(rec: SubmissionRecord, s: Submission): void {
     rec.settlementUpTo = line.settlementUpTo;
   }
 }
+
+export const lastSent = (state: State, market: string): string | null =>
+  state.submissions
+    .filter((r) => r.market === market && r.submissionId)
+    .map((r) => r.sentAt)
+    .sort()
+    .pop() ?? null;
 
 export interface ProcessDeps {
   client: EvidenceClient;
@@ -82,6 +89,27 @@ export async function processQueue(d: ProcessDeps): Promise<{ submitted: number;
       log(`entry-state failed for ${item.market}: ${String(e)}`);
     }
     const { sources, unreadableLinks } = await readSources(item, li.dir, d.fetch);
+    // Auto-capture: a link a basic fetch cannot read gets a screenshot + text sidecar, so the judge
+    // has a copy and quotes can be audited. Only when the 3-item limit leaves room.
+    if (!d.noCapture && unreadableLinks.length && !(item.captures ?? []).length && itemCount(item, li.note) < 3) {
+      const url = unreadableLinks[0]!;
+      const cap = { url, file: "capture-1.png" };
+      try {
+        const made = await renderCaptures(li.dir, [cap]);
+        if (made.length) {
+          item.captures = [cap];
+          writeFileSync(join(li.dir, "item.json"), `${JSON.stringify(item, null, 2)}\n`);
+          const text = fileText(li.dir, cap.file);
+          if (sources[url] === null) sources[url] = text;
+          sources[cap.file] = text;
+          unreadableLinks.splice(0, 1);
+          log(`auto-captured ${url} for ${item.id}`);
+          logEvent(d.root, { type: "auto_capture", item: item.id, url });
+        }
+      } catch (e) {
+        log(`auto-capture failed for ${item.id}: ${String(e)}`);
+      }
+    }
     const gate = checkItem(item, li.note, {
       market: d.markets.find((m) => m.address === item.market),
       entry,
@@ -90,6 +118,7 @@ export async function processQueue(d: ProcessDeps): Promise<{ submitted: number;
       unreadableLinks,
       itemDir: li.dir,
       card: readCard(d.root, item.market),
+      lastSentAt: lastSent(d.state, item.market),
       now: d.now,
     });
     writeFileSync(join(li.dir, "gate.json"), `${JSON.stringify({ at: new Date().toISOString(), ...gate }, null, 2)}\n`);

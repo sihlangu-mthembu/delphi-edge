@@ -17,12 +17,13 @@ import { config, loadDotenv, requireKey } from "./config.js";
 import { sendPendingFeedback } from "./feedback.js";
 import { checkItem } from "./gate.js";
 import type { Market } from "./markets.js";
-import { pollResults, processQueue } from "./process.js";
+import { lastSent, pollResults, processQueue } from "./process.js";
 import { loadItems, type Item } from "./queue.js";
 import { snapshot } from "./snapshot.js";
 import { readSources } from "./sources.js";
 import { cardPath, cardTemplate, readCard } from "./research.js";
 import { dueEvents, readCalendar } from "./calendar.js";
+import { runCalc } from "./calc.js";
 import { appendLessons, logSlowJudging, renderScorecard } from "./scorecard.js";
 import { loadState, saveState } from "./state.js";
 
@@ -101,6 +102,10 @@ async function main(): Promise<void> {
       }
       break;
     }
+    case "calc": {
+      console.log(runCalc(rest));
+      break;
+    }
     case "due": {
       // What a research round should act on first: events that just happened, events coming up,
       // and new markets. Hours ahead: due [hours], default 36.
@@ -147,6 +152,7 @@ async function main(): Promise<void> {
           unreadableLinks,
           itemDir: li.dir,
           card: readCard(c.root, li.item.market),
+          lastSentAt: lastSent(state, li.item.market),
         });
         if (!g.ok) bad++;
         console.log(`${g.ok ? "PASS" : "HOLD"} ${li.item.id}${li.item.approved ? "" : " (not approved)"}`);
@@ -174,6 +180,9 @@ async function main(): Promise<void> {
         files: [],
         captures: [],
         quotes: [],
+        tags: { evidenceType: "official-data", confidence: 0.6 },
+        novelty: "",
+        forecast: { without: 0.5, with: 0.5 },
         approved: false,
         author: c.agentModel,
         createdAt: new Date().toISOString(),

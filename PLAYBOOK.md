@@ -43,6 +43,11 @@ GO (it just came out). Add events to `state/calendar.json` while researching: an
 session that bears on a market before its evidence cutoff, with `action` submit-after, research or
 settles. Releases that settle a market usually land after its cutoff: target the earlier ones.
 
+## 1c. Method
+
+Read the market type's section in `METHODS.md` before researching: it lists the less visible
+sources and the calculation that make an item worth more than the headline.
+
 ## 1b. Resolution card (before research)
 
 `npm run edge -- card <market>` writes `research/<market>.md`. Fill the four fields before
@@ -91,6 +96,19 @@ Then fill `queue/pending/<id>/`:
   - `factKey`: one normalized key per fact, e.g. `za-cpi-2026-10=3.1`. Same key = same fact.
   - At most 3 items in total: note + links + files + captures.
 - Run `npm run edge -- check` (or `check --offline` where the sources can't be fetched).
+
+### Novelty, forecast, new events
+
+Every item also sets:
+- `novelty`: why the forecaster is unlikely to have this (source type, visibility, publication
+  time). The gate refuses items without it and warns when every link is wire/general news.
+- `forecast`: `{ "without": p, "with": q }`, our own P(YES) without and with the evidence. It must
+  move toward our side by at least 5 points; otherwise the item is not worth a slot.
+- `newEvent`: `{ "date", "what" }` on a second or third submission to a market: the new dated
+  event after our previous submission that justifies it.
+
+The runner screenshots a link that a basic fetch cannot read (when the 3-item limit leaves room)
+and audits quotes against the captured text.
 
 ### Tags and confidence
 
