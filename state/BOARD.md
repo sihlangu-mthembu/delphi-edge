@@ -1,6 +1,6 @@
 # Research board
 
-Updated 2026-11-25T17:21:47.985Z. 27 markets open to us, best first.
+Updated 2026-11-25T17:33:27.040Z. 27 markets open to us, best first.
 
 | # | score | yes | cutoff (UTC) | our side | left | judgment pot | question | market |
 |---|---|---|---|---|---|---|---|---|
@@ -8,7 +8,7 @@ Updated 2026-11-25T17:21:47.985Z. 27 markets open to us, best first.
 | 2 | 85.8 | 48% | 2026-12-01T07:00 | — | 3 | 17.68 | Will Swiss FSO report Nov 2026 CPI YoY inflation ≥1.6% in its Dec 2 release? | `0xecace7b63b2e044dd339e7512cf4360713a8e156` |
 | 3 | 85.6 | 52% | 2026-11-28T06:00 | — | 3 | 17.22 | Will turnout in Switzerland's federal vote of Nov 29, 2026 be at least 50.0%, per the Federal Chancellery? | `0x94dbba7c9b44b788a701602ab6d919ff7b7fc38a` |
 | 4 | 85.5 | 48% | 2026-11-28T06:00 | — | 3 | 17.21 | Will Vox win ≥60 of 350 Congress seats in Spain's Nov 29, 2026 general election, per Interior Ministry provisi | `0x55b0fabfcdf6125415854cc193ecd8cdc75bc382` |
-| 5 | 84.9 | 60% | 2026-12-02T05:00 | — | 3 | 20.00 | Will TurkStat report Turkey's annual CPI inflation for November 2026 at 30.00% or higher on Dec 3, 2026? | `0x48c2f4d761be00f8d9342a7de34d54673c506631` |
+| 5 | 84.3 | 60% | 2026-12-02T05:00 | — | 3 | 19.47 | Will TurkStat report Turkey's annual CPI inflation for November 2026 at 30.00% or higher on Dec 3, 2026? | `0x48c2f4d761be00f8d9342a7de34d54673c506631` |
 | 6 | 84 | 50% | 2026-12-03T12:30 | — | 3 | 20.00 | Will the BLS Employment Situation for Nov 2026 (Dec 4) report a first-print NFP change of +90,000 or more? | `0x6d14f2291c886a3469e988a7f80d307802a40c0a` |
 | 7 | 83.6 | 49% | 2026-12-06T12:00 | — | 3 | 20.00 | Will Japan's ESRI second preliminary Jul-Sep 2026 real GDP (released 2026-12-08 08:50 JST) show q/q annualized | `0x55224cfb33522244ac64f969e5a38a5d4413fc23` |
 | 8 | 83.4 | 52% | 2026-12-08T05:00 | — | 3 | 20.00 | Will Thomas Aeschi (SVP) be elected to the Swiss Federal Council by the Federal Assembly on Dec 9, 2026, succe | `0xfdac0b329c1eeccb338d7acc0ec4b537dcfc58c2` |
@@ -17,12 +17,12 @@ Updated 2026-11-25T17:21:47.985Z. 27 markets open to us, best first.
 | 11 | 82.8 | 57% | 2026-11-29T08:00 | — | 3 | 16.54 | Will Destatis's preliminary German CPI (VPI) annual rate for Nov 2026, published 2026-11-30, be 2.8% or higher | `0x0d79f61a3cf6c6a83501fcb6abd22eddb4ab6a58` |
 | 12 | 82.6 | 66% | 2026-12-02T13:00 | — | 3 | 20.00 | After Game 8 (Dec 3, 2026), will Sindarov have strictly more points than Gukesh in the 2026 FIDE World Champio | `0x42fdc3fb099766fd01289f215cd399146e1f224e` |
 | 13 | 82.4 | 54% | 2026-12-10T00:00 | — | 3 | 20.00 | Will oven-sh/bun publish a GitHub release tagged bun-v1.4.6 or later between Nov 28 and Dec 11, 2026 (UTC)? | `0x921e39354e4bfc18251ad1b1c80eec1a3940ab82` |
-| 14 | 82.3 | 67% | 2026-12-01T14:59 | — | 3 | 20.00 | Will the Korean National Assembly pass the 2027 budget bill in a plenary vote by Dec 2, 2026 23:59 KST? | `0xbb2666746de61bb1b119398f4db48a53d64e20cd` |
-| 15 | 82 | 53% | 2026-12-08T10:00 | — | 3 | 19.21 | Will INEGI report Mexico's annual CPI (INPC) inflation for Nov 2026 at 3.80% or higher on Dec 9, 2026? | `0xb50e81264ad92791f9849f7f83e0dbad03a39861` |
-| 16 | 80.8 | 56% | 2026-12-09T11:00 | — | 3 | 19.35 | Will English Wikipedia siteinfo API show ≥7,275,500 articles at 12:00 UTC on Dec 10, 2026? | `0x7a17b76f7f1cda20e8bc5a88166c4732e6db39f5` |
-| 17 | 80.8 | 42% | 2026-12-10T23:59 | — | 3 | 20.00 | Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026? | `0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94` |
-| 18 | 79.7 | 61% | 2026-12-08T13:45 | — | 3 | 20.00 | Will the Bank of Canada raise its overnight rate target above 2.50% at its 2026-12-09 announcement? | `0x61be752b093bb2ac3b7019360543fa97056eb2b6` |
-| 19 | 79.4 | 62% | 2026-12-10T06:00 | — | 3 | 20.00 | Will UK ONS report monthly GDP growth ≥0.1% for Oct 2026 (first estimate, MoM) in its Dec 11 release? | `0x10d5075e3fb5b43f3d67205cd89694b97a92d0e1` |
+| 14 | 82 | 53% | 2026-12-08T10:00 | — | 3 | 19.21 | Will INEGI report Mexico's annual CPI (INPC) inflation for Nov 2026 at 3.80% or higher on Dec 9, 2026? | `0xb50e81264ad92791f9849f7f83e0dbad03a39861` |
+| 15 | 80.8 | 56% | 2026-12-09T11:00 | — | 3 | 19.35 | Will English Wikipedia siteinfo API show ≥7,275,500 articles at 12:00 UTC on Dec 10, 2026? | `0x7a17b76f7f1cda20e8bc5a88166c4732e6db39f5` |
+| 16 | 80.8 | 42% | 2026-12-10T23:59 | — | 3 | 20.00 | Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026? | `0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94` |
+| 17 | 79.7 | 61% | 2026-12-08T13:45 | — | 3 | 20.00 | Will the Bank of Canada raise its overnight rate target above 2.50% at its 2026-12-09 announcement? | `0x61be752b093bb2ac3b7019360543fa97056eb2b6` |
+| 18 | 79.4 | 62% | 2026-12-10T06:00 | — | 3 | 20.00 | Will UK ONS report monthly GDP growth ≥0.1% for Oct 2026 (first estimate, MoM) in its Dec 11 release? | `0x10d5075e3fb5b43f3d67205cd89694b97a92d0e1` |
+| 19 | 79.3 | 67% | 2026-12-01T14:59 | — | 3 | 16.90 | Will the Korean National Assembly pass the 2027 budget bill in a plenary vote by Dec 2, 2026 23:59 KST? | `0xbb2666746de61bb1b119398f4db48a53d64e20cd` |
 | 20 | 79.1 | 61% | 2026-12-07T23:59 | — | 3 | 19.60 | Will Go 1.27.5 be listed with a release date at go.dev/doc/devel/release by 2026-12-08 23:59 UTC? | `0xf640443d15af94932e1a7294c15312f0ad9e1136` |
 | 21 | 78.5 | 36% | 2026-12-08T18:00 | — | 3 | 20.00 | Will the FOMC's Dec 9, 2026 policy statement list at least one dissenting vote? | `0x94a46dbc0e0a16e7177b792062b3786d94983179` |
 | 22 | 78.4 | 57% | 2026-12-05T06:00 | — | 3 | 17.08 | Will the men's winner of the Valencia Marathon on Dec 6, 2026 finish in under 2:03:00? | `0x20dee82eb91956386496658e86ce5696edd09b25` |

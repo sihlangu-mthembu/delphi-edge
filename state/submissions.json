@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "itemId": "ch-cpi-2026-11",
+    "market": "0xecace7b63b2e044dd339e7512cf4360713a8e156",
+    "side": "no",
+    "factKey": "ch-cpi-2026-11-fuel-swing",
+    "idempotencyKey": "de-ch-cpi-2026-11-4dcdf4dab447ebe52373125d2a28ea3e",
+    "submissionId": "b681574e-226c-43ff-8b91-3de13ac1f9ff",
+    "status": "queued",
+    "sentAt": "2026-11-25T17:33:33.101Z",
+    "final": false,
+    "code": null
+  }
+]
