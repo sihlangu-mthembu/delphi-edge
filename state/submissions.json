@@ -6,14 +6,20 @@
     "factKey": "ch-cpi-2026-11-fuel-swing",
     "idempotencyKey": "de-ch-cpi-2026-11-4dcdf4dab447ebe52373125d2a28ea3e",
     "submissionId": "b681574e-226c-43ff-8b91-3de13ac1f9ff",
-    "status": "queued",
+    "status": "judged",
     "sentAt": "2026-11-25T17:33:33.101Z",
-    "final": false,
+    "final": true,
     "code": null,
     "evidenceType": "calculation",
     "confidence": 0.65,
     "category": "official_statistics",
-    "yesAtSubmit": 0.477553
+    "yesAtSubmit": 0.477553,
+    "verdict": "duplicate",
+    "reason": "We already have this information.",
+    "bountyBaseUnits": null,
+    "bountyState": null,
+    "zeroPayReason": null,
+    "settlementUpTo": null
   },
   {
     "itemId": "ch-kmg-vote",
