@@ -58,6 +58,29 @@
     "confidence": 0.87,
     "yesAtSubmit": 0.52937,
     "potAtSubmit": "19205989",
+    "code": null,
+    "verdict": null,
+    "reason": null,
+    "bountyBaseUnits": null,
+    "bountyState": null,
+    "zeroPayReason": null,
+    "settlementUpTo": null
+  },
+  {
+    "itemId": "ch-turnout-geneva",
+    "market": "0x94dbba7c9b44b788a701602ab6d919ff7b7fc38a",
+    "side": "no",
+    "factKey": "ch-turnout-2026-11-geneva-j5",
+    "idempotencyKey": "de-ch-turnout-geneva-0afd0e537f6de738b5194690bae5ecfd",
+    "submissionId": "3c675869-e3b4-4ae8-a8ef-2a48a45a58ea",
+    "status": "queued",
+    "sentAt": "2026-11-25T19:36:44.924Z",
+    "final": false,
+    "category": "votes_government",
+    "evidenceType": "calculation",
+    "confidence": 0.85,
+    "yesAtSubmit": 0.516056,
+    "potAtSubmit": "16873824",
     "code": null
   }
 ]
