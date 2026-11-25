@@ -74,7 +74,23 @@ export const isOpenForEvidence = (m: Market, now = Date.now(), marginMs = 2 * 60
  */
 export function priority(
   m: Market,
-  ctx: { now?: number; ourSlotsLeft?: number; potLeft?: number | null } = {},
+  ctx: {
+    now?: number;
+    ourSlotsLeft?: number;
+    potLeft?: number | null;
+    /** We already sent one here: second submissions only for new events. */
+    weSubmitted?: boolean;
+    /** Our research card says SKIPPED (coin flip or unusable). */
+    skipped?: boolean;
+    /** No other entrant has been paid here as far as we have seen. */
+    untouched?: boolean;
+    /** Hours since another entrant was last paid here. */
+    othersLastPaidH?: number | null;
+    /** Hours to our next calendar event for this market (negative = it just happened). */
+    eventH?: number | null;
+    /** That event is a "submit-after" hold. */
+    eventHold?: boolean;
+  } = {},
 ): number {
   const now = ctx.now ?? Date.now();
   if (!isOpenForEvidence(m, now)) return -1;
@@ -90,5 +106,14 @@ export function priority(
   }
   if (ctx.potLeft !== undefined && ctx.potLeft !== null) s += ctx.potLeft > 0 ? Math.min(20, ctx.potLeft / 1e6) : -30;
   s += (ctx.ourSlotsLeft ?? 3) * 3;
+  if (ctx.weSubmitted) s -= 15; // first submission everywhere before seconds
+  if (ctx.skipped) s -= 30;
+  if (ctx.untouched) s += 8; // nobody paid yet: the early half-pot share is still there
+  if (ctx.othersLastPaidH !== undefined && ctx.othersLastPaidH !== null && ctx.othersLastPaidH < 6) s -= 5; // a fact just landed
+  if (ctx.eventH !== undefined && ctx.eventH !== null) {
+    if (ctx.eventHold && ctx.eventH > 0) s -= 20; // hold until the event
+    else if (ctx.eventH <= 0 && ctx.eventH > -12) s += 25; // it just happened: act now
+    else if (ctx.eventH > 0 && ctx.eventH < 48) s += 8;
+  }
   return Math.round(s * 10) / 10;
 }

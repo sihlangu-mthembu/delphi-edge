@@ -1,0 +1,28 @@
+[
+  {
+    "market": "0x48c2f4d761be00f8d9342a7de34d54673c506631",
+    "at": "2026-12-01T07:00:00Z",
+    "event": "ITO Istanbul November retail prices",
+    "source": "https://www.ito.org.tr/tr/istatistikler",
+    "action": "submit-after",
+    "note": "YES needs national Nov m/m >= ~1.05%. Compare ITO Nov m/m with ITO Nov 2025 m/m; add Türk-İş food (end Nov) and Nov fuel/energy price changes. Cutoff 2 Dec 05:00 UTC."
+  },
+  {
+    "market": "0x48c2f4d761be00f8d9342a7de34d54673c506631",
+    "at": "2026-12-03T07:00:00Z",
+    "event": "TurkStat November CPI (settles)",
+    "action": "settles"
+  },
+  {
+    "market": "0xecace7b63b2e044dd339e7512cf4360713a8e156",
+    "at": "2026-12-02T07:30:00Z",
+    "event": "FSO November CPI (settles)",
+    "action": "settles"
+  },
+  {
+    "market": "0x191257a08df3a827a9a02fa54926ed9507b4497a",
+    "at": "2026-11-29T11:00:00Z",
+    "event": "Swiss federal vote (settles)",
+    "action": "settles"
+  }
+]

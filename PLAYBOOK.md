@@ -34,6 +34,15 @@ the competition site differs, the live guide wins.
 - Second or third submission on a market only for a new dated event after our previous one
   (a new poll, an earlier release, a ruling). Never a reworded repeat.
 
+## 1a. Start every round with `npm run edge -- due`
+
+It lists calendar events that just happened (act on these first: the forecaster has not caught
+up yet), events in the next 36 hours, and markets first seen in the last 48 hours (untouched
+pots). The board's "next event" column shows WAIT (we hold our slot until a scheduled release) or
+GO (it just came out). Add events to `state/calendar.json` while researching: any release, poll or
+session that bears on a market before its evidence cutoff, with `action` submit-after, research or
+settles. Releases that settle a market usually land after its cutoff: target the earlier ones.
+
 ## 1b. Resolution card (before research)
 
 `npm run edge -- card <market>` writes `research/<market>.md`. Fill the four fields before

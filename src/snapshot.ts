@@ -9,7 +9,8 @@ import { writeFileSync } from "node:fs";
 import { fetchMarkets, isOpenForEvidence, priority, type Market } from "./markets.js";
 import { writeJson, type State } from "./state.js";
 import { potLabel, potSignals, readPots, recordPots } from "./history.js";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
+import { eventLabel, nextEvent, readCalendar } from "./calendar.js";
 
 /** Rebuild positions from the server's list: it is the truth for slots used and sides taken. */
 export function reconcilePositions(state: State, items: SubmissionSummary[]): void {
@@ -38,6 +39,7 @@ export function renderBoard(markets: Market[], entries: Record<string, EntryStat
   const own: Record<string, string[]> = {};
   for (const r of state.submissions) (own[r.market] ??= []).push(r.sentAt);
   const sig = root ? potSignals(readPots(root), own) : {};
+  const cal = root ? readCalendar(root) : [];
   const rows = markets
     .filter((m) => isOpenForEvidence(m, now))
     .map((m) => {
@@ -45,7 +47,21 @@ export function renderBoard(markets: Market[], entries: Record<string, EntryStat
       const used = state.positions[m.address]?.slotsUsed ?? 0;
       const left = e ? e.remainingOnMarket : 3 - used;
       const pot = e ? Number(e.judgementPotRemainingBaseUnits) : null;
-      return { m, e, left, score: priority(m, { now, ourSlotsLeft: left, potLeft: pot }) };
+      const sg = sig[m.address];
+      const ev = root ? nextEvent(cal, m.address, now) : undefined;
+      const card = root && existsSync(join(root, "research", `${m.address}.md`)) ? readFileSync(join(root, "research", `${m.address}.md`), "utf8") : "";
+      const score = priority(m, {
+        now,
+        ourSlotsLeft: left,
+        potLeft: pot,
+        weSubmitted: used > 0,
+        skipped: /SKIPPED/.test(card),
+        untouched: sg ? sg.drops - sg.ownDrops === 0 : undefined,
+        othersLastPaidH: sg?.lastDropAt && sg.drops > sg.ownDrops ? (now - Date.parse(sg.lastDropAt)) / 3.6e6 : null,
+        eventH: ev ? (Date.parse(ev.at) - now) / 3.6e6 : null,
+        eventHold: ev?.action === "submit-after",
+      });
+      return { m, e, left, ev, card: card ? (/SKIPPED/.test(card) ? "skipped" : "yes") : "—", score };
     })
     .filter((r) => r.score >= 0)
     .sort((a, b) => b.score - a.score);
@@ -54,13 +70,13 @@ export function renderBoard(markets: Market[], entries: Record<string, EntryStat
     ``,
     `Updated ${new Date(now).toISOString()}. ${rows.length} markets open to us, best first.`,
     ``,
-    `| # | score | yes | cutoff (UTC) | our side | left | judgment pot | pot activity | card | question | market |`,
-    `|---|---|---|---|---|---|---|---|---|---|---|`,
+    `| # | score | yes | cutoff (UTC) | our side | left | judgment pot | pot activity | next event | card | question | market |`,
+    `|---|---|---|---|---|---|---|---|---|---|---|---|`,
     ...rows.map((r, i) => {
       const side = state.positions[r.m.address]?.side?.toUpperCase() ?? "—";
       const yes = r.m.yes === null ? "?" : `${Math.round(r.m.yes * 100)}%`;
       const q = r.m.question.replace(/\|/g, "/").slice(0, 110);
-      return `| ${i + 1} | ${r.score} | ${yes} | ${r.m.evidenceCutoffAt?.slice(0, 16) ?? "?"} | ${side} | ${r.left} | ${usdc(r.e?.judgementPotRemainingBaseUnits)} | ${potLabel(sig[r.m.address], now)} | ${root && existsSync(join(root, "research", `${r.m.address}.md`)) ? "yes" : "—"} | ${q} | \`${r.m.address}\` |`;
+      return `| ${i + 1} | ${r.score} | ${yes} | ${r.m.evidenceCutoffAt?.slice(0, 16) ?? "?"} | ${side} | ${r.left} | ${usdc(r.e?.judgementPotRemainingBaseUnits)} | ${potLabel(sig[r.m.address], now)} | ${eventLabel(r.ev, now)} | ${r.card} | ${q} | \`${r.m.address}\` |`;
     }),
     ``,
   ];
@@ -126,6 +142,21 @@ export async function snapshot(d: SnapshotDeps): Promise<{ markets: number }> {
     const at = new Date().toISOString();
     recordPots(d.root, markets.filter((m) => entries[m.address]).map((m) => ({ at, m: m.address, pot: Number(entries[m.address]!.judgementPotRemainingBaseUnits), yes: m.yes ?? null })));
   }
-  writeFileSync(join(d.root, "state/BOARD.md"), renderBoard(markets, entries, d.state, Date.now(), d.root));
+  // New markets since the last run: untouched pots, worth looking at first.
+  const knownPath = join(d.root, "state/known-markets.json");
+  const firstRun = !existsSync(knownPath);
+  const known: Record<string, string> = firstRun ? {} : JSON.parse(readFileSync(knownPath, "utf8"));
+  const at = new Date().toISOString();
+  const fresh = markets.filter((m) => !known[m.address]);
+  for (const m of fresh) known[m.address] = at;
+  writeJson(knownPath, known);
+  if (!firstRun && fresh.length) log(`${fresh.length} new market(s): ${fresh.map((m) => m.address).join(", ")}`);
+  const recentNew = firstRun ? [] : markets.filter((m) => Date.now() - Date.parse(known[m.address]!) < 48 * 3.6e6 && isOpenForEvidence(m));
+  writeJson(join(d.root, "state/new-markets.json"), recentNew.map((m) => ({ address: m.address, question: m.question, firstSeen: known[m.address], cutoff: m.evidenceCutoffAt })));
+  const head = recentNew.length
+    ? `## New markets (first seen in the last 48h)\n\n${recentNew.map((m) => `- ${known[m.address]!.slice(0, 16)}Z \`${m.address}\` ${m.question}`).join("\n")}\n\n`
+    : "";
+  const board = renderBoard(markets, entries, d.state, Date.now(), d.root);
+  writeFileSync(join(d.root, "state/BOARD.md"), board.replace(/\n\n/, `\n\n${head}`));
   return { markets: markets.length };
 }

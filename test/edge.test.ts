@@ -7,6 +7,8 @@ import { checkItem, similarity } from "../src/gate.js";
 import { normalizeMarket, parseMarketList, priority, type Market } from "../src/markets.js";
 import { idempotencyKeyFor, processQueue } from "../src/process.js";
 import { potLabel, potSignals } from "../src/history.js";
+import { dueEvents, eventLabel, nextEvent } from "../src/calendar.js";
+import { priority } from "../src/markets.js";
 import { appendLessons, logSlowJudging, renderScorecard } from "../src/scorecard.js";
 import { loadItems, type Item } from "../src/queue.js";
 import { reconcilePositions, renderBoard } from "../src/snapshot.js";
@@ -233,5 +235,29 @@ describe("phase 1 additions", () => {
     expect(appendLessons(root, state, [market])).toBe(0);
     expect(logSlowJudging(root, state, Date.parse("2026-11-25T11:00:00Z"))).toBe(1);
     expect(logSlowJudging(root, state, Date.parse("2026-11-25T11:30:00Z"))).toBe(0);
+  });
+});
+
+describe("phase 2 additions", () => {
+  const T = Date.parse("2026-11-30T07:00:00Z");
+  const cal = [
+    { market: M, at: "2026-12-01T07:00:00Z", event: "ITO", action: "submit-after" as const },
+    { market: M, at: "2026-12-03T07:00:00Z", event: "settle", action: "settles" as const },
+  ];
+  it("calendar: next event, due lists, labels", () => {
+    expect(nextEvent(cal, M, T)?.event).toBe("ITO");
+    expect(eventLabel(nextEvent(cal, M, T), T)).toBe("WAIT ITO (in 24h)");
+    const after = Date.parse("2026-12-01T09:00:00Z");
+    expect(dueEvents(cal, after).now.map((e) => e.event)).toEqual(["ITO"]);
+    expect(eventLabel(nextEvent(cal, M, after), after)).toBe("GO ITO (2h ago)");
+  });
+  it("priority: holds, fresh events, untouched pots, seconds and skips", () => {
+    const m = { ...market, evidenceCutoffAt: "2026-12-02T05:00:00Z" };
+    const base = priority(m, { now: T });
+    expect(priority(m, { now: T, eventH: 24, eventHold: true })).toBe(base - 20);
+    expect(priority(m, { now: T, eventH: -2, eventHold: true })).toBe(base + 25);
+    expect(priority(m, { now: T, untouched: true })).toBe(base + 8);
+    expect(priority(m, { now: T, weSubmitted: true })).toBe(base - 15);
+    expect(priority(m, { now: T, skipped: true })).toBe(base - 30);
   });
 });

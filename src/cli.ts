@@ -22,6 +22,7 @@ import { loadItems, type Item } from "./queue.js";
 import { snapshot } from "./snapshot.js";
 import { readSources } from "./sources.js";
 import { cardPath, cardTemplate, readCard } from "./research.js";
+import { dueEvents, readCalendar } from "./calendar.js";
 import { appendLessons, logSlowJudging, renderScorecard } from "./scorecard.js";
 import { loadState, saveState } from "./state.js";
 
@@ -98,6 +99,23 @@ async function main(): Promise<void> {
         writeFileSync(p, cardTemplate(market as never));
         console.log(p);
       }
+      break;
+    }
+    case "due": {
+      // What a research round should act on first: events that just happened, events coming up,
+      // and new markets. Hours ahead: due [hours], default 36.
+      const ahead = Number(rest[0] ?? "36");
+      const markets = cachedMarkets();
+      const q = (a: string) => markets.find((m) => m.address === a)?.question.slice(0, 80) ?? a;
+      const { now: happened, soon } = dueEvents(readCalendar(c.root), Date.now(), ahead);
+      console.log(`Act now (event happened in the last 12h):`);
+      for (const e of happened) console.log(`  ${e.at} ${e.action} ${e.event} | ${q(e.market)} | ${e.market}`);
+      console.log(`Coming up (next ${ahead}h):`);
+      for (const e of soon) console.log(`  ${e.at} ${e.action} ${e.event} | ${q(e.market)} | ${e.market}`);
+      const np = join(c.root, "state/new-markets.json");
+      const fresh = existsSync(np) ? (JSON.parse(readFileSync(np, "utf8")) as { address: string; question: string; firstSeen: string }[]) : [];
+      console.log(`New markets (48h):`);
+      for (const m of fresh) console.log(`  ${m.firstSeen} ${m.question.slice(0, 80)} | ${m.address}`);
       break;
     }
     case "process": {
