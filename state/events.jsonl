@@ -3,3 +3,5 @@
 {"at":"2026-11-25T18:34:40.705Z","type":"result","item":"ch-cpi-2026-11","status":"queued","verdict":null,"reason":null,"bounty":null}
 {"at":"2026-11-25T18:35:10.991Z","type":"result","item":"ch-cpi-2026-11","status":"judging","verdict":null,"reason":null,"bounty":null}
 {"at":"2026-11-25T18:37:12.180Z","type":"result","item":"ch-cpi-2026-11","status":"judged","verdict":"duplicate","reason":"We already have this information.","bounty":null}
+{"at":"2026-11-25T19:06:04.842Z","type":"submitted","item":"mx-inpc-2026-11","id":"a2f341ef-122f-4d83-a110-d7327e842de1","status":"queued"}
+{"at":"2026-11-25T19:06:35.003Z","type":"result","item":"ch-kmg-vote","status":"judged","verdict":"duplicate","reason":"We already have this information.","bounty":null}

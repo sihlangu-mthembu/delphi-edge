@@ -9,9 +9,17 @@
       "https://yougov.com/de-de/artikel/56001-fairness-initiative-bricht-ein-kriegsmaterialgesetz-bleibt-offen-wie-will-die-schweiz-am-29-november-abstimmen"
     ],
     "files": [],
-    "status": "queued",
-    "judgingEstimateSeconds": 300,
-    "markets": []
+    "status": "judged",
+    "markets": [
+      {
+        "marketAddress": "0x191257a08df3a827a9a02fa54926ed9507b4497a",
+        "status": "not_accepted",
+        "verdict": "duplicate",
+        "reason": "We already have this information.",
+        "bounty": null,
+        "settlementUpTo": null
+      }
+    ]
   },
   {
     "id": "b681574e-226c-43ff-8b91-3de13ac1f9ff",
@@ -23,8 +31,16 @@
       "https://www.bluewin.ch/en/news/gas-prices-continue-to-fall-at-swiss-gas-stations-li.3678112"
     ],
     "files": [],
-    "status": "queued",
-    "judgingEstimateSeconds": 300,
-    "markets": []
+    "status": "judged",
+    "markets": [
+      {
+        "marketAddress": "0xecace7b63b2e044dd339e7512cf4360713a8e156",
+        "status": "not_accepted",
+        "verdict": "duplicate",
+        "reason": "We already have this information.",
+        "bounty": null,
+        "settlementUpTo": null
+      }
+    ]
   }
 ]
