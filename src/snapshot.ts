@@ -11,6 +11,7 @@ import { writeJson, type State } from "./state.js";
 import { potLabel, potSignals, readPots, recordPots } from "./history.js";
 import { existsSync, readFileSync } from "node:fs";
 import { eventLabel, nextEvent, readCalendar } from "./calendar.js";
+import { recentChanges, runWatch } from "./watch.js";
 
 /** Rebuild positions from the server's list: it is the truth for slots used and sides taken. */
 export function reconcilePositions(state: State, items: SubmissionSummary[]): void {
@@ -40,6 +41,7 @@ export function renderBoard(markets: Market[], entries: Record<string, EntryStat
   for (const r of state.submissions) (own[r.market] ??= []).push(r.sentAt);
   const sig = root ? potSignals(readPots(root), own) : {};
   const cal = root ? readCalendar(root) : [];
+  const changes = root ? recentChanges(root, now) : {};
   const rows = markets
     .filter((m) => isOpenForEvidence(m, now))
     .map((m) => {
@@ -58,10 +60,10 @@ export function renderBoard(markets: Market[], entries: Record<string, EntryStat
         skipped: /SKIPPED/.test(card),
         untouched: sg ? sg.drops - sg.ownDrops === 0 : undefined,
         othersLastPaidH: sg?.lastDropAt && sg.drops > sg.ownDrops ? (now - Date.parse(sg.lastDropAt)) / 3.6e6 : null,
-        eventH: ev ? (Date.parse(ev.at) - now) / 3.6e6 : null,
-        eventHold: ev?.action === "submit-after",
+        eventH: changes[m.address] ? (Date.parse(changes[m.address]!.at) - now) / 3.6e6 : ev ? (Date.parse(ev.at) - now) / 3.6e6 : null,
+        eventHold: changes[m.address] ? false : ev?.action === "submit-after",
       });
-      return { m, e, left, ev, card: card ? (/SKIPPED/.test(card) ? "skipped" : "yes") : "—", score };
+      return { m, e, left, ev, ch: changes[m.address], card: card ? (/SKIPPED/.test(card) ? "skipped" : "yes") : "—", score };
     })
     .filter((r) => r.score >= 0)
     .sort((a, b) => b.score - a.score);
@@ -76,7 +78,7 @@ export function renderBoard(markets: Market[], entries: Record<string, EntryStat
       const side = state.positions[r.m.address]?.side?.toUpperCase() ?? "—";
       const yes = r.m.yes === null ? "?" : `${Math.round(r.m.yes * 100)}%`;
       const q = r.m.question.replace(/\|/g, "/").slice(0, 110);
-      return `| ${i + 1} | ${r.score} | ${yes} | ${r.m.evidenceCutoffAt?.slice(0, 16) ?? "?"} | ${side} | ${r.left} | ${usdc(r.e?.judgementPotRemainingBaseUnits)} | ${potLabel(sig[r.m.address], now)} | ${eventLabel(r.ev, now)} | ${r.card} | ${q} | \`${r.m.address}\` |`;
+      return `| ${i + 1} | ${r.score} | ${yes} | ${r.m.evidenceCutoffAt?.slice(0, 16) ?? "?"} | ${side} | ${r.left} | ${usdc(r.e?.judgementPotRemainingBaseUnits)} | ${potLabel(sig[r.m.address], now)} | ${r.ch ? `GO page changed: ${r.ch.id} (${Math.round((now - Date.parse(r.ch.at)) / 3.6e6)}h ago)` : eventLabel(r.ev, now)} | ${r.card} | ${q} | \`${r.m.address}\` |`;
     }),
     ``,
   ];
@@ -142,6 +144,12 @@ export async function snapshot(d: SnapshotDeps): Promise<{ markets: number }> {
     const at = new Date().toISOString();
     recordPots(d.root, markets.filter((m) => entries[m.address]).map((m) => ({ at, m: m.address, pot: Number(entries[m.address]!.judgementPotRemainingBaseUnits), yes: m.yes ?? null })));
   }
+  try {
+    await runWatch(d.root, fetch, Date.now(), log);
+  } catch (e) {
+    log(`watch: ${String(e)}`);
+  }
+
   // New markets since the last run: untouched pots, worth looking at first.
   const knownPath = join(d.root, "state/known-markets.json");
   const firstRun = !existsSync(knownPath);

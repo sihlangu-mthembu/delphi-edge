@@ -7,6 +7,7 @@ import { checkItem, similarity } from "../src/gate.js";
 import { normalizeMarket, parseMarketList, priority, type Market } from "../src/markets.js";
 import { idempotencyKeyFor, processQueue } from "../src/process.js";
 import { potLabel, potSignals } from "../src/history.js";
+import { extractValue, recentChanges, runWatch } from "../src/watch.js";
 import { momNeeded, trend, undecidedSplit, yoyNext } from "../src/calc.js";
 import { dueEvents, eventLabel, nextEvent } from "../src/calendar.js";
 import { appendLessons, logSlowJudging, renderScorecard } from "../src/scorecard.js";
@@ -301,5 +302,28 @@ describe("freshness", () => {
     expect(checkItem(item({ factDate: "2026-11-18" }), NOTE, ctx({ market: m })).problems.join()).toMatch(/presumed priced/);
     expect(checkItem(item({ factDate: "2026-11-18", allowOld: true }), NOTE, ctx({ market: m })).problems.join()).not.toMatch(/presumed/);
     expect(checkItem(item({ factDate: "2026-11-25" }), NOTE, ctx({ market: m })).problems.join()).not.toMatch(/presumed/);
+  });
+});
+
+describe("page-change monitor", () => {
+  it("extracts JSON fields and regex matches", () => {
+    expect(extractValue({ id: "a", market: M, url: "u", json: "0.version" }, '[{"version":"v26.14.0"}]', "application/json")).toBe("v26.14.0");
+    expect(extractValue({ id: "b", market: M, url: "u", match: "Discuss" }, "<html><td>No Objection</td><td>Discuss</td></html>", "text/html")).toBe("Discuss");
+  });
+  it("alerts on change, logs series, marks the market GO", async () => {
+    const root = mkdtempSync(join(tmpdir(), "edge-"));
+    mkdirSync(join(root, "state"), { recursive: true });
+    writeFileSync(join(root, "state/watch.json"), JSON.stringify([
+      { id: "rel", market: M, url: "https://x/rel", json: "tag" },
+      { id: "cnt", market: M, url: "https://x/cnt", json: "n", series: true },
+    ]));
+    let tag = "v1";
+    const f = (async (url: string) => new Response(url.endsWith("rel") ? JSON.stringify({ tag }) : JSON.stringify({ n: 5 }), { headers: { "content-type": "application/json" } })) as typeof fetch;
+    const t0 = Date.parse("2026-11-30T10:00:00Z");
+    expect(await runWatch(root, f, t0, () => {})).toBe(0);
+    tag = "v2";
+    expect(await runWatch(root, f, t0 + 1800e3, () => {})).toBe(1);
+    expect(recentChanges(root, t0 + 3600e3)[M]?.id).toBe("rel");
+    expect(readFileSync(join(root, "state/series/cnt.csv"), "utf8").trim().split("\n")).toHaveLength(3);
   });
 });

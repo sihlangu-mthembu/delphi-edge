@@ -1,0 +1,36 @@
+{
+  "id": "mx-inpc-2026-11",
+  "market": "0xb50e81264ad92791f9849f7f83e0dbad03a39861",
+  "side": "yes",
+  "factKey": "mx-inpc-2026-11-q1-arith",
+  "claim": "Mexico Nov 2026 INPC reaches 3.80% unless the 2nd fortnight falls >0.07%: 1Q Nov 148.110 (3.96% y/y, INEGI 24 Nov) vs Nov 2025 avg 142.645; 2025 (same Buen Fin dates) 2Q was +0.24% -> ~3.96%.",
+  "links": [
+    "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/inpc/inpc_1q2026_11.pdf",
+    "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/inpc/inpc_2q2025_12.pdf"
+  ],
+  "files": [],
+  "captures": [],
+  "quotes": [
+    {
+      "text": "148.110",
+      "in": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/inpc/inpc_1q2026_11.pdf"
+    },
+    {
+      "text": "142.645",
+      "in": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/inpc/inpc_2q2025_12.pdf"
+    }
+  ],
+  "tags": {
+    "evidenceType": "calculation",
+    "confidence": 0.87
+  },
+  "novelty": "Combines INEGI's 24 Nov first-fortnight index level (published after the market opened, Spanish PDF) with the November 2025 monthly level and the average-of-fortnights rule to derive the exact second-fortnight change needed (-0.07%), and explains via the Buen Fin calendar why 2025, not 2024, is the right seasonal comparison. Headline coverage reports only the 3.96% fortnightly rate, not this threshold arithmetic.",
+  "factDate": "2026-11-24T12:00:00Z",
+  "forecast": {
+    "without": 0.53,
+    "with": 0.85
+  },
+  "approved": true,
+  "author": "claude-opus-5-5",
+  "createdAt": "2026-11-25T19:05:12.528Z"
+}

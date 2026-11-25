@@ -24,5 +24,145 @@
     "at": "2026-11-29T11:00:00Z",
     "event": "Swiss federal vote (settles)",
     "action": "settles"
+  },
+  {
+    "market": "0x94dbba7c9b44b788a701602ab6d919ff7b7fc38a",
+    "at": "2026-11-26T13:00:00Z",
+    "event": "Basel-Stadt / Geneva / Zurich postal turnout updates",
+    "action": "research",
+    "note": "Lead from external source map (25 Nov), verify date and source before use. Compare cantonal postal participation so far with the same point before past votes of known national turnout."
+  },
+  {
+    "market": "0x94dbba7c9b44b788a701602ab6d919ff7b7fc38a",
+    "at": "2026-11-27T13:00:00Z",
+    "event": "Last cantonal postal turnout updates before cutoff",
+    "action": "submit-after",
+    "note": "Lead from external source map (25 Nov), verify date and source before use. Cutoff 28 Nov 06:00 UTC."
+  },
+  {
+    "market": "0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94",
+    "at": "2026-11-26T17:00:00Z",
+    "event": "PLFSS 2027 CMP (joint committee) outcome",
+    "action": "research",
+    "note": "Lead from external source map (25 Nov), verify date and source before use. Window for 49.3 is 28 Nov - 11 Dec."
+  },
+  {
+    "market": "0x42fdc3fb099766fd01289f215cd399146e1f224e",
+    "at": "2026-11-30T18:00:00Z",
+    "event": "Chess WCh Game 6 result",
+    "action": "submit-after",
+    "note": "Lead from external source map (25 Nov), verify date and source before use. Use the exact score after Game 6 plus colours for Games 7-8; Game 7 ends after the cutoff."
+  },
+  {
+    "market": "0x71917b135a4702a3ae7276acbb2c42509e72ea8c",
+    "at": "2026-11-30T01:30:00Z",
+    "event": "NBS November PMI (input and output price sub-indices)",
+    "action": "research",
+    "note": "Lead from external source map (25 Nov), verify date and source before use. "
+  },
+  {
+    "market": "0x71917b135a4702a3ae7276acbb2c42509e72ea8c",
+    "at": "2026-12-04T01:30:00Z",
+    "event": "NBS 10-day means-of-production prices, 21-30 Nov",
+    "action": "submit-after",
+    "note": "Lead from external source map (25 Nov), verify date and source before use. Cutoff 7 Dec 12:00 UTC."
+  },
+  {
+    "market": "0xbb2666746de61bb1b119398f4db48a53d64e20cd",
+    "at": "2026-11-30T15:00:00Z",
+    "event": "Korea budget: committee deadline / statutory referral to plenary",
+    "action": "submit-after",
+    "note": "Lead from external source map (25 Nov), verify date and source before use. Watch Speaker scheduling and floor-leader agreement 30 Nov - 1 Dec; cutoff 1 Dec 14:59 UTC."
+  },
+  {
+    "market": "0x3c8a98eb4ebca3156af93bf85c76bb3ac13ab4b0",
+    "at": "2026-11-30T12:00:00Z",
+    "event": "Node.js v26.14.0 target release date (proposal PR)",
+    "action": "research",
+    "note": "Lead from external source map (25 Nov), verify date and source before use. Watcher node-index-v26.14 flags the index.json change."
+  },
+  {
+    "market": "0x55224cfb33522244ac64f969e5a38a5d4413fc23",
+    "at": "2026-11-30T23:50:00Z",
+    "event": "MoF Financial Statements Statistics of Corporations, Jul-Sep 2026",
+    "action": "submit-after",
+    "note": "Lead from external source map (25 Nov), verify date and source before use. Main input to the capex revision in the 2nd preliminary GDP; cutoff 6 Dec 12:00 UTC."
+  },
+  {
+    "market": "0x96fd040517bbf73b2980e700e9a164d6efe672ec",
+    "at": "2026-11-30T13:30:00Z",
+    "event": "StatCan Q3 GDP and other late-Nov labour indicators",
+    "action": "research",
+    "note": "Lead from external source map (25 Nov), verify date and source before use. "
+  },
+  {
+    "market": "0x6d14f2291c886a3469e988a7f80d307802a40c0a",
+    "at": "2026-12-01T15:00:00Z",
+    "event": "ISM Manufacturing (employment index)",
+    "action": "research",
+    "note": "Lead from external source map (25 Nov), verify date and source before use. "
+  },
+  {
+    "market": "0x6d14f2291c886a3469e988a7f80d307802a40c0a",
+    "at": "2026-12-02T13:15:00Z",
+    "event": "ADP National Employment Report, November",
+    "action": "submit-after",
+    "note": "Lead from external source map (25 Nov), verify date and source before use. Cutoff 3 Dec 12:30 UTC; ISM services and 3 Dec claims land after it."
+  },
+  {
+    "market": "0xb50e81264ad92791f9849f7f83e0dbad03a39861",
+    "at": "2026-12-01T15:00:00Z",
+    "event": "Banxico survey of private-sector economists",
+    "action": "research",
+    "note": "Lead from external source map (25 Nov), verify date and source before use. Plus first-half Nov INPC (24 Nov)."
+  },
+  {
+    "market": "0xfdac0b329c1eeccb338d7acc0ec4b537dcfc58c2",
+    "at": "2026-12-02T12:00:00Z",
+    "event": "Parliamentary group recommendations for the Federal Council election",
+    "action": "research",
+    "note": "Lead from external source map (25 Nov), verify date and source before use. Mitte, FDP, SP, GLP, Greens positions; tally seats."
+  },
+  {
+    "market": "0x2b7c2f3fc81678be6b7bae7ac24cf5f99b6e0326",
+    "at": "2026-12-02T12:00:00Z",
+    "event": "Health committee agenda / Beschlussempfehlung for PNOG",
+    "action": "research",
+    "note": "Lead from external source map (25 Nov), verify date and source before use. Watcher bundestag-agenda-pnog flags the plenary agenda."
+  },
+  {
+    "market": "0x10d5075e3fb5b43f3d67205cd89694b97a92d0e1",
+    "at": "2026-12-03T10:00:00Z",
+    "event": "UK final PMIs, BRC, ONS real-time indicators",
+    "action": "research",
+    "note": "Lead from external source map (25 Nov), verify date and source before use. "
+  },
+  {
+    "market": "0x20dee82eb91956386496658e86ce5696edd09b25",
+    "at": "2026-12-04T12:00:00Z",
+    "event": "Valencia Marathon press conference (pacing) and race-morning forecast",
+    "action": "submit-after",
+    "note": "Lead from external source map (25 Nov), verify date and source before use. Cutoff 5 Dec 06:00 UTC."
+  },
+  {
+    "market": "0x61be752b093bb2ac3b7019360543fa97056eb2b6",
+    "at": "2026-12-04T13:30:00Z",
+    "event": "StatCan November LFS",
+    "action": "submit-after",
+    "note": "Lead from external source map (25 Nov), verify date and source before use. BoC decision 9 Dec; cutoff 8 Dec 13:45 UTC."
+  },
+  {
+    "market": "0x169f02be2177934e0d9fbb29c52b1d6d1891026c",
+    "at": "2026-12-07T00:00:00Z",
+    "event": "House of Councillors plenary agenda for the week",
+    "action": "research",
+    "note": "Lead from external source map (25 Nov), verify date and source before use. Check sangiin.go.jp committee and plenary schedules in Japanese."
+  },
+  {
+    "market": "0x7a17b76f7f1cda20e8bc5a88166c4732e6db39f5",
+    "at": "2026-12-08T12:00:00Z",
+    "event": "Wikipedia article count: final projection",
+    "action": "submit-after",
+    "note": "Lead from external source map (25 Nov), verify date and source before use. Use state/series/wiki-articles.csv with calc trend."
   }
 ]

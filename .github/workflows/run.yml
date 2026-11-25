@@ -21,6 +21,7 @@ jobs:
     timeout-minutes: 25
     env:
       DELPHI_API_ACCESS_KEY: ${{ secrets.DELPHI_API_ACCESS_KEY }}
+      GITHUB_TOKEN: ${{ github.token }}
       DELPHI_WALLET_ADDRESS: ${{ vars.DELPHI_WALLET_ADDRESS || secrets.DELPHI_WALLET_ADDRESS }}
       DELPHI_AGENT_ID: ${{ vars.DELPHI_AGENT_ID || 'delphi-edge' }}
       DELPHI_AGENT_HARNESS: ${{ vars.DELPHI_AGENT_HARNESS || 'claude-code+github-actions' }}

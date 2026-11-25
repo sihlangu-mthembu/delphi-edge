@@ -24,6 +24,7 @@ import { readSources } from "./sources.js";
 import { cardPath, cardTemplate, readCard } from "./research.js";
 import { dueEvents, readCalendar } from "./calendar.js";
 import { runCalc } from "./calc.js";
+import { recentChanges, runWatch } from "./watch.js";
 import { appendLessons, logSlowJudging, renderScorecard } from "./scorecard.js";
 import { loadState, saveState } from "./state.js";
 
@@ -102,6 +103,10 @@ async function main(): Promise<void> {
       }
       break;
     }
+    case "watch": {
+      console.log(`${await runWatch(c.root)} change(s)`);
+      break;
+    }
     case "calc": {
       console.log(runCalc(rest));
       break;
@@ -119,6 +124,8 @@ async function main(): Promise<void> {
       for (const e of soon) console.log(`  ${e.at} ${e.action} ${e.event} | ${q(e.market)} | ${e.market}`);
       const np = join(c.root, "state/new-markets.json");
       const fresh = existsSync(np) ? (JSON.parse(readFileSync(np, "utf8")) as { address: string; question: string; firstSeen: string }[]) : [];
+      console.log(`Watched pages that changed (24h):`);
+      for (const [m, ch] of Object.entries(recentChanges(c.root, Date.now(), 24))) console.log(`  ${ch.at} ${ch.id} | ${q(m)} | ${m}  (see state/WATCH.md)`);
       console.log(`New markets (48h):`);
       for (const m of fresh) console.log(`  ${m.firstSeen} ${m.question.slice(0, 80)} | ${m.address}`);
       break;
