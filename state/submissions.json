@@ -81,6 +81,12 @@
     "confidence": 0.85,
     "yesAtSubmit": 0.516056,
     "potAtSubmit": "16873824",
-    "code": null
+    "code": null,
+    "verdict": null,
+    "reason": null,
+    "bountyBaseUnits": null,
+    "bountyState": null,
+    "zeroPayReason": null,
+    "settlementUpTo": null
   }
 ]

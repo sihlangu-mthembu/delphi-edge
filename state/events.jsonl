@@ -7,3 +7,4 @@
 {"at":"2026-11-25T19:06:35.003Z","type":"result","item":"ch-kmg-vote","status":"judged","verdict":"duplicate","reason":"We already have this information.","bounty":null}
 {"at":"2026-11-25T19:36:44.925Z","type":"submitted","item":"ch-turnout-geneva","id":"3c675869-e3b4-4ae8-a8ef-2a48a45a58ea","status":"queued"}
 {"at":"2026-11-25T19:42:50.052Z","type":"result","item":"mx-inpc-2026-11","status":"queued","verdict":null,"reason":null,"bounty":null}
+{"at":"2026-11-25T20:34:18.502Z","type":"result","item":"ch-turnout-geneva","status":"queued","verdict":null,"reason":null,"bounty":null}
