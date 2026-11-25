@@ -48,6 +48,11 @@ settles. Releases that settle a market usually land after its cutoff: target the
 Read the market type's section in `METHODS.md` before researching: it lists the less visible
 sources and the calculation that make an item worth more than the headline.
 
+Release-timed rounds: for a `submit-after` event, a one-off scheduled round is created about 30
+minutes after the release (interactive sessions do this; scheduled rounds that add a new
+`submit-after` entry should mention it in their summary so the user can ask for one). The first:
+1 Dec 2026 09:30 SAST for the İTO Istanbul prices (Turkey CPI market).
+
 ## 1b. Resolution card (before research)
 
 `npm run edge -- card <market>` writes `research/<market>.md`. Fill the four fields before
@@ -104,6 +109,10 @@ Every item also sets:
   time). The gate refuses items without it and warns when every link is wire/general news.
 - `forecast`: `{ "without": p, "with": q }`, our own P(YES) without and with the evidence. It must
   move toward our side by at least 5 points; otherwise the item is not worth a slot.
+- `factDate`: when the newest fact in the item was published. Facts public before the market
+  opened (the "published strictly after" time in its criteria) are presumed priced: the gate
+  refuses them unless `allowOld` is set and `novelty` explains why the forecaster still lacks it
+  (e.g. a calculation it cannot do from headlines). Look for what is new since the market opened.
 - `newEvent`: `{ "date", "what" }` on a second or third submission to a market: the new dated
   event after our previous submission that justifies it.
 

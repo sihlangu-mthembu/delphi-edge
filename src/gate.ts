@@ -9,7 +9,7 @@ import { existsSync, statSync } from "node:fs";
 import { extname, join } from "node:path";
 import type { EntryState } from "@gensyn-ai/gensyn-delphi-sdk";
 import type { Market } from "./markets.js";
-import { isOpenForEvidence } from "./markets.js";
+import { isOpenForEvidence, openedAt } from "./markets.js";
 import { allFiles, EVIDENCE_TYPES, itemCount, type Item } from "./queue.js";
 import { missingCardFields } from "./research.js";
 import type { Position } from "./state.js";
@@ -152,6 +152,16 @@ export function checkItem(item: Item, note: string, ctx: GateContext): GateResul
     const move = fc.with - fc.without;
     if ((item.side === "yes" && move <= 0) || (item.side === "no" && move >= 0)) problems.push(`forecast moves the wrong way for side ${item.side}`);
     else if (Math.abs(move) < MIN_MOVE) problems.push(`expected move ${(Math.abs(move) * 100).toFixed(1)} pts is below ${MIN_MOVE * 100}: not worth a slot`);
+  }
+
+  // Freshness: facts public before the forecaster's view of the market are presumed priced
+  if (!item.factDate || Number.isNaN(Date.parse(item.factDate))) problems.push("no factDate: when was the newest fact in this item published (ISO date)?");
+  else if (ctx.market) {
+    const opened = openedAt(ctx.market);
+    if (opened && Date.parse(item.factDate) < Date.parse(opened)) {
+      if (item.allowOld) warnings.push(`newest fact (${item.factDate}) predates the market (${opened}); allowed because allowOld is set`);
+      else problems.push(`newest fact (${item.factDate}) predates the market (opened ${opened}): presumed priced. Find something newer, or set allowOld with a reason in novelty`);
+    }
   }
 
   // Second/third submission on a market: only for a new dated event after our last one

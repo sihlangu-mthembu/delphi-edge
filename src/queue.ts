@@ -41,6 +41,10 @@ export interface Item {
   createdAt: string;
   /** What kind of evidence this is and how sure we are of the direction (0.6-0.99). */
   tags?: { evidenceType: EvidenceType; confidence: number };
+  /** When the newest fact in this item was published (ISO). Facts older than the market are presumed priced. */
+  factDate?: string;
+  /** Set only when an older fact is still new to the forecaster (e.g. a calculation it cannot do); explain in novelty. */
+  allowOld?: boolean;
   /** Why the forecaster is unlikely to have this already (source type, visibility, timing). */
   novelty?: string;
   /** Our own forecast of P(YES) without and with this evidence: the move we expect it to cause. */

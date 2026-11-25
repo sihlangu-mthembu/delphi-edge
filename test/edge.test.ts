@@ -44,6 +44,7 @@ const item = (over: Partial<Item> = {}): Item => ({
   quotes: [{ text: "headline consumer price inflation was 3,1%", in: SRC }],
   approved: true,
   tags: { evidenceType: "official-data", confidence: 0.8 },
+  factDate: "2026-11-26T09:00:00Z",
   novelty: "Table 1 of the P0141 PDF, published this morning; not yet in wire coverage.",
   forecast: { without: 0.4, with: 0.25 },
   author: "test",
@@ -291,5 +292,14 @@ describe("calculators", () => {
     expect(r.value).toBeCloseTo(300);
     expect(r.perDay).toBeCloseTo(10);
     expect(undecidedSplit(42, 37, 0.35)).toBeCloseTo(((42 + 21 * 0.35) / 100) * 100, 5);
+  });
+});
+
+describe("freshness", () => {
+  it("refuses facts older than the market unless allowOld", () => {
+    const m = { ...market, resolutionCriteria: "Yes if ... published strictly after 2026-11-24T09:06:27.769Z and ..." };
+    expect(checkItem(item({ factDate: "2026-11-18" }), NOTE, ctx({ market: m })).problems.join()).toMatch(/presumed priced/);
+    expect(checkItem(item({ factDate: "2026-11-18", allowOld: true }), NOTE, ctx({ market: m })).problems.join()).not.toMatch(/presumed/);
+    expect(checkItem(item({ factDate: "2026-11-25" }), NOTE, ctx({ market: m })).problems.join()).not.toMatch(/presumed/);
   });
 });

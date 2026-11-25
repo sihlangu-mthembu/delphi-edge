@@ -65,6 +65,12 @@ export async function fetchMarkets(siteUrl: string, f: typeof fetch = fetch): Pr
   return parseMarketList(await res.json());
 }
 
+/** When the market opened to the forecaster: the "published strictly after" time in its criteria. */
+export function openedAt(m: Pick<Market, "resolutionCriteria">): string | null {
+  const r = (m.resolutionCriteria ?? "").match(/strictly after (\d{4}-\d\d-\d\dT[\d:.]+Z)/);
+  return r ? r[1]! : null;
+}
+
 export const isOpenForEvidence = (m: Market, now = Date.now(), marginMs = 2 * 60_000): boolean =>
   m.status.toLowerCase() === "open" && (m.evidenceCutoffAt === null || Date.parse(m.evidenceCutoffAt) - marginMs > now);
 

@@ -182,6 +182,7 @@ async function main(): Promise<void> {
         quotes: [],
         tags: { evidenceType: "official-data", confidence: 0.6 },
         novelty: "",
+        factDate: "",
         forecast: { without: 0.5, with: 0.5 },
         approved: false,
         author: c.agentModel,
