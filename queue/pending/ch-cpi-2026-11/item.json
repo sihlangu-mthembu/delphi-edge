@@ -1,0 +1,26 @@
+{
+  "id": "ch-cpi-2026-11",
+  "market": "0xecace7b63b2e044dd339e7512cf4360713a8e156",
+  "side": "no",
+  "factKey": "ch-cpi-2026-11-fuel-swing",
+  "claim": "Swiss Nov 2026 CPI YoY likely below Oct's 1.5% because fuel prices are falling while Nov 2025's base month was lifted by fuel; 1.6%+ needs fuel to stop falling.",
+  "links": [
+    "https://dam-api.bfs.admin.ch/hub/api/dam/assets/36326104/master",
+    "https://www.bluewin.ch/en/news/gas-prices-continue-to-fall-at-swiss-gas-stations-li.3678112"
+  ],
+  "files": [],
+  "captures": [],
+  "quotes": [
+    {
+      "text": "The 0.2% decrease compared with the previous month is due to several factors",
+      "in": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/36326104/master"
+    },
+    {
+      "text": "the average price for a liter of unleaded 95 is 1.94 francs",
+      "in": "https://www.bluewin.ch/en/news/gas-prices-continue-to-fall-at-swiss-gas-stations-li.3678112"
+    }
+  ],
+  "approved": true,
+  "author": "claude-opus-5-5",
+  "createdAt": "2026-11-25T17:31:29.253Z"
+}
