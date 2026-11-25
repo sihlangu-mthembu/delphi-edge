@@ -10,5 +10,17 @@
     "sentAt": "2026-11-25T17:33:33.101Z",
     "final": false,
     "code": null
+  },
+  {
+    "itemId": "ch-kmg-vote",
+    "market": "0x191257a08df3a827a9a02fa54926ed9507b4497a",
+    "side": "no",
+    "factKey": "ch-kmg-2026-poll-trend-to-no",
+    "idempotencyKey": "de-ch-kmg-vote-e65226c75646292524c4c6d5852c188b",
+    "submissionId": "33a1f3f8-4b81-4b15-a0cd-fa6af707dbed",
+    "status": "queued",
+    "sentAt": "2026-11-25T17:51:31.277Z",
+    "final": false,
+    "code": null
   }
 ]
