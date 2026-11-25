@@ -1,0 +1,26 @@
+{
+  "id": "ch-kmg-vote",
+  "market": "0x191257a08df3a827a9a02fa54926ed9507b4497a",
+  "side": "no",
+  "factKey": "ch-kmg-2026-poll-trend-to-no",
+  "claim": "Swiss War Materiel Act (29 Nov): No gaining in every two-wave poll; gfs.bern Yes flat 49% while No rose 41->46; YouGov's historical allocation of undecided gives Yes 47.5%.",
+  "links": [
+    "https://www.srf.ch/news/zweite-srg-umfrage-kriegsmaterialgesetz-pattsituation-mit-leichtem-ja-vorteil",
+    "https://yougov.com/de-de/artikel/56001-fairness-initiative-bricht-ein-kriegsmaterialgesetz-bleibt-offen-wie-will-die-schweiz-am-29-november-abstimmen"
+  ],
+  "files": [],
+  "captures": [],
+  "quotes": [
+    {
+      "text": "49 Prozent würden die Vorlage bestimmt oder eher annehmen, 46 Prozent würden sie ablehnen",
+      "in": "https://www.srf.ch/news/zweite-srg-umfrage-kriegsmaterialgesetz-pattsituation-mit-leichtem-ja-vorteil"
+    },
+    {
+      "text": "Ob das Gesetz eine Mehrheit findet, hängt damit von den verbleibenden Unentschlossenen ab",
+      "in": "https://yougov.com/de-de/artikel/56001-fairness-initiative-bricht-ein-kriegsmaterialgesetz-bleibt-offen-wie-will-die-schweiz-am-29-november-abstimmen"
+    }
+  ],
+  "approved": true,
+  "author": "claude-opus-5-5",
+  "createdAt": "2026-11-25T17:49:37.751Z"
+}
