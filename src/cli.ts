@@ -18,12 +18,13 @@ import { sendPendingFeedback } from "./feedback.js";
 import { checkItem } from "./gate.js";
 import type { Market } from "./markets.js";
 import { lastSent, pollResults, processQueue } from "./process.js";
-import { loadItems, type Item } from "./queue.js";
+import { itemCount, loadItems, type Item } from "./queue.js";
 import { snapshot } from "./snapshot.js";
 import { readSources } from "./sources.js";
 import { cardPath, cardTemplate, readCard } from "./research.js";
 import { dueEvents, readCalendar } from "./calendar.js";
 import { runCalc } from "./calc.js";
+import { renderExtracts, toCsv } from "./extract.js";
 import { recentChanges, runWatch } from "./watch.js";
 import { appendLessons, logSlowJudging, renderScorecard } from "./scorecard.js";
 import { loadState, saveState } from "./state.js";
@@ -105,6 +106,23 @@ async function main(): Promise<void> {
     }
     case "watch": {
       console.log(`${await runWatch(c.root)} change(s)`);
+      break;
+    }
+    case "csv": {
+      const li = loadItems(c.root).find((x) => x.item.id === rest[0]);
+      if (!li) throw new Error("usage: csv <pending item id> (item.json needs a working array)");
+      if (!li.item.working?.length) throw new Error("item.json has no working rows");
+      writeFileSync(join(li.dir, "working.csv"), toCsv(li.item.working));
+      if (!li.item.files.includes("working.csv")) li.item.files.push("working.csv");
+      writeFileSync(join(li.dir, "item.json"), `${JSON.stringify(li.item, null, 2)}\n`);
+      console.log(`${join(li.dir, "working.csv")} (${li.item.working.length} rows); items now ${itemCount(li.item, li.note)} of 3`);
+      break;
+    }
+    case "extract": {
+      // Render an item's PDF extracts here (needs network access to the PDF; the runner does it otherwise).
+      const li = loadItems(c.root).find((x) => x.item.id === rest[0]);
+      if (!li) throw new Error("usage: extract <pending item id>");
+      console.log(await renderExtracts(li.dir, li.item.extracts ?? []));
       break;
     }
     case "calc": {

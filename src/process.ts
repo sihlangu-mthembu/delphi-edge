@@ -10,6 +10,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { basename, join } from "node:path";
 import { EvidenceApiError, type EntryState, type EvidenceClient, type Submission } from "@gensyn-ai/gensyn-delphi-sdk";
 import { renderCaptures } from "./capture.js";
+import { renderExtracts } from "./extract.js";
 import { checkItem } from "./gate.js";
 import type { Market } from "./markets.js";
 import { allFiles, itemCount, loadItems, moveToDone, type LoadedItem } from "./queue.js";
@@ -80,6 +81,15 @@ export async function processQueue(d: ProcessDeps): Promise<{ submitted: number;
         if (made.length) log(`captured ${made.join(", ")} for ${item.id}`);
       } catch (e) {
         log(`capture failed for ${item.id}: ${String(e)}`);
+      }
+    }
+    if (item.extracts?.length) {
+      try {
+        const made = await renderExtracts(li.dir, item.extracts, d.fetch);
+        if (made.length) log(`extracted ${made.join(", ")} for ${item.id}`);
+      } catch (e) {
+        log(`extract failed for ${item.id}: ${String(e)}`);
+        logEvent(d.root, { type: "extract_failed", item: item.id, error: String(e).slice(0, 200) });
       }
     }
     let entry: EntryState | undefined;

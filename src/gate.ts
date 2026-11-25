@@ -125,6 +125,13 @@ export function checkItem(item: Item, note: string, ctx: GateContext): GateResul
     if (existsSync(p)) bytes += statSync(p).size;
     else problems.push(`capture not rendered: ${c.file}`);
   }
+  for (const x of item.extracts ?? []) {
+    const p = join(ctx.itemDir, x.file);
+    if (existsSync(p)) bytes += statSync(p).size;
+    else problems.push(`PDF extract not rendered yet: ${x.file} (the runner cuts it from ${x.url})`);
+    if (!item.links.includes(x.url)) warnings.push(`extract ${x.file} comes from a URL that is not one of the item's links`);
+  }
+  if (item.working?.length && !item.files.includes("working.csv")) problems.push("working rows set but working.csv not written: npm run edge -- csv <id>");
   if (bytes > MAX_BYTES) problems.push(`files total ${(bytes / 1e6).toFixed(1)} MB (max 10 MB)`);
 
   // Tags and resolution card

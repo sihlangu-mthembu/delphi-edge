@@ -7,6 +7,7 @@ import { checkItem, similarity } from "../src/gate.js";
 import { normalizeMarket, parseMarketList, priority, type Market } from "../src/markets.js";
 import { idempotencyKeyFor, processQueue } from "../src/process.js";
 import { potLabel, potSignals } from "../src/history.js";
+import { cutPdf, parsePages, renderExtracts, toCsv } from "../src/extract.js";
 import { extractValue, recentChanges, runWatch } from "../src/watch.js";
 import { momNeeded, trend, undecidedSplit, yoyNext } from "../src/calc.js";
 import { dueEvents, eventLabel, nextEvent } from "../src/calendar.js";
@@ -325,5 +326,31 @@ describe("page-change monitor", () => {
     expect(await runWatch(root, f, t0 + 1800e3, () => {})).toBe(1);
     expect(recentChanges(root, t0 + 3600e3)[M]?.id).toBe("rel");
     expect(readFileSync(join(root, "state/series/cnt.csv"), "utf8").trim().split("\n")).toHaveLength(3);
+  });
+});
+
+describe("PDF extracts and CSV working", () => {
+  it("parses page specs and refuses more than 20 pages", () => {
+    expect(parsePages("3")).toEqual([3]);
+    expect(parsePages("1,4,7-8")).toEqual([1, 4, 7, 8]);
+    expect(() => parsePages("1-21")).toThrow(/20/);
+  });
+  it("cuts pages and keeps their text; the runner renders from a URL", async () => {
+    const pdf = readFileSync(join(__dirname, "fixtures/three.pdf"));
+    const dir = mkdtempSync(join(tmpdir(), "edge-"));
+    expect(cutPdf(pdf, [2], join(dir, "p2.pdf"))).toMatch(/Page 2 INPC level 142\.645/);
+    const f = (async () => new Response(pdf, { headers: { "content-type": "application/pdf" } })) as typeof fetch;
+    expect(await renderExtracts(dir, [{ url: "https://x/r.pdf", pages: "1,3", file: "r.pdf" }], f)).toEqual(["r.pdf"]);
+    const txt = readFileSync(join(dir, "r.pdf.txt"), "utf8");
+    expect(txt).toMatch(/Page 1/);
+    expect(txt).toMatch(/Page 3/);
+    expect(txt).not.toMatch(/Page 2/);
+  });
+  it("writes CSV with quoting", () => {
+    expect(toCsv([{ step: "need", value: 148.066 }, { step: "a, b", value: "x" }])).toBe('step,value\nneed,148.066\n"a, b",x\n');
+  });
+  it("gate holds an item whose extract is not rendered", () => {
+    const g = checkItem(item({ extracts: [{ url: SRC, pages: "2", file: "t.pdf" }] }), NOTE, ctx());
+    expect(g.problems.join()).toMatch(/extract not rendered/);
   });
 });

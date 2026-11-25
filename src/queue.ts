@@ -41,6 +41,10 @@ export interface Item {
   createdAt: string;
   /** What kind of evidence this is and how sure we are of the direction (0.6-0.99). */
   tags?: { evidenceType: EvidenceType; confidence: number };
+  /** Pages cut from an official PDF by the runner (see src/extract.ts). */
+  extracts?: { url: string; pages: string; file: string }[];
+  /** Calculation rows; `npm run edge -- csv <id>` writes them to working.csv and attaches it. */
+  working?: Record<string, string | number>[];
   /** When the newest fact in this item was published (ISO). Facts older than the market are presumed priced. */
   factDate?: string;
   /** Set only when an older fact is still new to the forecaster (e.g. a calculation it cannot do); explain in novelty. */
@@ -82,7 +86,7 @@ export function moveToDone(root: string, li: LoadedItem): void {
 }
 
 /** Every file the submission will carry (attachments plus rendered captures). */
-export const allFiles = (i: Item): string[] => [...i.files, ...(i.captures ?? []).map((c) => c.file)];
+export const allFiles = (i: Item): string[] => [...i.files, ...(i.captures ?? []).map((c) => c.file), ...(i.extracts ?? []).map((x) => x.file)];
 
 /** Items count: the note, each link and each file count as 1 (max 3). */
 export const itemCount = (i: Item, note: string): number => (note ? 1 : 0) + i.links.length + allFiles(i).length;
