@@ -7,7 +7,10 @@ the competition site differs, the live guide wins.
 
 ## 0. Before a session
 
-1. `git pull`, then read `state/BOARD.md` (ranked markets), `state/positions.json` (our side, slots
+1. Trigger a fresh runner pass first (GitHub's 30-minute schedule is often late on this repo):
+   `gh api -X POST repos/sihlangu-mthembu/delphi-edge/actions/workflows/run.yml/dispatches -f ref=main`,
+   wait for it to finish (`gh run list -L 1 --workflow run.yml`, about 2 minutes), then
+   `git pull`, then read `state/BOARD.md` (ranked markets), `state/positions.json` (our side, slots
    and facts per market) and `state/submissions.json` (our verdicts). These are written by the runner.
 2. Re-read `vendor/gensyn-delphi-skills/reference/competition.md` if the runner's snapshot shows
    new terms or the site posts a changelog.

@@ -74,8 +74,9 @@ async function main(): Promise<void> {
       const r = await processQueue({ client: cl, markets: cachedMarkets(), state, root: c.root });
       saveState(c.root, state);
       console.log(`submitted ${r.submitted}, held ${r.held}`);
-      // Give fresh submissions a few minutes to be judged, then record results.
-      const until = Date.now() + c.waitMinutes * 60_000;
+      // Wait for verdicts only when this run just submitted something (Actions minutes are
+      // limited on a private repo); otherwise poll once and exit.
+      const until = Date.now() + (r.submitted > 0 ? c.waitMinutes : 0) * 60_000;
       while (Date.now() < until && state.submissions.some((s) => !s.final)) {
         await new Promise((res) => setTimeout(res, 30_000));
         if (await pollResults(cl, state, c.root)) saveState(c.root, state);

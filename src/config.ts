@@ -41,7 +41,7 @@ export function config(env: NodeJS.ProcessEnv = process.env): Config {
     agentHarness: env.DELPHI_AGENT_HARNESS ?? "claude-code+github-actions",
     agentModel: env.DELPHI_AGENT_MODEL ?? "claude-opus-5-5",
     root: env.EDGE_ROOT ?? process.cwd(),
-    waitMinutes: Number(env.EDGE_WAIT_MINUTES ?? "8"),
+    waitMinutes: Number(env.EDGE_WAIT_MINUTES ?? "4"),
   };
 }
 
