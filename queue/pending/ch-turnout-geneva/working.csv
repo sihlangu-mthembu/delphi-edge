@@ -1,0 +1,5 @@
+vote,geneva_j5_pct,geneva_j5_source,national_turnout_pct,national_source,ratio_national_to_j5
+2025-11-30,28.2,https://www.ge.ch/votations/20251130/,43,https://vox.gfsbern.ch/wp-content/uploads/2026/01/de_zusammenfassung_vox_november_2025_def2.pdf,1.52
+2026-06-14,34.6,https://www.ge.ch/votations/20260614/,59,https://www.srf.ch/news/schweiz/14-juni-fast-60-prozent-stimmbeteiligung-bei-letzten-volksabstimmungen,1.71
+2026-09-27,27.9,https://www.ge.ch/votations/20260927/,47,https://www.srf.ch/news/schweiz/abstimmung-27-september-das-war-der-abstimmungssonntag-ein-ueberblick,1.68
+2026-11-29,27.4,https://www.ge.ch/votations/20261129/,projected 41.6 / 46.8 / 46.0 (ratios 1.52 / 1.71 / 1.68),calculation,1.82 needed for 50.0%

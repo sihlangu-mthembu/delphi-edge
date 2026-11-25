@@ -1,0 +1,67 @@
+{
+  "id": "ch-turnout-geneva",
+  "market": "0x94dbba7c9b44b788a701602ab6d919ff7b7fc38a",
+  "side": "no",
+  "factKey": "ch-turnout-2026-11-geneva-j5",
+  "claim": "Geneva postal participation 27.4% at J-5 (to 24 Nov), lowest of the last 3 votes; past national/J-5 ratios 1.52-1.71 give 41.6-46.8% national turnout; 50% needs 1.82.",
+  "links": [
+    "https://www.ge.ch/votations/20261129/"
+  ],
+  "files": [
+    "working.csv"
+  ],
+  "captures": [],
+  "quotes": [
+    {
+      "text": "79’268",
+      "in": "https://www.ge.ch/votations/20261129/"
+    }
+  ],
+  "tags": {
+    "evidenceType": "calculation",
+    "confidence": 0.85
+  },
+  "novelty": "Geneva's running postal-participation count (French, cantonal page) updated after the market opened, compared at the same J-5 point with the last three federal votes and their final national turnouts. The count is not reported in national news, and the J-5-to-national ratio is a calculation not published anywhere.",
+  "factDate": "2026-11-25T06:00:00Z",
+  "forecast": {
+    "without": 0.52,
+    "with": 0.2
+  },
+  "approved": true,
+  "author": "claude-opus-5-5",
+  "createdAt": "2026-11-25T19:35:44.266Z",
+  "working": [
+    {
+      "vote": "2025-11-30",
+      "geneva_j5_pct": 28.2,
+      "geneva_j5_source": "https://www.ge.ch/votations/20251130/",
+      "national_turnout_pct": 43,
+      "national_source": "https://vox.gfsbern.ch/wp-content/uploads/2026/01/de_zusammenfassung_vox_november_2025_def2.pdf",
+      "ratio_national_to_j5": 1.52
+    },
+    {
+      "vote": "2026-06-14",
+      "geneva_j5_pct": 34.6,
+      "geneva_j5_source": "https://www.ge.ch/votations/20260614/",
+      "national_turnout_pct": 59,
+      "national_source": "https://www.srf.ch/news/schweiz/14-juni-fast-60-prozent-stimmbeteiligung-bei-letzten-volksabstimmungen",
+      "ratio_national_to_j5": 1.71
+    },
+    {
+      "vote": "2026-09-27",
+      "geneva_j5_pct": 27.9,
+      "geneva_j5_source": "https://www.ge.ch/votations/20260927/",
+      "national_turnout_pct": 47,
+      "national_source": "https://www.srf.ch/news/schweiz/abstimmung-27-september-das-war-der-abstimmungssonntag-ein-ueberblick",
+      "ratio_national_to_j5": 1.68
+    },
+    {
+      "vote": "2026-11-29",
+      "geneva_j5_pct": 27.4,
+      "geneva_j5_source": "https://www.ge.ch/votations/20261129/",
+      "national_turnout_pct": "projected 41.6 / 46.8 / 46.0 (ratios 1.52 / 1.71 / 1.68)",
+      "national_source": "calculation",
+      "ratio_national_to_j5": "1.82 needed for 50.0%"
+    }
+  ]
+}
