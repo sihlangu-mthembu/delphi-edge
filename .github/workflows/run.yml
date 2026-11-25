@@ -52,4 +52,8 @@ jobs:
           git add -A state queue feedback research
           if git diff --cached --quiet; then exit 0; fi
           git commit -q -m "state: run ${{ github.run_number }} [skip ci]"
-          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          # Logs (.md, .jsonl) merge line by line; on other conflicts this run's fresh state wins.
+          for i in 1 2 3 4 5; do
+            if git pull -q --rebase -X theirs; then git push -q && break; else git rebase --abort || true; fi
+            sleep $((i * 5))
+          done

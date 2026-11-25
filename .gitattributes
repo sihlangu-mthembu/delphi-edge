@@ -1,0 +1,4 @@
+state/LESSONS.md merge=union
+state/FEEDBACK_LOG.md merge=union
+state/events.jsonl merge=union
+state/pots.jsonl merge=union
