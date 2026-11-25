@@ -14,14 +14,13 @@
         "sizeBytes": 726
       }
     ],
-    "status": "queued",
-    "judgingEstimateSeconds": 300,
+    "status": "judged",
     "markets": [
       {
         "marketAddress": "0x94dbba7c9b44b788a701602ab6d919ff7b7fc38a",
-        "status": "queued",
-        "verdict": null,
-        "reason": null,
+        "status": "not_accepted",
+        "verdict": "duplicate",
+        "reason": "We already have this information.",
         "bounty": null,
         "settlementUpTo": null
       }
@@ -37,14 +36,13 @@
       "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/inpc/inpc_2q2025_12.pdf"
     ],
     "files": [],
-    "status": "queued",
-    "judgingEstimateSeconds": 300,
+    "status": "judged",
     "markets": [
       {
         "marketAddress": "0xb50e81264ad92791f9849f7f83e0dbad03a39861",
-        "status": "queued",
-        "verdict": null,
-        "reason": null,
+        "status": "not_accepted",
+        "verdict": "duplicate",
+        "reason": "We already have this information.",
         "bounty": null,
         "settlementUpTo": null
       }

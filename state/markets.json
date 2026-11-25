@@ -250,7 +250,7 @@
     "question": "Will TurkStat report Turkey's annual CPI inflation for November 2026 at 30.00% or higher on Dec 3, 2026?",
     "status": "open",
     "category": "official_statistics",
-    "yes": 0.603124,
+    "yes": 0.608348,
     "closeAt": "2026-12-03T05:00:00.000Z",
     "evidenceCutoffAt": "2026-12-02T05:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes, 30.00% or higher\": Wins if TurkStat's official November 2026 annual CPI inflation figure, published strictly after 2026-11-24T09:08:08.483Z and at or before 2026-12-03T13:00:00.000Z, is 30.00% or higher.\n- \"No, below 30.00%\": Wins if TurkStat's official November 2026 annual CPI inflation figure, published strictly after 2026-11-24T09:08:08.483Z and at or before 2026-12-03T13:00:00.000Z, is strictly below 30.00%.\n\nClarifications:\n- The figure used is TurkStat's official year-over-year (annual) CPI change for November 2026, as released in TurkStat's Consumer Price Index press release on or around December 3, 2026.",
@@ -267,8 +267,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.603124,
-        "no": 0.396876
+        "yes": 0.608348,
+        "no": 0.391652
       },
       "closesAt": "2026-12-03T05:00:00.000Z",
       "evidenceCutoffAt": "2026-12-02T05:00:00.000Z",
