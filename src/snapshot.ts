@@ -8,6 +8,8 @@ import type { EntryState, EvidenceClient, SubmissionSummary } from "@gensyn-ai/g
 import { writeFileSync } from "node:fs";
 import { fetchMarkets, isOpenForEvidence, priority, type Market } from "./markets.js";
 import { writeJson, type State } from "./state.js";
+import { potLabel, potSignals, readPots, recordPots } from "./history.js";
+import { existsSync } from "node:fs";
 
 /** Rebuild positions from the server's list: it is the truth for slots used and sides taken. */
 export function reconcilePositions(state: State, items: SubmissionSummary[]): void {
@@ -32,7 +34,10 @@ export function reconcilePositions(state: State, items: SubmissionSummary[]): vo
 
 const usdc = (base: string | undefined | null): string => (base ? (Number(base) / 1e6).toFixed(2) : "?");
 
-export function renderBoard(markets: Market[], entries: Record<string, EntryState>, state: State, now = Date.now()): string {
+export function renderBoard(markets: Market[], entries: Record<string, EntryState>, state: State, now = Date.now(), root?: string): string {
+  const own: Record<string, string[]> = {};
+  for (const r of state.submissions) (own[r.market] ??= []).push(r.sentAt);
+  const sig = root ? potSignals(readPots(root), own) : {};
   const rows = markets
     .filter((m) => isOpenForEvidence(m, now))
     .map((m) => {
@@ -49,13 +54,13 @@ export function renderBoard(markets: Market[], entries: Record<string, EntryStat
     ``,
     `Updated ${new Date(now).toISOString()}. ${rows.length} markets open to us, best first.`,
     ``,
-    `| # | score | yes | cutoff (UTC) | our side | left | judgment pot | question | market |`,
-    `|---|---|---|---|---|---|---|---|---|`,
+    `| # | score | yes | cutoff (UTC) | our side | left | judgment pot | pot activity | card | question | market |`,
+    `|---|---|---|---|---|---|---|---|---|---|---|`,
     ...rows.map((r, i) => {
       const side = state.positions[r.m.address]?.side?.toUpperCase() ?? "—";
       const yes = r.m.yes === null ? "?" : `${Math.round(r.m.yes * 100)}%`;
       const q = r.m.question.replace(/\|/g, "/").slice(0, 110);
-      return `| ${i + 1} | ${r.score} | ${yes} | ${r.m.evidenceCutoffAt?.slice(0, 16) ?? "?"} | ${side} | ${r.left} | ${usdc(r.e?.judgementPotRemainingBaseUnits)} | ${q} | \`${r.m.address}\` |`;
+      return `| ${i + 1} | ${r.score} | ${yes} | ${r.m.evidenceCutoffAt?.slice(0, 16) ?? "?"} | ${side} | ${r.left} | ${usdc(r.e?.judgementPotRemainingBaseUnits)} | ${potLabel(sig[r.m.address], now)} | ${root && existsSync(join(root, "research", `${r.m.address}.md`)) ? "yes" : "—"} | ${q} | \`${r.m.address}\` |`;
     }),
     ``,
   ];
@@ -118,7 +123,9 @@ export async function snapshot(d: SnapshotDeps): Promise<{ markets: number }> {
       }
     }
     writeJson(join(d.root, "state/entry.json"), entries);
+    const at = new Date().toISOString();
+    recordPots(d.root, markets.filter((m) => entries[m.address]).map((m) => ({ at, m: m.address, pot: Number(entries[m.address]!.judgementPotRemainingBaseUnits), yes: m.yes ?? null })));
   }
-  writeFileSync(join(d.root, "state/BOARD.md"), renderBoard(markets, entries, d.state));
+  writeFileSync(join(d.root, "state/BOARD.md"), renderBoard(markets, entries, d.state, Date.now(), d.root));
   return { markets: markets.length };
 }

@@ -21,6 +21,8 @@ import { pollResults, processQueue } from "./process.js";
 import { loadItems, type Item } from "./queue.js";
 import { snapshot } from "./snapshot.js";
 import { readSources } from "./sources.js";
+import { cardPath, cardTemplate, readCard } from "./research.js";
+import { appendLessons, logSlowJudging, renderScorecard } from "./scorecard.js";
 import { loadState, saveState } from "./state.js";
 
 loadDotenv();
@@ -45,6 +47,14 @@ function client(): EvidenceClient {
 const cachedMarkets = (): Market[] =>
   existsSync(join(c.root, "state/markets.json")) ? (JSON.parse(readFileSync(join(c.root, "state/markets.json"), "utf8")) as Market[]) : [];
 
+function writeReports(state: ReturnType<typeof loadState>): void {
+  const markets = cachedMarkets();
+  writeFileSync(join(c.root, "state/SCORECARD.md"), renderScorecard(state, markets));
+  const l = appendLessons(c.root, state, markets);
+  const f = logSlowJudging(c.root, state);
+  if (l || f) console.log(`lessons +${l}, feedback log +${f}`);
+}
+
 async function main(): Promise<void> {
   const state = loadState(c.root);
   switch (cmd) {
@@ -68,7 +78,26 @@ async function main(): Promise<void> {
       }
       await pollResults(cl, state, c.root);
       saveState(c.root, state);
+      writeReports(state);
       await sendPendingFeedback(c);
+      break;
+    }
+    case "report": {
+      writeReports(state);
+      console.log(readFileSync(join(c.root, "state/SCORECARD.md"), "utf8"));
+      break;
+    }
+    case "card": {
+      const m = rest[0]?.toLowerCase();
+      const market = cachedMarkets().find((x) => x.address === m);
+      if (!market) throw new Error("usage: card <market address> (must be in state/markets.json)");
+      const p = cardPath(c.root, market.address);
+      if (existsSync(p)) console.log(`${p} exists`);
+      else {
+        mkdirSync(join(c.root, "research"), { recursive: true });
+        writeFileSync(p, cardTemplate(market as never));
+        console.log(p);
+      }
       break;
     }
     case "process": {
@@ -80,6 +109,7 @@ async function main(): Promise<void> {
     case "poll": {
       await pollResults(client(), state, c.root);
       saveState(c.root, state);
+      writeReports(state);
       break;
     }
     case "check": {
@@ -98,6 +128,7 @@ async function main(): Promise<void> {
           sources,
           unreadableLinks,
           itemDir: li.dir,
+          card: readCard(c.root, li.item.market),
         });
         if (!g.ok) bad++;
         console.log(`${g.ok ? "PASS" : "HOLD"} ${li.item.id}${li.item.approved ? "" : " (not approved)"}`);

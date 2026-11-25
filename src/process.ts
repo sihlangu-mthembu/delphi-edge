@@ -14,6 +14,7 @@ import { checkItem } from "./gate.js";
 import type { Market } from "./markets.js";
 import { allFiles, loadItems, moveToDone, type LoadedItem } from "./queue.js";
 import { readSources } from "./sources.js";
+import { readCard } from "./research.js";
 import { logEvent, type State, type SubmissionRecord } from "./state.js";
 
 export function idempotencyKeyFor(li: LoadedItem): string {
@@ -88,6 +89,7 @@ export async function processQueue(d: ProcessDeps): Promise<{ submitted: number;
       sources,
       unreadableLinks,
       itemDir: li.dir,
+      card: readCard(d.root, item.market),
       now: d.now,
     });
     writeFileSync(join(li.dir, "gate.json"), `${JSON.stringify({ at: new Date().toISOString(), ...gate }, null, 2)}\n`);
@@ -135,6 +137,11 @@ export async function processQueue(d: ProcessDeps): Promise<{ submitted: number;
       status: s.status,
       sentAt: new Date().toISOString(),
       final: false,
+      category: d.markets.find((m) => m.address === item.market)?.category ?? null,
+      evidenceType: item.tags?.evidenceType ?? null,
+      confidence: item.tags?.confidence ?? null,
+      yesAtSubmit: d.markets.find((m) => m.address === item.market)?.yes ?? null,
+      potAtSubmit: entry?.judgementPotRemainingBaseUnits ?? null,
     };
     applyResult(rec, s);
     if (!d.state.submissions.some((x) => x.submissionId === s.id)) d.state.submissions.push(rec);

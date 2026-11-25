@@ -34,6 +34,12 @@ export interface SubmissionRecord {
   zeroPayReason?: string | null;
   settlementUpTo?: string | null;
   code?: string | null;
+  /** Tags for the scorecard, copied from the item and the market at send time. */
+  category?: string | null;
+  evidenceType?: string | null;
+  confidence?: number | null;
+  yesAtSubmit?: number | null;
+  potAtSubmit?: string | null;
 }
 
 export interface State {

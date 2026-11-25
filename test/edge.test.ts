@@ -6,6 +6,8 @@ import type { EntryState, EvidenceClient, Submission } from "@gensyn-ai/gensyn-d
 import { checkItem, similarity } from "../src/gate.js";
 import { normalizeMarket, parseMarketList, priority, type Market } from "../src/markets.js";
 import { idempotencyKeyFor, processQueue } from "../src/process.js";
+import { potLabel, potSignals } from "../src/history.js";
+import { appendLessons, logSlowJudging, renderScorecard } from "../src/scorecard.js";
 import { loadItems, type Item } from "../src/queue.js";
 import { reconcilePositions, renderBoard } from "../src/snapshot.js";
 import { loadState, saveState } from "../src/state.js";
@@ -28,6 +30,7 @@ const market: Market = {
 const entry: EntryState = { canSubmit: true, remainingOnMarket: 3, judgementPotRemainingBaseUnits: "20000000", rateLimit: { resetAt: "" } };
 const SRC = "https://www.statssa.gov.za/cpi-oct-2026";
 const NOTE = "On 19 November 2026 Stats SA published October 2026 headline CPI of 3.1% year on year (P0141, table 1). The market resolves YES only above 3.5%, so the published figure points to NO.";
+const CARD = "## Resolution card\n\n- Settles on: Stats SA P0141 headline CPI y/y\n- Which print: first release\n- Threshold: above 3.5%\n- Cutoffs: evidence 2026-12-01, close 2026-12-02\n";
 const item = (over: Partial<Item> = {}): Item => ({
   id: "cpi-oct",
   market: M,
@@ -38,6 +41,7 @@ const item = (over: Partial<Item> = {}): Item => ({
   files: [],
   quotes: [{ text: "headline consumer price inflation was 3,1%", in: SRC }],
   approved: true,
+  tags: { evidenceType: "official-data", confidence: 0.8 },
   author: "test",
   createdAt: "2026-11-26T10:00:00Z",
   ...over,
@@ -149,6 +153,8 @@ describe("process queue", () => {
     mkdirSync(dir, { recursive: true });
     writeFileSync(join(dir, "item.json"), JSON.stringify(item()));
     writeFileSync(join(dir, "note.md"), NOTE);
+    mkdirSync(join(root, "research"), { recursive: true });
+    writeFileSync(join(root, "research", `${M}.md`), CARD);
     const held = join(root, "queue/pending/draft");
     mkdirSync(held, { recursive: true });
     writeFileSync(join(held, "item.json"), JSON.stringify(item({ id: "draft", approved: false, createdAt: "2026-11-26T11:00:00Z" })));
@@ -190,5 +196,42 @@ describe("snapshot helpers", () => {
   it("validates feedback drafts", () => {
     expect(validateFeedback({ area: "judging", text: "x", approved: true })).toHaveLength(1);
     expect(validateFeedback({ area: "docs", text: "x", approved: true })).toHaveLength(0);
+  });
+});
+
+describe("phase 1 additions", () => {
+  it("gate requires tags, confidence >= 0.6 and a complete resolution card", () => {
+    expect(checkItem(item({ tags: undefined }), NOTE, ctx()).problems.join()).toMatch(/no tags/);
+    expect(checkItem(item({ tags: { evidenceType: "official-data", confidence: 0.55 } }), NOTE, ctx()).problems.join()).toMatch(/coin flip/);
+    expect(checkItem(item(), NOTE, ctx({ card: null })).problems.join()).toMatch(/no resolution card/);
+    expect(checkItem(item(), NOTE, ctx({ card: CARD.replace("first release", "TODO") })).problems.join()).toMatch(/incomplete: Which print/);
+    expect(checkItem(item(), NOTE, ctx({ card: CARD })).problems.join()).not.toMatch(/card|tags/);
+  });
+
+  it("pot signals count drops and tell ours from others", () => {
+    const pts = [
+      { at: "2026-11-25T10:00:00Z", m: M, pot: 20e6, yes: 0.5 },
+      { at: "2026-11-25T10:30:00Z", m: M, pot: 15e6, yes: 0.5 },
+      { at: "2026-11-25T11:00:00Z", m: M, pot: 12e6, yes: 0.4 },
+    ];
+    const s = potSignals(pts, { [M]: ["2026-11-25T10:40:00Z"] })[M]!;
+    expect(s).toMatchObject({ drops: 2, ownDrops: 1, pot: 12e6, yesNow: 0.4 });
+    expect(potLabel(s, Date.parse("2026-11-25T13:00:00Z"))).toBe("1 other drop, last 2h ago (+1 ours)");
+  });
+
+  it("scorecard, lessons and slow-judging log", () => {
+    const root = mkdtempSync(join(tmpdir(), "edge-"));
+    mkdirSync(join(root, "state"), { recursive: true });
+    const state = loadState(root);
+    state.submissions.push(
+      { itemId: "a", market: M, side: "no", factKey: "f", idempotencyKey: "k", submissionId: "s1", status: "judged", sentAt: "2026-11-25T10:00:00Z", final: true, verdict: "accepted", reason: "new fact", bountyBaseUnits: "2500000", evidenceType: "calculation", category: "economics", confidence: 0.7 },
+      { itemId: "b", market: M, side: "no", factKey: "g", idempotencyKey: "k2", submissionId: "s2", status: "queued", sentAt: "2026-11-25T10:00:00Z", final: false },
+    );
+    const sc = renderScorecard(state, [market], Date.parse("2026-11-25T11:00:00Z"));
+    expect(sc).toMatch(/\| calculation \| 1 \| 1 \| 100% \| 100% \| 2.50 \| 2.50 \|/);
+    expect(appendLessons(root, state, [market])).toBe(1);
+    expect(appendLessons(root, state, [market])).toBe(0);
+    expect(logSlowJudging(root, state, Date.parse("2026-11-25T11:00:00Z"))).toBe(1);
+    expect(logSlowJudging(root, state, Date.parse("2026-11-25T11:30:00Z"))).toBe(0);
   });
 });

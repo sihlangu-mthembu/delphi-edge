@@ -9,7 +9,11 @@
     "status": "queued",
     "sentAt": "2026-11-25T17:33:33.101Z",
     "final": false,
-    "code": null
+    "code": null,
+    "evidenceType": "calculation",
+    "confidence": 0.65,
+    "category": "official_statistics",
+    "yesAtSubmit": 0.477553
   },
   {
     "itemId": "ch-kmg-vote",
@@ -21,6 +25,10 @@
     "status": "queued",
     "sentAt": "2026-11-25T17:51:31.277Z",
     "final": false,
-    "code": null
+    "code": null,
+    "evidenceType": "poll-trend",
+    "confidence": 0.65,
+    "category": "votes_government",
+    "yesAtSubmit": 0.54932
   }
 ]

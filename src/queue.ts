@@ -9,6 +9,9 @@ import { existsSync, readdirSync, readFileSync, renameSync, mkdirSync } from "no
 import { join } from "node:path";
 import type { Side } from "./state.js";
 
+export const EVIDENCE_TYPES = ["official-data", "calculation", "poll-trend", "news", "document", "schedule", "code-repo"] as const;
+export type EvidenceType = (typeof EVIDENCE_TYPES)[number];
+
 export interface Quote {
   /** Exact text that must appear in the source (whitespace and case are normalized). */
   text: string;
@@ -36,6 +39,8 @@ export interface Item {
   approved: boolean;
   author: string;
   createdAt: string;
+  /** What kind of evidence this is and how sure we are of the direction (0.6-0.99). */
+  tags?: { evidenceType: EvidenceType; confidence: number };
   /** Do not submit before this time (e.g. a slot reserved for a pre-cutoff catalyst). */
   notBefore?: string;
 }

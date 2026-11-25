@@ -10,7 +10,8 @@ import { extname, join } from "node:path";
 import type { EntryState } from "@gensyn-ai/gensyn-delphi-sdk";
 import type { Market } from "./markets.js";
 import { isOpenForEvidence } from "./markets.js";
-import { allFiles, itemCount, type Item } from "./queue.js";
+import { allFiles, EVIDENCE_TYPES, itemCount, type Item } from "./queue.js";
+import { missingCardFields } from "./research.js";
 import type { Position } from "./state.js";
 
 export const MAX_ITEMS = 3;
@@ -67,8 +68,12 @@ export interface GateContext {
   /** Links that a basic fetch could not read (status or error). */
   unreadableLinks: string[];
   itemDir: string;
+  /** research/<market>.md (null when missing). Undefined skips the check (tests). */
+  card?: string | null;
   now?: number;
 }
+
+export const MIN_CONFIDENCE = 0.6;
 
 export interface GateResult {
   ok: boolean;
@@ -115,6 +120,20 @@ export function checkItem(item: Item, note: string, ctx: GateContext): GateResul
     else problems.push(`capture not rendered: ${c.file}`);
   }
   if (bytes > MAX_BYTES) problems.push(`files total ${(bytes / 1e6).toFixed(1)} MB (max 10 MB)`);
+
+  // Tags and resolution card
+  const t = item.tags;
+  if (!t) problems.push("no tags: set tags.evidenceType and tags.confidence");
+  else {
+    if (!(EVIDENCE_TYPES as readonly string[]).includes(t.evidenceType)) problems.push(`tags.evidenceType must be one of ${EVIDENCE_TYPES.join(", ")}`);
+    if (typeof t.confidence !== "number" || t.confidence >= 1) problems.push("tags.confidence must be a probability below 1, e.g. 0.7");
+    else if (t.confidence < MIN_CONFIDENCE) problems.push(`confidence ${t.confidence} is below ${MIN_CONFIDENCE}: too close to a coin flip, skip this market`);
+  }
+  if (ctx.card === null) problems.push(`no resolution card: write research/${item.market}.md first (npm run edge -- card ${item.market})`);
+  else if (typeof ctx.card === "string") {
+    const miss = missingCardFields(ctx.card);
+    if (miss.length) problems.push(`resolution card incomplete: ${miss.join(", ")}`);
+  }
 
   // Market and account
   const m = ctx.market;

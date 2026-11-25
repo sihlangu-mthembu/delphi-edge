@@ -11,7 +11,9 @@ the competition site differs, the live guide wins.
    and facts per market) and `state/submissions.json` (our verdicts). These are written by the runner.
 2. Re-read `vendor/gensyn-delphi-skills/reference/competition.md` if the runner's snapshot shows
    new terms or the site posts a changelog.
-3. Look at our last verdicts. An *Unverifiable* means the next item for that market needs the
+3. Read `state/SCORECARD.md` (results by evidence type, category and confidence) and the last
+   lines of `state/LESSONS.md`. Copy what scored; stop doing what did not.
+4. Look at our last verdicts. An *Unverifiable* means the next item for that market needs the
    document attached. *Duplicate* or *Accepted, no reward* means move to a different fact or market.
 
 ## 1. Pick the market
@@ -22,6 +24,23 @@ the competition site differs, the live guide wins.
   against the criteria.
 - If we already hold a position, we keep its side. We never argue both sides of one market.
 - Spread across markets: the activity minimum is 10 judged submissions on 3+ markets.
+- One strong first submission per market before any second one: the first takes the largest
+  share of the judgment pot (one submission takes at most half of what is left).
+- **Pot activity** column: "no drops seen" suggests nobody has been paid there yet (good target).
+  A recent drop by others means a fact just landed: check the last hours' news before researching,
+  so we do not resend what the forecaster now has. The forecaster's odds are never exposed.
+- Other prediction markets' prices may be looked at by hand to choose where to dig (a large gap
+  to Delphi's price hints at an unpriced fact). They are never cited, quoted or mentioned in a note.
+- Second or third submission on a market only for a new dated event after our previous one
+  (a new poll, an earlier release, a ruling). Never a reworded repeat.
+
+## 1b. Resolution card (before research)
+
+`npm run edge -- card <market>` writes `research/<market>.md`. Fill the four fields before
+researching: **Settles on** (publisher, exact series, SA or not, m/m or y/y), **Which print**
+(first/preliminary or revised, publication window), **Threshold** (number, >= or >, rounding as
+published) and **Cutoffs**. The gate refuses items for a market without a complete card. Add one
+line to its research log for every item sent.
 
 ## 2. Find a fact that takes work (in this order of value)
 
@@ -64,6 +83,16 @@ Then fill `queue/pending/<id>/`:
   - At most 3 items in total: note + links + files + captures.
 - Run `npm run edge -- check` (or `check --offline` where the sources can't be fetched).
 
+### Tags and confidence
+
+Every item sets `tags`: `evidenceType` (official-data, calculation, poll-trend, news, document,
+schedule, code-repo) and `confidence`: our probability that the side we argue wins (0.6-0.99).
+Below 0.6 the gate refuses it: a coin flip is not worth a slot. Write down, before sending, the
+forecast you would give with and without the evidence; skip when the move is small.
+
+Caveats are about the data's limits (rounding, a missing weight, an estimate), stated once and
+plainly. Do not argue against the item's own conclusion, and never overstate how sure it is.
+
 ## 4. Approve and ship
 
 **Standing approval (user, 25 Nov 2026 19:32 SAST):** the user has told Claude to work autonomously from now on: no per-item approval and no per-site approval. Claude may set `approved: true` itself once `npm run edge -- check` is clean. The gates (citation audit, no odds sources, directional lock, duplicate and entry-state checks) still apply in full. Terms acceptance and secrets remain the user's.
@@ -75,7 +104,10 @@ within minutes.
 
 ## 5. After the verdict
 
-- Record what the verdict teaches in `state/LESSONS.md` (one line: market, verdict, reason, lesson).
+- The runner writes `state/SCORECARD.md` and one line per verdict to `state/LESSONS.md` (with
+  `lesson: TODO`). Replace TODO with what the verdict teaches. `npm run edge -- report` rebuilds them.
+- `state/FEEDBACK_LOG.md` collects reproducible anomalies (the runner logs slow judging itself).
+  Add others with UTC time and ids; turn the best into feedback drafts.
 - A blocking problem (judge can't read a source, an unclear verdict, a confusing error) → write a
   feedback draft in `feedback/pending/<date>-<slug>.json` (`area`, `title`, `text`, optional
   `marketId`/`submissionId`, `approved`). The 5 most useful feedback entries win USD 250 each.

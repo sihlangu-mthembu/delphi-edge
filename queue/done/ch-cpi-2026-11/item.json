@@ -22,5 +22,9 @@
   ],
   "approved": true,
   "author": "claude-opus-5-5",
-  "createdAt": "2026-11-25T17:31:29.253Z"
+  "createdAt": "2026-11-25T17:31:29.253Z",
+  "tags": {
+    "evidenceType": "calculation",
+    "confidence": 0.65
+  }
 }

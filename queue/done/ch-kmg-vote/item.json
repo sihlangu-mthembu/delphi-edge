@@ -22,5 +22,9 @@
   ],
   "approved": true,
   "author": "claude-opus-5-5",
-  "createdAt": "2026-11-25T17:49:37.751Z"
+  "createdAt": "2026-11-25T17:49:37.751Z",
+  "tags": {
+    "evidenceType": "poll-trend",
+    "confidence": 0.65
+  }
 }
