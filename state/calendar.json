@@ -58,14 +58,14 @@
     "at": "2026-11-30T01:30:00Z",
     "event": "NBS November PMI (input and output price sub-indices)",
     "action": "research",
-    "note": "Lead from external source map (25 Nov), verify date and source before use. "
+    "note": "NBS PMI release (30 Nov 09:30 CST): 主要原材料购进价格指数 and 出厂价格指数; below 50 = falling prices in Nov. Feed into the 4 Dec NO item."
   },
   {
     "market": "0x71917b135a4702a3ae7276acbb2c42509e72ea8c",
     "at": "2026-12-04T01:30:00Z",
     "event": "NBS 10-day means-of-production prices, 21-30 Nov",
     "action": "submit-after",
-    "note": "Lead from external source map (25 Nov), verify date and source before use. Cutoff 7 Dec 12:00 UTC."
+    "note": "Verified 26 Nov: 10-day tranches at stats.gov.cn/sj/zxfb/ (11-20 Nov = t20261123_1965935, published 24 Nov 09:30 CST). Side NO: Nov needs m/m >= ~0.4%; mid-Nov prices median -2.2% vs late Oct (research/data/cn-10day-2026-11.csv). Add 21-30 Nov rows, compute Nov avg vs Oct avg. Restricted: 1 slot. Cutoff 7 Dec 12:00 UTC."
   },
   {
     "market": "0xbb2666746de61bb1b119398f4db48a53d64e20cd",
