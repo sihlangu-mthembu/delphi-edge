@@ -30,7 +30,7 @@
 - 2026-11-25T18:31Z `0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94` Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026?
 - 2026-11-25T18:31Z `0x3c8a98eb4ebca3156af93bf85c76bb3ac13ab4b0` Will nodejs.org/dist/index.json list Node.js v26.14.0 or later with a release date on or before Dec 11, 2026?
 
-Updated 2026-11-26T08:44:27.674Z. 27 markets open to us, best first.
+Updated 2026-11-26T08:45:04.709Z. 27 markets open to us, best first.
 
 | # | score | yes | cutoff (UTC) | our side | left | judgment pot | pot activity | next event | card | question | market |
 |---|---|---|---|---|---|---|---|---|---|---|---|

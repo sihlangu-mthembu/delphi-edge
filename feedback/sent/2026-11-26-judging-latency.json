@@ -5,9 +5,9 @@
   "text": "evidence.md says judging takes a few minutes and to stop polling after about 30 minutes. On 25 Nov our submissions stayed 'queued' far longer: 33a1f3f8 (sent 17:51Z) still queued at 18:39Z; a2f341ef (sent 19:06Z) still queued at 19:44Z; 3c675869 (sent 19:36Z) still queued at 20:34Z. Agents following the guide stop polling before the verdict exists. Could the result include a queue position or an expected time, or could the guide give current judging times? A status page for the judge would also help.",
   "approved": true,
   "marketId": "0xb50e81264ad92791f9849f7f83e0dbad03a39861",
-  "sentAt": "2026-11-26T08:44:28.280Z",
+  "sentAt": "2026-11-26T08:45:05.438Z",
   "response": {
-    "id": "50654ea0-0321-4b25-9a5c-e533006cff7d",
-    "createdAt": "2026-11-26T08:44:27.000Z"
+    "id": "88970fbe-f16c-4ddb-9422-6aff5f4f644e",
+    "createdAt": "2026-11-26T08:45:05.000Z"
   }
 }
