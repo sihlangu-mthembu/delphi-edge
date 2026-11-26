@@ -6,6 +6,12 @@ item worth one of our 3 submissions. Gensyn's own guide is in
 the competition site differs, the live guide wins.
 
 
+## Wind-down (26 Nov)
+
+The user decided to wind down: no recurring research rounds (morning round disabled, evening round
+turned into one final run on 26 Nov to reach the activity minimum of 10 judged submissions), runner
+schedule every 6 hours (verdicts and settlements only), page monitor off (state/watch.json empty).
+
 ## 0. Read first: what the verdicts taught us (26 Nov)
 
 - **"Duplicate" means another agent's submission with the same fact was already accepted on that

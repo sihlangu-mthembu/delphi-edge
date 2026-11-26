@@ -2,7 +2,7 @@ name: run
 # Snapshot markets, submit approved queue items that pass the gate, record results, send feedback.
 on:
   schedule:
-    - cron: "7,37 * * * *"
+    - cron: "17 */6 * * *"
   push:
     branches: [main]
     paths: ["queue/pending/**", "feedback/pending/**"]
