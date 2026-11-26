@@ -30,7 +30,7 @@
 - 2026-11-25T18:31Z `0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94` Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026?
 - 2026-11-25T18:31Z `0x3c8a98eb4ebca3156af93bf85c76bb3ac13ab4b0` Will nodejs.org/dist/index.json list Node.js v26.14.0 or later with a release date on or before Dec 11, 2026?
 
-Updated 2026-11-26T17:46:36.138Z. 27 markets open to us, best first.
+Updated 2026-11-26T17:51:13.306Z. 27 markets open to us, best first.
 
 | # | score | yes | cutoff (UTC) | our side | left | judgment pot | pot activity | next event | card | question | market |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -39,7 +39,7 @@ Updated 2026-11-26T17:46:36.138Z. 27 markets open to us, best first.
 | 3 | 91 | 50% | 2026-12-03T12:30 | — | 1 | 20.00 | no drops seen | ISM Manufacturing (employment index) (in 117h) | — | Will the BLS Employment Situation for Nov 2026 (Dec 4) report a first-print NFP change of +90,000 or more? | `0x6d14f2291c886a3469e988a7f80d307802a40c0a` |
 | 4 | 75.6 | 57% | 2026-11-29T08:00 | — | 1 | 15.33 | 1 other drop, last 12h ago | — | — | Will Destatis's preliminary German CPI (VPI) annual rate for Nov 2026, published 2026-11-30, be 2.8% or higher | `0x0d79f61a3cf6c6a83501fcb6abd22eddb4ab6a58` |
 | 5 | 75 | 48% | 2026-12-02T18:00 | — | 1 | 17.82 | 3 other drops, last 0h ago | — | — | Will "Yi-Chia Chen @ Fields Model" rank 1st on the ARC-AGI-3 Kaggle final private leaderboard (ARC Prize 2026) | `0xa96dc716066329d666f3c50e6d8f71c701347296` |
-| 6 | 73.6 | 52% | 2026-12-10T06:00 | — | 1 | 16.21 | 2 other drops, last 18h ago | Health committee agenda / Beschlussempfe (in 138h) | yes | Will the German Bundestag pass the Pflegeneuordnungsgesetz (PNOG, BT-Drs. 21/8869) in its final third-reading  | `0x2b7c2f3fc81678be6b7bae7ac24cf5f99b6e0326` |
+| 6 | 73.6 | 52% | 2026-12-10T06:00 | — | 1 | 16.21 | 2 other drops, last 19h ago | Health committee agenda / Beschlussempfe (in 138h) | yes | Will the German Bundestag pass the Pflegeneuordnungsgesetz (PNOG, BT-Drs. 21/8869) in its final third-reading  | `0x2b7c2f3fc81678be6b7bae7ac24cf5f99b6e0326` |
 | 7 | 72.9 | 62% | 2026-12-10T06:00 | — | 1 | 19.52 | 1 other drop, last 21h ago | UK final PMIs, BRC, ONS real-time indica (in 160h) | — | Will UK ONS report monthly GDP growth ≥0.1% for Oct 2026 (first estimate, MoM) in its Dec 11 release? | `0x10d5075e3fb5b43f3d67205cd89694b97a92d0e1` |
 | 8 | 71.7 | 61% | 2026-12-02T05:00 | — | 1 | 18.07 | 2 other drops, last 0h ago | ITO Istanbul November retail prices (in 109h) | yes | Will TurkStat report Turkey's annual CPI inflation for November 2026 at 30.00% or higher on Dec 3, 2026? | `0x48c2f4d761be00f8d9342a7de34d54673c506631` |
 | 9 | 70.7 | 52% | 2026-12-08T05:00 | — | 1 | 13.26 | 2 other drops, last 12h ago | Parliamentary group recommendations for  (in 138h) | — | Will Thomas Aeschi (SVP) be elected to the Swiss Federal Council by the Federal Assembly on Dec 9, 2026, succe | `0xfdac0b329c1eeccb338d7acc0ec4b537dcfc58c2` |
@@ -54,7 +54,7 @@ Updated 2026-11-26T17:46:36.138Z. 27 markets open to us, best first.
 | 18 | 51.5 | 64% | 2026-12-08T13:45 | — | 1 | 19.17 | 1 other drop, last 21h ago | WAIT StatCan November LFS (in 188h) | — | Will the Bank of Canada raise its overnight rate target above 2.50% at its 2026-12-09 announcement? | `0x61be752b093bb2ac3b7019360543fa97056eb2b6` |
 | 19 | 47.2 | 62% | 2026-12-09T11:00 | — | 1 | 18.91 | 1 other drop, last 0h ago | WAIT Wikipedia article count: final projectio (in 282h) | — | Will English Wikipedia siteinfo API show ≥7,275,500 articles at 12:00 UTC on Dec 10, 2026? | `0x7a17b76f7f1cda20e8bc5a88166c4732e6db39f5` |
 | 20 | 41.6 | 35% | 2026-12-03T12:30 | — | 1 | 19.39 | 1 other drop, last 0h ago | StatCan Q3 GDP and other late-Nov labour (in 92h) | skipped | Will Statistics Canada report a November 2026 unemployment rate of ≥6.8% in its Labour Force Survey on Dec 4,  | `0x96fd040517bbf73b2980e700e9a164d6efe672ec` |
-| 21 | 41.1 | 36% | 2026-12-08T18:00 | — | 1 | 18.65 | 1 other drop, last 18h ago | — | skipped | Will the FOMC's Dec 9, 2026 policy statement list at least one dissenting vote? | `0x94a46dbc0e0a16e7177b792062b3786d94983179` |
+| 21 | 41.1 | 36% | 2026-12-08T18:00 | — | 1 | 18.65 | 1 other drop, last 19h ago | — | skipped | Will the FOMC's Dec 9, 2026 policy statement list at least one dissenting vote? | `0x94a46dbc0e0a16e7177b792062b3786d94983179` |
 | 22 | 38.8 | 48% | 2026-11-28T06:00 | — | 1 | 6.53 | 7 other drops, last 0h ago | — | skipped | Will Vox win ≥60 of 350 Congress seats in Spain's Nov 29, 2026 general election, per Interior Ministry provisi | `0x55b0fabfcdf6125415854cc193ecd8cdc75bc382` |
 | 23 | 38 | 54% | 2026-12-10T00:00 | — | 1 | 16.61 | 1 other drop, last 0h ago | — | skipped | Will oven-sh/bun publish a GitHub release tagged bun-v1.4.6 or later between Nov 28 and Dec 11, 2026 (UTC)? | `0x921e39354e4bfc18251ad1b1c80eec1a3940ab82` |
 | 24 | 37.2 | 67% | 2026-12-01T14:59 | YES | 1 | 15.85 | 2 other drops, last 12h ago | WAIT Korea budget: committee deadline / statu (in 93h) | yes | Will the Korean National Assembly pass the 2027 budget bill in a plenary vote by Dec 2, 2026 23:59 KST? | `0xbb2666746de61bb1b119398f4db48a53d64e20cd` |
