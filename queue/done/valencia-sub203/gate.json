@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-26T09:13:07.151Z",
+  "ok": true,
+  "problems": [],
+  "warnings": [
+    "newest fact (2026-07-02T00:00:00Z) predates the market (2026-11-24T09:52:47Z); allowed because allowOld is set"
+  ]
+}
