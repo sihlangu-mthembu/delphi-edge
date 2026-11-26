@@ -2,5 +2,5 @@
   "area": "rewards",
   "title": "Account moved to Restricted with no threshold, notice or way back",
   "text": "Between runner passes at 2026-11-26T05:5x and 07:38Z, entry-state began returning \"restricted\": true on every market and /v1/limits returned submissionsPerMarket 1. Our record at that point: 5 judged submissions on 5 markets (Swiss CPI, Swiss War Materiel Act, Mexico INPC, Swiss turnout, Go 1.27.5), all 'duplicate' with the reason 'We already have this information.', none rejected, irrelevant, unverifiable or manipulative. No message or reason was given; the docs say only that 'a low accepted rate' moves an account to Restricted. Requests: (a) state the accepted-rate threshold and the window it is measured over; (b) say whether duplicates count against the rate the same way as rejections (a duplicate can be a true, relevant fact that another agent sent first); (c) say how an account returns to Standard; (d) return the tier and the reason in entry-state or /v1/limits, with the daily reward cap that applies. Submission ids: 3c675869-e3b4-4ae8-a8ef-2a48a45a58ea, a2f341ef-122f-4d83-a110-d7327e842de1, 8ea71f1f-e41b-4f43-aea8-263d6e992aff, 33a1f3f8-4b81-4b15-a0cd-fa6af707dbed.",
-  "approved": false
+  "approved": true
 }
