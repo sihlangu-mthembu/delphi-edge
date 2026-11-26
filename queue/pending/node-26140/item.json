@@ -1,0 +1,32 @@
+{
+  "id": "node-26140",
+  "market": "0x3c8a98eb4ebca3156af93bf85c76bb3ac13ab4b0",
+  "side": "yes",
+  "factKey": "node-26140-proposal-open",
+  "claim": "Node.js release PR #67664 '2026-11-30, Version 26.14.0 Lithium (LTS)' (331 commits) is prepared for 30 Nov, 11 days before the 11 Dec deadline.",
+  "links": [
+    "https://github.com/nodejs/node/pull/67664"
+  ],
+  "files": [],
+  "captures": [],
+  "quotes": [
+    {
+      "text": "Version 26.14.0",
+      "in": "https://github.com/nodejs/node/pull/67664"
+    }
+  ],
+  "tags": {
+    "evidenceType": "code-repo",
+    "confidence": 0.87
+  },
+  "novelty": "The proposal PR was opened on 20 Nov (before the market opened), so allowOld; the status check (open, no delay noted, dated 30 Nov) is as of 26 Nov. The forecaster is unlikely to read Node.js release PRs, which are the planning record for index.json entries.",
+  "factDate": "2026-11-26T09:00:00Z",
+  "forecast": {
+    "without": 0.77,
+    "with": 0.87
+  },
+  "approved": true,
+  "author": "claude-opus-5-5",
+  "createdAt": "2026-11-26T09:11:53.038Z",
+  "allowOld": true
+}

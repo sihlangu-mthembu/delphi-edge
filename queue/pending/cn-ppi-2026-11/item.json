@@ -1,0 +1,34 @@
+{
+  "id": "cn-ppi-2026-11",
+  "market": "0x71917b135a4702a3ae7276acbb2c42509e72ea8c",
+  "side": "no",
+  "factKey": "cn-ppi-2026-11-10day-prices",
+  "claim": "China Nov 2026 PPI likely below 6.0%: needs ~+0.4% m/m after Oct +5.7% y/y (Nov 2025 m/m +0.1%), but NBS 10-day prices to 20 Nov show broad falls (median -2.2% vs late Oct, 27 of 33 down).",
+  "links": [
+    "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html"
+  ],
+  "files": [
+    "nbs-10day-prices.csv"
+  ],
+  "captures": [],
+  "quotes": [
+    {
+      "text": "38",
+      "in": "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html"
+    }
+  ],
+  "tags": {
+    "evidenceType": "calculation",
+    "confidence": 0.85
+  },
+  "novelty": "The 11-20 Nov tranche was published 8 h before the market opened, so allowOld: the new part is the product-by-product comparison against late October (attached CSV, assembled from three NBS releases in Chinese) and the base-effect threshold of ~+0.4% m/m, which no release states.",
+  "factDate": "2026-11-24T01:30:00Z",
+  "forecast": {
+    "without": 0.26,
+    "with": 0.15
+  },
+  "approved": true,
+  "author": "claude-opus-5-5",
+  "createdAt": "2026-11-26T09:11:52.470Z",
+  "allowOld": true
+}
