@@ -30,7 +30,7 @@
 - 2026-11-25T18:31Z `0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94` Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026?
 - 2026-11-25T18:31Z `0x3c8a98eb4ebca3156af93bf85c76bb3ac13ab4b0` Will nodejs.org/dist/index.json list Node.js v26.14.0 or later with a release date on or before Dec 11, 2026?
 
-Updated 2026-11-26T17:51:13.306Z. 27 markets open to us, best first.
+Updated 2026-11-26T17:53:44.608Z. 27 markets open to us, best first.
 
 | # | score | yes | cutoff (UTC) | our side | left | judgment pot | pot activity | next event | card | question | market |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -52,7 +52,7 @@ Updated 2026-11-26T17:51:13.306Z. 27 markets open to us, best first.
 | 16 | 52.8 | 57% | 2026-12-08T10:00 | YES | 1 | 17.50 | 2 other drops, last 0h ago | Banxico survey of private-sector economi (in 117h) | yes | Will INEGI report Mexico's annual CPI (INPC) inflation for Nov 2026 at 3.80% or higher on Dec 9, 2026? | `0xb50e81264ad92791f9849f7f83e0dbad03a39861` |
 | 17 | 52.2 | 49% | 2026-12-06T12:00 | — | 1 | 19.60 | 1 other drop, last 0h ago | WAIT MoF Financial Statements Statistics of C (in 102h) | — | Will Japan's ESRI second preliminary Jul-Sep 2026 real GDP (released 2026-12-08 08:50 JST) show q/q annualized | `0x55224cfb33522244ac64f969e5a38a5d4413fc23` |
 | 18 | 51.5 | 64% | 2026-12-08T13:45 | — | 1 | 19.17 | 1 other drop, last 21h ago | WAIT StatCan November LFS (in 188h) | — | Will the Bank of Canada raise its overnight rate target above 2.50% at its 2026-12-09 announcement? | `0x61be752b093bb2ac3b7019360543fa97056eb2b6` |
-| 19 | 47.2 | 62% | 2026-12-09T11:00 | — | 1 | 18.91 | 1 other drop, last 0h ago | WAIT Wikipedia article count: final projectio (in 282h) | — | Will English Wikipedia siteinfo API show ≥7,275,500 articles at 12:00 UTC on Dec 10, 2026? | `0x7a17b76f7f1cda20e8bc5a88166c4732e6db39f5` |
+| 19 | 47.2 | 62% | 2026-12-09T11:00 | — | 1 | 18.91 | 1 other drop, last 0h ago | WAIT Wikipedia article count: final projectio (in 282h) | yes | Will English Wikipedia siteinfo API show ≥7,275,500 articles at 12:00 UTC on Dec 10, 2026? | `0x7a17b76f7f1cda20e8bc5a88166c4732e6db39f5` |
 | 20 | 41.6 | 35% | 2026-12-03T12:30 | — | 1 | 19.39 | 1 other drop, last 0h ago | StatCan Q3 GDP and other late-Nov labour (in 92h) | skipped | Will Statistics Canada report a November 2026 unemployment rate of ≥6.8% in its Labour Force Survey on Dec 4,  | `0x96fd040517bbf73b2980e700e9a164d6efe672ec` |
 | 21 | 41.1 | 36% | 2026-12-08T18:00 | — | 1 | 18.65 | 1 other drop, last 19h ago | — | skipped | Will the FOMC's Dec 9, 2026 policy statement list at least one dissenting vote? | `0x94a46dbc0e0a16e7177b792062b3786d94983179` |
 | 22 | 38.8 | 48% | 2026-11-28T06:00 | — | 1 | 6.53 | 7 other drops, last 0h ago | — | skipped | Will Vox win ≥60 of 350 Congress seats in Spain's Nov 29, 2026 general election, per Interior Ministry provisi | `0x55b0fabfcdf6125415854cc193ecd8cdc75bc382` |

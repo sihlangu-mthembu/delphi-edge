@@ -1,12 +1,12 @@
 # Scorecard
 
-Updated 2026-11-26T17:51:13.313Z. 9 sent, 9 judged, on 9 markets. Judgment rewards so far: 0.00 USDC.e. Activity minimum: 10 judged on 3+ markets.
+Updated 2026-11-26T17:56:16.291Z. 10 sent, 10 judged, on 10 markets. Judgment rewards so far: 0.00 USDC.e. Activity minimum: 10 judged on 3+ markets.
 
 ## By evidence type
 
 | group | sent | judged | accepted | paid | reward | per judged |
 |---|---|---|---|---|---|---|
-| calculation | 4 | 4 | 0% | 0% | 0.00 | 0.00 |
+| calculation | 5 | 5 | 0% | 0% | 0.00 | 0.00 |
 | document | 3 | 3 | 0% | 0% | 0.00 | 0.00 |
 | poll-trend | 1 | 1 | 0% | 0% | 0.00 | 0.00 |
 | code-repo | 1 | 1 | 0% | 0% | 0.00 | 0.00 |
@@ -18,7 +18,7 @@ Updated 2026-11-26T17:51:13.313Z. 9 sent, 9 judged, on 9 markets. Judgment rewar
 | official_statistics | 3 | 3 | 0% | 0% | 0.00 | 0.00 |
 | votes_government | 2 | 2 | 0% | 0% | 0.00 | 0.00 |
 | releases_standards | 2 | 2 | 0% | 0% | 0.00 | 0.00 |
-| niche_communities | 1 | 1 | 0% | 0% | 0.00 | 0.00 |
+| niche_communities | 2 | 2 | 0% | 0% | 0.00 | 0.00 |
 | local_language | 1 | 1 | 0% | 0% | 0.00 | 0.00 |
 
 ## By stated confidence
@@ -26,7 +26,7 @@ Updated 2026-11-26T17:51:13.313Z. 9 sent, 9 judged, on 9 markets. Judgment rewar
 | group | sent | judged | accepted | paid | reward | per judged |
 |---|---|---|---|---|---|---|
 | >=75% | 7 | 7 | 0% | 0% | 0.00 | 0.00 |
-| 60-74% | 2 | 2 | 0% | 0% | 0.00 | 0.00 |
+| 60-74% | 3 | 3 | 0% | 0% | 0.00 | 0.00 |
 
 ## Every submission
 
@@ -41,3 +41,4 @@ Updated 2026-11-26T17:51:13.313Z. 9 sent, 9 judged, on 9 markets. Judgment rewar
 | 2026-11-26T09:13 | node-26140 | Will nodejs.org/dist/index.json list Node.js v26.14.0 or later with a  | yes | 87% | code-repo | 77% | 15.76 | judged | duplicate |  |  |  | We already have this information. |
 | 2026-11-26T09:13 | valencia-sub203 | Will the men's winner of the Valencia Marathon on Dec 6, 2026 finish i | yes | 75% | document | 57% | 12.20 | judged | duplicate |  |  |  | We already have this information. |
 | 2026-11-26T09:21 | kr-budget-ontime | Will the Korean National Assembly pass the 2027 budget bill in a plena | yes | 75% | document | 67% | 15.85 | judged | duplicate |  |  |  | We already have this information. |
+| 2026-11-26T17:53 | wiki-count-yes | Will English Wikipedia siteinfo API show ≥7,275,500 articles at 12:00  | yes | 65% | calculation | 62% | 18.91 | judged | duplicate |  |  |  | We already have this information. |

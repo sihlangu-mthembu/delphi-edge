@@ -203,5 +203,28 @@
     "bountyState": null,
     "zeroPayReason": null,
     "settlementUpTo": null
+  },
+  {
+    "itemId": "wiki-count-yes",
+    "market": "0x7a17b76f7f1cda20e8bc5a88166c4732e6db39f5",
+    "side": "yes",
+    "factKey": "enwiki-articles-rate-2026-11-26=448d-474y",
+    "idempotencyKey": "de-wiki-count-yes-f91009edcae5777fe0306062f62f2152",
+    "submissionId": "09792843-aacd-45c2-96ef-aed36ec56ec6",
+    "status": "judged",
+    "sentAt": "2026-11-26T17:53:45.165Z",
+    "final": true,
+    "category": "niche_communities",
+    "evidenceType": "calculation",
+    "confidence": 0.65,
+    "yesAtSubmit": 0.618848,
+    "potAtSubmit": "18907700",
+    "code": null,
+    "verdict": "duplicate",
+    "reason": "We already have this information.",
+    "bountyBaseUnits": null,
+    "bountyState": null,
+    "zeroPayReason": null,
+    "settlementUpTo": null
   }
 ]

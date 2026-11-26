@@ -25,3 +25,6 @@
 {"at":"2026-11-26T09:22:00.625Z","type":"result","item":"valencia-sub203","status":"judged","verdict":"duplicate","reason":"We already have this information.","bounty":null}
 {"at":"2026-11-26T09:23:31.445Z","type":"result","item":"kr-budget-ontime","status":"queued","verdict":null,"reason":null,"bounty":null}
 {"at":"2026-11-26T09:24:01.615Z","type":"result","item":"kr-budget-ontime","status":"judged","verdict":"duplicate","reason":"We already have this information.","bounty":null}
+{"at":"2026-11-26T17:53:45.165Z","type":"submitted","item":"wiki-count-yes","id":"09792843-aacd-45c2-96ef-aed36ec56ec6","status":"queued"}
+{"at":"2026-11-26T17:55:46.025Z","type":"result","item":"wiki-count-yes","status":"queued","verdict":null,"reason":null,"bounty":null}
+{"at":"2026-11-26T17:56:16.289Z","type":"result","item":"wiki-count-yes","status":"judged","verdict":"duplicate","reason":"We already have this information.","bounty":null}
