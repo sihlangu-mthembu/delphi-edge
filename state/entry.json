@@ -5,9 +5,9 @@
     "judgementPotRemainingBaseUnits": "16528647",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "30c2079d-ea24-43f7-8f28-a2ba770aec93"
+    "requestId": "c8bd24c8-62e8-44b6-bd36-6a53aba7e4b4"
   },
   "0x55b0fabfcdf6125415854cc193ecd8cdc75bc382": {
     "canSubmit": true,
@@ -15,9 +15,9 @@
     "judgementPotRemainingBaseUnits": "6532678",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "cd4f3265-b19f-4790-bf65-dc1b00dbedb6"
+    "requestId": "f6cf6574-e630-4b39-ac1b-dd49c6fcb2d9"
   },
   "0x191257a08df3a827a9a02fa54926ed9507b4497a": {
     "canSubmit": true,
@@ -25,9 +25,9 @@
     "judgementPotRemainingBaseUnits": "19077909",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "baffb891-a8c1-4273-aebc-00d395ab2a5d"
+    "requestId": "473b9df9-5e64-4b7d-be9d-e3f4eec42834"
   },
   "0x6d14f2291c886a3469e988a7f80d307802a40c0a": {
     "canSubmit": true,
@@ -35,9 +35,9 @@
     "judgementPotRemainingBaseUnits": "20000000",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "d99c39e2-3cbc-4f1d-b42e-4bc54077e671"
+    "requestId": "cd189203-8ddc-4740-ae26-93bfa4847382"
   },
   "0xecace7b63b2e044dd339e7512cf4360713a8e156": {
     "canSubmit": true,
@@ -45,9 +45,9 @@
     "judgementPotRemainingBaseUnits": "17260073",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "8eaea41d-9640-45d0-b11d-e0787e4c42c1"
+    "requestId": "29d4c49b-a94d-40c6-8e7b-2afeb6be6f96"
   },
   "0xa96dc716066329d666f3c50e6d8f71c701347296": {
     "canSubmit": true,
@@ -55,9 +55,9 @@
     "judgementPotRemainingBaseUnits": "17822963",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "cc8c1e4f-7fbe-4a53-bb10-751ce68871f9"
+    "requestId": "17eab74f-760a-4502-9829-e923ef62f698"
   },
   "0x0d79f61a3cf6c6a83501fcb6abd22eddb4ab6a58": {
     "canSubmit": true,
@@ -65,9 +65,9 @@
     "judgementPotRemainingBaseUnits": "15326210",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "8e0717ef-fb9d-4a3e-8e0a-ac5093c75e36"
+    "requestId": "efc10813-ae0f-4e18-86f4-9fd6aa63c2ed"
   },
   "0x48c2f4d761be00f8d9342a7de34d54673c506631": {
     "canSubmit": true,
@@ -75,19 +75,19 @@
     "judgementPotRemainingBaseUnits": "18066418",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "4d49d116-675b-4fb7-bde0-9a1a40985e7b"
+    "requestId": "a8b031f1-5e65-4a06-a986-35ce9550c65d"
   },
   "0x42fdc3fb099766fd01289f215cd399146e1f224e": {
     "canSubmit": true,
     "remainingOnMarket": 1,
-    "judgementPotRemainingBaseUnits": "18746857",
+    "judgementPotRemainingBaseUnits": "17556391",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "4adfb5bb-accb-4d60-8724-3f5027fe90e0"
+    "requestId": "7d245291-5aeb-4930-bf14-f8dd2cdc25f5"
   },
   "0x55224cfb33522244ac64f969e5a38a5d4413fc23": {
     "canSubmit": true,
@@ -95,9 +95,9 @@
     "judgementPotRemainingBaseUnits": "19599806",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "27a3da8e-5d5c-46c1-b7d2-efbb996ece55"
+    "requestId": "3483cec3-61c7-4be0-b96c-f7ec6eb96fa5"
   },
   "0xfdac0b329c1eeccb338d7acc0ec4b537dcfc58c2": {
     "canSubmit": true,
@@ -105,9 +105,9 @@
     "judgementPotRemainingBaseUnits": "13257894",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "065e79f0-5811-4b6f-bc69-9f671cdbb57b"
+    "requestId": "1207433b-5b0e-4dd0-b8f4-211cce7c118c"
   },
   "0x2b7c2f3fc81678be6b7bae7ac24cf5f99b6e0326": {
     "canSubmit": true,
@@ -115,9 +115,9 @@
     "judgementPotRemainingBaseUnits": "16209792",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "0bbb4315-e94d-4f3d-ae86-8eaf0d90176d"
+    "requestId": "99b0511c-cc78-4ccd-aae9-afbb0307c5a9"
   },
   "0x96fd040517bbf73b2980e700e9a164d6efe672ec": {
     "canSubmit": true,
@@ -125,9 +125,9 @@
     "judgementPotRemainingBaseUnits": "19392267",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "9e4c9d73-b374-4a4a-9888-bddad9de7fee"
+    "requestId": "231cfdb8-0b89-473d-ba97-5d3a3be36522"
   },
   "0x921e39354e4bfc18251ad1b1c80eec1a3940ab82": {
     "canSubmit": true,
@@ -135,9 +135,9 @@
     "judgementPotRemainingBaseUnits": "16608497",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "39f9149f-759e-4909-ad1b-1431c32850a8"
+    "requestId": "344b2b02-43b1-4469-88e6-82fe98a13ef7"
   },
   "0xbb2666746de61bb1b119398f4db48a53d64e20cd": {
     "canSubmit": true,
@@ -145,9 +145,9 @@
     "judgementPotRemainingBaseUnits": "15849062",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "ecbcf636-74f0-4f0f-98f8-1c2a836dde57"
+    "requestId": "0e164e14-e86f-4eb6-8a58-394e72e88974"
   },
   "0x169f02be2177934e0d9fbb29c52b1d6d1891026c": {
     "canSubmit": true,
@@ -155,9 +155,9 @@
     "judgementPotRemainingBaseUnits": "17230112",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "d3d2b0c2-9a48-4ac7-91d0-6d7b1a0172ff"
+    "requestId": "3adce9b8-192b-4733-9a60-a3ff24c552cc"
   },
   "0xda5d046f5bac4bbfa5abe32bc52787725548d4ee": {
     "canSubmit": true,
@@ -165,9 +165,9 @@
     "judgementPotRemainingBaseUnits": "12944624",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "9836ac12-6816-48f8-adf5-bbdc756bce76"
+    "requestId": "0d703832-2ce6-4e8b-8506-0dea0d18e133"
   },
   "0x20dee82eb91956386496658e86ce5696edd09b25": {
     "canSubmit": true,
@@ -175,9 +175,9 @@
     "judgementPotRemainingBaseUnits": "12200227",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "9f16367e-f444-4468-888b-bca5ff65b408"
+    "requestId": "4af79562-b532-4875-a70c-527d786a17b6"
   },
   "0xb50e81264ad92791f9849f7f83e0dbad03a39861": {
     "canSubmit": true,
@@ -185,9 +185,9 @@
     "judgementPotRemainingBaseUnits": "17497250",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "770f5463-f9c8-42bd-936b-df9ecd564f61"
+    "requestId": "c6e3df1a-3357-4915-9d67-e2c221cefab9"
   },
   "0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94": {
     "canSubmit": true,
@@ -195,9 +195,9 @@
     "judgementPotRemainingBaseUnits": "17470555",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "b4df1167-1b62-4461-9a96-09efd2c9b964"
+    "requestId": "daf8c08d-bfe6-4c10-9762-3028277a978c"
   },
   "0xf640443d15af94932e1a7294c15312f0ad9e1136": {
     "canSubmit": true,
@@ -205,9 +205,9 @@
     "judgementPotRemainingBaseUnits": "19595942",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "1a38ce40-e9cc-4c49-ad41-00c37de38767"
+    "requestId": "14181f6d-ff46-4c00-9842-b38ecf78ebab"
   },
   "0x10d5075e3fb5b43f3d67205cd89694b97a92d0e1": {
     "canSubmit": true,
@@ -215,9 +215,9 @@
     "judgementPotRemainingBaseUnits": "19520181",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "6c28cca2-a222-4b1c-a96a-e9e123a00a3d"
+    "requestId": "1dfeddd3-56e6-4302-857e-1c991c345337"
   },
   "0x7a17b76f7f1cda20e8bc5a88166c4732e6db39f5": {
     "canSubmit": true,
@@ -225,9 +225,9 @@
     "judgementPotRemainingBaseUnits": "18907700",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "904d1a88-1767-4200-9acb-7da8a46c14b0"
+    "requestId": "d2874609-fd45-43bf-a230-ec857fe1a985"
   },
   "0x94a46dbc0e0a16e7177b792062b3786d94983179": {
     "canSubmit": true,
@@ -235,9 +235,9 @@
     "judgementPotRemainingBaseUnits": "18648144",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "d6656e4a-40b2-42e4-a540-9a345bcc0f28"
+    "requestId": "e13d8a2c-465e-49c6-a0dc-b9eb5c8b9d82"
   },
   "0x61be752b093bb2ac3b7019360543fa97056eb2b6": {
     "canSubmit": true,
@@ -245,8 +245,8 @@
     "judgementPotRemainingBaseUnits": "19165764",
     "restricted": true,
     "rateLimit": {
-      "resetAt": "2026-11-26T18:00:00.000Z"
+      "resetAt": "2026-11-26T22:00:00.000Z"
     },
-    "requestId": "4aa722f5-460d-41a3-ab14-9ce753488981"
+    "requestId": "9fe7b2ab-c94d-42db-a17e-6347cdf79a68"
   }
 }
