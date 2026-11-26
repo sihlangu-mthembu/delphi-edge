@@ -4,8 +4,8 @@
     "at": "2026-12-01T07:00:00Z",
     "event": "ITO Istanbul November retail prices",
     "source": "https://www.ito.org.tr/tr/istatistikler",
-    "action": "submit-after",
-    "note": "YES needs national Nov m/m >= ~1.05%. Compare ITO Nov m/m with ITO Nov 2025 m/m; add Türk-İş food (end Nov) and Nov fuel/energy price changes. Cutoff 2 Dec 05:00 UTC."
+    "action": "research",
+    "note": "YES needs national Nov m/m >= ~1.05%. Compare ITO Nov m/m with ITO Nov 2025 m/m; add Türk-İş food (end Nov) and Nov fuel/energy price changes. Cutoff 2 Dec 05:00 UTC. One-off round cancelled 26 Nov: the ITO headline is a public race (PLAYBOOK §0); only submit Turkey with a less visible fact."
   },
   {
     "market": "0x48c2f4d761be00f8d9342a7de34d54673c506631",

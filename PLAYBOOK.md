@@ -77,7 +77,7 @@ sources and the calculation that make an item worth more than the headline.
 Release-timed rounds: for a `submit-after` event, a one-off scheduled round is created about 30
 minutes after the release (interactive sessions do this; scheduled rounds that add a new
 `submit-after` entry should mention it in their summary so the user can ask for one). The first:
-1 Dec 2026 09:30 SAST for the İTO Istanbul prices (Turkey CPI market).
+(The 1 Dec Turkey round was cancelled on 26 Nov: headline releases are races, see §0.)
 
 ## 1b. Resolution card (before research)
 
