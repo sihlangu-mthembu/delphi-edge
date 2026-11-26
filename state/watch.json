@@ -1,1 +1,5 @@
-[]
+[
+  { "id": "wiki-articles", "market": "0x7a17b76f7f1cda20e8bc5a88166c4732e6db39f5", "url": "https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json",
+    "json": "query.statistics.articles", "series": true, "until": "2026-12-09T11:00:00Z",
+    "note": "Temporary (final round 26 Nov): one fresh reading for the Wikipedia item; removed again when the item ships." }
+]
