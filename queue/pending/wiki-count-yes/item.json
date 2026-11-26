@@ -1,0 +1,37 @@
+{
+  "id": "wiki-count-yes",
+  "market": "0x7a17b76f7f1cda20e8bc5a88166c4732e6db39f5",
+  "side": "yes",
+  "factKey": "enwiki-articles-rate-2026-11-26=448d-474y",
+  "claim": "English Wikipedia article count 7,269,616 at 26 Nov 17:51 UTC; needs 427.7/day to reach 7,275,500 by 10 Dec 12:00 UTC; logged pace 448/day over the last 23 h and 474/day over 12 months.",
+  "links": [
+    "https://www.wikiwand.com/en/articles/Size_of_Wikipedia"
+  ],
+  "files": [
+    "enwiki-articles.csv"
+  ],
+  "captures": [],
+  "quotes": [
+    {
+      "text": "2026-11-26T17:51:13.195Z,7269616",
+      "in": "enwiki-articles.csv"
+    },
+    {
+      "text": "required rate (articles/day),427.7",
+      "in": "enwiki-articles.csv"
+    }
+  ],
+  "tags": {
+    "evidenceType": "calculation",
+    "confidence": 0.65
+  },
+  "novelty": "Our own time series of the resolution API (16 readings over 23 h, latest 26 Nov 17:51 UTC, after market open), set against a dated 12-month anchor, with the required-pace arithmetic. The API only gives a point value; the pace and its comparison with the required 427.7/day are not published anywhere.",
+  "factDate": "2026-11-26T17:51:13Z",
+  "forecast": {
+    "without": 0.58,
+    "with": 0.65
+  },
+  "approved": true,
+  "author": "claude-opus-5-5",
+  "createdAt": "2026-11-26T17:52:22.879Z"
+}

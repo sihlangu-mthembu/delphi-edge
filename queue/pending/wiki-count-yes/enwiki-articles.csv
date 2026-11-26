@@ -1,0 +1,28 @@
+section,time_utc,articles,source
+anchor,2025-12-01T00:00:00Z,7098548,Wikipedia:Size of Wikipedia (as of 1 December 2025)
+logged,2026-11-25T19:06:00.499Z,7269191,en.wikipedia.org siteinfo API query.statistics.articles (our own log)
+logged,2026-11-25T19:36:40.256Z,7269215,en.wikipedia.org siteinfo API query.statistics.articles (our own log)
+logged,2026-11-25T20:34:15.624Z,7269236,en.wikipedia.org siteinfo API query.statistics.articles (our own log)
+logged,2026-11-25T23:17:22.128Z,7269347,en.wikipedia.org siteinfo API query.statistics.articles (our own log)
+logged,2026-11-26T05:26:18.053Z,7269399,en.wikipedia.org siteinfo API query.statistics.articles (our own log)
+logged,2026-11-26T05:30:36.236Z,7269402,en.wikipedia.org siteinfo API query.statistics.articles (our own log)
+logged,2026-11-26T05:42:52.016Z,7269411,en.wikipedia.org siteinfo API query.statistics.articles (our own log)
+logged,2026-11-26T05:46:48.536Z,7269414,en.wikipedia.org siteinfo API query.statistics.articles (our own log)
+logged,2026-11-26T07:38:08.492Z,7269439,en.wikipedia.org siteinfo API query.statistics.articles (our own log)
+logged,2026-11-26T08:38:18.654Z,7269453,en.wikipedia.org siteinfo API query.statistics.articles (our own log)
+logged,2026-11-26T08:43:15.939Z,7269455,en.wikipedia.org siteinfo API query.statistics.articles (our own log)
+logged,2026-11-26T08:45:01.913Z,7269455,en.wikipedia.org siteinfo API query.statistics.articles (our own log)
+logged,2026-11-26T09:12:55.307Z,7269465,en.wikipedia.org siteinfo API query.statistics.articles (our own log)
+logged,2026-11-26T09:21:26.150Z,7269466,en.wikipedia.org siteinfo API query.statistics.articles (our own log)
+logged,2026-11-26T17:51:13.195Z,7269616,en.wikipedia.org siteinfo API query.statistics.articles (our own log)
+
+working,item,value,formula
+working,latest logged count,7269616,2026-11-26T17:51:13.195Z
+working,gap to threshold,5884,7275500 - 7269616
+working,days to resolution query,13.76,2026-12-10T12:00Z - 2026-11-26T17:51:13.195Z
+working,required rate (articles/day),427.7,gap / days
+working,logged rate first-to-last (articles/day),448.3,(7269616-7269191) / 22.75 h * 24
+working,12-month rate (articles/day),474.2,(7269616-7098548) / 360.74 days
+working,projection at logged rate,7275783,latest + rate * days
+working,projection at 12-month rate,7276139,latest + rate * days
+working,required rate as share of 12-month rate,0.902,required / 12-month
