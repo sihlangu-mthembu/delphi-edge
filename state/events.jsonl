@@ -10,3 +10,6 @@
 {"at":"2026-11-25T20:34:18.502Z","type":"result","item":"ch-turnout-geneva","status":"queued","verdict":null,"reason":null,"bounty":null}
 {"at":"2026-11-25T23:17:25.677Z","type":"result","item":"mx-inpc-2026-11","status":"judged","verdict":"duplicate","reason":"We already have this information.","bounty":null}
 {"at":"2026-11-25T23:17:25.831Z","type":"result","item":"ch-turnout-geneva","status":"judged","verdict":"duplicate","reason":"We already have this information.","bounty":null}
+{"at":"2026-11-26T05:42:55.181Z","type":"submitted","item":"go-1275-dashboard","id":"8ea71f1f-e41b-4f43-aea8-263d6e992aff","status":"queued"}
+{"at":"2026-11-26T05:44:55.969Z","type":"result","item":"go-1275-dashboard","status":"judging","verdict":null,"reason":null,"bounty":null}
+{"at":"2026-11-26T05:45:26.155Z","type":"result","item":"go-1275-dashboard","status":"judged","verdict":"duplicate","reason":"We already have this information.","bounty":null}

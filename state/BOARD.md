@@ -30,14 +30,14 @@
 - 2026-11-25T18:31Z `0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94` Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026?
 - 2026-11-25T18:31Z `0x3c8a98eb4ebca3156af93bf85c76bb3ac13ab4b0` Will nodejs.org/dist/index.json list Node.js v26.14.0 or later with a release date on or before Dec 11, 2026?
 
-Updated 2026-11-26T05:30:38.225Z. 27 markets open to us, best first.
+Updated 2026-11-26T05:42:54.351Z. 27 markets open to us, best first.
 
 | # | score | yes | cutoff (UTC) | our side | left | judgment pot | pot activity | next event | card | question | market |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 92 | 50% | 2026-12-03T12:30 | — | 3 | 20.00 | no drops seen | ISM Manufacturing (employment index) (in 129h) | — | Will the BLS Employment Situation for Nov 2026 (Dec 4) report a first-print NFP change of +90,000 or more? | `0x6d14f2291c886a3469e988a7f80d307802a40c0a` |
 | 2 | 89.8 | 54% | 2026-12-10T00:00 | — | 3 | 19.38 | no drops seen | — | — | Will oven-sh/bun publish a GitHub release tagged bun-v1.4.6 or later between Nov 28 and Dec 11, 2026 (UTC)? | `0x921e39354e4bfc18251ad1b1c80eec1a3940ab82` |
 | 3 | 87.6 | 42% | 2026-12-10T23:59 | — | 3 | 18.82 | 1 other drop, last 10h ago | PLFSS 2027 CMP (joint committee) outcome (in 11h) | — | Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026? | `0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94` |
-| 4 | 87.1 | 61% | 2026-12-07T23:59 | — | 3 | 19.60 | no drops seen | — | — | Will Go 1.27.5 be listed with a release date at go.dev/doc/devel/release by 2026-12-08 23:59 UTC? | `0xf640443d15af94932e1a7294c15312f0ad9e1136` |
+| 4 | 87.1 | 61% | 2026-12-07T23:59 | — | 3 | 19.60 | no drops seen | — | yes | Will Go 1.27.5 be listed with a release date at go.dev/doc/devel/release by 2026-12-08 23:59 UTC? | `0xf640443d15af94932e1a7294c15312f0ad9e1136` |
 | 5 | 86.2 | 35% | 2026-12-03T12:30 | — | 3 | 20.00 | no drops seen | StatCan Q3 GDP and other late-Nov labour (in 104h) | — | Will Statistics Canada report a November 2026 unemployment rate of ≥6.8% in its Labour Force Survey on Dec 4,  | `0x96fd040517bbf73b2980e700e9a164d6efe672ec` |
 | 6 | 81.7 | 48% | 2026-12-02T18:00 | — | 3 | 18.52 | 2 other drops, last 0h ago | — | — | Will "Yi-Chia Chen @ Fields Model" rank 1st on the ARC-AGI-3 Kaggle final private leaderboard (ARC Prize 2026) | `0xa96dc716066329d666f3c50e6d8f71c701347296` |
 | 7 | 79.6 | 55% | 2026-11-28T06:00 | NO | 3 | 19.58 | no drops seen | Swiss federal vote (settles) (in 77h) | yes | Will Swiss voters approve the 19 Dec 2025 amendment to the War Materiel Act in the federal vote of Nov 29, 202 | `0x191257a08df3a827a9a02fa54926ed9507b4497a` |
@@ -53,7 +53,7 @@ Updated 2026-11-26T05:30:38.225Z. 27 markets open to us, best first.
 | 17 | 66.4 | 62% | 2026-12-09T11:00 | — | 3 | 19.35 | no drops seen | WAIT Wikipedia article count: final projectio (in 294h) | — | Will English Wikipedia siteinfo API show ≥7,275,500 articles at 12:00 UTC on Dec 10, 2026? | `0x7a17b76f7f1cda20e8bc5a88166c4732e6db39f5` |
 | 18 | 65.4 | 48% | 2026-12-01T07:00 | NO | 3 | 17.26 | 1 other drop, last 0h ago | FSO November CPI (settles) (in 146h) | yes | Will Swiss FSO report Nov 2026 CPI YoY inflation ≥1.6% in its Dec 2 release? | `0xecace7b63b2e044dd339e7512cf4360713a8e156` |
 | 19 | 64.1 | 57% | 2026-12-08T10:00 | YES | 3 | 17.87 | 1 other drop, last 6h ago | Banxico survey of private-sector economi (in 129h) | yes | Will INEGI report Mexico's annual CPI (INPC) inflation for Nov 2026 at 3.80% or higher on Dec 9, 2026? | `0xb50e81264ad92791f9849f7f83e0dbad03a39861` |
-| 20 | 63.2 | 61% | 2026-12-02T05:00 | — | 3 | 18.58 | 1 other drop, last 10h ago | WAIT ITO Istanbul November retail prices (in 121h) | yes | Will TurkStat report Turkey's annual CPI inflation for November 2026 at 30.00% or higher on Dec 3, 2026? | `0x48c2f4d761be00f8d9342a7de34d54673c506631` |
+| 20 | 63.2 | 61% | 2026-12-02T05:00 | — | 3 | 18.58 | 1 other drop, last 11h ago | WAIT ITO Istanbul November retail prices (in 121h) | yes | Will TurkStat report Turkey's annual CPI inflation for November 2026 at 30.00% or higher on Dec 3, 2026? | `0x48c2f4d761be00f8d9342a7de34d54673c506631` |
 | 21 | 57.5 | 63% | 2026-12-02T13:00 | — | 3 | 18.75 | 1 other drop, last 0h ago | WAIT Chess WCh Game 6 result (in 108h) | — | After Game 8 (Dec 3, 2026), will Sindarov have strictly more points than Gukesh in the 2026 FIDE World Champio | `0x42fdc3fb099766fd01289f215cd399146e1f224e` |
 | 22 | 57.5 | 64% | 2026-12-08T13:45 | — | 3 | 19.17 | 1 other drop, last 9h ago | WAIT StatCan November LFS (in 200h) | — | Will the Bank of Canada raise its overnight rate target above 2.50% at its 2026-12-09 announcement? | `0x61be752b093bb2ac3b7019360543fa97056eb2b6` |
 | 23 | 54.3 | 26% | 2026-12-07T12:00 | — | 3 | ? | new | NBS November PMI (input and output price (in 92h) | — | Will China's NBS November 2026 PPI be up 6.0%+ YoY in the Dec 9 release? | `0x71917b135a4702a3ae7276acbb2c42509e72ea8c` |
