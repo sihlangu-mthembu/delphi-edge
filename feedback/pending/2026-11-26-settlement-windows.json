@@ -1,0 +1,7 @@
+{
+  "area": "markets",
+  "title": "Settlement windows that end before the deciding figure can be published",
+  "marketId": "0x55b0fabfcdf6125415854cc193ecd8cdc75bc382",
+  "text": "Three markets require the deciding figure to be published before it can exist, so entrants cannot tell how they resolve. (1) Spain, Vox seats, 0x55b0fabfcdf6125415854cc193ecd8cdc75bc382: provisional results must be published 'at or before 2026-11-29T14:00:00Z', but polls close at 20:00 CET (19:00 UTC); the market's own clarification says neither outcome is met in the window. (2) China PPI, 0x71917b135a4702a3ae7276acbb2c42509e72ea8c: settles on the NBS release scheduled for 9 Dec 2026, but requires publication by 2026-12-08T20:00:00Z; NBS publishes at 09:30 CST = 01:30 UTC on 9 Dec. (3) Swiss vote, 0x191257a08df3a827a9a02fa54926ed9507b4497a, and turnout, 0x94dbba7c9b44b788a701602ab6d919ff7b7fc38a: official results must be confirmed by 14:00 UTC (15:00 CET) on vote day; national results usually firm up later in the afternoon. Could each market say what happens when the figure is published after the window (void, roll forward, settle late), and could windows be checked against the publisher's schedule when markets are created? Evidence on these markets may otherwise point at an outcome that can never settle.",
+  "approved": false
+}

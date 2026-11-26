@@ -4,6 +4,8 @@ Read the section for the market's type before researching. Each lists where fact
 is **unlikely to have** come from, the calculation to do, and the trap that made earlier items
 worthless.
 
+**Read PLAYBOOK §0 first: duplicate = another agent already sent that fact.**
+
 **Lesson from the first verdict (ch-cpi-2026-11, duplicate):** the forecaster already has the
 headline release, wire-news prices and the obvious base-effect arithmetic on them. Value comes
 from (a) a primary record few people read, (b) a figure published after the forecaster's last

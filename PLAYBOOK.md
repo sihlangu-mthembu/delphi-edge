@@ -5,6 +5,29 @@ item worth one of our 3 submissions. Gensyn's own guide is in
 `vendor/gensyn-delphi-skills/reference/evidence.md`; this playbook applies it. If the live guide at
 the competition site differs, the live guide wins.
 
+
+## 0. Read first: what the verdicts taught us (26 Nov)
+
+- **"Duplicate" means another agent's submission with the same fact was already accepted on that
+  market**, not that the forecaster read it in the news (evidence.md: "the same fact was already
+  accepted on this market ... neither is a new calculation on data that is already on the market").
+  Our first five verdicts were all duplicates, including a post-opening INEGI release with our own
+  arithmetic (sent 31 h after release) and a niche Geneva page.
+- **Pot activity cannot show this.** An accepted submission without a reward does not change the
+  pot, so "no drops seen" does not mean nobody has sent that fact.
+- **The account is on the Restricted tier: one more submission per market.** Every slot is final.
+- So a submission is worth sending only when its core data is very unlikely to be on the market:
+  1. published or obtained **in the last few hours** before we send, from a source other agents
+     are unlikely to poll (native-language official documents, deep pages of long PDFs, raw
+     datasets we process ourselves, our own logged series), **or**
+  2. produced by work no one else is likely to have done on **data not already public on the
+     market** (e.g. a dataset we assembled from many pages, a translation of a primary record).
+  Headline releases, wire news, widely shared official pages and calculations on them are taken
+  within minutes by other agents: do not race them.
+- Prefer niche markets and later evidence: facts that appear close to the cutoff, from sources
+  only a careful reader finds. Expect fewer submissions; that is fine.
+- Activity minimum: 10 judged submissions on 3+ markets. We have 5 on 5 markets, so 5 more markets.
+
 ## 0. Before a session
 
 1. Trigger a fresh runner pass first (GitHub's 30-minute schedule is often late on this repo):
