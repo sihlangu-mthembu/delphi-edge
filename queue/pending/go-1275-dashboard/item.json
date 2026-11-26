@@ -1,0 +1,36 @@
+{
+  "id": "go-1275-dashboard",
+  "market": "0xf640443d15af94932e1a7294c15312f0ad9e1136",
+  "side": "yes",
+  "factKey": "go-1.27.5-milestone-15-backports-2026-11-25",
+  "claim": "Go release dashboard (25 Nov 2026 20:15 UTC) counts 15 backport issues in milestone Go1.27.5, incl. a regression from 1.27.4 and HTTP/2/Punycode CPU fixes; Go cut its December minor release by 6 Dec in each of 2022-2025 and released monthly in 2026 (last 10 Nov).",
+  "links": [
+    "https://dev.golang.org/release",
+    "https://go.dev/doc/devel/release"
+  ],
+  "files": [],
+  "captures": [],
+  "quotes": [
+    {
+      "text": "go1.27.4 rejects Rust static libraries in #cgo LDFLAGS",
+      "in": "https://dev.golang.org/release"
+    },
+    {
+      "text": "go1.27.4 (released 2026-11-10)",
+      "in": "https://go.dev/doc/devel/release"
+    }
+  ],
+  "tags": {
+    "evidenceType": "document",
+    "confidence": 0.75
+  },
+  "novelty": "Read from the Go team's release dashboard (dev.golang.org/release), whose snapshot is dated 25 Nov 2026 20:15 UTC, after the market opened; it is not covered in news. Combined with December release dates from the release history page, a base rate that news does not state.",
+  "factDate": "2026-11-25T20:15:42Z",
+  "forecast": {
+    "without": 0.62,
+    "with": 0.75
+  },
+  "approved": true,
+  "author": "claude-opus-5-5",
+  "createdAt": "2026-11-26T05:41:15.686Z"
+}
