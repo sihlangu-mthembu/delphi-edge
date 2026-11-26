@@ -1,0 +1,37 @@
+{
+  "id": "kr-budget-ontime",
+  "market": "0xbb2666746de61bb1b119398f4db48a53d64e20cd",
+  "side": "yes",
+  "factKey": "kr-budget-2027-ontime-setup",
+  "claim": "Korea's FY2027 budget likely passes by 2 Dec: same president and DP majority that met the deadline on 2 Dec 2025 (first in 5 years); DP committed 15 Nov 2026; committee vote 30 Nov, auto-referral 1 Dec.",
+  "links": [
+    "https://www.newsis.com/view/NISX20251202_0003425518",
+    "https://newsis.com/view/NISX20261101_0003849921"
+  ],
+  "files": [],
+  "captures": [],
+  "quotes": [
+    {
+      "text": "12월 2일",
+      "in": "https://www.newsis.com/view/NISX20251202_0003425518"
+    },
+    {
+      "text": "12월2일",
+      "in": "https://newsis.com/view/NISX20261101_0003849921"
+    }
+  ],
+  "tags": {
+    "evidenceType": "document",
+    "confidence": 0.75
+  },
+  "novelty": "Korean-language sources (Newsis, Yonhap via Supple): last year's on-time passage under the same majority, combined with this year's committee schedule and the DP's 15 Nov commitment. Older facts (allowOld); the combination with the auto-referral mechanism is the contribution.",
+  "factDate": "2026-11-15T00:00:00Z",
+  "forecast": {
+    "without": 0.67,
+    "with": 0.78
+  },
+  "approved": true,
+  "author": "claude-opus-5-5",
+  "createdAt": "2026-11-26T09:18:11.229Z",
+  "allowOld": true
+}
