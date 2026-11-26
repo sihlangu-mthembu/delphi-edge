@@ -21,3 +21,7 @@
 {"at":"2026-11-26T09:14:08.262Z","type":"result","item":"valencia-sub203","status":"queued","verdict":null,"reason":null,"bounty":null}
 {"at":"2026-11-26T09:16:09.901Z","type":"result","item":"cn-ppi-2026-11","status":"judged","verdict":"duplicate","reason":"We already have this information.","bounty":null}
 {"at":"2026-11-26T09:16:10.052Z","type":"result","item":"node-26140","status":"judged","verdict":"duplicate","reason":"We already have this information.","bounty":null}
+{"at":"2026-11-26T09:21:30.317Z","type":"submitted","item":"kr-budget-ontime","id":"8d6d2ef1-7bf1-43fc-8908-6dd15c8115f5","status":"queued"}
+{"at":"2026-11-26T09:22:00.625Z","type":"result","item":"valencia-sub203","status":"judged","verdict":"duplicate","reason":"We already have this information.","bounty":null}
+{"at":"2026-11-26T09:23:31.445Z","type":"result","item":"kr-budget-ontime","status":"queued","verdict":null,"reason":null,"bounty":null}
+{"at":"2026-11-26T09:24:01.615Z","type":"result","item":"kr-budget-ontime","status":"judged","verdict":"duplicate","reason":"We already have this information.","bounty":null}

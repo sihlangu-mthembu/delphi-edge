@@ -1,13 +1,13 @@
 # Scorecard
 
-Updated 2026-11-26T09:17:10.764Z. 8 sent, 7 judged, on 8 markets. Judgment rewards so far: 0.00 USDC.e. Activity minimum: 10 judged on 3+ markets.
+Updated 2026-11-26T09:24:01.622Z. 9 sent, 9 judged, on 9 markets. Judgment rewards so far: 0.00 USDC.e. Activity minimum: 10 judged on 3+ markets.
 
 ## By evidence type
 
 | group | sent | judged | accepted | paid | reward | per judged |
 |---|---|---|---|---|---|---|
 | calculation | 4 | 4 | 0% | 0% | 0.00 | 0.00 |
-| document | 2 | 1 | 0% | 0% | 0.00 | 0.00 |
+| document | 3 | 3 | 0% | 0% | 0.00 | 0.00 |
 | poll-trend | 1 | 1 | 0% | 0% | 0.00 | 0.00 |
 | code-repo | 1 | 1 | 0% | 0% | 0.00 | 0.00 |
 
@@ -18,13 +18,14 @@ Updated 2026-11-26T09:17:10.764Z. 8 sent, 7 judged, on 8 markets. Judgment rewar
 | official_statistics | 3 | 3 | 0% | 0% | 0.00 | 0.00 |
 | votes_government | 2 | 2 | 0% | 0% | 0.00 | 0.00 |
 | releases_standards | 2 | 2 | 0% | 0% | 0.00 | 0.00 |
-| niche_communities | 1 | 0 | - | - | 0.00 | - |
+| niche_communities | 1 | 1 | 0% | 0% | 0.00 | 0.00 |
+| local_language | 1 | 1 | 0% | 0% | 0.00 | 0.00 |
 
 ## By stated confidence
 
 | group | sent | judged | accepted | paid | reward | per judged |
 |---|---|---|---|---|---|---|
-| >=75% | 6 | 5 | 0% | 0% | 0.00 | 0.00 |
+| >=75% | 7 | 7 | 0% | 0% | 0.00 | 0.00 |
 | 60-74% | 2 | 2 | 0% | 0% | 0.00 | 0.00 |
 
 ## Every submission
@@ -38,4 +39,5 @@ Updated 2026-11-26T09:17:10.764Z. 8 sent, 7 judged, on 8 markets. Judgment rewar
 | 2026-11-26T05:42 | go-1275-dashboard | Will Go 1.27.5 be listed with a release date at go.dev/doc/devel/relea | yes | 75% | document | 61% | 19.60 | judged | duplicate |  |  |  | We already have this information. |
 | 2026-11-26T09:13 | cn-ppi-2026-11 | Will China's NBS November 2026 PPI be up 6.0%+ YoY in the Dec 9 releas | no | 85% | calculation | 26% | 18.68 | judged | duplicate |  |  |  | We already have this information. |
 | 2026-11-26T09:13 | node-26140 | Will nodejs.org/dist/index.json list Node.js v26.14.0 or later with a  | yes | 87% | code-repo | 77% | 15.76 | judged | duplicate |  |  |  | We already have this information. |
-| 2026-11-26T09:13 | valencia-sub203 | Will the men's winner of the Valencia Marathon on Dec 6, 2026 finish i | yes | 75% | document | 57% | 12.20 | queued |  |  |  |  |  |
+| 2026-11-26T09:13 | valencia-sub203 | Will the men's winner of the Valencia Marathon on Dec 6, 2026 finish i | yes | 75% | document | 57% | 12.20 | judged | duplicate |  |  |  | We already have this information. |
+| 2026-11-26T09:21 | kr-budget-ontime | Will the Korean National Assembly pass the 2027 budget bill in a plena | yes | 75% | document | 67% | 15.85 | judged | duplicate |  |  |  | We already have this information. |
