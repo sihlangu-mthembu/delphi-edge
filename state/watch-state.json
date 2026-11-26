@@ -2,43 +2,43 @@
   "node-index-v26.14": {
     "value": "",
     "hash": "e3b0c44298fc1c14",
-    "checkedAt": "2026-11-26T08:38:18.654Z",
+    "checkedAt": "2026-11-26T08:42:18.283Z",
     "changedAt": null
   },
   "bun-releases": {
     "value": "\"tag_name\":\"bun-v1.4.5\" | \"tag_name\":\"bun-v1.4.4\" | \"tag_name\":\"bun-v1.4.3\" | \"tag_name\":\"bun-v1.4.2\" | \"tag_name\":\"bun-v1.4.1\"",
     "hash": "8f8fa0c4f25d035d",
-    "checkedAt": "2026-11-26T08:38:18.654Z",
+    "checkedAt": "2026-11-26T08:42:18.283Z",
     "changedAt": null
   },
   "go-release-history": {
     "value": "go1.27.0 (released 2026-08-19) | go1.27.1 (released 2026-09-01) | go1.27.2 (released 2026-10-08) | go1.27.3 (released 2026-10-19) | go1.27.4 (released 2026-11-10)",
     "hash": "1fe645fffb03dadb",
-    "checkedAt": "2026-11-26T08:38:18.654Z",
+    "checkedAt": "2026-11-26T08:42:18.283Z",
     "changedAt": null
   },
   "go-milestones": {
     "value": "\"title\":\"Go1.27.5\",\"description\":null,\"creator\":{\"login\":\"gopherbot\",\"id\":8566911,\"node_id\":\"MDQ6VXNlcjg1NjY5MTE=\",\"avatar_url\":\"https://avatars.githubusercontent.com/u/8566911?v=4\",\"gravatar_id\":\"\",\"url\":\"https://api.github.com/users/gopherbot\",\"html_url\":\"https://github.com/gopherbot\",\"followers_url\":\"https://api.github.com/users/gopherbot/followers\",\"following_url\":\"https://api.github.com/users/gopherbot/following{/other_user}\",\"gists_url\":\"https://api.github.com/users/gopherbot/gists{/gist_id}\",\"starred_url\":\"https://api.github.com/users/gopherbot/starred{/owner}{/repo}\",\"subscriptions_url\":\"https://api.github.com/users/gopherbot/subscriptions\",\"organizations_url\":\"https://api.github.com/users/gopherbot/orgs\",\"repos_url\":\"https://api.github.com/users/gopherbot/repos\",\"events_url\":\"https://api.github.com/users/gopherbot/events{/privacy}\",\"received_events_url\":\"https://api.github.com/users/gopherbot/received_events\",\"type\":\"User\",\"user_view_type\":\"public\",\"site_admin\":false},\"open_issues\":14",
     "hash": "ecba2baf8c1b02c2",
-    "checkedAt": "2026-11-26T08:38:18.654Z",
+    "checkedAt": "2026-11-26T08:42:18.283Z",
     "changedAt": null
   },
   "ietf-ballot": {
     "value": "Yes | YES | NO OBJECTION | Yes",
     "hash": "aac95fcea2e6798b",
-    "checkedAt": "2026-11-26T08:38:18.654Z",
+    "checkedAt": "2026-11-26T08:42:18.283Z",
     "changedAt": null
   },
   "wiki-articles": {
-    "value": "7269453",
+    "value": "7269455",
     "hash": "",
-    "checkedAt": "2026-11-26T08:38:18.654Z",
+    "checkedAt": "2026-11-26T08:42:18.283Z",
     "changedAt": null
   },
   "bundestag-agenda-pnog": {
     "value": "",
     "hash": "e3b0c44298fc1c14",
-    "checkedAt": "2026-11-26T08:38:18.654Z",
+    "checkedAt": "2026-11-26T08:42:18.283Z",
     "changedAt": null
   }
 }

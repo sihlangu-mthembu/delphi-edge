@@ -30,7 +30,7 @@
 - 2026-11-25T18:31Z `0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94` Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026?
 - 2026-11-25T18:31Z `0x3c8a98eb4ebca3156af93bf85c76bb3ac13ab4b0` Will nodejs.org/dist/index.json list Node.js v26.14.0 or later with a release date on or before Dec 11, 2026?
 
-Updated 2026-11-26T08:38:20.688Z. 27 markets open to us, best first.
+Updated 2026-11-26T08:42:20.031Z. 27 markets open to us, best first.
 
 | # | score | yes | cutoff (UTC) | our side | left | judgment pot | pot activity | next event | card | question | market |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -60,4 +60,4 @@ Updated 2026-11-26T08:38:20.688Z. 27 markets open to us, best first.
 | 24 | 47.5 | 57% | 2026-12-05T06:00 | — | 1 | 12.20 | 1 other drop, last 12h ago | WAIT Valencia Marathon press conference (paci (in 195h) | — | Will the men's winner of the Valencia Marathon on Dec 6, 2026 finish in under 2:03:00? | `0x20dee82eb91956386496658e86ce5696edd09b25` |
 | 25 | 47.2 | 67% | 2026-12-01T14:59 | — | 1 | 15.85 | 2 other drops, last 3h ago | WAIT Korea budget: committee deadline / statu (in 102h) | — | Will the Korean National Assembly pass the 2027 budget bill in a plenary vote by Dec 2, 2026 23:59 KST? | `0xbb2666746de61bb1b119398f4db48a53d64e20cd` |
 | 26 | 41.1 | 36% | 2026-12-08T18:00 | — | 1 | 18.65 | 1 other drop, last 9h ago | — | skipped | Will the FOMC's Dec 9, 2026 policy statement list at least one dissenting vote? | `0x94a46dbc0e0a16e7177b792062b3786d94983179` |
-| 27 | 39.2 | 48% | 2026-11-28T06:00 | — | 1 | 6.92 | 5 other drops, last 1h ago | — | skipped | Will Vox win ≥60 of 350 Congress seats in Spain's Nov 29, 2026 general election, per Interior Ministry provisi | `0x55b0fabfcdf6125415854cc193ecd8cdc75bc382` |
+| 27 | 39 | 48% | 2026-11-28T06:00 | — | 1 | 6.71 | 6 other drops, last 0h ago | — | skipped | Will Vox win ≥60 of 350 Congress seats in Spain's Nov 29, 2026 general election, per Interior Ministry provisi | `0x55b0fabfcdf6125415854cc193ecd8cdc75bc382` |
