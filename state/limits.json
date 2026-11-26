@@ -1,9 +1,9 @@
 {
   "submitsPerHour": 5,
-  "submissionsPerMarket": 3,
+  "submissionsPerMarket": 1,
   "submitsLeftThisHour": 5,
   "hourEndsAt": "2026-11-26T06:00:00.000Z",
   "dailyCapLeft": "1000000000",
   "dailyCapResetAt": null,
-  "requestId": "d3d9c7ca-b897-4f96-b5ee-a33067fb69a6"
+  "requestId": "ad40231a-a3c5-4e0e-9e47-6d5e95764caf"
 }
