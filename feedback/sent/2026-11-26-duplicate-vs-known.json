@@ -5,9 +5,9 @@
   "submissionId": "8ea71f1f-e41b-4f43-aea8-263d6e992aff",
   "text": "Submission 8ea71f1f (Go 1.27.5 market) was judged 'duplicate' with reason 'We already have this information.' The market's judgment pot did not change between 2026-11-25T20:34Z and our send at 2026-11-26T05:42Z, so no other submission was accepted with a reward there (an accepted submission without a reward would not show). The guide (evidence.md) separates Duplicate ('the same fact was already accepted on this market') from Accepted, no reward ('the forecaster already had it'). All five of our verdicts so far are 'duplicate' with this same one-line reason, across five markets and different evidence types. Could the reason say which case applies (accepted earlier submission vs. forecaster prior knowledge), and roughly when the earlier information was obtained? That would let entrants tell racing losses from evidence the forecaster reads itself, and stop wasting slots on the wrong kind of source.",
   "approved": true,
-  "sentAt": "2026-11-26T08:42:20.861Z",
+  "sentAt": "2026-11-26T08:43:19.238Z",
   "response": {
-    "id": "ab62b5f2-6a4b-46bd-802d-066157e79c34",
-    "createdAt": "2026-11-26T08:42:20.000Z"
+    "id": "918a02ac-a3c2-4b75-bc67-5bbba2218eaa",
+    "createdAt": "2026-11-26T08:43:18.000Z"
   }
 }
