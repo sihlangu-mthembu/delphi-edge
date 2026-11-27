@@ -250,7 +250,7 @@
     "question": "Will TurkStat report Turkey's annual CPI inflation for November 2026 at 30.00% or higher on Dec 3, 2026?",
     "status": "open",
     "category": "official_statistics",
-    "yes": 0.608348,
+    "yes": 0.674138,
     "closeAt": "2026-12-03T05:00:00.000Z",
     "evidenceCutoffAt": "2026-12-02T05:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes, 30.00% or higher\": Wins if TurkStat's official November 2026 annual CPI inflation figure, published strictly after 2026-11-24T09:08:08.483Z and at or before 2026-12-03T13:00:00.000Z, is 30.00% or higher.\n- \"No, below 30.00%\": Wins if TurkStat's official November 2026 annual CPI inflation figure, published strictly after 2026-11-24T09:08:08.483Z and at or before 2026-12-03T13:00:00.000Z, is strictly below 30.00%.\n\nClarifications:\n- The figure used is TurkStat's official year-over-year (annual) CPI change for November 2026, as released in TurkStat's Consumer Price Index press release on or around December 3, 2026.",
@@ -267,8 +267,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.608348,
-        "no": 0.391652
+        "yes": 0.674138,
+        "no": 0.325862
       },
       "closesAt": "2026-12-03T05:00:00.000Z",
       "evidenceCutoffAt": "2026-12-02T05:00:00.000Z",
@@ -290,7 +290,7 @@
     "question": "Will any IESG member record a DISCUSS on draft-ietf-mpls-mna-ioam in the IETF Datatracker by 2026-12-03 23:59 UTC?",
     "status": "open",
     "category": "releases_standards",
-    "yes": 0.32064,
+    "yes": 0.305014,
     "closeAt": "2026-12-03T12:00:00.000Z",
     "evidenceCutoffAt": "2026-12-02T12:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if at least one IESG member records a DISCUSS ballot position on draft-ietf-mpls-mna-ioam in the IETF Datatracker strictly after 2026-11-24T09:08:32.526Z and at or before 2026-12-03T20:00:00Z.\n- \"No\": Wins if no IESG member records a DISCUSS ballot position on draft-ietf-mpls-mna-ioam in the IETF Datatracker strictly after 2026-11-24T09:08:32.526Z and at or before 2026-12-03T20:00:00Z.\n\nClarifications:\n- A \"DISCUSS\" position is the formal IESG ballot position type labelled \"Discuss\" as displayed on the document's ballot page in the IETF Datatracker; a Discuss comment posted without a formal Discuss position does not qualify.",
@@ -306,8 +306,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.32064,
-        "no": 0.67936
+        "yes": 0.305014,
+        "no": 0.694986
       },
       "closesAt": "2026-12-03T12:00:00.000Z",
       "evidenceCutoffAt": "2026-12-02T12:00:00.000Z",
@@ -328,7 +328,7 @@
     "question": "After Game 8 (Dec 3, 2026), will Sindarov have strictly more points than Gukesh in the 2026 FIDE World Championship?",
     "status": "open",
     "category": "niche_communities",
-    "yes": 0.631773,
+    "yes": 0.62095,
     "closeAt": "2026-12-03T13:00:00.000Z",
     "evidenceCutoffAt": "2026-12-02T13:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Sindarov's cumulative score is strictly greater than Gukesh's cumulative score in the 2026 FIDE World Championship after Game 8 has been completed, with Game 8 completed strictly after 2026-11-24T09:09:06.017Z and the result confirmed at or before 2026-12-04T03:00:00.000Z.\n- \"No\": Wins if Sindarov's cumulative score is equal to or less than Gukesh's cumulative score in the 2026 FIDE World Championship after Game 8 has been completed, with Game 8 completed strictly after 2026-11-24T09:09:06.017Z and the result confirmed at or before 2026-12-04T03:00:00.000Z.\n\nClarifications:\n- Cumulative score is calculated using standard FIDE match scoring: 1 point for a win, 0.5 points for a draw, and 0 points for a loss, summed across all games from Game 1 through Game 8 inclusive.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-03T21:00:00.000Z to 2026-12-04T03:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
@@ -346,8 +346,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.631773,
-        "no": 0.368227
+        "yes": 0.62095,
+        "no": 0.37905
       },
       "closesAt": "2026-12-03T13:00:00.000Z",
       "evidenceCutoffAt": "2026-12-02T13:00:00.000Z",
@@ -450,7 +450,7 @@
     "question": "Will the BLS Employment Situation for Nov 2026 (Dec 4) report a first-print NFP change of +90,000 or more?",
     "status": "open",
     "category": "controls",
-    "yes": 0.500191,
+    "yes": 0.584874,
     "closeAt": "2026-12-04T12:30:00.000Z",
     "evidenceCutoffAt": "2026-12-03T12:30:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes, +90,000 or more\": Wins if the BLS Employment Situation news release for November 2026, published strictly after 2026-11-24T09:10:01.801Z and at or before 2026-12-04T20:30:00.000Z, reports a first-print total nonfarm payroll (NFP) change of +90,000 or greater.\n- \"No, below +90,000\": Wins if the BLS Employment Situation news release for November 2026, published strictly after 2026-11-24T09:10:01.801Z and at or before 2026-12-04T20:30:00.000Z, reports a first-print total nonfarm payroll (NFP) change of less than +90,000 (including any negative or zero figure).\n\nClarifications:\n- The NFP figure used is the total nonfarm payroll employment change as stated in the initial (\"first-print\") release of the November 2026 Employment Situation report; subsequent revisions to this figure are not considered.",
@@ -467,8 +467,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.500191,
-        "no": 0.499809
+        "yes": 0.584874,
+        "no": 0.415126
       },
       "closesAt": "2026-12-04T12:30:00.000Z",
       "evidenceCutoffAt": "2026-12-03T12:30:00.000Z",
@@ -490,7 +490,7 @@
     "question": "Will the men's winner of the Valencia Marathon on Dec 6, 2026 finish in under 2:03:00?",
     "status": "open",
     "category": "niche_communities",
-    "yes": 0.566744,
+    "yes": 0.57796,
     "closeAt": "2026-12-06T06:00:00.000Z",
     "evidenceCutoffAt": "2026-12-05T06:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes, under 2:03:00\": Wins if the official men's winning finish time recorded at the Valencia Marathon on December 6, 2026 is strictly less than 2 hours, 3 minutes, and 0 seconds (2:03:00), with the race completing strictly after 2026-11-24T09:52:47Z and the result confirmed at or before 2026-12-06T14:00:00Z.\n- \"No, 2:03:00 or more\": Wins if the official men's winning finish time recorded at the Valencia Marathon on December 6, 2026 is 2 hours, 3 minutes, and 0 seconds (2:03:00) or greater, with the race completing strictly after 2026-11-24T09:52:47Z and the result confirmed at or before 2026-12-06T14:00:00Z.\n\nClarifications:\n- The men's winning finish time is the official gun time (or chip time if gun time is not published) for the first-place male finisher as reported in the official race results for the 2026 Valencia Marathon Trinidad Alfonso.",
@@ -508,8 +508,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.566744,
-        "no": 0.433256
+        "yes": 0.57796,
+        "no": 0.42204
       },
       "closesAt": "2026-12-06T06:00:00.000Z",
       "evidenceCutoffAt": "2026-12-05T06:00:00.000Z",
@@ -650,7 +650,7 @@
     "question": "Will Thomas Aeschi (SVP) be elected to the Swiss Federal Council by the Federal Assembly on Dec 9, 2026, succeeding Guy Parmelin, per parlament.ch?",
     "status": "open",
     "category": "votes_government",
-    "yes": 0.515014,
+    "yes": 0.562012,
     "closeAt": "2026-12-09T05:00:00.000Z",
     "evidenceCutoffAt": "2026-12-08T05:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Thomas Aeschi (SVP) is confirmed as elected to the Swiss Federal Council by the Federal Assembly, succeeding Guy Parmelin, in the election held on December 9, 2026, with the result announced strictly after 2026-11-24T09:57:51.224Z and at or before 2026-12-09T13:00:00.000Z.\n- \"No\": Wins if the Federal Assembly holds its Federal Council election on December 9, 2026, within the same window, and Thomas Aeschi is not elected to the seat vacated by Guy Parmelin.\n\nClarifications:\n- The election session in question is the Federal Assembly's by-election on December 9, 2026, to fill the seat vacated by Guy Parmelin's departure from the Federal Council. Election results are determined by the official vote count announced by the Federal Assembly on that date.",
@@ -668,8 +668,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.515014,
-        "no": 0.484986
+        "yes": 0.562012,
+        "no": 0.437988
       },
       "closesAt": "2026-12-09T05:00:00.000Z",
       "evidenceCutoffAt": "2026-12-08T05:00:00.000Z",
