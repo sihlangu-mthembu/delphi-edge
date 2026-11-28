@@ -1,106 +1,10 @@
 {
-  "0x94dbba7c9b44b788a701602ab6d919ff7b7fc38a": {
-    "canSubmit": true,
-    "remainingOnMarket": 3,
-    "judgementPotRemainingBaseUnits": "16528647",
-    "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
-    },
-    "standing": {
-      "tier": "standard",
-      "submissionsPerMarket": 3,
-      "restrictedReasons": [],
-      "yield": {
-        "judgedPairs": 10,
-        "windowPairs": 20,
-        "minPairs": 5,
-        "value": 0,
-        "floor": 0
-      },
-      "reputation": {
-        "settledPairs": 0,
-        "minSettled": 5,
-        "value": 0,
-        "floor": -1
-      },
-      "strikes": {
-        "inWindow": 0,
-        "windowSeconds": 86400,
-        "blockAt": 10
-      }
-    },
-    "requestId": "99f9367a-acd1-4c0f-b947-0f840f590f6f"
-  },
-  "0x55b0fabfcdf6125415854cc193ecd8cdc75bc382": {
-    "canSubmit": true,
-    "remainingOnMarket": 3,
-    "judgementPotRemainingBaseUnits": "6532678",
-    "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
-    },
-    "standing": {
-      "tier": "standard",
-      "submissionsPerMarket": 3,
-      "restrictedReasons": [],
-      "yield": {
-        "judgedPairs": 10,
-        "windowPairs": 20,
-        "minPairs": 5,
-        "value": 0,
-        "floor": 0
-      },
-      "reputation": {
-        "settledPairs": 0,
-        "minSettled": 5,
-        "value": 0,
-        "floor": -1
-      },
-      "strikes": {
-        "inWindow": 0,
-        "windowSeconds": 86400,
-        "blockAt": 10
-      }
-    },
-    "requestId": "d2a578c1-7af2-4f43-89b6-e5cba8e2dd8a"
-  },
-  "0x191257a08df3a827a9a02fa54926ed9507b4497a": {
-    "canSubmit": true,
-    "remainingOnMarket": 3,
-    "judgementPotRemainingBaseUnits": "19077909",
-    "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
-    },
-    "standing": {
-      "tier": "standard",
-      "submissionsPerMarket": 3,
-      "restrictedReasons": [],
-      "yield": {
-        "judgedPairs": 10,
-        "windowPairs": 20,
-        "minPairs": 5,
-        "value": 0,
-        "floor": 0
-      },
-      "reputation": {
-        "settledPairs": 0,
-        "minSettled": 5,
-        "value": 0,
-        "floor": -1
-      },
-      "strikes": {
-        "inWindow": 0,
-        "windowSeconds": 86400,
-        "blockAt": 10
-      }
-    },
-    "requestId": "8f3c5d5c-0727-4d9f-9490-ceaf58d96c82"
-  },
   "0x0d79f61a3cf6c6a83501fcb6abd22eddb4ab6a58": {
     "canSubmit": true,
     "remainingOnMarket": 3,
     "judgementPotRemainingBaseUnits": "14517863",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -125,14 +29,14 @@
         "blockAt": 10
       }
     },
-    "requestId": "4b3ca17b-84da-41a5-b534-997bc93d51a2"
+    "requestId": "2937c638-94b0-41c3-bed7-74e6bfab11d1"
   },
   "0xa96dc716066329d666f3c50e6d8f71c701347296": {
     "canSubmit": true,
     "remainingOnMarket": 3,
     "judgementPotRemainingBaseUnits": "17822963",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -157,14 +61,14 @@
         "blockAt": 10
       }
     },
-    "requestId": "f7334423-0e01-48fc-8f77-05b28dac7170"
+    "requestId": "adcccfce-f2e4-4369-b0ed-b7a0f7812b4b"
   },
   "0x04442be66b75030e192651cafc4aaf7426182164": {
     "canSubmit": true,
     "remainingOnMarket": 3,
     "judgementPotRemainingBaseUnits": "18434485",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -189,14 +93,14 @@
         "blockAt": 10
       }
     },
-    "requestId": "117cd1a6-fead-4a9d-957f-5f5ac98f4ac0"
+    "requestId": "1c3fae46-dad9-4a13-9efb-676e09ecb44e"
   },
   "0xecace7b63b2e044dd339e7512cf4360713a8e156": {
     "canSubmit": true,
     "remainingOnMarket": 3,
     "judgementPotRemainingBaseUnits": "17260073",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -221,14 +125,14 @@
         "blockAt": 10
       }
     },
-    "requestId": "73d53eba-c88e-40c9-8a9c-3148656a2820"
+    "requestId": "ec5a401b-e705-4dcf-a9f2-d904a282287e"
   },
   "0xc7f86bbf5c3e046906ee01778e3f2a2330cf3d77": {
     "canSubmit": true,
     "remainingOnMarket": 3,
     "judgementPotRemainingBaseUnits": "17885655",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -253,14 +157,14 @@
         "blockAt": 10
       }
     },
-    "requestId": "eecafbc1-424a-4048-b814-f1ce7d31a80c"
+    "requestId": "fd651387-1f89-4b1d-af52-74d7350d4e91"
   },
   "0x1caa8ede6a19d50c0984e0b6101ee1cf1be7035d": {
     "canSubmit": true,
     "remainingOnMarket": 3,
     "judgementPotRemainingBaseUnits": "17199350",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -285,14 +189,46 @@
         "blockAt": 10
       }
     },
-    "requestId": "9e749538-7572-4893-9a88-3532d78706b2"
+    "requestId": "31f8ad1e-7182-4de7-87f7-2b5a33f536b1"
+  },
+  "0x20dee82eb91956386496658e86ce5696edd09b25": {
+    "canSubmit": true,
+    "remainingOnMarket": 3,
+    "judgementPotRemainingBaseUnits": "12200227",
+    "rateLimit": {
+      "resetAt": "2026-11-28T08:00:00.000Z"
+    },
+    "standing": {
+      "tier": "standard",
+      "submissionsPerMarket": 3,
+      "restrictedReasons": [],
+      "yield": {
+        "judgedPairs": 10,
+        "windowPairs": 20,
+        "minPairs": 5,
+        "value": 0,
+        "floor": 0
+      },
+      "reputation": {
+        "settledPairs": 0,
+        "minSettled": 5,
+        "value": 0,
+        "floor": -1
+      },
+      "strikes": {
+        "inWindow": 0,
+        "windowSeconds": 86400,
+        "blockAt": 10
+      }
+    },
+    "requestId": "3303181c-4019-4474-bc17-bd59002249cf"
   },
   "0x6d14f2291c886a3469e988a7f80d307802a40c0a": {
     "canSubmit": true,
     "remainingOnMarket": 3,
     "judgementPotRemainingBaseUnits": "20000000",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -317,14 +253,14 @@
         "blockAt": 10
       }
     },
-    "requestId": "f62e8688-e735-41c0-89c6-be9db85a87d5"
+    "requestId": "23f63d69-d98d-4e37-bee4-e06479d8ef22"
   },
   "0x1d93301a27f43e038363fba7b37cf24ba026450a": {
     "canSubmit": true,
     "remainingOnMarket": 3,
     "judgementPotRemainingBaseUnits": "15811207",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -349,14 +285,46 @@
         "blockAt": 10
       }
     },
-    "requestId": "a027ee43-08a5-4873-a517-663ec88b1df1"
+    "requestId": "7c3450b5-0d68-4786-b39d-c487792c8058"
+  },
+  "0x722af8d348a7b3c287f7378c811b0f373c2a5f22": {
+    "canSubmit": true,
+    "remainingOnMarket": 3,
+    "judgementPotRemainingBaseUnits": "17876361",
+    "rateLimit": {
+      "resetAt": "2026-11-28T08:00:00.000Z"
+    },
+    "standing": {
+      "tier": "standard",
+      "submissionsPerMarket": 3,
+      "restrictedReasons": [],
+      "yield": {
+        "judgedPairs": 10,
+        "windowPairs": 20,
+        "minPairs": 5,
+        "value": 0,
+        "floor": 0
+      },
+      "reputation": {
+        "settledPairs": 0,
+        "minSettled": 5,
+        "value": 0,
+        "floor": -1
+      },
+      "strikes": {
+        "inWindow": 0,
+        "windowSeconds": 86400,
+        "blockAt": 10
+      }
+    },
+    "requestId": "03d7e260-178e-4f7e-be64-d2008a084f6e"
   },
   "0xcea6f296b003584a7ad1ebf2dc09c3df8c83521a": {
     "canSubmit": true,
     "remainingOnMarket": 3,
-    "judgementPotRemainingBaseUnits": "17839669",
+    "judgementPotRemainingBaseUnits": "17409598",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -381,14 +349,14 @@
         "blockAt": 10
       }
     },
-    "requestId": "52aab5c4-8eca-432c-8f53-1fad5453658a"
+    "requestId": "fe03e438-8929-43e3-82d7-29605513568d"
   },
   "0x42fdc3fb099766fd01289f215cd399146e1f224e": {
     "canSubmit": true,
     "remainingOnMarket": 3,
     "judgementPotRemainingBaseUnits": "17556391",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -413,14 +381,14 @@
         "blockAt": 10
       }
     },
-    "requestId": "44f28a5e-d0f2-49fb-a4fc-1b885fde83ff"
+    "requestId": "25f01bb5-8201-4509-b84e-564035d508c3"
   },
   "0xdd37d817d1c69aaeca3c4cee5e894943f567d604": {
     "canSubmit": true,
     "remainingOnMarket": 3,
     "judgementPotRemainingBaseUnits": "17422006",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -445,14 +413,14 @@
         "blockAt": 10
       }
     },
-    "requestId": "170b9bd8-845d-4bb5-b55c-190b7c68207a"
+    "requestId": "8425a3f0-58e2-48c5-962d-2f9820f6797b"
   },
   "0xd1bb54c4db20d24d2d1583b5c4841daf5c00e784": {
     "canSubmit": true,
     "remainingOnMarket": 3,
     "judgementPotRemainingBaseUnits": "17563855",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -477,14 +445,14 @@
         "blockAt": 10
       }
     },
-    "requestId": "6b2f72b5-1ffb-41bf-a7ba-76d6620d70ab"
+    "requestId": "13c25f70-e588-497e-a051-b74847194f8a"
   },
   "0x55224cfb33522244ac64f969e5a38a5d4413fc23": {
     "canSubmit": true,
     "remainingOnMarket": 3,
     "judgementPotRemainingBaseUnits": "19599806",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -509,14 +477,14 @@
         "blockAt": 10
       }
     },
-    "requestId": "59b74524-c003-43df-b786-74d3230a23bf"
+    "requestId": "3eb84a3e-8830-4fce-a57a-658b2135a01e"
   },
   "0xaaceb07371e4038fc4f081bc9fb14b43a017fe05": {
     "canSubmit": true,
     "remainingOnMarket": 3,
     "judgementPotRemainingBaseUnits": "18657868",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -541,14 +509,14 @@
         "blockAt": 10
       }
     },
-    "requestId": "dcc02369-5e39-4f03-b5d4-c67217150591"
+    "requestId": "6252af8a-f8c7-4e7b-88fd-c6b49c3f0910"
   },
   "0xda797f5fc37731b07b798635d33018e495968ce1": {
     "canSubmit": true,
     "remainingOnMarket": 3,
     "judgementPotRemainingBaseUnits": "19535674",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -573,14 +541,14 @@
         "blockAt": 10
       }
     },
-    "requestId": "f214126b-7e63-487f-8134-c014f62803c9"
+    "requestId": "533705af-557b-4efa-9387-639ca7bc547f"
   },
   "0x2b7c2f3fc81678be6b7bae7ac24cf5f99b6e0326": {
     "canSubmit": true,
     "remainingOnMarket": 3,
     "judgementPotRemainingBaseUnits": "12740022",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -605,14 +573,14 @@
         "blockAt": 10
       }
     },
-    "requestId": "283aa4bc-3bba-4239-ad43-be71fc83c8bd"
+    "requestId": "2e7f2401-1acd-4fb8-88f2-609ed5ce93d3"
   },
   "0x1506b63964c03013bb2de1564fa790945193779d": {
     "canSubmit": true,
     "remainingOnMarket": 3,
-    "judgementPotRemainingBaseUnits": "16415192",
+    "judgementPotRemainingBaseUnits": "15379665",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -637,14 +605,14 @@
         "blockAt": 10
       }
     },
-    "requestId": "edfaadb0-b32b-4811-954b-ec6e3de077ba"
+    "requestId": "7c01d74d-2c11-4ac9-9f34-951501081b00"
   },
   "0x96fd040517bbf73b2980e700e9a164d6efe672ec": {
     "canSubmit": true,
     "remainingOnMarket": 3,
     "judgementPotRemainingBaseUnits": "19392267",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -669,14 +637,14 @@
         "blockAt": 10
       }
     },
-    "requestId": "c954738f-21f2-44ba-98ed-5627cee16f0a"
+    "requestId": "58409505-fdd0-4080-ab09-120496d37717"
   },
   "0xee8036ac40090b83b329b8753eb3e55d603f6b45": {
     "canSubmit": true,
     "remainingOnMarket": 3,
     "judgementPotRemainingBaseUnits": "19602976",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -701,14 +669,14 @@
         "blockAt": 10
       }
     },
-    "requestId": "3ae1799d-b695-4d3e-898c-fbee978df94f"
+    "requestId": "e7814796-8fa6-469c-ba6f-427a2f129e8d"
   },
   "0x9a6645fbd87058b37eeef4aa7b87bab54f6a3879": {
     "canSubmit": true,
     "remainingOnMarket": 3,
     "judgementPotRemainingBaseUnits": "19556682",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -733,14 +701,14 @@
         "blockAt": 10
       }
     },
-    "requestId": "9b215f02-737c-46df-b8fd-bb6e16358a47"
+    "requestId": "b60b37fa-428a-4cdb-8ccf-668d5949968d"
   },
   "0xfcea3adcca7457feee5c95323f1440dd1b150f18": {
     "canSubmit": true,
     "remainingOnMarket": 3,
-    "judgementPotRemainingBaseUnits": "18760353",
+    "judgementPotRemainingBaseUnits": "18286358",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -765,14 +733,14 @@
         "blockAt": 10
       }
     },
-    "requestId": "9665eca7-20af-427b-8b59-b0891e916181"
+    "requestId": "db1b598c-7afc-4f57-83a5-bc93edb70d62"
   },
   "0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94": {
     "canSubmit": true,
     "remainingOnMarket": 3,
     "judgementPotRemainingBaseUnits": "16745001",
     "rateLimit": {
-      "resetAt": "2026-11-27T22:00:00.000Z"
+      "resetAt": "2026-11-28T08:00:00.000Z"
     },
     "standing": {
       "tier": "standard",
@@ -797,6 +765,38 @@
         "blockAt": 10
       }
     },
-    "requestId": "fb1c1883-5741-4f98-a7b0-b3a19b4d6a55"
+    "requestId": "a7e09b50-f773-4550-adc1-05ed33e22a96"
+  },
+  "0x516fe83b5bc73293937c4a1d2bbc777cfdec40f3": {
+    "canSubmit": true,
+    "remainingOnMarket": 3,
+    "judgementPotRemainingBaseUnits": "17311098",
+    "rateLimit": {
+      "resetAt": "2026-11-28T08:00:00.000Z"
+    },
+    "standing": {
+      "tier": "standard",
+      "submissionsPerMarket": 3,
+      "restrictedReasons": [],
+      "yield": {
+        "judgedPairs": 10,
+        "windowPairs": 20,
+        "minPairs": 5,
+        "value": 0,
+        "floor": 0
+      },
+      "reputation": {
+        "settledPairs": 0,
+        "minSettled": 5,
+        "value": 0,
+        "floor": -1
+      },
+      "strikes": {
+        "inWindow": 0,
+        "windowSeconds": 86400,
+        "blockAt": 10
+      }
+    },
+    "requestId": "b6118b98-798e-4ddd-a8ca-7623ce101a54"
   }
 }
