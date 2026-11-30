@@ -1,49 +1,5 @@
 [
   {
-    "address": "0x0d79f61a3cf6c6a83501fcb6abd22eddb4ab6a58",
-    "question": "Will Destatis's preliminary German CPI (VPI) annual rate for Nov 2026, published 2026-11-30, be 2.8% or higher?",
-    "status": "open",
-    "category": "official_statistics",
-    "yes": 0.583549,
-    "closeAt": "2026-11-30T08:00:00.000Z",
-    "evidenceCutoffAt": "2026-11-29T08:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, 2.8% or higher\": Wins if the Destatis preliminary Consumer Price Index (VPI) annual rate for November 2026, published in the press release issued strictly after 2026-11-24T09:17:34.007Z and at or before 2026-11-30T16:00:00.000Z, is 2.8% or higher.\n- \"No, below 2.8%\": Wins if the Destatis preliminary Consumer Price Index (VPI) annual rate for November 2026, published in the press release issued strictly after 2026-11-24T09:17:34.007Z and at or before 2026-11-30T16:00:00.000Z, is below 2.8%.\n\nClarifications:\n- The annual rate is the year-on-year change in the German CPI (VPI) for November 2026 as stated in Destatis's preliminary (\"provisional\") press release scheduled for 2026-11-30. If Destatis publishes a corrected or revised preliminary figure within the settlement window, the most recently published figure takes precedence.",
-    "dataSources": [
-      "https://www.destatis.de/EN/Themes/Economy/Prices/Consumer-Price-Index/_node.html"
-    ],
-    "raw": {
-      "address": "0x0d79f61a3cf6c6a83501fcb6abd22eddb4ab6a58",
-      "question": "Will Destatis's preliminary German CPI (VPI) annual rate for Nov 2026, published 2026-11-30, be 2.8% or higher?",
-      "delphiUrl": "https://delphi.fyi/market/821c90c8-5740-4a50-ac6b-03a1b462aa76",
-      "category": "official_statistics",
-      "marketTier": "A",
-      "wave": 1,
-      "status": "open",
-      "odds": {
-        "yes": 0.583549,
-        "no": 0.416451
-      },
-      "closesAt": "2026-11-30T08:00:00.000Z",
-      "evidenceCutoffAt": "2026-11-29T08:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "14191356",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, 2.8% or higher\": Wins if the Destatis preliminary Consumer Price Index (VPI) annual rate for November 2026, published in the press release issued strictly after 2026-11-24T09:17:34.007Z and at or before 2026-11-30T16:00:00.000Z, is 2.8% or higher.\n- \"No, below 2.8%\": Wins if the Destatis preliminary Consumer Price Index (VPI) annual rate for November 2026, published in the press release issued strictly after 2026-11-24T09:17:34.007Z and at or before 2026-11-30T16:00:00.000Z, is below 2.8%.\n\nClarifications:\n- The annual rate is the year-on-year change in the German CPI (VPI) for November 2026 as stated in Destatis's preliminary (\"provisional\") press release scheduled for 2026-11-30. If Destatis publishes a corrected or revised preliminary figure within the settlement window, the most recently published figure takes precedence.",
-      "dataSources": [
-        "https://www.destatis.de/EN/Themes/Economy/Prices/Consumer-Price-Index/_node.html"
-      ],
-      "settled": null,
-      "categoryLabel": "Official statistics"
-    }
-  },
-  {
     "address": "0xecace7b63b2e044dd339e7512cf4360713a8e156",
     "question": "Will Swiss FSO report Nov 2026 CPI YoY inflation ≥1.6% in its Dec 2 release?",
     "status": "open",
@@ -214,7 +170,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "15150929",
+        "judgement": "14802657",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:05:02.717Z",
@@ -324,7 +280,7 @@
     "question": "After Game 8 (Dec 3, 2026), will Sindarov have strictly more points than Gukesh in the 2026 FIDE World Championship?",
     "status": "open",
     "category": "niche_communities",
-    "yes": 0.609529,
+    "yes": 0.675224,
     "closeAt": "2026-12-03T13:00:00.000Z",
     "evidenceCutoffAt": "2026-12-02T13:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Sindarov's cumulative score is strictly greater than Gukesh's cumulative score in the 2026 FIDE World Championship after Game 8 has been completed, with Game 8 completed strictly after 2026-11-24T09:09:06.017Z and the result confirmed at or before 2026-12-04T03:00:00.000Z.\n- \"No\": Wins if Sindarov's cumulative score is equal to or less than Gukesh's cumulative score in the 2026 FIDE World Championship after Game 8 has been completed, with Game 8 completed strictly after 2026-11-24T09:09:06.017Z and the result confirmed at or before 2026-12-04T03:00:00.000Z.\n\nClarifications:\n- Cumulative score is calculated using standard FIDE match scoring: 1 point for a win, 0.5 points for a draw, and 0 points for a loss, summed across all games from Game 1 through Game 8 inclusive.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-03T21:00:00.000Z to 2026-12-04T03:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
@@ -342,8 +298,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.609529,
-        "no": 0.390471
+        "yes": 0.675224,
+        "no": 0.324776
       },
       "closesAt": "2026-12-03T13:00:00.000Z",
       "evidenceCutoffAt": "2026-12-02T13:00:00.000Z",
@@ -353,7 +309,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "14131193",
+        "judgement": "13647770",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -626,7 +582,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "15111195",
+        "judgement": "14795201",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:08:40.097Z",
@@ -690,7 +646,7 @@
     "question": "Will the men's winner of the Valencia Marathon on Dec 6, 2026 finish in under 2:03:00?",
     "status": "open",
     "category": "niche_communities",
-    "yes": 0.57796,
+    "yes": 0.544146,
     "closeAt": "2026-12-06T06:00:00.000Z",
     "evidenceCutoffAt": "2026-12-05T06:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes, under 2:03:00\": Wins if the official men's winning finish time recorded at the Valencia Marathon on December 6, 2026 is strictly less than 2 hours, 3 minutes, and 0 seconds (2:03:00), with the race completing strictly after 2026-11-24T09:52:47Z and the result confirmed at or before 2026-12-06T14:00:00Z.\n- \"No, 2:03:00 or more\": Wins if the official men's winning finish time recorded at the Valencia Marathon on December 6, 2026 is 2 hours, 3 minutes, and 0 seconds (2:03:00) or greater, with the race completing strictly after 2026-11-24T09:52:47Z and the result confirmed at or before 2026-12-06T14:00:00Z.\n\nClarifications:\n- The men's winning finish time is the official gun time (or chip time if gun time is not published) for the first-place male finisher as reported in the official race results for the 2026 Valencia Marathon Trinidad Alfonso.",
@@ -708,8 +664,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.57796,
-        "no": 0.42204
+        "yes": 0.544146,
+        "no": 0.455854
       },
       "closesAt": "2026-12-06T06:00:00.000Z",
       "evidenceCutoffAt": "2026-12-05T06:00:00.000Z",
@@ -738,7 +694,7 @@
     "question": "Will Lando Norris finish ahead of George Russell in the 2026 F1 drivers' standings on formula1.com after the Dec 6 Abu Dhabi GP?",
     "status": "open",
     "category": "niche_communities",
-    "yes": 0.596181,
+    "yes": 0.565899,
     "closeAt": "2026-12-06T12:30:00.000Z",
     "evidenceCutoffAt": "2026-12-05T13:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes, Norris ahead\": Wins if, in the 2026 F1 Drivers' Championship standings published on formula1.com after the Abu Dhabi Grand Prix concludes strictly after 2026-11-27T16:11:38.260Z and at or before 2026-12-06T20:30:00.000Z, Lando Norris holds a higher championship position (i.e. more points, or equal points but ranked above by the official F1 tie-breaking rules) than George Russell.\n- \"No, Russell ahead or equal\": Wins if, in the 2026 F1 Drivers' Championship standings published on formula1.com after the Abu Dhabi Grand Prix concludes strictly after 2026-11-27T16:11:38.260Z and at or before 2026-12-06T20:30:00.000Z, George Russell holds a higher championship position than Lando Norris, or both drivers are ranked equally by the official F1 tie-breaking rules.\n\nClarifications:\n- Championship position is determined by the final points total and, in the event of a tie, by the official FIA Formula One tie-breaking rules (most wins, then most second places, etc.) as reflected in the standings published on formula1.com after the Abu Dhabi Grand Prix.",
@@ -754,8 +710,8 @@
       "wave": 2,
       "status": "open",
       "odds": {
-        "yes": 0.596181,
-        "no": 0.403819
+        "yes": 0.565899,
+        "no": 0.434101
       },
       "closesAt": "2026-12-06T12:30:00.000Z",
       "evidenceCutoffAt": "2026-12-05T13:00:00.000Z",
@@ -1178,7 +1134,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "18684959",
+        "judgement": "18305128",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -1223,7 +1179,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17679592",
+        "judgement": "18156126",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -1591,7 +1547,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17139747",
+        "judgement": "16727729",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -2210,7 +2166,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "15515159",
+        "judgement": "14789007",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:47:46.203Z",
@@ -2352,7 +2308,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17366651",
+        "judgement": "16535002",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:58:21.262Z",
@@ -2464,51 +2420,47 @@
     }
   },
   {
-    "address": "0x55b0fabfcdf6125415854cc193ecd8cdc75bc382",
-    "question": "Will Vox win ≥60 of 350 Congress seats in Spain's Nov 29, 2026 general election, per Interior Ministry provisional results?",
+    "address": "0x0d79f61a3cf6c6a83501fcb6abd22eddb4ab6a58",
+    "question": "Will Destatis's preliminary German CPI (VPI) annual rate for Nov 2026, published 2026-11-30, be 2.8% or higher?",
     "status": "awaiting_settlement",
-    "category": "local_language",
-    "yes": 0.482591,
-    "closeAt": "2026-11-29T06:00:00.000Z",
-    "evidenceCutoffAt": "2026-11-28T06:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥60 seats\": Wins if Vox is credited with 60 or more seats in the Congress of Deputies in the Spanish Interior Ministry's provisional results for the November 29, 2026 general election, published strictly after 2026-11-24T09:17:34.169Z and at or before 2026-11-30T01:00:00.000Z.\n- \"No, <60 seats\": Wins if Vox is credited with fewer than 60 seats in the Congress of Deputies in the Spanish Interior Ministry's provisional results for the November 29, 2026 general election, published strictly after 2026-11-24T09:17:34.169Z and at or before 2026-11-30T01:00:00.000Z.\n\nClarifications:\n- The seat count used is the Vox total shown in the Interior Ministry's provisional count (escrutinio provisional) at the time of settlement, not the later official count (escrutinio general) published by the Central Electoral Board.\n- If the Ministry's provisional results have not been published, or Vox's seat total is not yet reported, by 2026-11-30T01:00:00.000Z, neither outcome's condition is met within the settlement window.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-11-29T14:00:00.000Z to 2026-11-30T01:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
+    "category": "official_statistics",
+    "yes": 0.523425,
+    "closeAt": "2026-11-30T08:00:00.000Z",
+    "evidenceCutoffAt": "2026-11-29T08:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, 2.8% or higher\": Wins if the Destatis preliminary Consumer Price Index (VPI) annual rate for November 2026, published in the press release issued strictly after 2026-11-24T09:17:34.007Z and at or before 2026-11-30T16:00:00.000Z, is 2.8% or higher.\n- \"No, below 2.8%\": Wins if the Destatis preliminary Consumer Price Index (VPI) annual rate for November 2026, published in the press release issued strictly after 2026-11-24T09:17:34.007Z and at or before 2026-11-30T16:00:00.000Z, is below 2.8%.\n\nClarifications:\n- The annual rate is the year-on-year change in the German CPI (VPI) for November 2026 as stated in Destatis's preliminary (\"provisional\") press release scheduled for 2026-11-30. If Destatis publishes a corrected or revised preliminary figure within the settlement window, the most recently published figure takes precedence.",
     "dataSources": [
-      "https://infoelectoral.interior.gob.es/en/inicio",
-      "https://www.reuters.com",
-      "https://apnews.com"
+      "https://www.destatis.de/EN/Themes/Economy/Prices/Consumer-Price-Index/_node.html"
     ],
     "raw": {
-      "address": "0x55b0fabfcdf6125415854cc193ecd8cdc75bc382",
-      "question": "Will Vox win ≥60 of 350 Congress seats in Spain's Nov 29, 2026 general election, per Interior Ministry provisional results?",
-      "delphiUrl": "https://delphi.fyi/market/e11f656b-3ba0-4e84-aef4-8611397c6434",
-      "category": "local_language",
+      "address": "0x0d79f61a3cf6c6a83501fcb6abd22eddb4ab6a58",
+      "question": "Will Destatis's preliminary German CPI (VPI) annual rate for Nov 2026, published 2026-11-30, be 2.8% or higher?",
+      "delphiUrl": "https://delphi.fyi/market/821c90c8-5740-4a50-ac6b-03a1b462aa76",
+      "category": "official_statistics",
       "marketTier": "A",
       "wave": 1,
       "status": "awaiting_settlement",
       "odds": {
-        "yes": 0.482591,
-        "no": 0.517409
+        "yes": 0.523425,
+        "no": 0.476575
       },
-      "closesAt": "2026-11-29T06:00:00.000Z",
-      "evidenceCutoffAt": "2026-11-28T06:00:00.000Z",
+      "closesAt": "2026-11-30T08:00:00.000Z",
+      "evidenceCutoffAt": "2026-11-29T08:00:00.000Z",
       "pots": {
         "judgement": "20000000",
         "settlement": "30000000"
       },
       "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "6370436",
+        "judgement": "14191356",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥60 seats\": Wins if Vox is credited with 60 or more seats in the Congress of Deputies in the Spanish Interior Ministry's provisional results for the November 29, 2026 general election, published strictly after 2026-11-24T09:17:34.169Z and at or before 2026-11-30T01:00:00.000Z.\n- \"No, <60 seats\": Wins if Vox is credited with fewer than 60 seats in the Congress of Deputies in the Spanish Interior Ministry's provisional results for the November 29, 2026 general election, published strictly after 2026-11-24T09:17:34.169Z and at or before 2026-11-30T01:00:00.000Z.\n\nClarifications:\n- The seat count used is the Vox total shown in the Interior Ministry's provisional count (escrutinio provisional) at the time of settlement, not the later official count (escrutinio general) published by the Central Electoral Board.\n- If the Ministry's provisional results have not been published, or Vox's seat total is not yet reported, by 2026-11-30T01:00:00.000Z, neither outcome's condition is met within the settlement window.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-11-29T14:00:00.000Z to 2026-11-30T01:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, 2.8% or higher\": Wins if the Destatis preliminary Consumer Price Index (VPI) annual rate for November 2026, published in the press release issued strictly after 2026-11-24T09:17:34.007Z and at or before 2026-11-30T16:00:00.000Z, is 2.8% or higher.\n- \"No, below 2.8%\": Wins if the Destatis preliminary Consumer Price Index (VPI) annual rate for November 2026, published in the press release issued strictly after 2026-11-24T09:17:34.007Z and at or before 2026-11-30T16:00:00.000Z, is below 2.8%.\n\nClarifications:\n- The annual rate is the year-on-year change in the German CPI (VPI) for November 2026 as stated in Destatis's preliminary (\"provisional\") press release scheduled for 2026-11-30. If Destatis publishes a corrected or revised preliminary figure within the settlement window, the most recently published figure takes precedence.",
       "dataSources": [
-        "https://infoelectoral.interior.gob.es/en/inicio",
-        "https://www.reuters.com",
-        "https://apnews.com"
+        "https://www.destatis.de/EN/Themes/Economy/Prices/Consumer-Price-Index/_node.html"
       ],
       "settled": null,
-      "categoryLabel": "Local-language sources"
+      "categoryLabel": "Official statistics"
     }
   },
   {
@@ -2619,6 +2571,54 @@
         "settlementPaid": "0"
       },
       "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0x55b0fabfcdf6125415854cc193ecd8cdc75bc382",
+    "question": "Will Vox win ≥60 of 350 Congress seats in Spain's Nov 29, 2026 general election, per Interior Ministry provisional results?",
+    "status": "canceled",
+    "category": "local_language",
+    "yes": 0.482591,
+    "closeAt": "2026-11-29T06:00:00.000Z",
+    "evidenceCutoffAt": "2026-11-28T06:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥60 seats\": Wins if Vox is credited with 60 or more seats in the Congress of Deputies in the Spanish Interior Ministry's provisional results for the November 29, 2026 general election, published strictly after 2026-11-24T09:17:34.169Z and at or before 2026-11-30T01:00:00.000Z.\n- \"No, <60 seats\": Wins if Vox is credited with fewer than 60 seats in the Congress of Deputies in the Spanish Interior Ministry's provisional results for the November 29, 2026 general election, published strictly after 2026-11-24T09:17:34.169Z and at or before 2026-11-30T01:00:00.000Z.\n\nClarifications:\n- The seat count used is the Vox total shown in the Interior Ministry's provisional count (escrutinio provisional) at the time of settlement, not the later official count (escrutinio general) published by the Central Electoral Board.\n- If the Ministry's provisional results have not been published, or Vox's seat total is not yet reported, by 2026-11-30T01:00:00.000Z, neither outcome's condition is met within the settlement window.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-11-29T14:00:00.000Z to 2026-11-30T01:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
+    "dataSources": [
+      "https://infoelectoral.interior.gob.es/en/inicio",
+      "https://www.reuters.com",
+      "https://apnews.com"
+    ],
+    "raw": {
+      "address": "0x55b0fabfcdf6125415854cc193ecd8cdc75bc382",
+      "question": "Will Vox win ≥60 of 350 Congress seats in Spain's Nov 29, 2026 general election, per Interior Ministry provisional results?",
+      "delphiUrl": "https://delphi.fyi/market/e11f656b-3ba0-4e84-aef4-8611397c6434",
+      "category": "local_language",
+      "marketTier": "A",
+      "wave": 1,
+      "status": "canceled",
+      "odds": {
+        "yes": 0.482591,
+        "no": 0.517409
+      },
+      "closesAt": "2026-11-29T06:00:00.000Z",
+      "evidenceCutoffAt": "2026-11-28T06:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "6370436",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-11-24T11:16:12.390Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥60 seats\": Wins if Vox is credited with 60 or more seats in the Congress of Deputies in the Spanish Interior Ministry's provisional results for the November 29, 2026 general election, published strictly after 2026-11-24T09:17:34.169Z and at or before 2026-11-30T01:00:00.000Z.\n- \"No, <60 seats\": Wins if Vox is credited with fewer than 60 seats in the Congress of Deputies in the Spanish Interior Ministry's provisional results for the November 29, 2026 general election, published strictly after 2026-11-24T09:17:34.169Z and at or before 2026-11-30T01:00:00.000Z.\n\nClarifications:\n- The seat count used is the Vox total shown in the Interior Ministry's provisional count (escrutinio provisional) at the time of settlement, not the later official count (escrutinio general) published by the Central Electoral Board.\n- If the Ministry's provisional results have not been published, or Vox's seat total is not yet reported, by 2026-11-30T01:00:00.000Z, neither outcome's condition is met within the settlement window.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-11-29T14:00:00.000Z to 2026-11-30T01:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
+      "dataSources": [
+        "https://infoelectoral.interior.gob.es/en/inicio",
+        "https://www.reuters.com",
+        "https://apnews.com"
+      ],
+      "settled": null,
+      "categoryLabel": "Local-language sources"
     }
   }
 ]
