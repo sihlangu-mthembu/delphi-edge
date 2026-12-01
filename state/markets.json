@@ -170,7 +170,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "14802657",
+        "judgement": "14431710",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:05:02.717Z",
@@ -215,7 +215,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "12604325",
+        "judgement": "12023400",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -309,7 +309,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "13647770",
+        "judgement": "12601310",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -721,7 +721,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17195190",
+        "judgement": "15857255",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:12:42.393Z",
@@ -810,7 +810,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17122491",
+        "judgement": "16718505",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:17:03.126Z",
@@ -856,7 +856,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "19599806",
+        "judgement": "18248197",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -902,7 +902,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "20000000",
+        "judgement": "19537114",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:18:17.661Z",
@@ -996,7 +996,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "19417100",
+        "judgement": "18823180",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:21:23.927Z",
@@ -1042,7 +1042,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "19535674",
+        "judgement": "19067763",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:22:24.658Z",
@@ -1088,7 +1088,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17422006",
+        "judgement": "17043152",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T17:04:35.175Z",
@@ -1179,7 +1179,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "18156126",
+        "judgement": "17721097",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -1501,7 +1501,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "18657868",
+        "judgement": "18251976",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T17:03:09.369Z",
@@ -1596,7 +1596,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17311098",
+        "judgement": "16852320",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:26:26.357Z",
@@ -1616,7 +1616,7 @@
     "question": "Will EIA's weekly gas storage report on Dec 10, 2026 show a Lower 48 net withdrawal of ≥50 Bcf for the week ending Dec 4?",
     "status": "open",
     "category": "weather_energy_crops",
-    "yes": 0.389646,
+    "yes": 0.296711,
     "closeAt": "2026-12-10T14:00:00.000Z",
     "evidenceCutoffAt": "2026-12-09T15:30:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the EIA Weekly Natural Gas Storage Report released on 2026-12-10 (covering the week ending December 4, 2026) reports a Lower 48 net withdrawal of 50 Bcf or greater, as published strictly after 2026-11-27T16:28:42.109Z and at or before 2026-12-10T22:00:00.000Z.\n- \"No\": Wins if the same EIA Weekly Natural Gas Storage Report reports a Lower 48 net change that is a net withdrawal of less than 50 Bcf, a net injection of any amount, or zero change, as published strictly after 2026-11-27T16:28:42.109Z and at or before 2026-12-10T22:00:00.000Z.\n\nClarifications:\n- \"Net withdrawal\" refers to the week-over-week decrease in Lower 48 working gas in underground storage (in Bcf) as reported in the EIA Weekly Natural Gas Storage Report for the week ending December 4, 2026. A net withdrawal of ≥50 Bcf means the reported figure is a decrease of at least 50 Bcf. A net injection (increase) or a withdrawal smaller than 50 Bcf resolves \"No\".",
@@ -1633,8 +1633,8 @@
       "wave": 2,
       "status": "open",
       "odds": {
-        "yes": 0.389646,
-        "no": 0.610354
+        "yes": 0.296711,
+        "no": 0.703289
       },
       "closesAt": "2026-12-10T14:00:00.000Z",
       "evidenceCutoffAt": "2026-12-09T15:30:00.000Z",
@@ -1690,7 +1690,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17404710",
+        "judgement": "16647946",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:31:45.254Z",
@@ -1972,7 +1972,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16660570",
+        "judgement": "16012546",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:43:05.844Z",
@@ -2067,7 +2067,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "18903950",
+        "judgement": "18524940",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:45:08.158Z",
@@ -2116,7 +2116,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16220064",
+        "judgement": "13731084",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:46:03.345Z",
@@ -2166,7 +2166,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "14789007",
+        "judgement": "14358184",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:47:46.203Z",
@@ -2215,7 +2215,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17973108",
+        "judgement": "17598298",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:54:14.407Z",
@@ -2356,7 +2356,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16745001",
+        "judgement": "16059553",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -2405,7 +2405,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "15762704",
+        "judgement": "15294884",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -2417,50 +2417,6 @@
       ],
       "settled": null,
       "categoryLabel": "Releases and standards"
-    }
-  },
-  {
-    "address": "0x0d79f61a3cf6c6a83501fcb6abd22eddb4ab6a58",
-    "question": "Will Destatis's preliminary German CPI (VPI) annual rate for Nov 2026, published 2026-11-30, be 2.8% or higher?",
-    "status": "awaiting_settlement",
-    "category": "official_statistics",
-    "yes": 0.523425,
-    "closeAt": "2026-11-30T08:00:00.000Z",
-    "evidenceCutoffAt": "2026-11-29T08:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, 2.8% or higher\": Wins if the Destatis preliminary Consumer Price Index (VPI) annual rate for November 2026, published in the press release issued strictly after 2026-11-24T09:17:34.007Z and at or before 2026-11-30T16:00:00.000Z, is 2.8% or higher.\n- \"No, below 2.8%\": Wins if the Destatis preliminary Consumer Price Index (VPI) annual rate for November 2026, published in the press release issued strictly after 2026-11-24T09:17:34.007Z and at or before 2026-11-30T16:00:00.000Z, is below 2.8%.\n\nClarifications:\n- The annual rate is the year-on-year change in the German CPI (VPI) for November 2026 as stated in Destatis's preliminary (\"provisional\") press release scheduled for 2026-11-30. If Destatis publishes a corrected or revised preliminary figure within the settlement window, the most recently published figure takes precedence.",
-    "dataSources": [
-      "https://www.destatis.de/EN/Themes/Economy/Prices/Consumer-Price-Index/_node.html"
-    ],
-    "raw": {
-      "address": "0x0d79f61a3cf6c6a83501fcb6abd22eddb4ab6a58",
-      "question": "Will Destatis's preliminary German CPI (VPI) annual rate for Nov 2026, published 2026-11-30, be 2.8% or higher?",
-      "delphiUrl": "https://delphi.fyi/market/821c90c8-5740-4a50-ac6b-03a1b462aa76",
-      "category": "official_statistics",
-      "marketTier": "A",
-      "wave": 1,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.523425,
-        "no": 0.476575
-      },
-      "closesAt": "2026-11-30T08:00:00.000Z",
-      "evidenceCutoffAt": "2026-11-29T08:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "14191356",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, 2.8% or higher\": Wins if the Destatis preliminary Consumer Price Index (VPI) annual rate for November 2026, published in the press release issued strictly after 2026-11-24T09:17:34.007Z and at or before 2026-11-30T16:00:00.000Z, is 2.8% or higher.\n- \"No, below 2.8%\": Wins if the Destatis preliminary Consumer Price Index (VPI) annual rate for November 2026, published in the press release issued strictly after 2026-11-24T09:17:34.007Z and at or before 2026-11-30T16:00:00.000Z, is below 2.8%.\n\nClarifications:\n- The annual rate is the year-on-year change in the German CPI (VPI) for November 2026 as stated in Destatis's preliminary (\"provisional\") press release scheduled for 2026-11-30. If Destatis publishes a corrected or revised preliminary figure within the settlement window, the most recently published figure takes precedence.",
-      "dataSources": [
-        "https://www.destatis.de/EN/Themes/Economy/Prices/Consumer-Price-Index/_node.html"
-      ],
-      "settled": null,
-      "categoryLabel": "Official statistics"
     }
   },
   {
@@ -2574,6 +2530,56 @@
     }
   },
   {
+    "address": "0x0d79f61a3cf6c6a83501fcb6abd22eddb4ab6a58",
+    "question": "Will Destatis's preliminary German CPI (VPI) annual rate for Nov 2026, published 2026-11-30, be 2.8% or higher?",
+    "status": "settled",
+    "category": "official_statistics",
+    "yes": 0.523425,
+    "closeAt": "2026-11-30T08:00:00.000Z",
+    "evidenceCutoffAt": "2026-11-29T08:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, 2.8% or higher\": Wins if the Destatis preliminary Consumer Price Index (VPI) annual rate for November 2026, published in the press release issued strictly after 2026-11-24T09:17:34.007Z and at or before 2026-11-30T16:00:00.000Z, is 2.8% or higher.\n- \"No, below 2.8%\": Wins if the Destatis preliminary Consumer Price Index (VPI) annual rate for November 2026, published in the press release issued strictly after 2026-11-24T09:17:34.007Z and at or before 2026-11-30T16:00:00.000Z, is below 2.8%.\n\nClarifications:\n- The annual rate is the year-on-year change in the German CPI (VPI) for November 2026 as stated in Destatis's preliminary (\"provisional\") press release scheduled for 2026-11-30. If Destatis publishes a corrected or revised preliminary figure within the settlement window, the most recently published figure takes precedence.",
+    "dataSources": [
+      "https://www.destatis.de/EN/Themes/Economy/Prices/Consumer-Price-Index/_node.html"
+    ],
+    "raw": {
+      "address": "0x0d79f61a3cf6c6a83501fcb6abd22eddb4ab6a58",
+      "question": "Will Destatis's preliminary German CPI (VPI) annual rate for Nov 2026, published 2026-11-30, be 2.8% or higher?",
+      "delphiUrl": "https://delphi.fyi/market/821c90c8-5740-4a50-ac6b-03a1b462aa76",
+      "category": "official_statistics",
+      "marketTier": "A",
+      "wave": 1,
+      "status": "settled",
+      "odds": {
+        "yes": 0.523425,
+        "no": 0.476575
+      },
+      "closesAt": "2026-11-30T08:00:00.000Z",
+      "evidenceCutoffAt": "2026-11-29T08:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "14191356",
+        "settlement": "13139276"
+      },
+      "listedAt": "2026-11-24T11:16:12.390Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, 2.8% or higher\": Wins if the Destatis preliminary Consumer Price Index (VPI) annual rate for November 2026, published in the press release issued strictly after 2026-11-24T09:17:34.007Z and at or before 2026-11-30T16:00:00.000Z, is 2.8% or higher.\n- \"No, below 2.8%\": Wins if the Destatis preliminary Consumer Price Index (VPI) annual rate for November 2026, published in the press release issued strictly after 2026-11-24T09:17:34.007Z and at or before 2026-11-30T16:00:00.000Z, is below 2.8%.\n\nClarifications:\n- The annual rate is the year-on-year change in the German CPI (VPI) for November 2026 as stated in Destatis's preliminary (\"provisional\") press release scheduled for 2026-11-30. If Destatis publishes a corrected or revised preliminary figure within the settlement window, the most recently published figure takes precedence.",
+      "dataSources": [
+        "https://www.destatis.de/EN/Themes/Economy/Prices/Consumer-Price-Index/_node.html"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 865,
+        "accepted": 95,
+        "judgementPaid": "2351810",
+        "settlementPaid": "4208197"
+      },
+      "categoryLabel": "Official statistics"
+    }
+  },
+  {
     "address": "0x55b0fabfcdf6125415854cc193ecd8cdc75bc382",
     "question": "Will Vox win ≥60 of 350 Congress seats in Spain's Nov 29, 2026 general election, per Interior Ministry provisional results?",
     "status": "canceled",
@@ -2608,7 +2614,7 @@
       "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "6370436",
-        "settlement": "30000000"
+        "settlement": "1977806"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
       "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥60 seats\": Wins if Vox is credited with 60 or more seats in the Congress of Deputies in the Spanish Interior Ministry's provisional results for the November 29, 2026 general election, published strictly after 2026-11-24T09:17:34.169Z and at or before 2026-11-30T01:00:00.000Z.\n- \"No, <60 seats\": Wins if Vox is credited with fewer than 60 seats in the Congress of Deputies in the Spanish Interior Ministry's provisional results for the November 29, 2026 general election, published strictly after 2026-11-24T09:17:34.169Z and at or before 2026-11-30T01:00:00.000Z.\n\nClarifications:\n- The seat count used is the Vox total shown in the Interior Ministry's provisional count (escrutinio provisional) at the time of settlement, not the later official count (escrutinio general) published by the Central Electoral Board.\n- If the Ministry's provisional results have not been published, or Vox's seat total is not yet reported, by 2026-11-30T01:00:00.000Z, neither outcome's condition is met within the settlement window.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-11-29T14:00:00.000Z to 2026-11-30T01:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
