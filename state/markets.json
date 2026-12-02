@@ -4,7 +4,7 @@
     "question": "Will Swiss FSO report Nov 2026 CPI YoY inflation ≥1.6% in its Dec 2 release?",
     "status": "open",
     "category": "official_statistics",
-    "yes": 0.461221,
+    "yes": 0.38979,
     "closeAt": "2026-12-02T07:00:00.000Z",
     "evidenceCutoffAt": "2026-12-01T07:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Swiss Federal Statistical Office (FSO) December 2, 2026 press release, published strictly after 2026-11-24T09:07:58.326Z and at or before 2026-12-02T15:00:00.000Z, reports a November 2026 CPI year-on-year (YoY) inflation figure of 1.6% or higher.\n- \"No\": Wins if the Swiss Federal Statistical Office (FSO) December 2, 2026 press release, published strictly after 2026-11-24T09:07:58.326Z and at or before 2026-12-02T15:00:00.000Z, reports a November 2026 CPI year-on-year (YoY) inflation figure below 1.6%.\n\nClarifications:\n- The YoY inflation figure is the percentage change in the Swiss National Consumer Price Index for November 2026 compared with November 2025, as stated in the FSO's official press release for that month.",
@@ -21,8 +21,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.461221,
-        "no": 0.538779
+        "yes": 0.38979,
+        "no": 0.61021
       },
       "closesAt": "2026-12-02T07:00:00.000Z",
       "evidenceCutoffAt": "2026-12-01T07:00:00.000Z",
@@ -30,7 +30,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "16876334",
         "settlement": "30000000"
@@ -50,7 +50,7 @@
     "question": "Will the Korean National Assembly pass the 2027 budget bill in a plenary vote by Dec 2, 2026 23:59 KST?",
     "status": "open",
     "category": "local_language",
-    "yes": 0.666264,
+    "yes": 0.731476,
     "closeAt": "2026-12-02T14:59:00.000Z",
     "evidenceCutoffAt": "2026-12-01T14:59:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Korean National Assembly passes the 2027 fiscal year budget bill in a plenary vote strictly after 2026-11-24T09:07:59Z and at or before 2026-12-02T14:59:00Z (i.e., by Dec 2, 2026 23:59 KST).\n- \"No\": Wins if no such plenary vote approving the 2027 budget bill occurs strictly after 2026-11-24T09:07:59Z and at or before 2026-12-02T14:59:00Z.",
@@ -67,8 +67,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.666264,
-        "no": 0.333736
+        "yes": 0.731476,
+        "no": 0.268524
       },
       "closesAt": "2026-12-02T14:59:00.000Z",
       "evidenceCutoffAt": "2026-12-01T14:59:00.000Z",
@@ -76,9 +76,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "14365962",
+        "judgement": "12489018",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -124,7 +124,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "18066418",
+        "judgement": "16822829",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -142,7 +142,7 @@
     "question": "Will the Rhine water level at Kaub (WSV Pegelonline, W) be above 115 cm at 12:00 UTC on Dec 3, 2026?",
     "status": "open",
     "category": "weather_energy_crops",
-    "yes": 0.569201,
+    "yes": 0.323289,
     "closeAt": "2026-12-03T08:00:00.000Z",
     "evidenceCutoffAt": "2026-12-02T12:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Above 115 cm\": Wins if the WSV PEGELONLINE water level reading (parameter W) for the Rhine gauge at Kaub (station number 25700100, UUID 1d26e504-7f9e-480a-b52c-5932be6549ab) strictly after 2026-11-27T16:03:55Z and at or before 2026-12-03T16:00:00Z records a value strictly greater than 115 cm at 12:00 UTC on 2026-12-03.\n- \"At or below 115 cm\": Wins if the WSV PEGELONLINE water level reading (parameter W) for the Rhine gauge at Kaub (station number 25700100, UUID 1d26e504-7f9e-480a-b52c-5932be6549ab) strictly after 2026-11-27T16:03:55Z and at or before 2026-12-03T16:00:00Z records a value of 115 cm or less at 12:00 UTC on 2026-12-03.\n\nClarifications:\n- The measurement used is the official raw water-level value (W, in cm) published by PEGELONLINE for the Kaub gauge at exactly 12:00 UTC on 2026-12-03; if that exact timestamp is unavailable, the closest available reading within ±15 minutes of 12:00 UTC on that date is used.",
@@ -159,8 +159,8 @@
       "wave": 2,
       "status": "open",
       "odds": {
-        "yes": 0.569201,
-        "no": 0.430799
+        "yes": 0.323289,
+        "no": 0.676711
       },
       "closesAt": "2026-12-03T08:00:00.000Z",
       "evidenceCutoffAt": "2026-12-02T12:00:00.000Z",
@@ -170,7 +170,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "14431710",
+        "judgement": "8801874",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:05:02.717Z",
@@ -188,7 +188,7 @@
     "question": "Will any IESG member record a DISCUSS on draft-ietf-mpls-mna-ioam in the IETF Datatracker by 2026-12-03 23:59 UTC?",
     "status": "open",
     "category": "releases_standards",
-    "yes": 0.305014,
+    "yes": 0.301945,
     "closeAt": "2026-12-03T12:00:00.000Z",
     "evidenceCutoffAt": "2026-12-02T12:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if at least one IESG member records a DISCUSS ballot position on draft-ietf-mpls-mna-ioam in the IETF Datatracker strictly after 2026-11-24T09:08:32.526Z and at or before 2026-12-03T20:00:00Z.\n- \"No\": Wins if no IESG member records a DISCUSS ballot position on draft-ietf-mpls-mna-ioam in the IETF Datatracker strictly after 2026-11-24T09:08:32.526Z and at or before 2026-12-03T20:00:00Z.\n\nClarifications:\n- A \"DISCUSS\" position is the formal IESG ballot position type labelled \"Discuss\" as displayed on the document's ballot page in the IETF Datatracker; a Discuss comment posted without a formal Discuss position does not qualify.",
@@ -204,8 +204,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.305014,
-        "no": 0.694986
+        "yes": 0.301945,
+        "no": 0.698055
       },
       "closesAt": "2026-12-03T12:00:00.000Z",
       "evidenceCutoffAt": "2026-12-02T12:00:00.000Z",
@@ -215,7 +215,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "12023400",
+        "judgement": "11775738",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -232,7 +232,7 @@
     "question": "Will the USDM map valid Dec 1, 2026 show 61.5%+ of Oklahoma in severe drought (D2+)?",
     "status": "open",
     "category": "weather_energy_crops",
-    "yes": 0.542755,
+    "yes": 0.505008,
     "closeAt": "2026-12-03T12:00:00.000Z",
     "evidenceCutoffAt": "2026-12-02T13:30:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the USDM map with a valid date of December 1, 2026 shows that 61.5% or more of Oklahoma's total area is classified as D2 (Severe Drought) or higher (D2+), based on the percent-area statistics published by the U.S. Drought Monitor for Oklahoma, strictly after 2026-11-27T16:06:13.430Z and at or before 2026-12-03T20:00:00.000Z.\n- \"No\": Wins if the USDM map with a valid date of December 1, 2026 shows that less than 61.5% of Oklahoma's total area is classified as D2 or higher (D2+), based on the percent-area statistics published by the U.S. Drought Monitor for Oklahoma, strictly after 2026-11-27T16:06:13.430Z and at or before 2026-12-03T20:00:00.000Z.\n\nClarifications:\n- The relevant figure is the cumulative percent area of Oklahoma in D2+, meaning the sum of D2 (Severe Drought), D3 (Extreme Drought), and D4 (Exceptional Drought) categories as reported in the USDM tabular statistics for the map valid December 1, 2026, which is released on Thursday, December 4, 2026 (or December 3, 2026 if that is the release Thursday), with data valid through Tuesday at 7 a.m. Eastern. The map valid date — not the release date — must be December 1, 2026.",
@@ -250,8 +250,8 @@
       "wave": 2,
       "status": "open",
       "odds": {
-        "yes": 0.542755,
-        "no": 0.457245
+        "yes": 0.505008,
+        "no": 0.494992
       },
       "closesAt": "2026-12-03T12:00:00.000Z",
       "evidenceCutoffAt": "2026-12-02T13:30:00.000Z",
@@ -280,7 +280,7 @@
     "question": "After Game 8 (Dec 3, 2026), will Sindarov have strictly more points than Gukesh in the 2026 FIDE World Championship?",
     "status": "open",
     "category": "niche_communities",
-    "yes": 0.675224,
+    "yes": 0.803506,
     "closeAt": "2026-12-03T13:00:00.000Z",
     "evidenceCutoffAt": "2026-12-02T13:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Sindarov's cumulative score is strictly greater than Gukesh's cumulative score in the 2026 FIDE World Championship after Game 8 has been completed, with Game 8 completed strictly after 2026-11-24T09:09:06.017Z and the result confirmed at or before 2026-12-04T03:00:00.000Z.\n- \"No\": Wins if Sindarov's cumulative score is equal to or less than Gukesh's cumulative score in the 2026 FIDE World Championship after Game 8 has been completed, with Game 8 completed strictly after 2026-11-24T09:09:06.017Z and the result confirmed at or before 2026-12-04T03:00:00.000Z.\n\nClarifications:\n- Cumulative score is calculated using standard FIDE match scoring: 1 point for a win, 0.5 points for a draw, and 0 points for a loss, summed across all games from Game 1 through Game 8 inclusive.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-03T21:00:00.000Z to 2026-12-04T03:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
@@ -298,8 +298,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.675224,
-        "no": 0.324776
+        "yes": 0.803506,
+        "no": 0.196494
       },
       "closesAt": "2026-12-03T13:00:00.000Z",
       "evidenceCutoffAt": "2026-12-02T13:00:00.000Z",
@@ -537,7 +537,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17409598",
+        "judgement": "16523952",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:59:53.409Z",
@@ -582,7 +582,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "14795201",
+        "judgement": "14025361",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:08:40.097Z",
@@ -628,7 +628,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17204339",
+        "judgement": "16835147",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T17:01:58.310Z",
@@ -810,7 +810,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16718505",
+        "judgement": "16278813",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:17:03.126Z",
@@ -856,7 +856,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "18248197",
+        "judgement": "14726648",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -902,7 +902,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "19537114",
+        "judgement": "19114203",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:18:17.661Z",
@@ -1179,7 +1179,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17721097",
+        "judgement": "16257661",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -1501,7 +1501,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "18251976",
+        "judgement": "17308964",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T17:03:09.369Z",
@@ -1518,7 +1518,7 @@
     "question": "Will English Wikipedia siteinfo API show ≥7,275,500 articles at 12:00 UTC on Dec 10, 2026?",
     "status": "open",
     "category": "niche_communities",
-    "yes": 0.618848,
+    "yes": 0.634843,
     "closeAt": "2026-12-10T11:00:00.000Z",
     "evidenceCutoffAt": "2026-12-09T11:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥7,275,500 articles\": Wins if the `articles` field returned by the English Wikipedia siteinfo API (`https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json`) is greater than or equal to 7,275,500 when queried at 2026-12-10T12:00:00Z, provided that query time falls strictly after 2026-11-24T09:56:34Z and at or before 2026-12-10T19:00:00Z.\n- \"No, fewer than 7,275,500\": Wins if the `articles` field returned by the same API is less than 7,275,500 when queried at 2026-12-10T12:00:00Z, provided that query time falls strictly after 2026-11-24T09:56:34Z and at or before 2026-12-10T19:00:00Z.\n\nClarifications:\n- The article count is the value of `query.statistics.articles` in the JSON response from `https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json`; this counts only content pages in the main namespace that contain at least one internal wikilink and are not redirects, as defined by MediaWiki's article-count methodology.",
@@ -1536,8 +1536,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.618848,
-        "no": 0.381152
+        "yes": 0.634843,
+        "no": 0.365157
       },
       "closesAt": "2026-12-10T11:00:00.000Z",
       "evidenceCutoffAt": "2026-12-09T11:00:00.000Z",
@@ -1547,7 +1547,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16727729",
+        "judgement": "16396439",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -1596,7 +1596,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16852320",
+        "judgement": "16506847",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:26:26.357Z",
@@ -1644,7 +1644,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "13648990",
+        "judgement": "13281239",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:29:43.526Z",
@@ -2020,7 +2020,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "18131992",
+        "judgement": "16915968",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:39:03.000Z",
@@ -2067,7 +2067,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "18524940",
+        "judgement": "18137822",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:45:08.158Z",
@@ -2116,7 +2116,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "13731084",
+        "judgement": "12853397",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:46:03.345Z",
@@ -2166,7 +2166,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "14358184",
+        "judgement": "12168779",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:47:46.203Z",
@@ -2308,7 +2308,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16535002",
+        "judgement": "15490454",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:58:21.262Z",
@@ -2356,7 +2356,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16059553",
+        "judgement": "15655456",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
