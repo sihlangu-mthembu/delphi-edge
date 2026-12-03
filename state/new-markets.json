@@ -1,1 +1,104 @@
-[]
+[
+  {
+    "address": "0x554c5eaddb48582854d76a6fda7da4901eb4c507",
+    "question": "Will the men's winner of the Hofu Yomiuri Marathon finish in under 2:08:30 on Dec 6, 2026, per official results?",
+    "firstSeen": "2026-12-03T07:15:25.176Z",
+    "cutoff": "2026-12-05T01:40:00.000Z"
+  },
+  {
+    "address": "0xf765c6f9db1e55dc3f3833783384e314c0a1ff90",
+    "question": "Will the women's winner of the 2026 Valencia Marathon finish in under 2:12:00, per official results?",
+    "firstSeen": "2026-12-03T07:15:25.176Z",
+    "cutoff": "2026-12-05T07:15:00.000Z"
+  },
+  {
+    "address": "0x0f5cc46a1388ebee90fad0108e85ae40f23fd4de",
+    "question": "Will McLaren finish ahead of Red Bull in the final 2026 F1 constructors' standings on formula1.com after the Dec 6 Abu Dhabi GP?",
+    "firstSeen": "2026-12-03T07:15:25.176Z",
+    "cutoff": "2026-12-05T13:00:00.000Z"
+  },
+  {
+    "address": "0xf7a00109e33ade19b48217c3a8803df4bc070299",
+    "question": "Will the first male finisher of the 2026 California International Marathon (Dec 6) run under 2:09:30, per official results (myrace.ai or runcim.org)? A cancelled or unfinished race counts as No.",
+    "firstSeen": "2026-12-03T07:15:25.176Z",
+    "cutoff": "2026-12-05T15:00:00.000Z"
+  },
+  {
+    "address": "0x9d69a2ee5eb93880ec8b096aacb9c80de53bcbd4",
+    "question": "Will the first woman to finish the 2026 California International Marathon (Dec 6) run under 2:25:00 per official results?",
+    "firstSeen": "2026-12-03T07:15:25.176Z",
+    "cutoff": "2026-12-05T15:00:00.000Z"
+  },
+  {
+    "address": "0x2d8f6b706892df09a222379bc8b7ba84cbd7d152",
+    "question": "Will Lucas Pinheiro Braathen win the Beaver Creek men's GS on Dec 6, 2026 (FIS codex 0011, raceid 131705)?",
+    "firstSeen": "2026-12-03T07:15:25.176Z",
+    "cutoff": "2026-12-05T17:00:00.000Z"
+  },
+  {
+    "address": "0xf00de802c030fdf469483b5ace3ecc553ae4b0dd",
+    "question": "Will the Rhine gauge at Kaub read below 85 cm at 12:00 UTC on Dec 7, 2026?",
+    "firstSeen": "2026-12-03T07:15:25.176Z",
+    "cutoff": "2026-12-06T12:00:00.000Z"
+  },
+  {
+    "address": "0xf97c4db3f80babf5563dfd0668a9f22449daf4e2",
+    "question": "Will NWS gauge CIRI2 (Ohio R. at Cairo, IL) read ≥17.5 ft at 12:00 UTC on Dec 8, 2026?",
+    "firstSeen": "2026-12-03T07:15:25.176Z",
+    "cutoff": "2026-12-07T12:00:00.000Z"
+  },
+  {
+    "address": "0x11ec7cd4e28289a57cac7ecb676f1803d8fccf98",
+    "question": "Will the Federal Assembly need 3+ ballots to elect Guy Parmelin's successor on Dec 9, 2026? (No if no successor elected that day)",
+    "firstSeen": "2026-12-03T07:15:25.176Z",
+    "cutoff": "2026-12-08T07:20:00.000Z"
+  },
+  {
+    "address": "0x64f61950532853d162d36b640098eaabaf750497",
+    "question": "Will the 12:00 UTC METAR for Warsaw Chopin (EPWA) on Dec 9, 2026 show temperature above 0°C, per aviationweather.gov?",
+    "firstSeen": "2026-12-03T07:15:25.176Z",
+    "cutoff": "2026-12-08T12:00:00.000Z"
+  },
+  {
+    "address": "0x736881742146118313d7280fda6e396ec9a8fd92",
+    "question": "Will Kīlauea lava fountaining episode 58 begin before Dec 9, 2026 00:00 HST (10:00 UTC), per the onset time HVO reports?",
+    "firstSeen": "2026-12-03T07:15:25.176Z",
+    "cutoff": "2026-12-08T12:00:00.000Z"
+  },
+  {
+    "address": "0xf04e9d35f967b78ba571683b042816c22fa1092c",
+    "question": "Will Wesley So beat R Praggnanandhaa in their Speed Chess Championship match on Dec 9, 2026 (No if not completed that day)?",
+    "firstSeen": "2026-12-03T07:15:25.176Z",
+    "cutoff": "2026-12-08T17:30:00.000Z"
+  },
+  {
+    "address": "0xff127729d373c7c5b1b5b401a8fde2326d6d5817",
+    "question": "Will the Bundestag pass the opt-out organ donation bill (Drucksache 21/7570, Widerspruchsregelung) in its final vote by Dec 9, 2026 22:59 UTC?",
+    "firstSeen": "2026-12-03T07:15:25.176Z",
+    "cutoff": "2026-12-08T16:00:00.000Z"
+  },
+  {
+    "address": "0x9ee1506a7e7e1a569ff3e9e743005d06feacde10",
+    "question": "Will Ukraine's Verkhovna Rada adopt the 2027 State Budget law (bill No. 16000) as a whole by Dec 10, 2026 23:59 Kyiv time?",
+    "firstSeen": "2026-12-03T07:15:25.176Z",
+    "cutoff": "2026-12-08T08:00:00.000Z"
+  },
+  {
+    "address": "0x58bda109e93d175fb31a70af639fce2336e58503",
+    "question": "Will Kubernetes v1.37.4 be published as a GitHub release on github.com/kubernetes/kubernetes/releases by Dec 10, 2026 23:59 UTC?",
+    "firstSeen": "2026-12-03T07:15:25.176Z",
+    "cutoff": "2026-12-09T23:59:00.000Z"
+  },
+  {
+    "address": "0x753cfef1272067f5acf9c49945e01f8a6a9a3dcf",
+    "question": "Will NOAA SWPC's planetary K-index reach 5.00 or higher in any 3-hour period from Dec 5 to Dec 10, 2026 UTC?",
+    "firstSeen": "2026-12-03T07:15:25.176Z",
+    "cutoff": "2026-12-09T23:59:00.000Z"
+  },
+  {
+    "address": "0x9b1f375767e95d217e86f187fd8ab429120ed251",
+    "question": "Will Zurich's Gemeinderat pass the 2027 city budget in its final vote by Dec 11, 2026 03:00 UTC?",
+    "firstSeen": "2026-12-03T07:15:25.176Z",
+    "cutoff": "2026-12-08T21:45:00.000Z"
+  }
+]
