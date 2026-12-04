@@ -42,10 +42,52 @@
     "cutoff": "2026-12-06T12:00:00.000Z"
   },
   {
+    "address": "0x62139d409223b58e6e4cc2db9520df041f7d756c",
+    "question": "Will VerfGH NRW uphold the municipal complaint on the BTHG implementation law, at least in part, on Dec 8, 2026?",
+    "firstSeen": "2026-12-04T20:48:46.592Z",
+    "cutoff": "2026-12-07T10:00:00.000Z"
+  },
+  {
+    "address": "0xc291b7106cc3f514bd4a5c9862a419a308b7d6c8",
+    "question": "Will the 12:00 UTC METAR for Moscow Sheremetyevo (UUEE) on Dec 8, 2026 report -1°C or lower?",
+    "firstSeen": "2026-12-04T20:48:46.592Z",
+    "cutoff": "2026-12-07T08:00:00.000Z"
+  },
+  {
     "address": "0xf97c4db3f80babf5563dfd0668a9f22449daf4e2",
     "question": "Will NWS gauge CIRI2 (Ohio R. at Cairo, IL) read ≥17.5 ft at 12:00 UTC on Dec 8, 2026?",
     "firstSeen": "2026-12-03T07:15:25.176Z",
     "cutoff": "2026-12-07T12:00:00.000Z"
+  },
+  {
+    "address": "0xfaf3df05906358fec06d9fe98fd4db44c9bdf80e",
+    "question": "Will Christie's Old Masters Evening Sale in London on Dec 8, 2026 total GBP 40 million or more including fees?",
+    "firstSeen": "2026-12-04T20:48:46.592Z",
+    "cutoff": "2026-12-07T20:30:00.000Z"
+  },
+  {
+    "address": "0x9dd64e4fa433ebff46cf9632917d8ed285b390bc",
+    "question": "Will Elexon Insights show an INDO below 42,500 MW for GB in the half hour starting 17:30 UTC on Dec 8, 2026 (period 36)?",
+    "firstSeen": "2026-12-04T20:48:46.592Z",
+    "cutoff": "2026-12-07T12:00:00.000Z"
+  },
+  {
+    "address": "0x86b27bc7298e80ef5111b2879c6b05c7ba2174b0",
+    "question": "Will Spain's real-time electricity demand at 20:30 CET on Dec 8, 2026 be 33,000 MW or higher per REE REData?",
+    "firstSeen": "2026-12-04T20:48:46.592Z",
+    "cutoff": "2026-12-07T12:00:00.000Z"
+  },
+  {
+    "address": "0x2053813c98a84e02e5cbe6e1875ff4f57b6e8b81",
+    "question": "Will CAISO current demand at 17:00 Pacific (01:00 UTC Dec 9) on Dec 8, 2026 be 27,000 MW or higher?",
+    "firstSeen": "2026-12-04T20:48:46.592Z",
+    "cutoff": "2026-12-08T01:05:00.000Z"
+  },
+  {
+    "address": "0x6c588a25adc15fce65fd285c4d3842da68525842",
+    "question": "Will the Parana River at Rosario read 4.85 m or higher at 06:00 local (09:00 UTC) on Dec 9, 2026, per INA Alerta series 29435?",
+    "firstSeen": "2026-12-04T20:48:46.592Z",
+    "cutoff": "2026-12-08T09:05:00.000Z"
   },
   {
     "address": "0x11ec7cd4e28289a57cac7ecb676f1803d8fccf98",
@@ -54,9 +96,39 @@
     "cutoff": "2026-12-08T07:20:00.000Z"
   },
   {
+    "address": "0x4d7efd59cda97803a88ccc6a9b3efe188467f205",
+    "question": "Will Fipe's São Paulo IPC rise 0.50% or more in the first four-week reading of December 2026 (Dec 9 release)?",
+    "firstSeen": "2026-12-04T20:48:46.592Z",
+    "cutoff": "2026-12-08T08:00:00.000Z"
+  },
+  {
+    "address": "0xe5127be6d9168bb0227fd39431182bf56c1c2a14",
+    "question": "Will the Rhine gauge at Kaub read at least 75 cm (WSV Pegelonline, W) on Dec 9, 2026 at 13:00 CET (12:00 UTC)?",
+    "firstSeen": "2026-12-04T20:48:46.592Z",
+    "cutoff": "2026-12-08T12:00:00.000Z"
+  },
+  {
+    "address": "0x0320fd1f4949fe136bc7258e865784b0f1a3bf09",
+    "question": "Will the EU General Court dismiss Rabobank's action (T-57/24) in full, leaving its EUR 26.647m fine unchanged, on Dec 9, 2026?",
+    "firstSeen": "2026-12-04T20:48:46.592Z",
+    "cutoff": "2026-12-08T08:30:00.000Z"
+  },
+  {
     "address": "0x64f61950532853d162d36b640098eaabaf750497",
     "question": "Will the 12:00 UTC METAR for Warsaw Chopin (EPWA) on Dec 9, 2026 show temperature above 0°C, per aviationweather.gov?",
     "firstSeen": "2026-12-03T07:15:25.176Z",
+    "cutoff": "2026-12-08T12:00:00.000Z"
+  },
+  {
+    "address": "0xe438f9d45b47f15bfabc3c845208312d4d1f3c8b",
+    "question": "Will the Mississippi River at St. Louis (EADM7) be at or above 4.2 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
+    "firstSeen": "2026-12-04T20:48:46.592Z",
+    "cutoff": "2026-12-08T12:00:00.000Z"
+  },
+  {
+    "address": "0x0ba8151e9fb470e69edd742753481e04e75fea78",
+    "question": "Will the Mississippi River at Vicksburg (NWS gauge VCKM6) be at or above 11.0 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
+    "firstSeen": "2026-12-04T20:48:46.592Z",
     "cutoff": "2026-12-08T12:00:00.000Z"
   },
   {
@@ -72,10 +144,34 @@
     "cutoff": "2026-12-08T17:30:00.000Z"
   },
   {
+    "address": "0x8db3c8a4e6096293da1257eafdf868ea2b8cfe3f",
+    "question": "Will Turner's Rome, from Mount Aventine sell for £55M or more incl. fees at Sotheby's London on Dec 9, 2026?",
+    "firstSeen": "2026-12-04T20:48:46.592Z",
+    "cutoff": "2026-12-08T21:30:00.000Z"
+  },
+  {
+    "address": "0xa9f80556df616e5cb71552cf2d8aa66cbd855dc0",
+    "question": "Will the French Senate adopt the 2027 finance bill (PLF 2027) as a whole with at least 185 votes in favor by Dec 9, 2026 21:00 UTC?",
+    "firstSeen": "2026-12-04T20:48:46.592Z",
+    "cutoff": "2026-12-08T15:30:00.000Z"
+  },
+  {
     "address": "0xff127729d373c7c5b1b5b401a8fde2326d6d5817",
     "question": "Will the Bundestag pass the opt-out organ donation bill (Drucksache 21/7570, Widerspruchsregelung) in its final vote by Dec 9, 2026 22:59 UTC?",
     "firstSeen": "2026-12-03T07:15:25.176Z",
     "cutoff": "2026-12-08T16:00:00.000Z"
+  },
+  {
+    "address": "0x30e56b064ccaf3447d626366d9e8c37153d9ae50",
+    "question": "Will Brighton & Hove City Council's Cabinet decide on Dec 10, 2026 to proceed with building the Withdean pool by approving extra capital?",
+    "firstSeen": "2026-12-04T20:48:46.592Z",
+    "cutoff": "2026-12-09T13:00:00.000Z"
+  },
+  {
+    "address": "0xe8683d5cbcc13a77cc3d18bbf1981f5698993f49",
+    "question": "Will the UN Security Council renew the Sudan (1591) sanctions regime on Dec 10, 2026 with all 15 members voting in favor?",
+    "firstSeen": "2026-12-04T20:48:46.592Z",
+    "cutoff": "2026-12-09T16:00:00.000Z"
   },
   {
     "address": "0x9ee1506a7e7e1a569ff3e9e743005d06feacde10",
@@ -100,5 +196,11 @@
     "question": "Will Zurich's Gemeinderat pass the 2027 city budget in its final vote by Dec 11, 2026 03:00 UTC?",
     "firstSeen": "2026-12-03T07:15:25.176Z",
     "cutoff": "2026-12-08T21:45:00.000Z"
+  },
+  {
+    "address": "0x1c2edbe360c3ff90bd68f35db4f887f724502175",
+    "question": "Will Toronto City Council vote to raise the Municipal Accommodation Tax from 6% to 8.5% with at least 21 votes in favor by Dec 10, 2026 11:59 PM ET?",
+    "firstSeen": "2026-12-04T20:48:46.592Z",
+    "cutoff": "2026-12-08T14:30:00.000Z"
   }
 ]
