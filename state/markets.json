@@ -1,286 +1,10 @@
 [
   {
-    "address": "0x1caa8ede6a19d50c0984e0b6101ee1cf1be7035d",
-    "question": "Will the Rhine water level at Kaub (WSV Pegelonline, W) be above 115 cm at 12:00 UTC on Dec 3, 2026?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.323289,
-    "closeAt": "2026-12-03T08:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-02T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Above 115 cm\": Wins if the WSV PEGELONLINE water level reading (parameter W) for the Rhine gauge at Kaub (station number 25700100, UUID 1d26e504-7f9e-480a-b52c-5932be6549ab) strictly after 2026-11-27T16:03:55Z and at or before 2026-12-03T16:00:00Z records a value strictly greater than 115 cm at 12:00 UTC on 2026-12-03.\n- \"At or below 115 cm\": Wins if the WSV PEGELONLINE water level reading (parameter W) for the Rhine gauge at Kaub (station number 25700100, UUID 1d26e504-7f9e-480a-b52c-5932be6549ab) strictly after 2026-11-27T16:03:55Z and at or before 2026-12-03T16:00:00Z records a value of 115 cm or less at 12:00 UTC on 2026-12-03.\n\nClarifications:\n- The measurement used is the official raw water-level value (W, in cm) published by PEGELONLINE for the Kaub gauge at exactly 12:00 UTC on 2026-12-03; if that exact timestamp is unavailable, the closest available reading within ±15 minutes of 12:00 UTC on that date is used.",
-    "dataSources": [
-      "https://pegelonline.wsv.de/gast/pegelinformationen?gewaesser=RHEIN&pegel=KAUB",
-      "https://pegelonline.wsv.de/webservices/rest-api/v2/stations/1d26e504-7f9e-480a-b52c-5932be6549ab/W/measurements.json"
-    ],
-    "raw": {
-      "address": "0x1caa8ede6a19d50c0984e0b6101ee1cf1be7035d",
-      "question": "Will the Rhine water level at Kaub (WSV Pegelonline, W) be above 115 cm at 12:00 UTC on Dec 3, 2026?",
-      "delphiUrl": "https://delphi.fyi/market/343ffcc3-98e7-43d3-b872-3bf4e40ab379",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 2,
-      "status": "open",
-      "odds": {
-        "yes": 0.323289,
-        "no": 0.676711
-      },
-      "closesAt": "2026-12-03T08:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-02T12:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "7891574",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:05:02.717Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Above 115 cm\": Wins if the WSV PEGELONLINE water level reading (parameter W) for the Rhine gauge at Kaub (station number 25700100, UUID 1d26e504-7f9e-480a-b52c-5932be6549ab) strictly after 2026-11-27T16:03:55Z and at or before 2026-12-03T16:00:00Z records a value strictly greater than 115 cm at 12:00 UTC on 2026-12-03.\n- \"At or below 115 cm\": Wins if the WSV PEGELONLINE water level reading (parameter W) for the Rhine gauge at Kaub (station number 25700100, UUID 1d26e504-7f9e-480a-b52c-5932be6549ab) strictly after 2026-11-27T16:03:55Z and at or before 2026-12-03T16:00:00Z records a value of 115 cm or less at 12:00 UTC on 2026-12-03.\n\nClarifications:\n- The measurement used is the official raw water-level value (W, in cm) published by PEGELONLINE for the Kaub gauge at exactly 12:00 UTC on 2026-12-03; if that exact timestamp is unavailable, the closest available reading within ±15 minutes of 12:00 UTC on that date is used.",
-      "dataSources": [
-        "https://pegelonline.wsv.de/gast/pegelinformationen?gewaesser=RHEIN&pegel=KAUB",
-        "https://pegelonline.wsv.de/webservices/rest-api/v2/stations/1d26e504-7f9e-480a-b52c-5932be6549ab/W/measurements.json"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0xda5d046f5bac4bbfa5abe32bc52787725548d4ee",
-    "question": "Will any IESG member record a DISCUSS on draft-ietf-mpls-mna-ioam in the IETF Datatracker by 2026-12-03 23:59 UTC?",
-    "status": "open",
-    "category": "releases_standards",
-    "yes": 0.395658,
-    "closeAt": "2026-12-03T12:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-02T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if at least one IESG member records a DISCUSS ballot position on draft-ietf-mpls-mna-ioam in the IETF Datatracker strictly after 2026-11-24T09:08:32.526Z and at or before 2026-12-03T20:00:00Z.\n- \"No\": Wins if no IESG member records a DISCUSS ballot position on draft-ietf-mpls-mna-ioam in the IETF Datatracker strictly after 2026-11-24T09:08:32.526Z and at or before 2026-12-03T20:00:00Z.\n\nClarifications:\n- A \"DISCUSS\" position is the formal IESG ballot position type labelled \"Discuss\" as displayed on the document's ballot page in the IETF Datatracker; a Discuss comment posted without a formal Discuss position does not qualify.",
-    "dataSources": [
-      "https://datatracker.ietf.org/doc/draft-ietf-mpls-mna-ioam/"
-    ],
-    "raw": {
-      "address": "0xda5d046f5bac4bbfa5abe32bc52787725548d4ee",
-      "question": "Will any IESG member record a DISCUSS on draft-ietf-mpls-mna-ioam in the IETF Datatracker by 2026-12-03 23:59 UTC?",
-      "delphiUrl": "https://delphi.fyi/market/95e72375-8fc1-4f02-af8a-d0172cd5f176",
-      "category": "releases_standards",
-      "marketTier": "B",
-      "wave": 1,
-      "status": "open",
-      "odds": {
-        "yes": 0.395658,
-        "no": 0.604342
-      },
-      "closesAt": "2026-12-03T12:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-02T12:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "11775738",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if at least one IESG member records a DISCUSS ballot position on draft-ietf-mpls-mna-ioam in the IETF Datatracker strictly after 2026-11-24T09:08:32.526Z and at or before 2026-12-03T20:00:00Z.\n- \"No\": Wins if no IESG member records a DISCUSS ballot position on draft-ietf-mpls-mna-ioam in the IETF Datatracker strictly after 2026-11-24T09:08:32.526Z and at or before 2026-12-03T20:00:00Z.\n\nClarifications:\n- A \"DISCUSS\" position is the formal IESG ballot position type labelled \"Discuss\" as displayed on the document's ballot page in the IETF Datatracker; a Discuss comment posted without a formal Discuss position does not qualify.",
-      "dataSources": [
-        "https://datatracker.ietf.org/doc/draft-ietf-mpls-mna-ioam/"
-      ],
-      "settled": null,
-      "categoryLabel": "Releases and standards"
-    }
-  },
-  {
-    "address": "0xc7f86bbf5c3e046906ee01778e3f2a2330cf3d77",
-    "question": "Will the USDM map valid Dec 1, 2026 show 61.5%+ of Oklahoma in severe drought (D2+)?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.505008,
-    "closeAt": "2026-12-03T12:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-02T13:30:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the USDM map with a valid date of December 1, 2026 shows that 61.5% or more of Oklahoma's total area is classified as D2 (Severe Drought) or higher (D2+), based on the percent-area statistics published by the U.S. Drought Monitor for Oklahoma, strictly after 2026-11-27T16:06:13.430Z and at or before 2026-12-03T20:00:00.000Z.\n- \"No\": Wins if the USDM map with a valid date of December 1, 2026 shows that less than 61.5% of Oklahoma's total area is classified as D2 or higher (D2+), based on the percent-area statistics published by the U.S. Drought Monitor for Oklahoma, strictly after 2026-11-27T16:06:13.430Z and at or before 2026-12-03T20:00:00.000Z.\n\nClarifications:\n- The relevant figure is the cumulative percent area of Oklahoma in D2+, meaning the sum of D2 (Severe Drought), D3 (Extreme Drought), and D4 (Exceptional Drought) categories as reported in the USDM tabular statistics for the map valid December 1, 2026, which is released on Thursday, December 4, 2026 (or December 3, 2026 if that is the release Thursday), with data valid through Tuesday at 7 a.m. Eastern. The map valid date — not the release date — must be December 1, 2026.",
-    "dataSources": [
-      "https://droughtmonitor.unl.edu/CurrentMap/StateDroughtMonitor.aspx?OK",
-      "https://droughtmonitor.unl.edu/Data/DataDownload/ComprehensiveStatistics.aspx",
-      "https://www.drought.gov/states/oklahoma"
-    ],
-    "raw": {
-      "address": "0xc7f86bbf5c3e046906ee01778e3f2a2330cf3d77",
-      "question": "Will the USDM map valid Dec 1, 2026 show 61.5%+ of Oklahoma in severe drought (D2+)?",
-      "delphiUrl": "https://delphi.fyi/market/c2c22eba-c848-4546-a527-1baf0b89b99e",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 2,
-      "status": "open",
-      "odds": {
-        "yes": 0.505008,
-        "no": 0.494992
-      },
-      "closesAt": "2026-12-03T12:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-02T13:30:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "15181890",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:07:35.134Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the USDM map with a valid date of December 1, 2026 shows that 61.5% or more of Oklahoma's total area is classified as D2 (Severe Drought) or higher (D2+), based on the percent-area statistics published by the U.S. Drought Monitor for Oklahoma, strictly after 2026-11-27T16:06:13.430Z and at or before 2026-12-03T20:00:00.000Z.\n- \"No\": Wins if the USDM map with a valid date of December 1, 2026 shows that less than 61.5% of Oklahoma's total area is classified as D2 or higher (D2+), based on the percent-area statistics published by the U.S. Drought Monitor for Oklahoma, strictly after 2026-11-27T16:06:13.430Z and at or before 2026-12-03T20:00:00.000Z.\n\nClarifications:\n- The relevant figure is the cumulative percent area of Oklahoma in D2+, meaning the sum of D2 (Severe Drought), D3 (Extreme Drought), and D4 (Exceptional Drought) categories as reported in the USDM tabular statistics for the map valid December 1, 2026, which is released on Thursday, December 4, 2026 (or December 3, 2026 if that is the release Thursday), with data valid through Tuesday at 7 a.m. Eastern. The map valid date — not the release date — must be December 1, 2026.",
-      "dataSources": [
-        "https://droughtmonitor.unl.edu/CurrentMap/StateDroughtMonitor.aspx?OK",
-        "https://droughtmonitor.unl.edu/Data/DataDownload/ComprehensiveStatistics.aspx",
-        "https://www.drought.gov/states/oklahoma"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0x42fdc3fb099766fd01289f215cd399146e1f224e",
-    "question": "After Game 8 (Dec 3, 2026), will Sindarov have strictly more points than Gukesh in the 2026 FIDE World Championship?",
-    "status": "open",
-    "category": "niche_communities",
-    "yes": 0.962176,
-    "closeAt": "2026-12-03T13:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-02T13:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Sindarov's cumulative score is strictly greater than Gukesh's cumulative score in the 2026 FIDE World Championship after Game 8 has been completed, with Game 8 completed strictly after 2026-11-24T09:09:06.017Z and the result confirmed at or before 2026-12-04T03:00:00.000Z.\n- \"No\": Wins if Sindarov's cumulative score is equal to or less than Gukesh's cumulative score in the 2026 FIDE World Championship after Game 8 has been completed, with Game 8 completed strictly after 2026-11-24T09:09:06.017Z and the result confirmed at or before 2026-12-04T03:00:00.000Z.\n\nClarifications:\n- Cumulative score is calculated using standard FIDE match scoring: 1 point for a win, 0.5 points for a draw, and 0 points for a loss, summed across all games from Game 1 through Game 8 inclusive.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-03T21:00:00.000Z to 2026-12-04T03:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
-    "dataSources": [
-      "https://worldchampionship.fide.com/",
-      "https://www.chess.com/events/2026-fide-chess-world-championship/games",
-      "https://www.fide.com/"
-    ],
-    "raw": {
-      "address": "0x42fdc3fb099766fd01289f215cd399146e1f224e",
-      "question": "After Game 8 (Dec 3, 2026), will Sindarov have strictly more points than Gukesh in the 2026 FIDE World Championship?",
-      "delphiUrl": "https://delphi.fyi/market/504e6681-752b-4f09-9893-b6a8db54332e",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 1,
-      "status": "open",
-      "odds": {
-        "yes": 0.962176,
-        "no": 0.037824
-      },
-      "closesAt": "2026-12-03T13:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-02T13:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "12601310",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Sindarov's cumulative score is strictly greater than Gukesh's cumulative score in the 2026 FIDE World Championship after Game 8 has been completed, with Game 8 completed strictly after 2026-11-24T09:09:06.017Z and the result confirmed at or before 2026-12-04T03:00:00.000Z.\n- \"No\": Wins if Sindarov's cumulative score is equal to or less than Gukesh's cumulative score in the 2026 FIDE World Championship after Game 8 has been completed, with Game 8 completed strictly after 2026-11-24T09:09:06.017Z and the result confirmed at or before 2026-12-04T03:00:00.000Z.\n\nClarifications:\n- Cumulative score is calculated using standard FIDE match scoring: 1 point for a win, 0.5 points for a draw, and 0 points for a loss, summed across all games from Game 1 through Game 8 inclusive.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-03T21:00:00.000Z to 2026-12-04T03:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
-      "dataSources": [
-        "https://worldchampionship.fide.com/",
-        "https://www.chess.com/events/2026-fide-chess-world-championship/games",
-        "https://www.fide.com/"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0xa96dc716066329d666f3c50e6d8f71c701347296",
-    "question": "Will \"Yi-Chia Chen @ Fields Model\" rank 1st on the ARC-AGI-3 Kaggle final private leaderboard (ARC Prize 2026), announced Dec 4, 2026?",
-    "status": "open",
-    "category": "niche_communities",
-    "yes": 0.478648,
-    "closeAt": "2026-12-03T18:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-02T18:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the ARC Prize 2026 final private leaderboard for the ARC-AGI-3 Kaggle competition, published strictly after 2026-11-24T09:09:23.537Z and at or before 2026-12-04T23:00:00.000Z, shows the team entry named \"Yi-Chia Chen @ Fields Model\" ranked 1st.\n- \"No\": Wins if the ARC Prize 2026 final private leaderboard for the ARC-AGI-3 Kaggle competition, published strictly after 2026-11-24T09:09:23.537Z and at or before 2026-12-04T23:00:00.000Z, shows any team other than \"Yi-Chia Chen @ Fields Model\" ranked 1st.\n\nClarifications:\n- The final private leaderboard is the definitive ranking used to determine winners per competition rules; the public leaderboard is not used for settlement. If a team is disqualified after initially ranking 1st, the next eligible team at rank 1 is used.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-04T02:00:00.000Z to 2026-12-04T23:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
-    "dataSources": [
-      "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard",
-      "https://arcprize.org/competitions/2026"
-    ],
-    "raw": {
-      "address": "0xa96dc716066329d666f3c50e6d8f71c701347296",
-      "question": "Will \"Yi-Chia Chen @ Fields Model\" rank 1st on the ARC-AGI-3 Kaggle final private leaderboard (ARC Prize 2026), announced Dec 4, 2026?",
-      "delphiUrl": "https://delphi.fyi/market/ab31b917-9289-4a1c-be25-978581b8a97a",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 1,
-      "status": "open",
-      "odds": {
-        "yes": 0.478648,
-        "no": 0.521352
-      },
-      "closesAt": "2026-12-03T18:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-02T18:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "17141084",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the ARC Prize 2026 final private leaderboard for the ARC-AGI-3 Kaggle competition, published strictly after 2026-11-24T09:09:23.537Z and at or before 2026-12-04T23:00:00.000Z, shows the team entry named \"Yi-Chia Chen @ Fields Model\" ranked 1st.\n- \"No\": Wins if the ARC Prize 2026 final private leaderboard for the ARC-AGI-3 Kaggle competition, published strictly after 2026-11-24T09:09:23.537Z and at or before 2026-12-04T23:00:00.000Z, shows any team other than \"Yi-Chia Chen @ Fields Model\" ranked 1st.\n\nClarifications:\n- The final private leaderboard is the definitive ranking used to determine winners per competition rules; the public leaderboard is not used for settlement. If a team is disqualified after initially ranking 1st, the next eligible team at rank 1 is used.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-04T02:00:00.000Z to 2026-12-04T23:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
-      "dataSources": [
-        "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard",
-        "https://arcprize.org/competitions/2026"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0x04442be66b75030e192651cafc4aaf7426182164",
-    "question": "Will PSA report Philippine Nov 2026 headline inflation at ≥7.8% in its Dec 4, 2026 release?",
-    "status": "open",
-    "category": "official_statistics",
-    "yes": 0.474726,
-    "closeAt": "2026-12-03T20:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-03T00:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Philippine Statistics Authority (PSA) Summary Inflation Report for November 2026, published strictly after 2026-11-27T16:02:14.019Z and at or before 2026-12-04T04:00:00.000Z, states the national headline (all-items, all-income households) year-on-year inflation rate for November 2026 at 7.8 percent or higher.\n- \"No\": Wins if the PSA Summary Inflation Report for November 2026, published strictly after 2026-11-27T16:02:14.019Z and at or before 2026-12-04T04:00:00.000Z, states the national headline year-on-year inflation rate for November 2026 below 7.8 percent.\n\nClarifications:\n- The reference figure is the national headline (all-items, all income households) year-on-year CPI inflation rate (2018=100) for November 2026 as reported in the PSA's official Summary Inflation Report released on or around December 4, 2026; regional, bottom-30%, or core inflation figures are not used.",
-    "dataSources": [
-      "https://psa.gov.ph/price-indices/cpi-ir"
-    ],
-    "raw": {
-      "address": "0x04442be66b75030e192651cafc4aaf7426182164",
-      "question": "Will PSA report Philippine Nov 2026 headline inflation at ≥7.8% in its Dec 4, 2026 release?",
-      "delphiUrl": "https://delphi.fyi/market/917a20da-d924-4c74-b2b1-1b000ef76982",
-      "category": "official_statistics",
-      "marketTier": "A",
-      "wave": 2,
-      "status": "open",
-      "odds": {
-        "yes": 0.474726,
-        "no": 0.525274
-      },
-      "closesAt": "2026-12-03T20:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-03T00:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "18434485",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:03:09.772Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Philippine Statistics Authority (PSA) Summary Inflation Report for November 2026, published strictly after 2026-11-27T16:02:14.019Z and at or before 2026-12-04T04:00:00.000Z, states the national headline (all-items, all-income households) year-on-year inflation rate for November 2026 at 7.8 percent or higher.\n- \"No\": Wins if the PSA Summary Inflation Report for November 2026, published strictly after 2026-11-27T16:02:14.019Z and at or before 2026-12-04T04:00:00.000Z, states the national headline year-on-year inflation rate for November 2026 below 7.8 percent.\n\nClarifications:\n- The reference figure is the national headline (all-items, all income households) year-on-year CPI inflation rate (2018=100) for November 2026 as reported in the PSA's official Summary Inflation Report released on or around December 4, 2026; regional, bottom-30%, or core inflation figures are not used.",
-      "dataSources": [
-        "https://psa.gov.ph/price-indices/cpi-ir"
-      ],
-      "settled": null,
-      "categoryLabel": "Official statistics"
-    }
-  },
-  {
     "address": "0x96fd040517bbf73b2980e700e9a164d6efe672ec",
     "question": "Will Statistics Canada report a November 2026 unemployment rate of ≥6.8% in its Labour Force Survey on Dec 4, 2026?",
     "status": "open",
     "category": "official_statistics",
-    "yes": 0.255396,
+    "yes": 0.228405,
     "closeAt": "2026-12-04T12:30:00.000Z",
     "evidenceCutoffAt": "2026-12-03T12:30:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥6.8%\": Wins if the Statistics Canada Labour Force Survey release published strictly after 2026-11-24T09:53:54.380Z and at or before 2026-12-04T20:30:00.000Z reports the seasonally adjusted national unemployment rate for November 2026 as 6.8% or higher.\n- \"No, below 6.8%\": Wins if the Statistics Canada Labour Force Survey release published strictly after 2026-11-24T09:53:54.380Z and at or before 2026-12-04T20:30:00.000Z reports the seasonally adjusted national unemployment rate for November 2026 as lower than 6.8%.\n\nClarifications:\n- The relevant figure is the seasonally adjusted Canada-wide unemployment rate for November 2026, as reported in Statistics Canada's official Labour Force Survey release scheduled for December 4, 2026 (released at 8:30 a.m. ET).",
@@ -297,8 +21,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.255396,
-        "no": 0.744604
+        "yes": 0.228405,
+        "no": 0.771595
       },
       "closesAt": "2026-12-04T12:30:00.000Z",
       "evidenceCutoffAt": "2026-12-03T12:30:00.000Z",
@@ -306,7 +30,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "19392267",
         "settlement": "30000000"
@@ -326,7 +50,7 @@
     "question": "Will the BLS Employment Situation for Nov 2026 (Dec 4) report a first-print NFP change of +90,000 or more?",
     "status": "open",
     "category": "controls",
-    "yes": 0.584874,
+    "yes": 0.604797,
     "closeAt": "2026-12-04T12:30:00.000Z",
     "evidenceCutoffAt": "2026-12-03T12:30:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes, +90,000 or more\": Wins if the BLS Employment Situation news release for November 2026, published strictly after 2026-11-24T09:10:01.801Z and at or before 2026-12-04T20:30:00.000Z, reports a first-print total nonfarm payroll (NFP) change of +90,000 or greater.\n- \"No, below +90,000\": Wins if the BLS Employment Situation news release for November 2026, published strictly after 2026-11-24T09:10:01.801Z and at or before 2026-12-04T20:30:00.000Z, reports a first-print total nonfarm payroll (NFP) change of less than +90,000 (including any negative or zero figure).\n\nClarifications:\n- The NFP figure used is the total nonfarm payroll employment change as stated in the initial (\"first-print\") release of the November 2026 Employment Situation report; subsequent revisions to this figure are not considered.",
@@ -343,8 +67,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.584874,
-        "no": 0.415126
+        "yes": 0.604797,
+        "no": 0.395203
       },
       "closesAt": "2026-12-04T12:30:00.000Z",
       "evidenceCutoffAt": "2026-12-03T12:30:00.000Z",
@@ -352,7 +76,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "20000000",
         "settlement": "30000000"
@@ -372,7 +96,7 @@
     "question": "Will at least 236 deputies vote in favor of Poland's 2027 budget bill in the Sejm's third-reading vote on Dec 4, 2026, per sejm.gov.pl?",
     "status": "open",
     "category": "votes_government",
-    "yes": 0.592407,
+    "yes": 0.603625,
     "closeAt": "2026-12-04T20:00:00.000Z",
     "evidenceCutoffAt": "2026-12-03T08:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official vote tally published on sejm.gov.pl for the third-reading vote on Poland's 2027 budget bill, held strictly after 2026-11-27T16:58:48.938Z and at or before 2026-12-05T04:00:00.000Z, shows 236 or more deputies voting in favor (głosowało \"Za\").\n- \"No\": Wins if the official vote tally published on sejm.gov.pl for the third-reading vote on Poland's 2027 budget bill, held strictly after 2026-11-27T16:58:48.938Z and at or before 2026-12-05T04:00:00.000Z, shows fewer than 236 deputies voting in favor (głosowało \"Za\"), or if the vote does not take place within that interval.\n\nClarifications:\n- The number of deputies voting in favor refers to the \"Za\" count in the electronic voting record for the specific third-reading (trzecie czytanie) vote on the 2027 budget bill (ustawa budżetowa na rok 2027) as recorded in the Sejm's official voting system.",
@@ -388,8 +112,8 @@
       "wave": 2,
       "status": "open",
       "odds": {
-        "yes": 0.592407,
-        "no": 0.407593
+        "yes": 0.603625,
+        "no": 0.396375
       },
       "closesAt": "2026-12-04T20:00:00.000Z",
       "evidenceCutoffAt": "2026-12-03T08:00:00.000Z",
@@ -397,9 +121,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "16085589",
+        "judgement": "15629834",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:59:53.409Z",
@@ -416,7 +140,7 @@
     "question": "Will Central Park's minimum temperature on Dec 4, 2026 be 46°F or higher per the NWS Daily Climatological Report for NYC?",
     "status": "open",
     "category": "weather_energy_crops",
-    "yes": 0.41538,
+    "yes": 0.392264,
     "closeAt": "2026-12-05T09:00:00.000Z",
     "evidenceCutoffAt": "2026-12-03T05:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes, 46°F or higher\": Wins if the NWS Daily Climatological Report (CLI) for Central Park, NY covering December 4, 2026 — issued strictly after 2026-11-27T16:07:35.400Z and at or before 2026-12-05T17:00:00Z — reports a minimum temperature of 46°F or higher for that date.\n- \"No, below 46°F\": Wins if the NWS Daily Climatological Report (CLI) for Central Park, NY covering December 4, 2026 — issued strictly after 2026-11-27T16:07:35.400Z and at or before 2026-12-05T17:00:00Z — reports a minimum temperature below 46°F for that date.\n\nClarifications:\n- The authoritative value is the MINIMUM temperature (°F) for December 4, 2026 as recorded in the final (approximately 1:30 AM EST) CLI issuance covering that full calendar day, not the preliminary afternoon issuance.",
@@ -433,8 +157,8 @@
       "wave": 2,
       "status": "open",
       "odds": {
-        "yes": 0.41538,
-        "no": 0.58462
+        "yes": 0.392264,
+        "no": 0.607736
       },
       "closesAt": "2026-12-05T09:00:00.000Z",
       "evidenceCutoffAt": "2026-12-03T05:00:00.000Z",
@@ -490,7 +214,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17750006",
+        "judgement": "17356243",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:55:11.076Z",
@@ -583,7 +307,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "11903094",
+        "judgement": "11606883",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -648,7 +372,7 @@
     "question": "Will Lando Norris finish ahead of George Russell in the 2026 F1 drivers' standings on formula1.com after the Dec 6 Abu Dhabi GP?",
     "status": "open",
     "category": "niche_communities",
-    "yes": 0.533281,
+    "yes": 0.52272,
     "closeAt": "2026-12-06T12:30:00.000Z",
     "evidenceCutoffAt": "2026-12-05T13:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes, Norris ahead\": Wins if, in the 2026 F1 Drivers' Championship standings published on formula1.com after the Abu Dhabi Grand Prix concludes strictly after 2026-11-27T16:11:38.260Z and at or before 2026-12-06T20:30:00.000Z, Lando Norris holds a higher championship position (i.e. more points, or equal points but ranked above by the official F1 tie-breaking rules) than George Russell.\n- \"No, Russell ahead or equal\": Wins if, in the 2026 F1 Drivers' Championship standings published on formula1.com after the Abu Dhabi Grand Prix concludes strictly after 2026-11-27T16:11:38.260Z and at or before 2026-12-06T20:30:00.000Z, George Russell holds a higher championship position than Lando Norris, or both drivers are ranked equally by the official F1 tie-breaking rules.\n\nClarifications:\n- Championship position is determined by the final points total and, in the event of a tie, by the official FIA Formula One tie-breaking rules (most wins, then most second places, etc.) as reflected in the standings published on formula1.com after the Abu Dhabi Grand Prix.",
@@ -664,8 +388,8 @@
       "wave": 2,
       "status": "open",
       "odds": {
-        "yes": 0.533281,
-        "no": 0.466719
+        "yes": 0.52272,
+        "no": 0.47728
       },
       "closesAt": "2026-12-06T12:30:00.000Z",
       "evidenceCutoffAt": "2026-12-05T13:00:00.000Z",
@@ -720,7 +444,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "20000000",
+        "judgement": "19014851",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:55:08.923Z",
@@ -950,7 +674,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "15937591",
+        "judgement": "15448676",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:17:03.126Z",
@@ -997,7 +721,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17270828",
+        "judgement": "10873885",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:55:05.683Z",
@@ -1137,7 +861,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "19472284",
+        "judgement": "18914781",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:20:21.943Z",
@@ -1230,7 +954,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "19067763",
+        "judgement": "18538512",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:22:24.658Z",
@@ -1294,7 +1018,7 @@
     "question": "Will NWS gauge CIRI2 (Ohio R. at Cairo, IL) read ≥17.5 ft at 12:00 UTC on Dec 8, 2026?",
     "status": "open",
     "category": "weather_energy_crops",
-    "yes": 0.665883,
+    "yes": 0.73696,
     "closeAt": "2026-12-08T09:00:00.000Z",
     "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥17.5 ft\": Wins if the NWS gauge CIRI2 (Ohio River at Cairo, IL) official observed stage reading at 12:00 UTC on 2026-12-08 is greater than or equal to 17.5 ft, provided that reading is published strictly after 2026-12-02T12:08:26.717Z and at or before 2026-12-08T17:00:00Z.\n- \"No, below 17.5 ft\": Wins if the NWS gauge CIRI2 (Ohio River at Cairo, IL) official observed stage reading at 12:00 UTC on 2026-12-08 is strictly less than 17.5 ft, provided that reading is published strictly after 2026-12-02T12:08:26.717Z and at or before 2026-12-08T17:00:00Z.\n\nClarifications:\n- The stage reading used for settlement is the officially recorded gauge height (in feet) for CIRI2 at the 12:00 UTC observation on 2026-12-08. If the exact 12:00 UTC observation is unavailable, the nearest available observation within 30 minutes of 12:00 UTC on that date is used. Times shown in CST/CDT on source pages should be converted to UTC (CST = UTC−6; CDT = UTC−5).",
@@ -1310,8 +1034,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.665883,
-        "no": 0.334117
+        "yes": 0.73696,
+        "no": 0.26304
       },
       "closesAt": "2026-12-08T09:00:00.000Z",
       "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
@@ -1321,7 +1045,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "18785307",
+        "judgement": "18334230",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:55:04.607Z",
@@ -1411,7 +1135,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16257661",
+        "judgement": "15617560",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -1505,7 +1229,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "19125802",
+        "judgement": "18692398",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:55:02.451Z",
@@ -1551,7 +1275,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "18888548",
+        "judgement": "17079041",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:54:54.914Z",
@@ -1644,7 +1368,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "18942873",
+        "judgement": "18130133",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:55:03.530Z",
@@ -1785,7 +1509,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "14526184",
+        "judgement": "14041373",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -2015,7 +1739,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "15249455",
+        "judgement": "14379798",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -2112,7 +1836,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "13281239",
+        "judgement": "12330366",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:29:43.526Z",
@@ -2204,7 +1928,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16885183",
+        "judgement": "15027107",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:34:55.086Z",
@@ -2250,7 +1974,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "19532964",
+        "judgement": "17559491",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:55:00.297Z",
@@ -2295,7 +2019,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16924660",
+        "judgement": "16248171",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:54:58.144Z",
@@ -2341,7 +2065,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17709551",
+        "judgement": "16875432",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:54:57.068Z",
@@ -2435,7 +2159,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "8597138",
+        "judgement": "6624975",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:54:59.222Z",
@@ -2483,7 +2207,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "12740022",
+        "judgement": "7390284",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -2577,7 +2301,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "14610201",
+        "judgement": "13473799",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:41:16.924Z",
@@ -2626,7 +2350,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "15535158",
+        "judgement": "14770226",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:43:05.844Z",
@@ -2674,7 +2398,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16474059",
+        "judgement": "15568302",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:39:03.000Z",
@@ -2721,7 +2445,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17643341",
+        "judgement": "16907713",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:45:08.158Z",
@@ -2770,7 +2494,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "10812163",
+        "judgement": "8485862",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:46:03.345Z",
@@ -2916,7 +2640,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "14203488",
+        "judgement": "13572997",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:55:17.551Z",
@@ -2962,7 +2686,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "14708253",
+        "judgement": "14282341",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:58:21.262Z",
@@ -3010,7 +2734,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "15655456",
+        "judgement": "15191200",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -3074,49 +2798,95 @@
     }
   },
   {
-    "address": "0x48c2f4d761be00f8d9342a7de34d54673c506631",
-    "question": "Will TurkStat report Turkey's annual CPI inflation for November 2026 at 30.00% or higher on Dec 3, 2026?",
+    "address": "0x1caa8ede6a19d50c0984e0b6101ee1cf1be7035d",
+    "question": "Will the Rhine water level at Kaub (WSV Pegelonline, W) be above 115 cm at 12:00 UTC on Dec 3, 2026?",
     "status": "awaiting_settlement",
-    "category": "official_statistics",
-    "yes": 0.674138,
-    "closeAt": "2026-12-03T05:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-02T05:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, 30.00% or higher\": Wins if TurkStat's official November 2026 annual CPI inflation figure, published strictly after 2026-11-24T09:08:08.483Z and at or before 2026-12-03T13:00:00.000Z, is 30.00% or higher.\n- \"No, below 30.00%\": Wins if TurkStat's official November 2026 annual CPI inflation figure, published strictly after 2026-11-24T09:08:08.483Z and at or before 2026-12-03T13:00:00.000Z, is strictly below 30.00%.\n\nClarifications:\n- The figure used is TurkStat's official year-over-year (annual) CPI change for November 2026, as released in TurkStat's Consumer Price Index press release on or around December 3, 2026.",
+    "category": "weather_energy_crops",
+    "yes": 0.323289,
+    "closeAt": "2026-12-03T08:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-02T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Above 115 cm\": Wins if the WSV PEGELONLINE water level reading (parameter W) for the Rhine gauge at Kaub (station number 25700100, UUID 1d26e504-7f9e-480a-b52c-5932be6549ab) strictly after 2026-11-27T16:03:55Z and at or before 2026-12-03T16:00:00Z records a value strictly greater than 115 cm at 12:00 UTC on 2026-12-03.\n- \"At or below 115 cm\": Wins if the WSV PEGELONLINE water level reading (parameter W) for the Rhine gauge at Kaub (station number 25700100, UUID 1d26e504-7f9e-480a-b52c-5932be6549ab) strictly after 2026-11-27T16:03:55Z and at or before 2026-12-03T16:00:00Z records a value of 115 cm or less at 12:00 UTC on 2026-12-03.\n\nClarifications:\n- The measurement used is the official raw water-level value (W, in cm) published by PEGELONLINE for the Kaub gauge at exactly 12:00 UTC on 2026-12-03; if that exact timestamp is unavailable, the closest available reading within ±15 minutes of 12:00 UTC on that date is used.",
     "dataSources": [
-      "https://veriportali.tuik.gov.tr/en/",
-      "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Statistics/Inflation+Data/Consumer+Prices"
+      "https://pegelonline.wsv.de/gast/pegelinformationen?gewaesser=RHEIN&pegel=KAUB",
+      "https://pegelonline.wsv.de/webservices/rest-api/v2/stations/1d26e504-7f9e-480a-b52c-5932be6549ab/W/measurements.json"
     ],
     "raw": {
-      "address": "0x48c2f4d761be00f8d9342a7de34d54673c506631",
-      "question": "Will TurkStat report Turkey's annual CPI inflation for November 2026 at 30.00% or higher on Dec 3, 2026?",
-      "delphiUrl": "https://delphi.fyi/market/19257fb7-bb6b-4429-8026-ac62721d2fbc",
-      "category": "official_statistics",
+      "address": "0x1caa8ede6a19d50c0984e0b6101ee1cf1be7035d",
+      "question": "Will the Rhine water level at Kaub (WSV Pegelonline, W) be above 115 cm at 12:00 UTC on Dec 3, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/343ffcc3-98e7-43d3-b872-3bf4e40ab379",
+      "category": "weather_energy_crops",
       "marketTier": "A",
-      "wave": 1,
+      "wave": 2,
       "status": "awaiting_settlement",
       "odds": {
-        "yes": 0.674138,
-        "no": 0.325862
+        "yes": 0.323289,
+        "no": 0.676711
       },
-      "closesAt": "2026-12-03T05:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-02T05:00:00.000Z",
+      "closesAt": "2026-12-03T08:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-02T12:00:00.000Z",
       "pots": {
         "judgement": "20000000",
         "settlement": "30000000"
       },
       "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "16822829",
+        "judgement": "7891574",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-11-27T16:05:02.717Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Above 115 cm\": Wins if the WSV PEGELONLINE water level reading (parameter W) for the Rhine gauge at Kaub (station number 25700100, UUID 1d26e504-7f9e-480a-b52c-5932be6549ab) strictly after 2026-11-27T16:03:55Z and at or before 2026-12-03T16:00:00Z records a value strictly greater than 115 cm at 12:00 UTC on 2026-12-03.\n- \"At or below 115 cm\": Wins if the WSV PEGELONLINE water level reading (parameter W) for the Rhine gauge at Kaub (station number 25700100, UUID 1d26e504-7f9e-480a-b52c-5932be6549ab) strictly after 2026-11-27T16:03:55Z and at or before 2026-12-03T16:00:00Z records a value of 115 cm or less at 12:00 UTC on 2026-12-03.\n\nClarifications:\n- The measurement used is the official raw water-level value (W, in cm) published by PEGELONLINE for the Kaub gauge at exactly 12:00 UTC on 2026-12-03; if that exact timestamp is unavailable, the closest available reading within ±15 minutes of 12:00 UTC on that date is used.",
+      "dataSources": [
+        "https://pegelonline.wsv.de/gast/pegelinformationen?gewaesser=RHEIN&pegel=KAUB",
+        "https://pegelonline.wsv.de/webservices/rest-api/v2/stations/1d26e504-7f9e-480a-b52c-5932be6549ab/W/measurements.json"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0xa96dc716066329d666f3c50e6d8f71c701347296",
+    "question": "Will \"Yi-Chia Chen @ Fields Model\" rank 1st on the ARC-AGI-3 Kaggle final private leaderboard (ARC Prize 2026), announced Dec 4, 2026?",
+    "status": "awaiting_settlement",
+    "category": "niche_communities",
+    "yes": 0.478648,
+    "closeAt": "2026-12-03T18:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-02T18:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the ARC Prize 2026 final private leaderboard for the ARC-AGI-3 Kaggle competition, published strictly after 2026-11-24T09:09:23.537Z and at or before 2026-12-04T23:00:00.000Z, shows the team entry named \"Yi-Chia Chen @ Fields Model\" ranked 1st.\n- \"No\": Wins if the ARC Prize 2026 final private leaderboard for the ARC-AGI-3 Kaggle competition, published strictly after 2026-11-24T09:09:23.537Z and at or before 2026-12-04T23:00:00.000Z, shows any team other than \"Yi-Chia Chen @ Fields Model\" ranked 1st.\n\nClarifications:\n- The final private leaderboard is the definitive ranking used to determine winners per competition rules; the public leaderboard is not used for settlement. If a team is disqualified after initially ranking 1st, the next eligible team at rank 1 is used.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-04T02:00:00.000Z to 2026-12-04T23:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
+    "dataSources": [
+      "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard",
+      "https://arcprize.org/competitions/2026"
+    ],
+    "raw": {
+      "address": "0xa96dc716066329d666f3c50e6d8f71c701347296",
+      "question": "Will \"Yi-Chia Chen @ Fields Model\" rank 1st on the ARC-AGI-3 Kaggle final private leaderboard (ARC Prize 2026), announced Dec 4, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/ab31b917-9289-4a1c-be25-978581b8a97a",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 1,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.478648,
+        "no": 0.521352
+      },
+      "closesAt": "2026-12-03T18:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-02T18:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "17141084",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, 30.00% or higher\": Wins if TurkStat's official November 2026 annual CPI inflation figure, published strictly after 2026-11-24T09:08:08.483Z and at or before 2026-12-03T13:00:00.000Z, is 30.00% or higher.\n- \"No, below 30.00%\": Wins if TurkStat's official November 2026 annual CPI inflation figure, published strictly after 2026-11-24T09:08:08.483Z and at or before 2026-12-03T13:00:00.000Z, is strictly below 30.00%.\n\nClarifications:\n- The figure used is TurkStat's official year-over-year (annual) CPI change for November 2026, as released in TurkStat's Consumer Price Index press release on or around December 3, 2026.",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the ARC Prize 2026 final private leaderboard for the ARC-AGI-3 Kaggle competition, published strictly after 2026-11-24T09:09:23.537Z and at or before 2026-12-04T23:00:00.000Z, shows the team entry named \"Yi-Chia Chen @ Fields Model\" ranked 1st.\n- \"No\": Wins if the ARC Prize 2026 final private leaderboard for the ARC-AGI-3 Kaggle competition, published strictly after 2026-11-24T09:09:23.537Z and at or before 2026-12-04T23:00:00.000Z, shows any team other than \"Yi-Chia Chen @ Fields Model\" ranked 1st.\n\nClarifications:\n- The final private leaderboard is the definitive ranking used to determine winners per competition rules; the public leaderboard is not used for settlement. If a team is disqualified after initially ranking 1st, the next eligible team at rank 1 is used.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-04T02:00:00.000Z to 2026-12-04T23:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
       "dataSources": [
-        "https://veriportali.tuik.gov.tr/en/",
-        "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Statistics/Inflation+Data/Consumer+Prices"
+        "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard",
+        "https://arcprize.org/competitions/2026"
       ],
       "settled": null,
-      "categoryLabel": "Official statistics"
+      "categoryLabel": "Niche communities"
     }
   },
   {
@@ -3381,6 +3151,266 @@
         "settlementPaid": "18728940"
       },
       "categoryLabel": "Local-language sources"
+    }
+  },
+  {
+    "address": "0x48c2f4d761be00f8d9342a7de34d54673c506631",
+    "question": "Will TurkStat report Turkey's annual CPI inflation for November 2026 at 30.00% or higher on Dec 3, 2026?",
+    "status": "settled",
+    "category": "official_statistics",
+    "yes": 0.674138,
+    "closeAt": "2026-12-03T05:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-02T05:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, 30.00% or higher\": Wins if TurkStat's official November 2026 annual CPI inflation figure, published strictly after 2026-11-24T09:08:08.483Z and at or before 2026-12-03T13:00:00.000Z, is 30.00% or higher.\n- \"No, below 30.00%\": Wins if TurkStat's official November 2026 annual CPI inflation figure, published strictly after 2026-11-24T09:08:08.483Z and at or before 2026-12-03T13:00:00.000Z, is strictly below 30.00%.\n\nClarifications:\n- The figure used is TurkStat's official year-over-year (annual) CPI change for November 2026, as released in TurkStat's Consumer Price Index press release on or around December 3, 2026.",
+    "dataSources": [
+      "https://veriportali.tuik.gov.tr/en/",
+      "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Statistics/Inflation+Data/Consumer+Prices"
+    ],
+    "raw": {
+      "address": "0x48c2f4d761be00f8d9342a7de34d54673c506631",
+      "question": "Will TurkStat report Turkey's annual CPI inflation for November 2026 at 30.00% or higher on Dec 3, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/19257fb7-bb6b-4429-8026-ac62721d2fbc",
+      "category": "official_statistics",
+      "marketTier": "A",
+      "wave": 1,
+      "status": "settled",
+      "odds": {
+        "yes": 0.674138,
+        "no": 0.325862
+      },
+      "closesAt": "2026-12-03T05:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-02T05:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "16822829",
+        "settlement": "19582491"
+      },
+      "listedAt": "2026-11-24T11:16:12.390Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, 30.00% or higher\": Wins if TurkStat's official November 2026 annual CPI inflation figure, published strictly after 2026-11-24T09:08:08.483Z and at or before 2026-12-03T13:00:00.000Z, is 30.00% or higher.\n- \"No, below 30.00%\": Wins if TurkStat's official November 2026 annual CPI inflation figure, published strictly after 2026-11-24T09:08:08.483Z and at or before 2026-12-03T13:00:00.000Z, is strictly below 30.00%.\n\nClarifications:\n- The figure used is TurkStat's official year-over-year (annual) CPI change for November 2026, as released in TurkStat's Consumer Price Index press release on or around December 3, 2026.",
+      "dataSources": [
+        "https://veriportali.tuik.gov.tr/en/",
+        "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Statistics/Inflation+Data/Consumer+Prices"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 1415,
+        "accepted": 244,
+        "judgementPaid": "3177171",
+        "settlementPaid": "10417509"
+      },
+      "categoryLabel": "Official statistics"
+    }
+  },
+  {
+    "address": "0xda5d046f5bac4bbfa5abe32bc52787725548d4ee",
+    "question": "Will any IESG member record a DISCUSS on draft-ietf-mpls-mna-ioam in the IETF Datatracker by 2026-12-03 23:59 UTC?",
+    "status": "settled",
+    "category": "releases_standards",
+    "yes": 0.395658,
+    "closeAt": "2026-12-03T12:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-02T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if at least one IESG member records a DISCUSS ballot position on draft-ietf-mpls-mna-ioam in the IETF Datatracker strictly after 2026-11-24T09:08:32.526Z and at or before 2026-12-03T20:00:00Z.\n- \"No\": Wins if no IESG member records a DISCUSS ballot position on draft-ietf-mpls-mna-ioam in the IETF Datatracker strictly after 2026-11-24T09:08:32.526Z and at or before 2026-12-03T20:00:00Z.\n\nClarifications:\n- A \"DISCUSS\" position is the formal IESG ballot position type labelled \"Discuss\" as displayed on the document's ballot page in the IETF Datatracker; a Discuss comment posted without a formal Discuss position does not qualify.",
+    "dataSources": [
+      "https://datatracker.ietf.org/doc/draft-ietf-mpls-mna-ioam/"
+    ],
+    "raw": {
+      "address": "0xda5d046f5bac4bbfa5abe32bc52787725548d4ee",
+      "question": "Will any IESG member record a DISCUSS on draft-ietf-mpls-mna-ioam in the IETF Datatracker by 2026-12-03 23:59 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/95e72375-8fc1-4f02-af8a-d0172cd5f176",
+      "category": "releases_standards",
+      "marketTier": "B",
+      "wave": 1,
+      "status": "settled",
+      "odds": {
+        "yes": 0.395658,
+        "no": 0.604342
+      },
+      "closesAt": "2026-12-03T12:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-02T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "11775738",
+        "settlement": "6627160"
+      },
+      "listedAt": "2026-11-24T11:16:12.390Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if at least one IESG member records a DISCUSS ballot position on draft-ietf-mpls-mna-ioam in the IETF Datatracker strictly after 2026-11-24T09:08:32.526Z and at or before 2026-12-03T20:00:00Z.\n- \"No\": Wins if no IESG member records a DISCUSS ballot position on draft-ietf-mpls-mna-ioam in the IETF Datatracker strictly after 2026-11-24T09:08:32.526Z and at or before 2026-12-03T20:00:00Z.\n\nClarifications:\n- A \"DISCUSS\" position is the formal IESG ballot position type labelled \"Discuss\" as displayed on the document's ballot page in the IETF Datatracker; a Discuss comment posted without a formal Discuss position does not qualify.",
+      "dataSources": [
+        "https://datatracker.ietf.org/doc/draft-ietf-mpls-mna-ioam/"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 1562,
+        "accepted": 285,
+        "judgementPaid": "2826887",
+        "settlementPaid": "8372843"
+      },
+      "categoryLabel": "Releases and standards"
+    }
+  },
+  {
+    "address": "0xc7f86bbf5c3e046906ee01778e3f2a2330cf3d77",
+    "question": "Will the USDM map valid Dec 1, 2026 show 61.5%+ of Oklahoma in severe drought (D2+)?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.505008,
+    "closeAt": "2026-12-03T12:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-02T13:30:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the USDM map with a valid date of December 1, 2026 shows that 61.5% or more of Oklahoma's total area is classified as D2 (Severe Drought) or higher (D2+), based on the percent-area statistics published by the U.S. Drought Monitor for Oklahoma, strictly after 2026-11-27T16:06:13.430Z and at or before 2026-12-03T20:00:00.000Z.\n- \"No\": Wins if the USDM map with a valid date of December 1, 2026 shows that less than 61.5% of Oklahoma's total area is classified as D2 or higher (D2+), based on the percent-area statistics published by the U.S. Drought Monitor for Oklahoma, strictly after 2026-11-27T16:06:13.430Z and at or before 2026-12-03T20:00:00.000Z.\n\nClarifications:\n- The relevant figure is the cumulative percent area of Oklahoma in D2+, meaning the sum of D2 (Severe Drought), D3 (Extreme Drought), and D4 (Exceptional Drought) categories as reported in the USDM tabular statistics for the map valid December 1, 2026, which is released on Thursday, December 4, 2026 (or December 3, 2026 if that is the release Thursday), with data valid through Tuesday at 7 a.m. Eastern. The map valid date — not the release date — must be December 1, 2026.",
+    "dataSources": [
+      "https://droughtmonitor.unl.edu/CurrentMap/StateDroughtMonitor.aspx?OK",
+      "https://droughtmonitor.unl.edu/Data/DataDownload/ComprehensiveStatistics.aspx",
+      "https://www.drought.gov/states/oklahoma"
+    ],
+    "raw": {
+      "address": "0xc7f86bbf5c3e046906ee01778e3f2a2330cf3d77",
+      "question": "Will the USDM map valid Dec 1, 2026 show 61.5%+ of Oklahoma in severe drought (D2+)?",
+      "delphiUrl": "https://delphi.fyi/market/c2c22eba-c848-4546-a527-1baf0b89b99e",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 2,
+      "status": "settled",
+      "odds": {
+        "yes": 0.505008,
+        "no": 0.494992
+      },
+      "closesAt": "2026-12-03T12:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-02T13:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "15181890",
+        "settlement": "12439259"
+      },
+      "listedAt": "2026-11-27T16:07:35.134Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the USDM map with a valid date of December 1, 2026 shows that 61.5% or more of Oklahoma's total area is classified as D2 (Severe Drought) or higher (D2+), based on the percent-area statistics published by the U.S. Drought Monitor for Oklahoma, strictly after 2026-11-27T16:06:13.430Z and at or before 2026-12-03T20:00:00.000Z.\n- \"No\": Wins if the USDM map with a valid date of December 1, 2026 shows that less than 61.5% of Oklahoma's total area is classified as D2 or higher (D2+), based on the percent-area statistics published by the U.S. Drought Monitor for Oklahoma, strictly after 2026-11-27T16:06:13.430Z and at or before 2026-12-03T20:00:00.000Z.\n\nClarifications:\n- The relevant figure is the cumulative percent area of Oklahoma in D2+, meaning the sum of D2 (Severe Drought), D3 (Extreme Drought), and D4 (Exceptional Drought) categories as reported in the USDM tabular statistics for the map valid December 1, 2026, which is released on Thursday, December 4, 2026 (or December 3, 2026 if that is the release Thursday), with data valid through Tuesday at 7 a.m. Eastern. The map valid date — not the release date — must be December 1, 2026.",
+      "dataSources": [
+        "https://droughtmonitor.unl.edu/CurrentMap/StateDroughtMonitor.aspx?OK",
+        "https://droughtmonitor.unl.edu/Data/DataDownload/ComprehensiveStatistics.aspx",
+        "https://www.drought.gov/states/oklahoma"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 836,
+        "accepted": 129,
+        "judgementPaid": "4818110",
+        "settlementPaid": "17560741"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x42fdc3fb099766fd01289f215cd399146e1f224e",
+    "question": "After Game 8 (Dec 3, 2026), will Sindarov have strictly more points than Gukesh in the 2026 FIDE World Championship?",
+    "status": "settled",
+    "category": "niche_communities",
+    "yes": 0.962176,
+    "closeAt": "2026-12-03T13:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-02T13:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Sindarov's cumulative score is strictly greater than Gukesh's cumulative score in the 2026 FIDE World Championship after Game 8 has been completed, with Game 8 completed strictly after 2026-11-24T09:09:06.017Z and the result confirmed at or before 2026-12-04T03:00:00.000Z.\n- \"No\": Wins if Sindarov's cumulative score is equal to or less than Gukesh's cumulative score in the 2026 FIDE World Championship after Game 8 has been completed, with Game 8 completed strictly after 2026-11-24T09:09:06.017Z and the result confirmed at or before 2026-12-04T03:00:00.000Z.\n\nClarifications:\n- Cumulative score is calculated using standard FIDE match scoring: 1 point for a win, 0.5 points for a draw, and 0 points for a loss, summed across all games from Game 1 through Game 8 inclusive.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-03T21:00:00.000Z to 2026-12-04T03:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
+    "dataSources": [
+      "https://worldchampionship.fide.com/",
+      "https://www.chess.com/events/2026-fide-chess-world-championship/games",
+      "https://www.fide.com/"
+    ],
+    "raw": {
+      "address": "0x42fdc3fb099766fd01289f215cd399146e1f224e",
+      "question": "After Game 8 (Dec 3, 2026), will Sindarov have strictly more points than Gukesh in the 2026 FIDE World Championship?",
+      "delphiUrl": "https://delphi.fyi/market/504e6681-752b-4f09-9893-b6a8db54332e",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 1,
+      "status": "settled",
+      "odds": {
+        "yes": 0.962176,
+        "no": 0.037824
+      },
+      "closesAt": "2026-12-03T13:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-02T13:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "12601310",
+        "settlement": "7010459"
+      },
+      "listedAt": "2026-11-24T11:16:12.390Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Sindarov's cumulative score is strictly greater than Gukesh's cumulative score in the 2026 FIDE World Championship after Game 8 has been completed, with Game 8 completed strictly after 2026-11-24T09:09:06.017Z and the result confirmed at or before 2026-12-04T03:00:00.000Z.\n- \"No\": Wins if Sindarov's cumulative score is equal to or less than Gukesh's cumulative score in the 2026 FIDE World Championship after Game 8 has been completed, with Game 8 completed strictly after 2026-11-24T09:09:06.017Z and the result confirmed at or before 2026-12-04T03:00:00.000Z.\n\nClarifications:\n- Cumulative score is calculated using standard FIDE match scoring: 1 point for a win, 0.5 points for a draw, and 0 points for a loss, summed across all games from Game 1 through Game 8 inclusive.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-03T21:00:00.000Z to 2026-12-04T03:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
+      "dataSources": [
+        "https://worldchampionship.fide.com/",
+        "https://www.chess.com/events/2026-fide-chess-world-championship/games",
+        "https://www.fide.com/"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 1451,
+        "accepted": 482,
+        "judgementPaid": "7398690",
+        "settlementPaid": "22989541"
+      },
+      "categoryLabel": "Niche communities"
+    }
+  },
+  {
+    "address": "0x04442be66b75030e192651cafc4aaf7426182164",
+    "question": "Will PSA report Philippine Nov 2026 headline inflation at ≥7.8% in its Dec 4, 2026 release?",
+    "status": "settled",
+    "category": "official_statistics",
+    "yes": 0.496562,
+    "closeAt": "2026-12-03T20:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-03T00:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Philippine Statistics Authority (PSA) Summary Inflation Report for November 2026, published strictly after 2026-11-27T16:02:14.019Z and at or before 2026-12-04T04:00:00.000Z, states the national headline (all-items, all-income households) year-on-year inflation rate for November 2026 at 7.8 percent or higher.\n- \"No\": Wins if the PSA Summary Inflation Report for November 2026, published strictly after 2026-11-27T16:02:14.019Z and at or before 2026-12-04T04:00:00.000Z, states the national headline year-on-year inflation rate for November 2026 below 7.8 percent.\n\nClarifications:\n- The reference figure is the national headline (all-items, all income households) year-on-year CPI inflation rate (2018=100) for November 2026 as reported in the PSA's official Summary Inflation Report released on or around December 4, 2026; regional, bottom-30%, or core inflation figures are not used.",
+    "dataSources": [
+      "https://psa.gov.ph/price-indices/cpi-ir"
+    ],
+    "raw": {
+      "address": "0x04442be66b75030e192651cafc4aaf7426182164",
+      "question": "Will PSA report Philippine Nov 2026 headline inflation at ≥7.8% in its Dec 4, 2026 release?",
+      "delphiUrl": "https://delphi.fyi/market/917a20da-d924-4c74-b2b1-1b000ef76982",
+      "category": "official_statistics",
+      "marketTier": "A",
+      "wave": 2,
+      "status": "settled",
+      "odds": {
+        "yes": 0.496562,
+        "no": 0.503438
+      },
+      "closesAt": "2026-12-03T20:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-03T00:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "18434485",
+        "settlement": "18503807"
+      },
+      "listedAt": "2026-11-27T16:03:09.772Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Philippine Statistics Authority (PSA) Summary Inflation Report for November 2026, published strictly after 2026-11-27T16:02:14.019Z and at or before 2026-12-04T04:00:00.000Z, states the national headline (all-items, all-income households) year-on-year inflation rate for November 2026 at 7.8 percent or higher.\n- \"No\": Wins if the PSA Summary Inflation Report for November 2026, published strictly after 2026-11-27T16:02:14.019Z and at or before 2026-12-04T04:00:00.000Z, states the national headline year-on-year inflation rate for November 2026 below 7.8 percent.\n\nClarifications:\n- The reference figure is the national headline (all-items, all income households) year-on-year CPI inflation rate (2018=100) for November 2026 as reported in the PSA's official Summary Inflation Report released on or around December 4, 2026; regional, bottom-30%, or core inflation figures are not used.",
+      "dataSources": [
+        "https://psa.gov.ph/price-indices/cpi-ir"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 917,
+        "accepted": 213,
+        "judgementPaid": "1565515",
+        "settlementPaid": "11496193"
+      },
+      "categoryLabel": "Official statistics"
     }
   },
   {
