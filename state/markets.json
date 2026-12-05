@@ -4,7 +4,7 @@
     "question": "Will Central Park's minimum temperature on Dec 4, 2026 be 46°F or higher per the NWS Daily Climatological Report for NYC?",
     "status": "open",
     "category": "weather_energy_crops",
-    "yes": 0.818496,
+    "yes": 0.910786,
     "closeAt": "2026-12-05T09:00:00.000Z",
     "evidenceCutoffAt": "2026-12-03T05:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes, 46°F or higher\": Wins if the NWS Daily Climatological Report (CLI) for Central Park, NY covering December 4, 2026 — issued strictly after 2026-11-27T16:07:35.400Z and at or before 2026-12-05T17:00:00Z — reports a minimum temperature of 46°F or higher for that date.\n- \"No, below 46°F\": Wins if the NWS Daily Climatological Report (CLI) for Central Park, NY covering December 4, 2026 — issued strictly after 2026-11-27T16:07:35.400Z and at or before 2026-12-05T17:00:00Z — reports a minimum temperature below 46°F for that date.\n\nClarifications:\n- The authoritative value is the MINIMUM temperature (°F) for December 4, 2026 as recorded in the final (approximately 1:30 AM EST) CLI issuance covering that full calendar day, not the preliminary afternoon issuance.",
@@ -21,8 +21,8 @@
       "wave": 2,
       "status": "open",
       "odds": {
-        "yes": 0.818496,
-        "no": 0.181504
+        "yes": 0.910786,
+        "no": 0.089214
       },
       "closesAt": "2026-12-05T09:00:00.000Z",
       "evidenceCutoffAt": "2026-12-03T05:00:00.000Z",
@@ -76,7 +76,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "16061941",
         "settlement": "30000000"
@@ -122,9 +122,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "16483026",
+        "judgement": "15878480",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T17:01:58.310Z",
@@ -169,9 +169,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "11357955",
+        "judgement": "11046341",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -216,9 +216,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "17220097",
+        "judgement": "16318159",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:54:53.956Z",
@@ -401,7 +401,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "18877480",
+        "judgement": "18479222",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:55:07.846Z",
@@ -538,7 +538,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "15448676",
+        "judgement": "15124659",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:17:03.126Z",
@@ -585,7 +585,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "8497869",
+        "judgement": "6865019",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:55:05.683Z",
@@ -864,7 +864,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16384530",
+        "judgement": "15929747",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T17:04:35.175Z",
@@ -910,7 +910,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "18985859",
+        "judgement": "18445110",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:41:51.696Z",
@@ -955,7 +955,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "19589634",
+        "judgement": "16900760",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:42:02.334Z",
@@ -972,7 +972,7 @@
     "question": "Will NWS gauge CIRI2 (Ohio R. at Cairo, IL) read ≥17.5 ft at 12:00 UTC on Dec 8, 2026?",
     "status": "open",
     "category": "weather_energy_crops",
-    "yes": 0.757876,
+    "yes": 0.82713,
     "closeAt": "2026-12-08T09:00:00.000Z",
     "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥17.5 ft\": Wins if the NWS gauge CIRI2 (Ohio River at Cairo, IL) official observed stage reading at 12:00 UTC on 2026-12-08 is greater than or equal to 17.5 ft, provided that reading is published strictly after 2026-12-02T12:08:26.717Z and at or before 2026-12-08T17:00:00Z.\n- \"No, below 17.5 ft\": Wins if the NWS gauge CIRI2 (Ohio River at Cairo, IL) official observed stage reading at 12:00 UTC on 2026-12-08 is strictly less than 17.5 ft, provided that reading is published strictly after 2026-12-02T12:08:26.717Z and at or before 2026-12-08T17:00:00Z.\n\nClarifications:\n- The stage reading used for settlement is the officially recorded gauge height (in feet) for CIRI2 at the 12:00 UTC observation on 2026-12-08. If the exact 12:00 UTC observation is unavailable, the nearest available observation within 30 minutes of 12:00 UTC on that date is used. Times shown in CST/CDT on source pages should be converted to UTC (CST = UTC−6; CDT = UTC−5).",
@@ -988,8 +988,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.757876,
-        "no": 0.242124
+        "yes": 0.82713,
+        "no": 0.17287
       },
       "closesAt": "2026-12-08T09:00:00.000Z",
       "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
@@ -1181,7 +1181,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "14672917",
+        "judgement": "12668398",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:42:00.205Z",
@@ -1227,7 +1227,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "18788717",
+        "judgement": "18167447",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:41:54.881Z",
@@ -1509,7 +1509,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "11282551",
+        "judgement": "8831930",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:41:59.140Z",
@@ -1603,7 +1603,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16663583",
+        "judgement": "16109195",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:54:54.914Z",
@@ -1647,7 +1647,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16008461",
+        "judgement": "15667197",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:41:58.076Z",
@@ -1710,7 +1710,7 @@
     "question": "Will INEGI report Mexico's annual CPI (INPC) inflation for Nov 2026 at 3.80% or higher on Dec 9, 2026?",
     "status": "open",
     "category": "official_statistics",
-    "yes": 0.568582,
+    "yes": 0.576226,
     "closeAt": "2026-12-09T10:00:00.000Z",
     "evidenceCutoffAt": "2026-12-08T10:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes, 3.80% or higher\": Wins if the INEGI official monthly INPC bulletin published strictly after 2026-11-24T09:56:24.388Z and at or before 2026-12-09T18:00:00.000Z reports Mexico's annual CPI (INPC) inflation for November 2026 at 3.80% or higher.\n- \"No, below 3.80%\": Wins if the INEGI official monthly INPC bulletin published strictly after 2026-11-24T09:56:24.388Z and at or before 2026-12-09T18:00:00.000Z reports Mexico's annual CPI (INPC) inflation for November 2026 below 3.80%.\n\nClarifications:\n- The figure used is the annual general inflation rate (variación anual del INPC) for the full month of November 2026, as stated in the official INEGI monthly INPC indicator bulletin (Boletín de Indicador del INPC) scheduled for release on or around December 9, 2026. Biweekly (quincenal) releases are not used.",
@@ -1727,8 +1727,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.568582,
-        "no": 0.431418
+        "yes": 0.576226,
+        "no": 0.423774
       },
       "closesAt": "2026-12-09T10:00:00.000Z",
       "evidenceCutoffAt": "2026-12-08T10:00:00.000Z",
@@ -1786,7 +1786,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16310922",
+        "judgement": "15795273",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:55:03.530Z",
@@ -1927,7 +1927,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "14041373",
+        "judgement": "11877679",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -2342,7 +2342,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16506847",
+        "judgement": "14880117",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:26:26.357Z",
@@ -2438,7 +2438,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "12330366",
+        "judgement": "12063888",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:29:43.526Z",
@@ -2576,7 +2576,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17559491",
+        "judgement": "17106100",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:55:00.297Z",
@@ -2621,7 +2621,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16248171",
+        "judgement": "15914950",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:54:58.144Z",
@@ -2667,7 +2667,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "15217375",
+        "judgement": "13701860",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:54:57.068Z",
@@ -2714,7 +2714,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "13764840",
+        "judgement": "13350499",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -2855,7 +2855,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "6898016",
+        "judgement": "6606132",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -2902,7 +2902,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "19520181",
+        "judgement": "19018715",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -2949,7 +2949,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "12397671",
+        "judgement": "11903740",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:41:16.924Z",
@@ -3046,7 +3046,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "15568302",
+        "judgement": "14729501",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:39:03.000Z",
@@ -3093,7 +3093,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16907713",
+        "judgement": "16538988",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:45:08.158Z",
@@ -3142,7 +3142,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "7404130",
+        "judgement": "7233765",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:46:03.345Z",
@@ -3402,7 +3402,7 @@
     "question": "Will nodejs.org/dist/index.json list Node.js v26.14.0 or later with a release date on or before Dec 11, 2026?",
     "status": "open",
     "category": "releases_standards",
-    "yes": 0.767552,
+    "yes": 0.873762,
     "closeAt": "2026-12-11T23:59:59.000Z",
     "evidenceCutoffAt": "2026-12-10T23:59:59.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if `https://nodejs.org/dist/index.json` contains an entry whose version field is \"v26.14.0\" or any higher v26.x.x (or any later major) release, and whose date field is on or before \"2026-12-11\", with that entry first appearing in the feed strictly after 2026-11-24T09:13:13.143Z and confirmed present at or before 2026-12-12T07:59:59.000Z.\n- \"No\": Wins if, at 2026-12-12T07:59:59.000Z, `https://nodejs.org/dist/index.json` contains no entry satisfying the conditions above.\n\nClarifications:\n- The window for a qualifying release is strictly after 2026-11-24T09:13:13.143Z (windowStart) and at or before 2026-12-12T07:59:59.000Z (settlementStartsAt). A release whose date field is on or before 2026-12-11 but whose entry does not appear in the feed by 2026-12-12T07:59:59.000Z does not satisfy \"Yes\".\n- Version comparison follows semantic versioning: v26.14.0 is the minimum qualifying version; any v26 patch or minor release ≥ v26.14.0, or any Node.js major version > 26, also qualifies.",
@@ -3420,8 +3420,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.767552,
-        "no": 0.232448
+        "yes": 0.873762,
+        "no": 0.126238
       },
       "closesAt": "2026-12-11T23:59:59.000Z",
       "evidenceCutoffAt": "2026-12-10T23:59:59.000Z",
@@ -3443,142 +3443,6 @@
       ],
       "settled": null,
       "categoryLabel": "Releases and standards"
-    }
-  },
-  {
-    "address": "0x1caa8ede6a19d50c0984e0b6101ee1cf1be7035d",
-    "question": "Will the Rhine water level at Kaub (WSV Pegelonline, W) be above 115 cm at 12:00 UTC on Dec 3, 2026?",
-    "status": "awaiting_settlement",
-    "category": "weather_energy_crops",
-    "yes": 0.323289,
-    "closeAt": "2026-12-03T08:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-02T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Above 115 cm\": Wins if the WSV PEGELONLINE water level reading (parameter W) for the Rhine gauge at Kaub (station number 25700100, UUID 1d26e504-7f9e-480a-b52c-5932be6549ab) strictly after 2026-11-27T16:03:55Z and at or before 2026-12-03T16:00:00Z records a value strictly greater than 115 cm at 12:00 UTC on 2026-12-03.\n- \"At or below 115 cm\": Wins if the WSV PEGELONLINE water level reading (parameter W) for the Rhine gauge at Kaub (station number 25700100, UUID 1d26e504-7f9e-480a-b52c-5932be6549ab) strictly after 2026-11-27T16:03:55Z and at or before 2026-12-03T16:00:00Z records a value of 115 cm or less at 12:00 UTC on 2026-12-03.\n\nClarifications:\n- The measurement used is the official raw water-level value (W, in cm) published by PEGELONLINE for the Kaub gauge at exactly 12:00 UTC on 2026-12-03; if that exact timestamp is unavailable, the closest available reading within ±15 minutes of 12:00 UTC on that date is used.",
-    "dataSources": [
-      "https://pegelonline.wsv.de/gast/pegelinformationen?gewaesser=RHEIN&pegel=KAUB",
-      "https://pegelonline.wsv.de/webservices/rest-api/v2/stations/1d26e504-7f9e-480a-b52c-5932be6549ab/W/measurements.json"
-    ],
-    "raw": {
-      "address": "0x1caa8ede6a19d50c0984e0b6101ee1cf1be7035d",
-      "question": "Will the Rhine water level at Kaub (WSV Pegelonline, W) be above 115 cm at 12:00 UTC on Dec 3, 2026?",
-      "delphiUrl": "https://delphi.fyi/market/343ffcc3-98e7-43d3-b872-3bf4e40ab379",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 2,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.323289,
-        "no": 0.676711
-      },
-      "closesAt": "2026-12-03T08:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-02T12:00:00.000Z",
-      "pots": {
-        "judgement": "23154696",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "0",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:05:02.717Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Above 115 cm\": Wins if the WSV PEGELONLINE water level reading (parameter W) for the Rhine gauge at Kaub (station number 25700100, UUID 1d26e504-7f9e-480a-b52c-5932be6549ab) strictly after 2026-11-27T16:03:55Z and at or before 2026-12-03T16:00:00Z records a value strictly greater than 115 cm at 12:00 UTC on 2026-12-03.\n- \"At or below 115 cm\": Wins if the WSV PEGELONLINE water level reading (parameter W) for the Rhine gauge at Kaub (station number 25700100, UUID 1d26e504-7f9e-480a-b52c-5932be6549ab) strictly after 2026-11-27T16:03:55Z and at or before 2026-12-03T16:00:00Z records a value of 115 cm or less at 12:00 UTC on 2026-12-03.\n\nClarifications:\n- The measurement used is the official raw water-level value (W, in cm) published by PEGELONLINE for the Kaub gauge at exactly 12:00 UTC on 2026-12-03; if that exact timestamp is unavailable, the closest available reading within ±15 minutes of 12:00 UTC on that date is used.",
-      "dataSources": [
-        "https://pegelonline.wsv.de/gast/pegelinformationen?gewaesser=RHEIN&pegel=KAUB",
-        "https://pegelonline.wsv.de/webservices/rest-api/v2/stations/1d26e504-7f9e-480a-b52c-5932be6549ab/W/measurements.json"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0xa96dc716066329d666f3c50e6d8f71c701347296",
-    "question": "Will \"Yi-Chia Chen @ Fields Model\" rank 1st on the ARC-AGI-3 Kaggle final private leaderboard (ARC Prize 2026), announced Dec 4, 2026?",
-    "status": "awaiting_settlement",
-    "category": "niche_communities",
-    "yes": 0.478648,
-    "closeAt": "2026-12-03T18:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-02T18:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the ARC Prize 2026 final private leaderboard for the ARC-AGI-3 Kaggle competition, published strictly after 2026-11-24T09:09:23.537Z and at or before 2026-12-04T23:00:00.000Z, shows the team entry named \"Yi-Chia Chen @ Fields Model\" ranked 1st.\n- \"No\": Wins if the ARC Prize 2026 final private leaderboard for the ARC-AGI-3 Kaggle competition, published strictly after 2026-11-24T09:09:23.537Z and at or before 2026-12-04T23:00:00.000Z, shows any team other than \"Yi-Chia Chen @ Fields Model\" ranked 1st.\n\nClarifications:\n- The final private leaderboard is the definitive ranking used to determine winners per competition rules; the public leaderboard is not used for settlement. If a team is disqualified after initially ranking 1st, the next eligible team at rank 1 is used.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-04T02:00:00.000Z to 2026-12-04T23:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
-    "dataSources": [
-      "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard",
-      "https://arcprize.org/competitions/2026"
-    ],
-    "raw": {
-      "address": "0xa96dc716066329d666f3c50e6d8f71c701347296",
-      "question": "Will \"Yi-Chia Chen @ Fields Model\" rank 1st on the ARC-AGI-3 Kaggle final private leaderboard (ARC Prize 2026), announced Dec 4, 2026?",
-      "delphiUrl": "https://delphi.fyi/market/ab31b917-9289-4a1c-be25-978581b8a97a",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 1,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.478648,
-        "no": 0.521352
-      },
-      "closesAt": "2026-12-03T18:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-02T18:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "17141084",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the ARC Prize 2026 final private leaderboard for the ARC-AGI-3 Kaggle competition, published strictly after 2026-11-24T09:09:23.537Z and at or before 2026-12-04T23:00:00.000Z, shows the team entry named \"Yi-Chia Chen @ Fields Model\" ranked 1st.\n- \"No\": Wins if the ARC Prize 2026 final private leaderboard for the ARC-AGI-3 Kaggle competition, published strictly after 2026-11-24T09:09:23.537Z and at or before 2026-12-04T23:00:00.000Z, shows any team other than \"Yi-Chia Chen @ Fields Model\" ranked 1st.\n\nClarifications:\n- The final private leaderboard is the definitive ranking used to determine winners per competition rules; the public leaderboard is not used for settlement. If a team is disqualified after initially ranking 1st, the next eligible team at rank 1 is used.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-04T02:00:00.000Z to 2026-12-04T23:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
-      "dataSources": [
-        "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard",
-        "https://arcprize.org/competitions/2026"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0xcea6f296b003584a7ad1ebf2dc09c3df8c83521a",
-    "question": "Will at least 236 deputies vote in favor of Poland's 2027 budget bill in the Sejm's third-reading vote on Dec 4, 2026, per sejm.gov.pl?",
-    "status": "awaiting_settlement",
-    "category": "votes_government",
-    "yes": 0.633779,
-    "closeAt": "2026-12-04T20:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-03T08:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official vote tally published on sejm.gov.pl for the third-reading vote on Poland's 2027 budget bill, held strictly after 2026-11-27T16:58:48.938Z and at or before 2026-12-05T04:00:00.000Z, shows 236 or more deputies voting in favor (głosowało \"Za\").\n- \"No\": Wins if the official vote tally published on sejm.gov.pl for the third-reading vote on Poland's 2027 budget bill, held strictly after 2026-11-27T16:58:48.938Z and at or before 2026-12-05T04:00:00.000Z, shows fewer than 236 deputies voting in favor (głosowało \"Za\"), or if the vote does not take place within that interval.\n\nClarifications:\n- The number of deputies voting in favor refers to the \"Za\" count in the electronic voting record for the specific third-reading (trzecie czytanie) vote on the 2027 budget bill (ustawa budżetowa na rok 2027) as recorded in the Sejm's official voting system.",
-    "dataSources": [
-      "https://api.sejm.gov.pl/sejm.html"
-    ],
-    "raw": {
-      "address": "0xcea6f296b003584a7ad1ebf2dc09c3df8c83521a",
-      "question": "Will at least 236 deputies vote in favor of Poland's 2027 budget bill in the Sejm's third-reading vote on Dec 4, 2026, per sejm.gov.pl?",
-      "delphiUrl": "https://delphi.fyi/market/d122caa2-c11b-4cd1-a2e4-1ed2c157e168",
-      "category": "votes_government",
-      "marketTier": "B",
-      "wave": 2,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.633779,
-        "no": 0.366221
-      },
-      "closesAt": "2026-12-04T20:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-03T08:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "15629834",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:59:53.409Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official vote tally published on sejm.gov.pl for the third-reading vote on Poland's 2027 budget bill, held strictly after 2026-11-27T16:58:48.938Z and at or before 2026-12-05T04:00:00.000Z, shows 236 or more deputies voting in favor (głosowało \"Za\").\n- \"No\": Wins if the official vote tally published on sejm.gov.pl for the third-reading vote on Poland's 2027 budget bill, held strictly after 2026-11-27T16:58:48.938Z and at or before 2026-12-05T04:00:00.000Z, shows fewer than 236 deputies voting in favor (głosowało \"Za\"), or if the vote does not take place within that interval.\n\nClarifications:\n- The number of deputies voting in favor refers to the \"Za\" count in the electronic voting record for the specific third-reading (trzecie czytanie) vote on the 2027 budget bill (ustawa budżetowa na rok 2027) as recorded in the Sejm's official voting system.",
-      "dataSources": [
-        "https://api.sejm.gov.pl/sejm.html"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
     }
   },
   {
@@ -3898,6 +3762,58 @@
     }
   },
   {
+    "address": "0x1caa8ede6a19d50c0984e0b6101ee1cf1be7035d",
+    "question": "Will the Rhine water level at Kaub (WSV Pegelonline, W) be above 115 cm at 12:00 UTC on Dec 3, 2026?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.323289,
+    "closeAt": "2026-12-03T08:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-02T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Above 115 cm\": Wins if the WSV PEGELONLINE water level reading (parameter W) for the Rhine gauge at Kaub (station number 25700100, UUID 1d26e504-7f9e-480a-b52c-5932be6549ab) strictly after 2026-11-27T16:03:55Z and at or before 2026-12-03T16:00:00Z records a value strictly greater than 115 cm at 12:00 UTC on 2026-12-03.\n- \"At or below 115 cm\": Wins if the WSV PEGELONLINE water level reading (parameter W) for the Rhine gauge at Kaub (station number 25700100, UUID 1d26e504-7f9e-480a-b52c-5932be6549ab) strictly after 2026-11-27T16:03:55Z and at or before 2026-12-03T16:00:00Z records a value of 115 cm or less at 12:00 UTC on 2026-12-03.\n\nClarifications:\n- The measurement used is the official raw water-level value (W, in cm) published by PEGELONLINE for the Kaub gauge at exactly 12:00 UTC on 2026-12-03; if that exact timestamp is unavailable, the closest available reading within ±15 minutes of 12:00 UTC on that date is used.",
+    "dataSources": [
+      "https://pegelonline.wsv.de/gast/pegelinformationen?gewaesser=RHEIN&pegel=KAUB",
+      "https://pegelonline.wsv.de/webservices/rest-api/v2/stations/1d26e504-7f9e-480a-b52c-5932be6549ab/W/measurements.json"
+    ],
+    "raw": {
+      "address": "0x1caa8ede6a19d50c0984e0b6101ee1cf1be7035d",
+      "question": "Will the Rhine water level at Kaub (WSV Pegelonline, W) be above 115 cm at 12:00 UTC on Dec 3, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/343ffcc3-98e7-43d3-b872-3bf4e40ab379",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 2,
+      "status": "settled",
+      "odds": {
+        "yes": 0.323289,
+        "no": 0.676711
+      },
+      "closesAt": "2026-12-03T08:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-02T12:00:00.000Z",
+      "pots": {
+        "judgement": "23154696",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "0",
+        "settlement": "738776"
+      },
+      "listedAt": "2026-11-27T16:05:02.717Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Above 115 cm\": Wins if the WSV PEGELONLINE water level reading (parameter W) for the Rhine gauge at Kaub (station number 25700100, UUID 1d26e504-7f9e-480a-b52c-5932be6549ab) strictly after 2026-11-27T16:03:55Z and at or before 2026-12-03T16:00:00Z records a value strictly greater than 115 cm at 12:00 UTC on 2026-12-03.\n- \"At or below 115 cm\": Wins if the WSV PEGELONLINE water level reading (parameter W) for the Rhine gauge at Kaub (station number 25700100, UUID 1d26e504-7f9e-480a-b52c-5932be6549ab) strictly after 2026-11-27T16:03:55Z and at or before 2026-12-03T16:00:00Z records a value of 115 cm or less at 12:00 UTC on 2026-12-03.\n\nClarifications:\n- The measurement used is the official raw water-level value (W, in cm) published by PEGELONLINE for the Kaub gauge at exactly 12:00 UTC on 2026-12-03; if that exact timestamp is unavailable, the closest available reading within ±15 minutes of 12:00 UTC on that date is used.",
+      "dataSources": [
+        "https://pegelonline.wsv.de/gast/pegelinformationen?gewaesser=RHEIN&pegel=KAUB",
+        "https://pegelonline.wsv.de/webservices/rest-api/v2/stations/1d26e504-7f9e-480a-b52c-5932be6549ab/W/measurements.json"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 1597,
+        "accepted": 588,
+        "judgementPaid": "23154696",
+        "settlementPaid": "29261224"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
     "address": "0xda5d046f5bac4bbfa5abe32bc52787725548d4ee",
     "question": "Will any IESG member record a DISCUSS on draft-ietf-mpls-mna-ioam in the IETF Datatracker by 2026-12-03 23:59 UTC?",
     "status": "settled",
@@ -4056,6 +3972,58 @@
     }
   },
   {
+    "address": "0xa96dc716066329d666f3c50e6d8f71c701347296",
+    "question": "Will \"Yi-Chia Chen @ Fields Model\" rank 1st on the ARC-AGI-3 Kaggle final private leaderboard (ARC Prize 2026), announced Dec 4, 2026?",
+    "status": "settled",
+    "category": "niche_communities",
+    "yes": 0.478648,
+    "closeAt": "2026-12-03T18:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-02T18:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the ARC Prize 2026 final private leaderboard for the ARC-AGI-3 Kaggle competition, published strictly after 2026-11-24T09:09:23.537Z and at or before 2026-12-04T23:00:00.000Z, shows the team entry named \"Yi-Chia Chen @ Fields Model\" ranked 1st.\n- \"No\": Wins if the ARC Prize 2026 final private leaderboard for the ARC-AGI-3 Kaggle competition, published strictly after 2026-11-24T09:09:23.537Z and at or before 2026-12-04T23:00:00.000Z, shows any team other than \"Yi-Chia Chen @ Fields Model\" ranked 1st.\n\nClarifications:\n- The final private leaderboard is the definitive ranking used to determine winners per competition rules; the public leaderboard is not used for settlement. If a team is disqualified after initially ranking 1st, the next eligible team at rank 1 is used.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-04T02:00:00.000Z to 2026-12-04T23:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
+    "dataSources": [
+      "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard",
+      "https://arcprize.org/competitions/2026"
+    ],
+    "raw": {
+      "address": "0xa96dc716066329d666f3c50e6d8f71c701347296",
+      "question": "Will \"Yi-Chia Chen @ Fields Model\" rank 1st on the ARC-AGI-3 Kaggle final private leaderboard (ARC Prize 2026), announced Dec 4, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/ab31b917-9289-4a1c-be25-978581b8a97a",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 1,
+      "status": "settled",
+      "odds": {
+        "yes": 0.478648,
+        "no": 0.521352
+      },
+      "closesAt": "2026-12-03T18:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-02T18:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "17141084",
+        "settlement": "23030964"
+      },
+      "listedAt": "2026-11-24T11:16:12.390Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the ARC Prize 2026 final private leaderboard for the ARC-AGI-3 Kaggle competition, published strictly after 2026-11-24T09:09:23.537Z and at or before 2026-12-04T23:00:00.000Z, shows the team entry named \"Yi-Chia Chen @ Fields Model\" ranked 1st.\n- \"No\": Wins if the ARC Prize 2026 final private leaderboard for the ARC-AGI-3 Kaggle competition, published strictly after 2026-11-24T09:09:23.537Z and at or before 2026-12-04T23:00:00.000Z, shows any team other than \"Yi-Chia Chen @ Fields Model\" ranked 1st.\n\nClarifications:\n- The final private leaderboard is the definitive ranking used to determine winners per competition rules; the public leaderboard is not used for settlement. If a team is disqualified after initially ranking 1st, the next eligible team at rank 1 is used.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-04T02:00:00.000Z to 2026-12-04T23:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
+      "dataSources": [
+        "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard",
+        "https://arcprize.org/competitions/2026"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 700,
+        "accepted": 51,
+        "judgementPaid": "2858916",
+        "settlementPaid": "6969036"
+      },
+      "categoryLabel": "Niche communities"
+    }
+  },
+  {
     "address": "0x04442be66b75030e192651cafc4aaf7426182164",
     "question": "Will PSA report Philippine Nov 2026 headline inflation at ≥7.8% in its Dec 4, 2026 release?",
     "status": "settled",
@@ -4207,6 +4175,56 @@
         "settlementPaid": "0"
       },
       "categoryLabel": "Macro and rates"
+    }
+  },
+  {
+    "address": "0xcea6f296b003584a7ad1ebf2dc09c3df8c83521a",
+    "question": "Will at least 236 deputies vote in favor of Poland's 2027 budget bill in the Sejm's third-reading vote on Dec 4, 2026, per sejm.gov.pl?",
+    "status": "settled",
+    "category": "votes_government",
+    "yes": 0.633779,
+    "closeAt": "2026-12-04T20:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-03T08:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official vote tally published on sejm.gov.pl for the third-reading vote on Poland's 2027 budget bill, held strictly after 2026-11-27T16:58:48.938Z and at or before 2026-12-05T04:00:00.000Z, shows 236 or more deputies voting in favor (głosowało \"Za\").\n- \"No\": Wins if the official vote tally published on sejm.gov.pl for the third-reading vote on Poland's 2027 budget bill, held strictly after 2026-11-27T16:58:48.938Z and at or before 2026-12-05T04:00:00.000Z, shows fewer than 236 deputies voting in favor (głosowało \"Za\"), or if the vote does not take place within that interval.\n\nClarifications:\n- The number of deputies voting in favor refers to the \"Za\" count in the electronic voting record for the specific third-reading (trzecie czytanie) vote on the 2027 budget bill (ustawa budżetowa na rok 2027) as recorded in the Sejm's official voting system.",
+    "dataSources": [
+      "https://api.sejm.gov.pl/sejm.html"
+    ],
+    "raw": {
+      "address": "0xcea6f296b003584a7ad1ebf2dc09c3df8c83521a",
+      "question": "Will at least 236 deputies vote in favor of Poland's 2027 budget bill in the Sejm's third-reading vote on Dec 4, 2026, per sejm.gov.pl?",
+      "delphiUrl": "https://delphi.fyi/market/d122caa2-c11b-4cd1-a2e4-1ed2c157e168",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 2,
+      "status": "settled",
+      "odds": {
+        "yes": 0.633779,
+        "no": 0.366221
+      },
+      "closesAt": "2026-12-04T20:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-03T08:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "15629834",
+        "settlement": "8235157"
+      },
+      "listedAt": "2026-11-27T16:59:53.409Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official vote tally published on sejm.gov.pl for the third-reading vote on Poland's 2027 budget bill, held strictly after 2026-11-27T16:58:48.938Z and at or before 2026-12-05T04:00:00.000Z, shows 236 or more deputies voting in favor (głosowało \"Za\").\n- \"No\": Wins if the official vote tally published on sejm.gov.pl for the third-reading vote on Poland's 2027 budget bill, held strictly after 2026-11-27T16:58:48.938Z and at or before 2026-12-05T04:00:00.000Z, shows fewer than 236 deputies voting in favor (głosowało \"Za\"), or if the vote does not take place within that interval.\n\nClarifications:\n- The number of deputies voting in favor refers to the \"Za\" count in the electronic voting record for the specific third-reading (trzecie czytanie) vote on the 2027 budget bill (ustawa budżetowa na rok 2027) as recorded in the Sejm's official voting system.",
+      "dataSources": [
+        "https://api.sejm.gov.pl/sejm.html"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 905,
+        "accepted": 113,
+        "judgementPaid": "4370166",
+        "settlementPaid": "21764843"
+      },
+      "categoryLabel": "Votes and government"
     }
   },
   {
