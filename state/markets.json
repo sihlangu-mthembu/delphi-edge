@@ -1,196 +1,10 @@
 [
   {
-    "address": "0x554c5eaddb48582854d76a6fda7da4901eb4c507",
-    "question": "Will the men's winner of the Hofu Yomiuri Marathon finish in under 2:08:30 on Dec 6, 2026, per official results?",
-    "status": "open",
-    "category": "niche_communities",
-    "yes": 0.525436,
-    "closeAt": "2026-12-06T01:30:00.000Z",
-    "evidenceCutoffAt": "2026-12-05T01:40:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the men's race winner of the 57th Hofu Yomiuri Marathon (held on December 6, 2026) has an official finishing time strictly less than 2:08:30, as recorded in official results published strictly after 2026-12-02T11:48:24.916Z and at or before 2026-12-06T09:30:00.000Z.\n- \"No\": Wins if the men's race winner of the 57th Hofu Yomiuri Marathon (held on December 6, 2026) has an official finishing time of 2:08:30 or greater, as recorded in official results published strictly after 2026-12-02T11:48:24.916Z and at or before 2026-12-06T09:30:00.000Z; or if the race is cancelled or no men's winner is officially declared by 2026-12-06T09:30:00.000Z.\n\nClarifications:\n- The finishing time used is the gun time (elapsed time from start to finish) of the first-place men's finisher, as reported in the official race results.\n- If official results are not yet published by the settlement start time due solely to a delay (not a cancellation or absence of a winner), the resolver should treat the market as unresolved rather than defaulting to 'No'.",
-    "dataSources": [
-      "https://hofu-yomiuri.jp",
-      "https://worldathletics.org"
-    ],
-    "raw": {
-      "address": "0x554c5eaddb48582854d76a6fda7da4901eb4c507",
-      "question": "Will the men's winner of the Hofu Yomiuri Marathon finish in under 2:08:30 on Dec 6, 2026, per official results?",
-      "delphiUrl": "https://delphi.fyi/market/67275b70-4d81-492f-a2e7-233c60a9b158",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.525436,
-        "no": 0.474564
-      },
-      "closesAt": "2026-12-06T01:30:00.000Z",
-      "evidenceCutoffAt": "2026-12-05T01:40:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "16061941",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-02T12:55:11.076Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the men's race winner of the 57th Hofu Yomiuri Marathon (held on December 6, 2026) has an official finishing time strictly less than 2:08:30, as recorded in official results published strictly after 2026-12-02T11:48:24.916Z and at or before 2026-12-06T09:30:00.000Z.\n- \"No\": Wins if the men's race winner of the 57th Hofu Yomiuri Marathon (held on December 6, 2026) has an official finishing time of 2:08:30 or greater, as recorded in official results published strictly after 2026-12-02T11:48:24.916Z and at or before 2026-12-06T09:30:00.000Z; or if the race is cancelled or no men's winner is officially declared by 2026-12-06T09:30:00.000Z.\n\nClarifications:\n- The finishing time used is the gun time (elapsed time from start to finish) of the first-place men's finisher, as reported in the official race results.\n- If official results are not yet published by the settlement start time due solely to a delay (not a cancellation or absence of a winner), the resolver should treat the market as unresolved rather than defaulting to 'No'.",
-      "dataSources": [
-        "https://hofu-yomiuri.jp",
-        "https://worldathletics.org"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0x722af8d348a7b3c287f7378c811b0f373c2a5f22",
-    "question": "Will at least 3 Japanese men finish the Fukuoka International Marathon (Dec 6, 2026) in under 2:09:00 per official results?",
-    "status": "open",
-    "category": "niche_communities",
-    "yes": 0.586455,
-    "closeAt": "2026-12-06T03:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-05T03:10:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official results of the 2026 Fukuoka International Marathon, held strictly after 2026-11-27T17:00:45.990Z and at or before 2026-12-06T11:00:00.000Z, show that at least 3 male athletes listed with Japanese nationality (JPN) have a recorded finishing time strictly less than 2:09:00.\n- \"No\": Wins if the official results of the 2026 Fukuoka International Marathon, held strictly after 2026-11-27T17:00:45.990Z and at or before 2026-12-06T11:00:00.000Z, show that fewer than 3 male athletes listed with Japanese nationality (JPN) have a recorded finishing time strictly less than 2:09:00.\n\nClarifications:\n- Finishing times are taken from the official finishers list as published by the race organiser or World Athletics; only athletes listed as JPN and with a recorded gun/chip time strictly less than 2:09:00 (i.e., 2:08:59 or faster) are counted. Athletes who are disqualified or whose results are subsequently annulled do not count toward the threshold.",
-    "dataSources": [
-      "https://www.fukuoka-international-marathon.jp/",
-      "https://worldathletics.org"
-    ],
-    "raw": {
-      "address": "0x722af8d348a7b3c287f7378c811b0f373c2a5f22",
-      "question": "Will at least 3 Japanese men finish the Fukuoka International Marathon (Dec 6, 2026) in under 2:09:00 per official results?",
-      "delphiUrl": "https://delphi.fyi/market/29442449-86b5-4afb-abb8-c633ee617e48",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 2,
-      "status": "open",
-      "odds": {
-        "yes": 0.586455,
-        "no": 0.413545
-      },
-      "closesAt": "2026-12-06T03:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-05T03:10:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "15878480",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T17:01:58.310Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official results of the 2026 Fukuoka International Marathon, held strictly after 2026-11-27T17:00:45.990Z and at or before 2026-12-06T11:00:00.000Z, show that at least 3 male athletes listed with Japanese nationality (JPN) have a recorded finishing time strictly less than 2:09:00.\n- \"No\": Wins if the official results of the 2026 Fukuoka International Marathon, held strictly after 2026-11-27T17:00:45.990Z and at or before 2026-12-06T11:00:00.000Z, show that fewer than 3 male athletes listed with Japanese nationality (JPN) have a recorded finishing time strictly less than 2:09:00.\n\nClarifications:\n- Finishing times are taken from the official finishers list as published by the race organiser or World Athletics; only athletes listed as JPN and with a recorded gun/chip time strictly less than 2:09:00 (i.e., 2:08:59 or faster) are counted. Athletes who are disqualified or whose results are subsequently annulled do not count toward the threshold.",
-      "dataSources": [
-        "https://www.fukuoka-international-marathon.jp/",
-        "https://worldathletics.org"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0x20dee82eb91956386496658e86ce5696edd09b25",
-    "question": "Will the men's winner of the Valencia Marathon on Dec 6, 2026 finish in under 2:03:00?",
-    "status": "open",
-    "category": "niche_communities",
-    "yes": 0.429851,
-    "closeAt": "2026-12-06T06:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-05T06:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, under 2:03:00\": Wins if the official men's winning finish time recorded at the Valencia Marathon on December 6, 2026 is strictly less than 2 hours, 3 minutes, and 0 seconds (2:03:00), with the race completing strictly after 2026-11-24T09:52:47Z and the result confirmed at or before 2026-12-06T14:00:00Z.\n- \"No, 2:03:00 or more\": Wins if the official men's winning finish time recorded at the Valencia Marathon on December 6, 2026 is 2 hours, 3 minutes, and 0 seconds (2:03:00) or greater, with the race completing strictly after 2026-11-24T09:52:47Z and the result confirmed at or before 2026-12-06T14:00:00Z.\n\nClarifications:\n- The men's winning finish time is the official gun time (or chip time if gun time is not published) for the first-place male finisher as reported in the official race results for the 2026 Valencia Marathon Trinidad Alfonso.",
-    "dataSources": [
-      "https://www.valenciaciudaddelrunning.com/en/marathon/",
-      "https://worldathletics.org/competition/calendar-results",
-      "https://www.watchathletics.com"
-    ],
-    "raw": {
-      "address": "0x20dee82eb91956386496658e86ce5696edd09b25",
-      "question": "Will the men's winner of the Valencia Marathon on Dec 6, 2026 finish in under 2:03:00?",
-      "delphiUrl": "https://delphi.fyi/market/e5e4099f-dc25-48af-b2bb-15747a7be471",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 1,
-      "status": "open",
-      "odds": {
-        "yes": 0.429851,
-        "no": 0.570149
-      },
-      "closesAt": "2026-12-06T06:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-05T06:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "11046341",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, under 2:03:00\": Wins if the official men's winning finish time recorded at the Valencia Marathon on December 6, 2026 is strictly less than 2 hours, 3 minutes, and 0 seconds (2:03:00), with the race completing strictly after 2026-11-24T09:52:47Z and the result confirmed at or before 2026-12-06T14:00:00Z.\n- \"No, 2:03:00 or more\": Wins if the official men's winning finish time recorded at the Valencia Marathon on December 6, 2026 is 2 hours, 3 minutes, and 0 seconds (2:03:00) or greater, with the race completing strictly after 2026-11-24T09:52:47Z and the result confirmed at or before 2026-12-06T14:00:00Z.\n\nClarifications:\n- The men's winning finish time is the official gun time (or chip time if gun time is not published) for the first-place male finisher as reported in the official race results for the 2026 Valencia Marathon Trinidad Alfonso.",
-      "dataSources": [
-        "https://www.valenciaciudaddelrunning.com/en/marathon/",
-        "https://worldathletics.org/competition/calendar-results",
-        "https://www.watchathletics.com"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0xf765c6f9db1e55dc3f3833783384e314c0a1ff90",
-    "question": "Will the women's winner of the 2026 Valencia Marathon finish in under 2:12:00, per official results?",
-    "status": "open",
-    "category": "niche_communities",
-    "yes": 0.476276,
-    "closeAt": "2026-12-06T07:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-05T07:15:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official women's first-place finishing time at the 2026 Valencia Marathon (held on 2026-12-06) is strictly less than 2:12:00, as shown in the official results published strictly after 2026-12-02T12:37:49.645Z and at or before 2026-12-06T15:00:00.000Z.\n- \"No\": Wins if the official women's first-place finishing time at the 2026 Valencia Marathon (held on 2026-12-06) is 2:12:00 or greater, as shown in the official results published strictly after 2026-12-02T12:37:49.645Z and at or before 2026-12-06T15:00:00.000Z.\n\nClarifications:\n- The finishing time used is the official gun time (not chip time) for the women's overall winner as listed in the race's official results. If the official results published within the window mark a time as provisional or subsequently correct it before the settlement deadline, the corrected official time governs.",
-    "dataSources": [
-      "https://www.valenciaciudaddelrunning.com/en/marathon/",
-      "https://worldathletics.org/competition/calendar-results"
-    ],
-    "raw": {
-      "address": "0xf765c6f9db1e55dc3f3833783384e314c0a1ff90",
-      "question": "Will the women's winner of the 2026 Valencia Marathon finish in under 2:12:00, per official results?",
-      "delphiUrl": "https://delphi.fyi/market/1ef1f597-b911-4496-907c-f0048a797106",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.476276,
-        "no": 0.523724
-      },
-      "closesAt": "2026-12-06T07:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-05T07:15:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "16318159",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-02T12:54:53.956Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official women's first-place finishing time at the 2026 Valencia Marathon (held on 2026-12-06) is strictly less than 2:12:00, as shown in the official results published strictly after 2026-12-02T12:37:49.645Z and at or before 2026-12-06T15:00:00.000Z.\n- \"No\": Wins if the official women's first-place finishing time at the 2026 Valencia Marathon (held on 2026-12-06) is 2:12:00 or greater, as shown in the official results published strictly after 2026-12-02T12:37:49.645Z and at or before 2026-12-06T15:00:00.000Z.\n\nClarifications:\n- The finishing time used is the official gun time (not chip time) for the women's overall winner as listed in the race's official results. If the official results published within the window mark a time as provisional or subsequently correct it before the settlement deadline, the corrected official time governs.",
-      "dataSources": [
-        "https://www.valenciaciudaddelrunning.com/en/marathon/",
-        "https://worldathletics.org/competition/calendar-results"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
     "address": "0xf4a6ea6e9a424efaaaf97fa7d8cd332ae7306994",
     "question": "Will Lando Norris finish ahead of George Russell in the 2026 F1 drivers' standings on formula1.com after the Dec 6 Abu Dhabi GP?",
     "status": "open",
     "category": "niche_communities",
-    "yes": 0.379241,
+    "yes": 0.23878,
     "closeAt": "2026-12-06T12:30:00.000Z",
     "evidenceCutoffAt": "2026-12-05T13:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes, Norris ahead\": Wins if, in the 2026 F1 Drivers' Championship standings published on formula1.com after the Abu Dhabi Grand Prix concludes strictly after 2026-11-27T16:11:38.260Z and at or before 2026-12-06T20:30:00.000Z, Lando Norris holds a higher championship position (i.e. more points, or equal points but ranked above by the official F1 tie-breaking rules) than George Russell.\n- \"No, Russell ahead or equal\": Wins if, in the 2026 F1 Drivers' Championship standings published on formula1.com after the Abu Dhabi Grand Prix concludes strictly after 2026-11-27T16:11:38.260Z and at or before 2026-12-06T20:30:00.000Z, George Russell holds a higher championship position than Lando Norris, or both drivers are ranked equally by the official F1 tie-breaking rules.\n\nClarifications:\n- Championship position is determined by the final points total and, in the event of a tie, by the official FIA Formula One tie-breaking rules (most wins, then most second places, etc.) as reflected in the standings published on formula1.com after the Abu Dhabi Grand Prix.",
@@ -206,8 +20,8 @@
       "wave": 2,
       "status": "open",
       "odds": {
-        "yes": 0.379241,
-        "no": 0.620759
+        "yes": 0.23878,
+        "no": 0.76122
       },
       "closesAt": "2026-12-06T12:30:00.000Z",
       "evidenceCutoffAt": "2026-12-05T13:00:00.000Z",
@@ -539,7 +353,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "6195196",
+        "judgement": "5090226",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:55:05.683Z",
@@ -909,7 +723,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "15681891",
+        "judgement": "14941424",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:42:02.334Z",
@@ -1135,7 +949,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "11211019",
+        "judgement": "8748241",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:42:00.205Z",
@@ -1319,7 +1133,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17022545",
+        "judgement": "16319119",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:41:55.945Z",
@@ -1463,7 +1277,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "8267922",
+        "judgement": "7686878",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:41:59.140Z",
@@ -1557,7 +1371,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "15503815",
+        "judgement": "15186871",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:54:54.914Z",
@@ -1927,7 +1741,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "18545773",
+        "judgement": "17994067",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:41:46.383Z",
@@ -2345,7 +2159,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17990265",
+        "judgement": "17504727",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:41:48.510Z",
@@ -2575,7 +2389,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "15498909",
+        "judgement": "15070616",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:54:58.144Z",
@@ -2621,7 +2435,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "13362692",
+        "judgement": "12084372",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:54:57.068Z",
@@ -2809,7 +2623,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "6606132",
+        "judgement": "6105098",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -3096,7 +2910,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "7233765",
+        "judgement": "7035469",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:46:03.345Z",
@@ -3336,7 +3150,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "14150386",
+        "judgement": "13217850",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -3397,6 +3211,192 @@
       ],
       "settled": null,
       "categoryLabel": "Releases and standards"
+    }
+  },
+  {
+    "address": "0x554c5eaddb48582854d76a6fda7da4901eb4c507",
+    "question": "Will the men's winner of the Hofu Yomiuri Marathon finish in under 2:08:30 on Dec 6, 2026, per official results?",
+    "status": "awaiting_settlement",
+    "category": "niche_communities",
+    "yes": 0.556141,
+    "closeAt": "2026-12-06T01:30:00.000Z",
+    "evidenceCutoffAt": "2026-12-05T01:40:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the men's race winner of the 57th Hofu Yomiuri Marathon (held on December 6, 2026) has an official finishing time strictly less than 2:08:30, as recorded in official results published strictly after 2026-12-02T11:48:24.916Z and at or before 2026-12-06T09:30:00.000Z.\n- \"No\": Wins if the men's race winner of the 57th Hofu Yomiuri Marathon (held on December 6, 2026) has an official finishing time of 2:08:30 or greater, as recorded in official results published strictly after 2026-12-02T11:48:24.916Z and at or before 2026-12-06T09:30:00.000Z; or if the race is cancelled or no men's winner is officially declared by 2026-12-06T09:30:00.000Z.\n\nClarifications:\n- The finishing time used is the gun time (elapsed time from start to finish) of the first-place men's finisher, as reported in the official race results.\n- If official results are not yet published by the settlement start time due solely to a delay (not a cancellation or absence of a winner), the resolver should treat the market as unresolved rather than defaulting to 'No'.",
+    "dataSources": [
+      "https://hofu-yomiuri.jp",
+      "https://worldathletics.org"
+    ],
+    "raw": {
+      "address": "0x554c5eaddb48582854d76a6fda7da4901eb4c507",
+      "question": "Will the men's winner of the Hofu Yomiuri Marathon finish in under 2:08:30 on Dec 6, 2026, per official results?",
+      "delphiUrl": "https://delphi.fyi/market/67275b70-4d81-492f-a2e7-233c60a9b158",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.556141,
+        "no": 0.443859
+      },
+      "closesAt": "2026-12-06T01:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-05T01:40:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "16061941",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:55:11.076Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the men's race winner of the 57th Hofu Yomiuri Marathon (held on December 6, 2026) has an official finishing time strictly less than 2:08:30, as recorded in official results published strictly after 2026-12-02T11:48:24.916Z and at or before 2026-12-06T09:30:00.000Z.\n- \"No\": Wins if the men's race winner of the 57th Hofu Yomiuri Marathon (held on December 6, 2026) has an official finishing time of 2:08:30 or greater, as recorded in official results published strictly after 2026-12-02T11:48:24.916Z and at or before 2026-12-06T09:30:00.000Z; or if the race is cancelled or no men's winner is officially declared by 2026-12-06T09:30:00.000Z.\n\nClarifications:\n- The finishing time used is the gun time (elapsed time from start to finish) of the first-place men's finisher, as reported in the official race results.\n- If official results are not yet published by the settlement start time due solely to a delay (not a cancellation or absence of a winner), the resolver should treat the market as unresolved rather than defaulting to 'No'.",
+      "dataSources": [
+        "https://hofu-yomiuri.jp",
+        "https://worldathletics.org"
+      ],
+      "settled": null,
+      "categoryLabel": "Niche communities"
+    }
+  },
+  {
+    "address": "0x722af8d348a7b3c287f7378c811b0f373c2a5f22",
+    "question": "Will at least 3 Japanese men finish the Fukuoka International Marathon (Dec 6, 2026) in under 2:09:00 per official results?",
+    "status": "awaiting_settlement",
+    "category": "niche_communities",
+    "yes": 0.288778,
+    "closeAt": "2026-12-06T03:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-05T03:10:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official results of the 2026 Fukuoka International Marathon, held strictly after 2026-11-27T17:00:45.990Z and at or before 2026-12-06T11:00:00.000Z, show that at least 3 male athletes listed with Japanese nationality (JPN) have a recorded finishing time strictly less than 2:09:00.\n- \"No\": Wins if the official results of the 2026 Fukuoka International Marathon, held strictly after 2026-11-27T17:00:45.990Z and at or before 2026-12-06T11:00:00.000Z, show that fewer than 3 male athletes listed with Japanese nationality (JPN) have a recorded finishing time strictly less than 2:09:00.\n\nClarifications:\n- Finishing times are taken from the official finishers list as published by the race organiser or World Athletics; only athletes listed as JPN and with a recorded gun/chip time strictly less than 2:09:00 (i.e., 2:08:59 or faster) are counted. Athletes who are disqualified or whose results are subsequently annulled do not count toward the threshold.",
+    "dataSources": [
+      "https://www.fukuoka-international-marathon.jp/",
+      "https://worldathletics.org"
+    ],
+    "raw": {
+      "address": "0x722af8d348a7b3c287f7378c811b0f373c2a5f22",
+      "question": "Will at least 3 Japanese men finish the Fukuoka International Marathon (Dec 6, 2026) in under 2:09:00 per official results?",
+      "delphiUrl": "https://delphi.fyi/market/29442449-86b5-4afb-abb8-c633ee617e48",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 2,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.288778,
+        "no": 0.711222
+      },
+      "closesAt": "2026-12-06T03:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-05T03:10:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "15878480",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-11-27T17:01:58.310Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official results of the 2026 Fukuoka International Marathon, held strictly after 2026-11-27T17:00:45.990Z and at or before 2026-12-06T11:00:00.000Z, show that at least 3 male athletes listed with Japanese nationality (JPN) have a recorded finishing time strictly less than 2:09:00.\n- \"No\": Wins if the official results of the 2026 Fukuoka International Marathon, held strictly after 2026-11-27T17:00:45.990Z and at or before 2026-12-06T11:00:00.000Z, show that fewer than 3 male athletes listed with Japanese nationality (JPN) have a recorded finishing time strictly less than 2:09:00.\n\nClarifications:\n- Finishing times are taken from the official finishers list as published by the race organiser or World Athletics; only athletes listed as JPN and with a recorded gun/chip time strictly less than 2:09:00 (i.e., 2:08:59 or faster) are counted. Athletes who are disqualified or whose results are subsequently annulled do not count toward the threshold.",
+      "dataSources": [
+        "https://www.fukuoka-international-marathon.jp/",
+        "https://worldathletics.org"
+      ],
+      "settled": null,
+      "categoryLabel": "Niche communities"
+    }
+  },
+  {
+    "address": "0x20dee82eb91956386496658e86ce5696edd09b25",
+    "question": "Will the men's winner of the Valencia Marathon on Dec 6, 2026 finish in under 2:03:00?",
+    "status": "awaiting_settlement",
+    "category": "niche_communities",
+    "yes": 0.429851,
+    "closeAt": "2026-12-06T06:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-05T06:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, under 2:03:00\": Wins if the official men's winning finish time recorded at the Valencia Marathon on December 6, 2026 is strictly less than 2 hours, 3 minutes, and 0 seconds (2:03:00), with the race completing strictly after 2026-11-24T09:52:47Z and the result confirmed at or before 2026-12-06T14:00:00Z.\n- \"No, 2:03:00 or more\": Wins if the official men's winning finish time recorded at the Valencia Marathon on December 6, 2026 is 2 hours, 3 minutes, and 0 seconds (2:03:00) or greater, with the race completing strictly after 2026-11-24T09:52:47Z and the result confirmed at or before 2026-12-06T14:00:00Z.\n\nClarifications:\n- The men's winning finish time is the official gun time (or chip time if gun time is not published) for the first-place male finisher as reported in the official race results for the 2026 Valencia Marathon Trinidad Alfonso.",
+    "dataSources": [
+      "https://www.valenciaciudaddelrunning.com/en/marathon/",
+      "https://worldathletics.org/competition/calendar-results",
+      "https://www.watchathletics.com"
+    ],
+    "raw": {
+      "address": "0x20dee82eb91956386496658e86ce5696edd09b25",
+      "question": "Will the men's winner of the Valencia Marathon on Dec 6, 2026 finish in under 2:03:00?",
+      "delphiUrl": "https://delphi.fyi/market/e5e4099f-dc25-48af-b2bb-15747a7be471",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 1,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.429851,
+        "no": 0.570149
+      },
+      "closesAt": "2026-12-06T06:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-05T06:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "11046341",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-11-24T11:16:12.390Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, under 2:03:00\": Wins if the official men's winning finish time recorded at the Valencia Marathon on December 6, 2026 is strictly less than 2 hours, 3 minutes, and 0 seconds (2:03:00), with the race completing strictly after 2026-11-24T09:52:47Z and the result confirmed at or before 2026-12-06T14:00:00Z.\n- \"No, 2:03:00 or more\": Wins if the official men's winning finish time recorded at the Valencia Marathon on December 6, 2026 is 2 hours, 3 minutes, and 0 seconds (2:03:00) or greater, with the race completing strictly after 2026-11-24T09:52:47Z and the result confirmed at or before 2026-12-06T14:00:00Z.\n\nClarifications:\n- The men's winning finish time is the official gun time (or chip time if gun time is not published) for the first-place male finisher as reported in the official race results for the 2026 Valencia Marathon Trinidad Alfonso.",
+      "dataSources": [
+        "https://www.valenciaciudaddelrunning.com/en/marathon/",
+        "https://worldathletics.org/competition/calendar-results",
+        "https://www.watchathletics.com"
+      ],
+      "settled": null,
+      "categoryLabel": "Niche communities"
+    }
+  },
+  {
+    "address": "0xf765c6f9db1e55dc3f3833783384e314c0a1ff90",
+    "question": "Will the women's winner of the 2026 Valencia Marathon finish in under 2:12:00, per official results?",
+    "status": "awaiting_settlement",
+    "category": "niche_communities",
+    "yes": 0.476276,
+    "closeAt": "2026-12-06T07:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-05T07:15:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official women's first-place finishing time at the 2026 Valencia Marathon (held on 2026-12-06) is strictly less than 2:12:00, as shown in the official results published strictly after 2026-12-02T12:37:49.645Z and at or before 2026-12-06T15:00:00.000Z.\n- \"No\": Wins if the official women's first-place finishing time at the 2026 Valencia Marathon (held on 2026-12-06) is 2:12:00 or greater, as shown in the official results published strictly after 2026-12-02T12:37:49.645Z and at or before 2026-12-06T15:00:00.000Z.\n\nClarifications:\n- The finishing time used is the official gun time (not chip time) for the women's overall winner as listed in the race's official results. If the official results published within the window mark a time as provisional or subsequently correct it before the settlement deadline, the corrected official time governs.",
+    "dataSources": [
+      "https://www.valenciaciudaddelrunning.com/en/marathon/",
+      "https://worldathletics.org/competition/calendar-results"
+    ],
+    "raw": {
+      "address": "0xf765c6f9db1e55dc3f3833783384e314c0a1ff90",
+      "question": "Will the women's winner of the 2026 Valencia Marathon finish in under 2:12:00, per official results?",
+      "delphiUrl": "https://delphi.fyi/market/1ef1f597-b911-4496-907c-f0048a797106",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.476276,
+        "no": 0.523724
+      },
+      "closesAt": "2026-12-06T07:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-05T07:15:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "16318159",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:54:53.956Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official women's first-place finishing time at the 2026 Valencia Marathon (held on 2026-12-06) is strictly less than 2:12:00, as shown in the official results published strictly after 2026-12-02T12:37:49.645Z and at or before 2026-12-06T15:00:00.000Z.\n- \"No\": Wins if the official women's first-place finishing time at the 2026 Valencia Marathon (held on 2026-12-06) is 2:12:00 or greater, as shown in the official results published strictly after 2026-12-02T12:37:49.645Z and at or before 2026-12-06T15:00:00.000Z.\n\nClarifications:\n- The finishing time used is the official gun time (not chip time) for the women's overall winner as listed in the race's official results. If the official results published within the window mark a time as provisional or subsequently correct it before the settlement deadline, the corrected official time governs.",
+      "dataSources": [
+        "https://www.valenciaciudaddelrunning.com/en/marathon/",
+        "https://worldathletics.org/competition/calendar-results"
+      ],
+      "settled": null,
+      "categoryLabel": "Niche communities"
     }
   },
   {
