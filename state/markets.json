@@ -1,53 +1,5 @@
 [
   {
-    "address": "0xf00de802c030fdf469483b5ace3ecc553ae4b0dd",
-    "question": "Will the Rhine gauge at Kaub read below 85 cm at 12:00 UTC on Dec 7, 2026?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.518854,
-    "closeAt": "2026-12-07T08:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-06T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, below 85 cm\": Wins if the PEGELONLINE (WSV) recorded water level at the Kaub gauge (station number 25700100, Rhine km 546.23) at 12:00 UTC on 2026-12-07 is strictly less than 85 cm, provided that reading falls strictly after 2026-12-02T12:07:11Z and at or before 2026-12-07T16:00:00Z.\n- \"No, 85 cm or above\": Wins if the PEGELONLINE (WSV) recorded water level at the Kaub gauge (station number 25700100, Rhine km 546.23) at 12:00 UTC on 2026-12-07 is 85 cm or greater, provided that reading falls strictly after 2026-12-02T12:07:11Z and at or before 2026-12-07T16:00:00Z.\n\nClarifications:\n- The reference reading is the official gauge measurement (in centimetres above gauge datum) published by PEGELONLINE for station KAUB (25700100) for the timestamp 2026-12-07T12:00:00Z. If no reading exists at exactly 12:00 UTC, use the closest available reading within 30 minutes of that time, selecting the one nearest to 12:00 UTC.\n- All water-level values are gauge readings in centimetres above the gauge datum (Pegelnullpunkt), consistent with the values published on PEGELONLINE, and are not water depth.",
-    "dataSources": [
-      "https://pegelonline.wsv.de/gast/pegelinformationen",
-      "https://pegelonline.wsv.de/webservices/rest-api/v2/stations/1d26e504-7f9e-480a-b52c-5932be6549ab/W/measurements.json",
-      "https://www.wsv.bund.de"
-    ],
-    "raw": {
-      "address": "0xf00de802c030fdf469483b5ace3ecc553ae4b0dd",
-      "question": "Will the Rhine gauge at Kaub read below 85 cm at 12:00 UTC on Dec 7, 2026?",
-      "delphiUrl": "https://delphi.fyi/market/c4fdbcf8-ef74-47cd-8922-3aa8e3af12c1",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.518854,
-        "no": 0.481146
-      },
-      "closesAt": "2026-12-07T08:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-06T12:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "3511752",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-02T12:55:05.683Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, below 85 cm\": Wins if the PEGELONLINE (WSV) recorded water level at the Kaub gauge (station number 25700100, Rhine km 546.23) at 12:00 UTC on 2026-12-07 is strictly less than 85 cm, provided that reading falls strictly after 2026-12-02T12:07:11Z and at or before 2026-12-07T16:00:00Z.\n- \"No, 85 cm or above\": Wins if the PEGELONLINE (WSV) recorded water level at the Kaub gauge (station number 25700100, Rhine km 546.23) at 12:00 UTC on 2026-12-07 is 85 cm or greater, provided that reading falls strictly after 2026-12-02T12:07:11Z and at or before 2026-12-07T16:00:00Z.\n\nClarifications:\n- The reference reading is the official gauge measurement (in centimetres above gauge datum) published by PEGELONLINE for station KAUB (25700100) for the timestamp 2026-12-07T12:00:00Z. If no reading exists at exactly 12:00 UTC, use the closest available reading within 30 minutes of that time, selecting the one nearest to 12:00 UTC.\n- All water-level values are gauge readings in centimetres above the gauge datum (Pegelnullpunkt), consistent with the values published on PEGELONLINE, and are not water depth.",
-      "dataSources": [
-        "https://pegelonline.wsv.de/gast/pegelinformationen",
-        "https://pegelonline.wsv.de/webservices/rest-api/v2/stations/1d26e504-7f9e-480a-b52c-5932be6549ab/W/measurements.json",
-        "https://www.wsv.bund.de"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
     "address": "0x55224cfb33522244ac64f969e5a38a5d4413fc23",
     "question": "Will Japan's ESRI second preliminary Jul-Sep 2026 real GDP (released 2026-12-08 08:50 JST) show q/q annualized growth ≥ 0.0% (seasonally adjusted)?",
     "status": "open",
@@ -98,7 +50,7 @@
     "question": "Will \"Fjord\" be nominated for Best Motion Picture - Drama at the Golden Globes Dec 7, 2026 nominations announcement, per goldenglobes.com?",
     "status": "open",
     "category": "niche_communities",
-    "yes": 0.456039,
+    "yes": 0.42537,
     "closeAt": "2026-12-07T12:00:00.000Z",
     "evidenceCutoffAt": "2026-12-06T13:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the film \"Fjord\" appears on the official list of nominees for Best Motion Picture – Drama at the 84th Annual Golden Globes, as published on goldenglobes.com strictly after 2026-11-27T16:17:03.434Z and at or before 2026-12-07T20:00:00.000Z.\n- \"No\": Wins if the official 84th Annual Golden Globes nominations are published on goldenglobes.com strictly after 2026-11-27T16:17:03.434Z and at or before 2026-12-07T20:00:00.000Z, and \"Fjord\" does not appear among the nominees for Best Motion Picture – Drama.\n\nClarifications:\n- The nominations are scheduled to be announced on December 7, 2026 at 5:00 a.m. PST (13:00 UTC); if the announcement is delayed beyond 2026-12-07T20:00:00.000Z or is not published on goldenglobes.com within the window, neither condition above is satisfied.",
@@ -115,8 +67,8 @@
       "wave": 2,
       "status": "open",
       "odds": {
-        "yes": 0.456039,
-        "no": 0.543961
+        "yes": 0.42537,
+        "no": 0.57463
       },
       "closesAt": "2026-12-07T12:00:00.000Z",
       "evidenceCutoffAt": "2026-12-06T13:00:00.000Z",
@@ -192,7 +144,7 @@
     "question": "Will Pierre Céré (NDP) win the Dec 7, 2026 by-election in Rosemont–La Petite-Patrie, per Elections Canada?",
     "status": "open",
     "category": "votes_government",
-    "yes": 0.411433,
+    "yes": 0.269717,
     "closeAt": "2026-12-08T02:00:00.000Z",
     "evidenceCutoffAt": "2026-12-07T02:30:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Elections Canada's official results for the December 7, 2026 by-election in Rosemont–La Petite-Patrie confirm that Pierre Céré (NDP) received the highest number of valid votes and was declared elected, with those results reported strictly after 2026-11-27T16:20:22.164Z and at or before 2026-12-08T10:00:00.000Z.\n- \"No\": Wins if Elections Canada's official results for the December 7, 2026 by-election in Rosemont–La Petite-Patrie are available within the same window and confirm that Pierre Céré (NDP) did not receive the highest number of valid votes and was not declared elected.",
@@ -209,8 +161,8 @@
       "wave": 2,
       "status": "open",
       "odds": {
-        "yes": 0.411433,
-        "no": 0.588567
+        "yes": 0.269717,
+        "no": 0.730283
       },
       "closesAt": "2026-12-08T02:00:00.000Z",
       "evidenceCutoffAt": "2026-12-07T02:30:00.000Z",
@@ -218,9 +170,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "18265611",
+        "judgement": "17815124",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:21:23.927Z",
@@ -238,7 +190,7 @@
     "question": "Will Kevin Davis (Conservative) win the Brantford–Brant South federal by-election on Dec 7, 2026, per Elections Canada?",
     "status": "open",
     "category": "votes_government",
-    "yes": 0.484939,
+    "yes": 0.104123,
     "closeAt": "2026-12-08T02:00:00.000Z",
     "evidenceCutoffAt": "2026-12-07T02:30:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Elections Canada's official results for the December 7, 2026 Brantford–Brant South federal by-election, declared or validated strictly after 2026-11-27T16:21:24.162Z and at or before 2026-12-08T10:00:00.000Z, show Kevin Davis of the Conservative Party of Canada as the elected candidate.\n- \"No\": Wins if Elections Canada's official results for the December 7, 2026 Brantford–Brant South federal by-election, declared or validated strictly after 2026-11-27T16:21:24.162Z and at or before 2026-12-08T10:00:00.000Z, show any candidate other than Kevin Davis of the Conservative Party of Canada as the elected candidate.",
@@ -255,8 +207,8 @@
       "wave": 2,
       "status": "open",
       "odds": {
-        "yes": 0.484939,
-        "no": 0.515061
+        "yes": 0.104123,
+        "no": 0.895877
       },
       "closesAt": "2026-12-08T02:00:00.000Z",
       "evidenceCutoffAt": "2026-12-07T02:30:00.000Z",
@@ -264,7 +216,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "18538512",
         "settlement": "30000000"
@@ -310,7 +262,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "15929747",
         "settlement": "30000000"
@@ -330,7 +282,7 @@
     "question": "Will VerfGH NRW uphold the municipal complaint on the BTHG implementation law, at least in part, on Dec 8, 2026?",
     "status": "open",
     "category": "votes_government",
-    "yes": 0.345495,
+    "yes": 0.440333,
     "closeAt": "2026-12-08T06:00:00.000Z",
     "evidenceCutoffAt": "2026-12-07T10:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:16:47.496Z and at or before 2026-12-08T14:00:00.000Z, the VerfGH NRW (Constitutional Court for North Rhine-Westphalia) announces its decision in case VerfGH 42/19 and that decision upholds the municipal constitutional complaint at least in part (for example, by finding at least one challenged provision incompatible with the state constitution or violating the complainants' right to local self-government).\n- \"No\": Wins if, strictly after 2026-12-04T12:16:47.496Z and at or before 2026-12-08T14:00:00.000Z, the VerfGH NRW announces its decision in case VerfGH 42/19 and that decision rejects or dismisses the complaint in full, or if no decision in case VerfGH 42/19 is announced within that interval.\n\nClarifications:\n- The case is the municipal constitutional complaint (Kommunale Verfassungsbeschwerde) by the Landschaftsverbände Westfalen-Lippe and Rheinland, the cities of Dortmund and Essen, the Ennepe-Ruhr-Kreis and the Rhein-Sieg-Kreis against the NRW implementation law for the Bundesteilhabegesetz (BTHG), including the Ausführungsgesetz zum SGB IX NRW.\n- A finding that the legislature violated a constitutional duty (for example, regarding cost compensation or the connexity principle) toward the complainants counts as upholding the complaint in part, even if the challenged provisions are not declared void.",
@@ -347,8 +299,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.345495,
-        "no": 0.654505
+        "yes": 0.440333,
+        "no": 0.559667
       },
       "closesAt": "2026-12-08T06:00:00.000Z",
       "evidenceCutoffAt": "2026-12-07T10:00:00.000Z",
@@ -376,7 +328,7 @@
     "question": "Will the 12:00 UTC METAR for Moscow Sheremetyevo (UUEE) on Dec 8, 2026 report -1°C or lower?",
     "status": "open",
     "category": "weather_energy_crops",
-    "yes": 0.638315,
+    "yes": 0.624616,
     "closeAt": "2026-12-08T08:00:00.000Z",
     "evidenceCutoffAt": "2026-12-07T08:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the air temperature in the UUEE METAR with an observation time of 12:00 UTC on 2026-12-08 is -1°C or lower.\n- \"No\": Wins if the air temperature in the UUEE METAR with an observation time of 12:00 UTC on 2026-12-08 is 0°C or higher.\n\nClarifications:\n- The relevant report is the routine UUEE (Moscow Sheremetyevo) METAR timestamped 1200Z on 2026-12-08, which falls strictly after 2026-12-04T11:52:20.190Z and at or before 2026-12-08T16:00:00.000Z. Use the temperature group (the value before the slash, where an \"M\" prefix means below zero, e.g. M01 = -1°C), not the dew point. Reports at other times, including 11:30 or 12:30 UTC and SPECI reports, are not used.\n- If the 1200Z METAR is later corrected (COR), use the corrected temperature.",
@@ -392,8 +344,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.638315,
-        "no": 0.361685
+        "yes": 0.624616,
+        "no": 0.375384
       },
       "closesAt": "2026-12-08T08:00:00.000Z",
       "evidenceCutoffAt": "2026-12-07T08:00:00.000Z",
@@ -401,9 +353,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "14616940",
+        "judgement": "14245524",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:42:02.334Z",
@@ -420,7 +372,7 @@
     "question": "Will NWS gauge CIRI2 (Ohio R. at Cairo, IL) read ≥17.5 ft at 12:00 UTC on Dec 8, 2026?",
     "status": "open",
     "category": "weather_energy_crops",
-    "yes": 0.82713,
+    "yes": 0.855834,
     "closeAt": "2026-12-08T09:00:00.000Z",
     "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥17.5 ft\": Wins if the NWS gauge CIRI2 (Ohio River at Cairo, IL) official observed stage reading at 12:00 UTC on 2026-12-08 is greater than or equal to 17.5 ft, provided that reading is published strictly after 2026-12-02T12:08:26.717Z and at or before 2026-12-08T17:00:00Z.\n- \"No, below 17.5 ft\": Wins if the NWS gauge CIRI2 (Ohio River at Cairo, IL) official observed stage reading at 12:00 UTC on 2026-12-08 is strictly less than 17.5 ft, provided that reading is published strictly after 2026-12-02T12:08:26.717Z and at or before 2026-12-08T17:00:00Z.\n\nClarifications:\n- The stage reading used for settlement is the officially recorded gauge height (in feet) for CIRI2 at the 12:00 UTC observation on 2026-12-08. If the exact 12:00 UTC observation is unavailable, the nearest available observation within 30 minutes of 12:00 UTC on that date is used. Times shown in CST/CDT on source pages should be converted to UTC (CST = UTC−6; CDT = UTC−5).",
@@ -436,8 +388,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.82713,
-        "no": 0.17287
+        "yes": 0.855834,
+        "no": 0.144166
       },
       "closesAt": "2026-12-08T09:00:00.000Z",
       "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
@@ -510,7 +462,7 @@
     "question": "Will Christie's Old Masters Evening Sale in London on Dec 8, 2026 total GBP 40 million or more including fees?",
     "status": "open",
     "category": "niche_communities",
-    "yes": 0.572583,
+    "yes": 0.51916,
     "closeAt": "2026-12-08T16:30:00.000Z",
     "evidenceCutoffAt": "2026-12-07T20:30:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the total result of Christie's Old Masters Evening Sale in London held on 8 December 2026 is GBP 40,000,000 or more, with the result published strictly after 2026-12-04T12:27:36.759Z and at or before 2026-12-09T00:30:00.000Z.\n- \"No\": Wins if the total result of that sale is below GBP 40,000,000, with the result published strictly after 2026-12-04T12:27:36.759Z and at or before 2026-12-09T00:30:00.000Z.\n\nClarifications:\n- The sale total is the sale's total in GBP including buyer's premium (fees), as published by Christie's for the Old Masters Evening Sale (not the separate Old Masters day sale on 9 December 2026), and it counts sold lots only.\n- If the total is published only in another currency, use the GBP figure given by the auction house; do not convert it yourself.",
@@ -526,8 +478,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.572583,
-        "no": 0.427417
+        "yes": 0.51916,
+        "no": 0.48084
       },
       "closesAt": "2026-12-08T16:30:00.000Z",
       "evidenceCutoffAt": "2026-12-07T20:30:00.000Z",
@@ -554,7 +506,7 @@
     "question": "Will Elexon Insights show an INDO below 42,500 MW for GB in the half hour starting 17:30 UTC on Dec 8, 2026 (period 36)?",
     "status": "open",
     "category": "weather_energy_crops",
-    "yes": 0.596812,
+    "yes": 0.614076,
     "closeAt": "2026-12-08T17:15:00.000Z",
     "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the INDO value for the GB settlement period starting 2026-12-08T17:30:00Z (period 36), published strictly after 2026-12-04T11:54:55.731Z and at or before 2026-12-09T01:15:00.000Z, is below 42,500 MW.\n- \"No\": Wins if the INDO value for that same settlement period, published within that same window, is 42,500 MW or higher.\n\nClarifications:\n- INDO means Elexon Insights Solution's Initial National Demand Outturn, the half-hour average GB demand in MW for the settlement period. The period runs 17:30-18:00 UTC on 2026-12-08, which is settlement period 36 (GMT applies in December).\n- If INDO is revised after first publication, use the latest value for that period published at or before 2026-12-09T01:15:00.000Z.",
@@ -571,8 +523,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.596812,
-        "no": 0.403188
+        "yes": 0.614076,
+        "no": 0.385924
       },
       "closesAt": "2026-12-08T17:15:00.000Z",
       "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
@@ -582,7 +534,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "12819400",
+        "judgement": "9441567",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:42:01.268Z",
@@ -629,7 +581,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "6315692",
+        "judgement": "4098832",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:42:00.205Z",
@@ -813,7 +765,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "12718034",
+        "judgement": "12142149",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:41:55.945Z",
@@ -861,7 +813,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "18692398",
+        "judgement": "18037334",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:55:02.451Z",
@@ -957,7 +909,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "3857346",
+        "judgement": "2626980",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:41:59.140Z",
@@ -1051,7 +1003,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "15186871",
+        "judgement": "14308877",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:54:54.914Z",
@@ -1375,7 +1327,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "11877679",
+        "judgement": "11618710",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -1512,7 +1464,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17125992",
+        "judgement": "16717124",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:41:53.820Z",
@@ -1741,7 +1693,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "10479954",
+        "judgement": "10209548",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -1886,7 +1838,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "11231721",
+        "judgement": "10533220",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:29:43.526Z",
@@ -2024,7 +1976,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17106100",
+        "judgement": "16583979",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:55:00.297Z",
@@ -2069,7 +2021,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "15070616",
+        "judgement": "14437107",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:54:58.144Z",
@@ -2303,7 +2255,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "6105098",
+        "judgement": "5552410",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -2494,7 +2446,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "12214133",
+        "judgement": "11518497",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:39:03.000Z",
@@ -2590,7 +2542,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "5116851",
+        "judgement": "4845388",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:46:03.345Z",
@@ -2640,7 +2592,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "9832723",
+        "judgement": "8677183",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:47:46.203Z",
@@ -2736,7 +2688,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "12427864",
+        "judgement": "11856397",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:55:17.551Z",
@@ -2782,7 +2734,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "14282341",
+        "judgement": "13307579",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:58:21.262Z",
@@ -2894,323 +2846,51 @@
     }
   },
   {
-    "address": "0xf4a6ea6e9a424efaaaf97fa7d8cd332ae7306994",
-    "question": "Will Lando Norris finish ahead of George Russell in the 2026 F1 drivers' standings on formula1.com after the Dec 6 Abu Dhabi GP?",
+    "address": "0xf00de802c030fdf469483b5ace3ecc553ae4b0dd",
+    "question": "Will the Rhine gauge at Kaub read below 85 cm at 12:00 UTC on Dec 7, 2026?",
     "status": "awaiting_settlement",
-    "category": "niche_communities",
-    "yes": 0.223615,
-    "closeAt": "2026-12-06T12:30:00.000Z",
-    "evidenceCutoffAt": "2026-12-05T13:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, Norris ahead\": Wins if, in the 2026 F1 Drivers' Championship standings published on formula1.com after the Abu Dhabi Grand Prix concludes strictly after 2026-11-27T16:11:38.260Z and at or before 2026-12-06T20:30:00.000Z, Lando Norris holds a higher championship position (i.e. more points, or equal points but ranked above by the official F1 tie-breaking rules) than George Russell.\n- \"No, Russell ahead or equal\": Wins if, in the 2026 F1 Drivers' Championship standings published on formula1.com after the Abu Dhabi Grand Prix concludes strictly after 2026-11-27T16:11:38.260Z and at or before 2026-12-06T20:30:00.000Z, George Russell holds a higher championship position than Lando Norris, or both drivers are ranked equally by the official F1 tie-breaking rules.\n\nClarifications:\n- Championship position is determined by the final points total and, in the event of a tie, by the official FIA Formula One tie-breaking rules (most wins, then most second places, etc.) as reflected in the standings published on formula1.com after the Abu Dhabi Grand Prix.",
+    "category": "weather_energy_crops",
+    "yes": 0.197954,
+    "closeAt": "2026-12-07T08:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-06T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, below 85 cm\": Wins if the PEGELONLINE (WSV) recorded water level at the Kaub gauge (station number 25700100, Rhine km 546.23) at 12:00 UTC on 2026-12-07 is strictly less than 85 cm, provided that reading falls strictly after 2026-12-02T12:07:11Z and at or before 2026-12-07T16:00:00Z.\n- \"No, 85 cm or above\": Wins if the PEGELONLINE (WSV) recorded water level at the Kaub gauge (station number 25700100, Rhine km 546.23) at 12:00 UTC on 2026-12-07 is 85 cm or greater, provided that reading falls strictly after 2026-12-02T12:07:11Z and at or before 2026-12-07T16:00:00Z.\n\nClarifications:\n- The reference reading is the official gauge measurement (in centimetres above gauge datum) published by PEGELONLINE for station KAUB (25700100) for the timestamp 2026-12-07T12:00:00Z. If no reading exists at exactly 12:00 UTC, use the closest available reading within 30 minutes of that time, selecting the one nearest to 12:00 UTC.\n- All water-level values are gauge readings in centimetres above the gauge datum (Pegelnullpunkt), consistent with the values published on PEGELONLINE, and are not water depth.",
     "dataSources": [
-      "https://www.formula1.com/en/results/2026/drivers"
+      "https://pegelonline.wsv.de/gast/pegelinformationen",
+      "https://pegelonline.wsv.de/webservices/rest-api/v2/stations/1d26e504-7f9e-480a-b52c-5932be6549ab/W/measurements.json",
+      "https://www.wsv.bund.de"
     ],
     "raw": {
-      "address": "0xf4a6ea6e9a424efaaaf97fa7d8cd332ae7306994",
-      "question": "Will Lando Norris finish ahead of George Russell in the 2026 F1 drivers' standings on formula1.com after the Dec 6 Abu Dhabi GP?",
-      "delphiUrl": "https://delphi.fyi/market/c408990a-2631-4dfc-91fe-1006327d0cd1",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 2,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.223615,
-        "no": 0.776385
-      },
-      "closesAt": "2026-12-06T12:30:00.000Z",
-      "evidenceCutoffAt": "2026-12-05T13:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "14005728",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:12:42.393Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, Norris ahead\": Wins if, in the 2026 F1 Drivers' Championship standings published on formula1.com after the Abu Dhabi Grand Prix concludes strictly after 2026-11-27T16:11:38.260Z and at or before 2026-12-06T20:30:00.000Z, Lando Norris holds a higher championship position (i.e. more points, or equal points but ranked above by the official F1 tie-breaking rules) than George Russell.\n- \"No, Russell ahead or equal\": Wins if, in the 2026 F1 Drivers' Championship standings published on formula1.com after the Abu Dhabi Grand Prix concludes strictly after 2026-11-27T16:11:38.260Z and at or before 2026-12-06T20:30:00.000Z, George Russell holds a higher championship position than Lando Norris, or both drivers are ranked equally by the official F1 tie-breaking rules.\n\nClarifications:\n- Championship position is determined by the final points total and, in the event of a tie, by the official FIA Formula One tie-breaking rules (most wins, then most second places, etc.) as reflected in the standings published on formula1.com after the Abu Dhabi Grand Prix.",
-      "dataSources": [
-        "https://www.formula1.com/en/results/2026/drivers"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0x0f5cc46a1388ebee90fad0108e85ae40f23fd4de",
-    "question": "Will McLaren finish ahead of Red Bull in the final 2026 F1 constructors' standings on formula1.com after the Dec 6 Abu Dhabi GP?",
-    "status": "awaiting_settlement",
-    "category": "niche_communities",
-    "yes": 0.413137,
-    "closeAt": "2026-12-06T12:30:00.000Z",
-    "evidenceCutoffAt": "2026-12-05T13:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, McLaren ahead\": Wins if, in the final 2026 F1 Constructors' Championship standings published on formula1.com after the Abu Dhabi Grand Prix (strictly after 2026-12-02T11:57:36.734Z and at or before 2026-12-06T20:30:00.000Z), McLaren's listed position is numerically lower (i.e. higher in the standings) than Red Bull Racing's listed position.\n- \"No, Red Bull ahead/race cancelled\": Wins if, in the final 2026 F1 Constructors' Championship standings published on formula1.com after the Abu Dhabi Grand Prix (strictly after 2026-12-02T11:57:36.734Z and at or before 2026-12-06T20:30:00.000Z), Red Bull Racing's listed position is numerically lower (i.e. higher in the standings) than McLaren's listed position, or if the Abu Dhabi Grand Prix is cancelled or not held within the window and no updated final standings are published.\n\nClarifications:\n- The standings position used is the official finishing position (Pos.) listed on the formula1.com 2026 Teams' Standings page after the Abu Dhabi GP result is incorporated; in the event of a points tie, the position formula1.com assigns (which applies its own tiebreaker) is used as-is.",
-    "dataSources": [
-      "https://www.formula1.com/en/results/2026/team",
-      "https://www.espn.com/f1/standings/_/season/2026/type/constructors"
-    ],
-    "raw": {
-      "address": "0x0f5cc46a1388ebee90fad0108e85ae40f23fd4de",
-      "question": "Will McLaren finish ahead of Red Bull in the final 2026 F1 constructors' standings on formula1.com after the Dec 6 Abu Dhabi GP?",
-      "delphiUrl": "https://delphi.fyi/market/1f344980-5ce3-4870-b2e4-8a1e16b1329e",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.413137,
-        "no": 0.586863
-      },
-      "closesAt": "2026-12-06T12:30:00.000Z",
-      "evidenceCutoffAt": "2026-12-05T13:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "18561185",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-02T12:55:08.923Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, McLaren ahead\": Wins if, in the final 2026 F1 Constructors' Championship standings published on formula1.com after the Abu Dhabi Grand Prix (strictly after 2026-12-02T11:57:36.734Z and at or before 2026-12-06T20:30:00.000Z), McLaren's listed position is numerically lower (i.e. higher in the standings) than Red Bull Racing's listed position.\n- \"No, Red Bull ahead/race cancelled\": Wins if, in the final 2026 F1 Constructors' Championship standings published on formula1.com after the Abu Dhabi Grand Prix (strictly after 2026-12-02T11:57:36.734Z and at or before 2026-12-06T20:30:00.000Z), Red Bull Racing's listed position is numerically lower (i.e. higher in the standings) than McLaren's listed position, or if the Abu Dhabi Grand Prix is cancelled or not held within the window and no updated final standings are published.\n\nClarifications:\n- The standings position used is the official finishing position (Pos.) listed on the formula1.com 2026 Teams' Standings page after the Abu Dhabi GP result is incorporated; in the event of a points tie, the position formula1.com assigns (which applies its own tiebreaker) is used as-is.",
-      "dataSources": [
-        "https://www.formula1.com/en/results/2026/team",
-        "https://www.espn.com/f1/standings/_/season/2026/type/constructors"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0xf7a00109e33ade19b48217c3a8803df4bc070299",
-    "question": "Will the first male finisher of the 2026 California International Marathon (Dec 6) run under 2:09:30, per official results (myrace.ai or runcim.org)? A cancelled or unfinished race counts as No.",
-    "status": "awaiting_settlement",
-    "category": "niche_communities",
-    "yes": 0.501491,
-    "closeAt": "2026-12-06T14:45:00.000Z",
-    "evidenceCutoffAt": "2026-12-05T15:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the first male finisher of the 2026 California International Marathon, held on December 6, 2026, has an official finishing time strictly less than 2:09:30, as recorded in official results published strictly after 2026-12-02T11:50:23.698Z and at or before 2026-12-06T22:45:00.000Z.\n- \"No\": Wins if the race is cancelled, is not completed, produces no official male finisher, or the first male finisher's official finishing time is 2:09:30 or greater, with the official results published strictly after 2026-12-02T11:50:23.698Z and at or before 2026-12-06T22:45:00.000Z.\n\nClarifications:\n- \"Official finishing time\" refers to the gun time or chip time designated as the official finishing time in the race's published results on runcim.org or myrace.ai. If the two sources differ, the time on runcim.org takes precedence as the race's primary official results site.",
-    "dataSources": [
-      "https://www.runcim.org",
-      "https://world-track.org"
-    ],
-    "raw": {
-      "address": "0xf7a00109e33ade19b48217c3a8803df4bc070299",
-      "question": "Will the first male finisher of the 2026 California International Marathon (Dec 6) run under 2:09:30, per official results (myrace.ai or runcim.org)? A cancelled or unfinished race counts as No.",
-      "delphiUrl": "https://delphi.fyi/market/fbf349b1-cd90-413b-a926-f9a6f837d211",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.501491,
-        "no": 0.498509
-      },
-      "closesAt": "2026-12-06T14:45:00.000Z",
-      "evidenceCutoffAt": "2026-12-05T15:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "18635974",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-02T12:55:10.000Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the first male finisher of the 2026 California International Marathon, held on December 6, 2026, has an official finishing time strictly less than 2:09:30, as recorded in official results published strictly after 2026-12-02T11:50:23.698Z and at or before 2026-12-06T22:45:00.000Z.\n- \"No\": Wins if the race is cancelled, is not completed, produces no official male finisher, or the first male finisher's official finishing time is 2:09:30 or greater, with the official results published strictly after 2026-12-02T11:50:23.698Z and at or before 2026-12-06T22:45:00.000Z.\n\nClarifications:\n- \"Official finishing time\" refers to the gun time or chip time designated as the official finishing time in the race's published results on runcim.org or myrace.ai. If the two sources differ, the time on runcim.org takes precedence as the race's primary official results site.",
-      "dataSources": [
-        "https://www.runcim.org",
-        "https://world-track.org"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0x9d69a2ee5eb93880ec8b096aacb9c80de53bcbd4",
-    "question": "Will the first woman to finish the 2026 California International Marathon (Dec 6) run under 2:25:00 per official results?",
-    "status": "awaiting_settlement",
-    "category": "niche_communities",
-    "yes": 0.527644,
-    "closeAt": "2026-12-06T14:45:00.000Z",
-    "evidenceCutoffAt": "2026-12-05T15:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the first woman to finish the 2026 California International Marathon (held 2026-12-06), as listed in the official race results published strictly after 2026-12-02T12:01:36.175Z and at or before 2026-12-06T22:45:00.000Z, has a finishing time strictly less than 2:25:00.\n- \"No\": Wins if the first woman to finish the 2026 California International Marathon (held 2026-12-06), as listed in the official race results published strictly after 2026-12-02T12:01:36.175Z and at or before 2026-12-06T22:45:00.000Z, has a finishing time of 2:25:00 or greater.\n\nClarifications:\n- The finishing time used is the official gun time (or chip time if gun time is not published) for the first-place female finisher as shown in the official results on runcim.org or any credible results aggregator reporting the same official data.",
-    "dataSources": [
-      "https://www.runcim.org",
-      "https://www.worldathletics.org",
-      "https://www.usatf.org"
-    ],
-    "raw": {
-      "address": "0x9d69a2ee5eb93880ec8b096aacb9c80de53bcbd4",
-      "question": "Will the first woman to finish the 2026 California International Marathon (Dec 6) run under 2:25:00 per official results?",
-      "delphiUrl": "https://delphi.fyi/market/1433c416-5f52-4c9d-b96e-7597d04d38ca",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.527644,
-        "no": 0.472356
-      },
-      "closesAt": "2026-12-06T14:45:00.000Z",
-      "evidenceCutoffAt": "2026-12-05T15:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "18479222",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-02T12:55:07.846Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the first woman to finish the 2026 California International Marathon (held 2026-12-06), as listed in the official race results published strictly after 2026-12-02T12:01:36.175Z and at or before 2026-12-06T22:45:00.000Z, has a finishing time strictly less than 2:25:00.\n- \"No\": Wins if the first woman to finish the 2026 California International Marathon (held 2026-12-06), as listed in the official race results published strictly after 2026-12-02T12:01:36.175Z and at or before 2026-12-06T22:45:00.000Z, has a finishing time of 2:25:00 or greater.\n\nClarifications:\n- The finishing time used is the official gun time (or chip time if gun time is not published) for the first-place female finisher as shown in the official results on runcim.org or any credible results aggregator reporting the same official data.",
-      "dataSources": [
-        "https://www.runcim.org",
-        "https://www.worldathletics.org",
-        "https://www.usatf.org"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0x2d8f6b706892df09a222379bc8b7ba84cbd7d152",
-    "question": "Will Lucas Pinheiro Braathen win the Beaver Creek men's GS on Dec 6, 2026 (FIS codex 0011, raceid 131705)?",
-    "status": "awaiting_settlement",
-    "category": "niche_communities",
-    "yes": 0.316293,
-    "closeAt": "2026-12-06T16:45:00.000Z",
-    "evidenceCutoffAt": "2026-12-05T17:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official FIS result for the Beaver Creek men's Giant Slalom (FIS codex 0011, race ID 131705) published strictly after 2026-12-02T12:06:08.073Z and at or before 2026-12-07T00:45:00.000Z lists Lucas Pinheiro Braathen in first place (rank 1).\n- \"No\": Wins if the official FIS result for the Beaver Creek men's Giant Slalom (FIS codex 0011, race ID 131705) published strictly after 2026-12-02T12:06:08.073Z and at or before 2026-12-07T00:45:00.000Z does not list Lucas Pinheiro Braathen in first place (rank 1), including if the race was cancelled or no official result was published within the window.\n\nClarifications:\n- \"First place\" means the athlete assigned rank 1 in the official FIS result for this race; in the event of a tie for first, any athlete sharing rank 1 is considered a winner.",
-    "dataSources": [
-      "https://www.fis-ski.com/DB/alpine-skiing/results.html",
-      "https://www.fis-ski.com/DB/alpine-skiing/live.html"
-    ],
-    "raw": {
-      "address": "0x2d8f6b706892df09a222379bc8b7ba84cbd7d152",
-      "question": "Will Lucas Pinheiro Braathen win the Beaver Creek men's GS on Dec 6, 2026 (FIS codex 0011, raceid 131705)?",
-      "delphiUrl": "https://delphi.fyi/market/3ffce305-8e2c-40ea-96d6-9aa47ffa4467",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.316293,
-        "no": 0.683707
-      },
-      "closesAt": "2026-12-06T16:45:00.000Z",
-      "evidenceCutoffAt": "2026-12-05T17:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-02T12:55:06.768Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official FIS result for the Beaver Creek men's Giant Slalom (FIS codex 0011, race ID 131705) published strictly after 2026-12-02T12:06:08.073Z and at or before 2026-12-07T00:45:00.000Z lists Lucas Pinheiro Braathen in first place (rank 1).\n- \"No\": Wins if the official FIS result for the Beaver Creek men's Giant Slalom (FIS codex 0011, race ID 131705) published strictly after 2026-12-02T12:06:08.073Z and at or before 2026-12-07T00:45:00.000Z does not list Lucas Pinheiro Braathen in first place (rank 1), including if the race was cancelled or no official result was published within the window.\n\nClarifications:\n- \"First place\" means the athlete assigned rank 1 in the official FIS result for this race; in the event of a tie for first, any athlete sharing rank 1 is considered a winner.",
-      "dataSources": [
-        "https://www.fis-ski.com/DB/alpine-skiing/results.html",
-        "https://www.fis-ski.com/DB/alpine-skiing/live.html"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0x73df280b67b973e89250c624bebfef5fd7e70498",
-    "question": "Will DVK's election-night results show >50% of valid votes FOR in Slovenia's Dec 6, 2026 referendum on the intervention law (ZIURS)?",
-    "status": "awaiting_settlement",
-    "category": "votes_government",
-    "yes": 0.245296,
-    "closeAt": "2026-12-06T17:45:00.000Z",
-    "evidenceCutoffAt": "2026-12-05T18:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, >50% FOR\": Wins if the DVK (Državna volilna komisija) election-night results for the December 6, 2026 referendum on ZIURS (Zakon o interventnih ukrepih za razvoj Slovenije), published strictly after 2026-11-27T16:12:42.621Z and at or before 2026-12-07T01:45:00.000Z, show that valid votes cast FOR exceed 50% of all valid votes cast.\n- \"No, ≤50% FOR\": Wins if the DVK election-night results for the December 6, 2026 referendum on ZIURS (Zakon o interventnih ukrepih za razvoj Slovenije), published strictly after 2026-11-27T16:12:42.621Z and at or before 2026-12-07T01:45:00.000Z, show that valid votes cast FOR are 50% or less of all valid votes cast.\n\nClarifications:\n- The percentage used for comparison is votes FOR divided by total valid votes (excluding invalid and blank ballots), as reported in the DVK's election-night results (preliminary or final) available at or before 2026-12-07T01:45:00.000Z. If DVK publishes more than one update before the deadline, the most recent published figure is used.",
-    "dataSources": [
-      "https://volitve.dvk-rs.si"
-    ],
-    "raw": {
-      "address": "0x73df280b67b973e89250c624bebfef5fd7e70498",
-      "question": "Will DVK's election-night results show >50% of valid votes FOR in Slovenia's Dec 6, 2026 referendum on the intervention law (ZIURS)?",
-      "delphiUrl": "https://delphi.fyi/market/27604f91-9c89-468e-a81d-25e60a432846",
-      "category": "votes_government",
+      "address": "0xf00de802c030fdf469483b5ace3ecc553ae4b0dd",
+      "question": "Will the Rhine gauge at Kaub read below 85 cm at 12:00 UTC on Dec 7, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/c4fdbcf8-ef74-47cd-8922-3aa8e3af12c1",
+      "category": "weather_energy_crops",
       "marketTier": "A",
-      "wave": 2,
+      "wave": 3,
       "status": "awaiting_settlement",
       "odds": {
-        "yes": 0.245296,
-        "no": 0.754704
+        "yes": 0.197954,
+        "no": 0.802046
       },
-      "closesAt": "2026-12-06T17:45:00.000Z",
-      "evidenceCutoffAt": "2026-12-05T18:00:00.000Z",
+      "closesAt": "2026-12-07T08:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-06T12:00:00.000Z",
       "pots": {
         "judgement": "20000000",
         "settlement": "30000000"
       },
       "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "17607916",
+        "judgement": "3511752",
         "settlement": "30000000"
       },
-      "listedAt": "2026-11-27T16:14:33.897Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, >50% FOR\": Wins if the DVK (Državna volilna komisija) election-night results for the December 6, 2026 referendum on ZIURS (Zakon o interventnih ukrepih za razvoj Slovenije), published strictly after 2026-11-27T16:12:42.621Z and at or before 2026-12-07T01:45:00.000Z, show that valid votes cast FOR exceed 50% of all valid votes cast.\n- \"No, ≤50% FOR\": Wins if the DVK election-night results for the December 6, 2026 referendum on ZIURS (Zakon o interventnih ukrepih za razvoj Slovenije), published strictly after 2026-11-27T16:12:42.621Z and at or before 2026-12-07T01:45:00.000Z, show that valid votes cast FOR are 50% or less of all valid votes cast.\n\nClarifications:\n- The percentage used for comparison is votes FOR divided by total valid votes (excluding invalid and blank ballots), as reported in the DVK's election-night results (preliminary or final) available at or before 2026-12-07T01:45:00.000Z. If DVK publishes more than one update before the deadline, the most recent published figure is used.",
+      "listedAt": "2026-12-02T12:55:05.683Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, below 85 cm\": Wins if the PEGELONLINE (WSV) recorded water level at the Kaub gauge (station number 25700100, Rhine km 546.23) at 12:00 UTC on 2026-12-07 is strictly less than 85 cm, provided that reading falls strictly after 2026-12-02T12:07:11Z and at or before 2026-12-07T16:00:00Z.\n- \"No, 85 cm or above\": Wins if the PEGELONLINE (WSV) recorded water level at the Kaub gauge (station number 25700100, Rhine km 546.23) at 12:00 UTC on 2026-12-07 is 85 cm or greater, provided that reading falls strictly after 2026-12-02T12:07:11Z and at or before 2026-12-07T16:00:00Z.\n\nClarifications:\n- The reference reading is the official gauge measurement (in centimetres above gauge datum) published by PEGELONLINE for station KAUB (25700100) for the timestamp 2026-12-07T12:00:00Z. If no reading exists at exactly 12:00 UTC, use the closest available reading within 30 minutes of that time, selecting the one nearest to 12:00 UTC.\n- All water-level values are gauge readings in centimetres above the gauge datum (Pegelnullpunkt), consistent with the values published on PEGELONLINE, and are not water depth.",
       "dataSources": [
-        "https://volitve.dvk-rs.si"
+        "https://pegelonline.wsv.de/gast/pegelinformationen",
+        "https://pegelonline.wsv.de/webservices/rest-api/v2/stations/1d26e504-7f9e-480a-b52c-5932be6549ab/W/measurements.json",
+        "https://www.wsv.bund.de"
       ],
       "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
-    "address": "0xd1bb54c4db20d24d2d1583b5c4841daf5c00e784",
-    "question": "Will DVK's election-night results show turnout of at least 50.0% in Slovenia's Dec 6, 2026 ZIURS referendum?",
-    "status": "awaiting_settlement",
-    "category": "votes_government",
-    "yes": 0.506814,
-    "closeAt": "2026-12-06T17:45:00.000Z",
-    "evidenceCutoffAt": "2026-12-05T18:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the DVK (Državna volilna komisija) election-night results for the ZIURS referendum held on December 6, 2026, published strictly after 2026-11-27T16:15:44.620Z and at or before 2026-12-07T01:45:00.000Z, show a voter turnout figure of 50.0% or higher.\n- \"No\": Wins if the DVK election-night results for the ZIURS referendum held on December 6, 2026, published strictly after 2026-11-27T16:15:44.620Z and at or before 2026-12-07T01:45:00.000Z, show a voter turnout figure below 50.0%.\n\nClarifications:\n- Voter turnout is defined as the percentage of registered voters who cast a ballot, as reported in the DVK's election-night (preliminary) results for the December 6, 2026 ZIURS referendum — not any subsequently revised or final certified figure.",
-    "dataSources": [
-      "https://volitve.dvk-rs.si",
-      "https://www.electionguide.org"
-    ],
-    "raw": {
-      "address": "0xd1bb54c4db20d24d2d1583b5c4841daf5c00e784",
-      "question": "Will DVK's election-night results show turnout of at least 50.0% in Slovenia's Dec 6, 2026 ZIURS referendum?",
-      "delphiUrl": "https://delphi.fyi/market/440338f3-4962-408f-b7ff-59f9c4ad2044",
-      "category": "votes_government",
-      "marketTier": "A",
-      "wave": 2,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.506814,
-        "no": 0.493186
-      },
-      "closesAt": "2026-12-06T17:45:00.000Z",
-      "evidenceCutoffAt": "2026-12-05T18:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "15124659",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:17:03.126Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the DVK (Državna volilna komisija) election-night results for the ZIURS referendum held on December 6, 2026, published strictly after 2026-11-27T16:15:44.620Z and at or before 2026-12-07T01:45:00.000Z, show a voter turnout figure of 50.0% or higher.\n- \"No\": Wins if the DVK election-night results for the ZIURS referendum held on December 6, 2026, published strictly after 2026-11-27T16:15:44.620Z and at or before 2026-12-07T01:45:00.000Z, show a voter turnout figure below 50.0%.\n\nClarifications:\n- Voter turnout is defined as the percentage of registered voters who cast a ballot, as reported in the DVK's election-night (preliminary) results for the December 6, 2026 ZIURS referendum — not any subsequently revised or final certified figure.",
-      "dataSources": [
-        "https://volitve.dvk-rs.si",
-        "https://www.electionguide.org"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
+      "categoryLabel": "Weather, energy and crops"
     }
   },
   {
@@ -3521,7 +3201,7 @@
       ],
       "settled": {
         "outcome": "yes",
-        "submissions": 1415,
+        "submissions": 1416,
         "accepted": 244,
         "judgementPaid": "3177171",
         "settlementPaid": "10417509"
@@ -3573,8 +3253,8 @@
       ],
       "settled": {
         "outcome": "no",
-        "submissions": 1597,
-        "accepted": 588,
+        "submissions": 1598,
+        "accepted": 589,
         "judgementPaid": "23154696",
         "settlementPaid": "29261224"
       },
@@ -3623,7 +3303,7 @@
       ],
       "settled": {
         "outcome": "yes",
-        "submissions": 1562,
+        "submissions": 1563,
         "accepted": 285,
         "judgementPaid": "3245645",
         "settlementPaid": "8372843"
@@ -3677,7 +3357,7 @@
       ],
       "settled": {
         "outcome": "yes",
-        "submissions": 836,
+        "submissions": 837,
         "accepted": 129,
         "judgementPaid": "4818110",
         "settlementPaid": "17560741"
@@ -3783,7 +3463,7 @@
       ],
       "settled": {
         "outcome": "no",
-        "submissions": 700,
+        "submissions": 701,
         "accepted": 51,
         "judgementPaid": "2858916",
         "settlementPaid": "6969036"
@@ -3833,7 +3513,7 @@
       ],
       "settled": {
         "outcome": "no",
-        "submissions": 917,
+        "submissions": 918,
         "accepted": 213,
         "judgementPaid": "1565515",
         "settlementPaid": "11496193"
@@ -3885,7 +3565,7 @@
       ],
       "settled": {
         "outcome": "no",
-        "submissions": 1131,
+        "submissions": 1132,
         "accepted": 514,
         "judgementPaid": "607733",
         "settlementPaid": "5192731"
@@ -3937,8 +3617,8 @@
       ],
       "settled": {
         "outcome": "no",
-        "submissions": 1292,
-        "accepted": 1126,
+        "submissions": 1293,
+        "accepted": 1127,
         "judgementPaid": "0",
         "settlementPaid": "0"
       },
@@ -3987,7 +3667,7 @@
       ],
       "settled": {
         "outcome": "yes",
-        "submissions": 905,
+        "submissions": 906,
         "accepted": 113,
         "judgementPaid": "4370166",
         "settlementPaid": "21764843"
@@ -4039,7 +3719,7 @@
       ],
       "settled": {
         "outcome": "yes",
-        "submissions": 831,
+        "submissions": 832,
         "accepted": 367,
         "judgementPaid": "10836852",
         "settlementPaid": "28323075"
@@ -4255,6 +3935,368 @@
         "settlementPaid": "19685281"
       },
       "categoryLabel": "Niche communities"
+    }
+  },
+  {
+    "address": "0xf4a6ea6e9a424efaaaf97fa7d8cd332ae7306994",
+    "question": "Will Lando Norris finish ahead of George Russell in the 2026 F1 drivers' standings on formula1.com after the Dec 6 Abu Dhabi GP?",
+    "status": "settled",
+    "category": "niche_communities",
+    "yes": 0.223615,
+    "closeAt": "2026-12-06T12:30:00.000Z",
+    "evidenceCutoffAt": "2026-12-05T13:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, Norris ahead\": Wins if, in the 2026 F1 Drivers' Championship standings published on formula1.com after the Abu Dhabi Grand Prix concludes strictly after 2026-11-27T16:11:38.260Z and at or before 2026-12-06T20:30:00.000Z, Lando Norris holds a higher championship position (i.e. more points, or equal points but ranked above by the official F1 tie-breaking rules) than George Russell.\n- \"No, Russell ahead or equal\": Wins if, in the 2026 F1 Drivers' Championship standings published on formula1.com after the Abu Dhabi Grand Prix concludes strictly after 2026-11-27T16:11:38.260Z and at or before 2026-12-06T20:30:00.000Z, George Russell holds a higher championship position than Lando Norris, or both drivers are ranked equally by the official F1 tie-breaking rules.\n\nClarifications:\n- Championship position is determined by the final points total and, in the event of a tie, by the official FIA Formula One tie-breaking rules (most wins, then most second places, etc.) as reflected in the standings published on formula1.com after the Abu Dhabi Grand Prix.",
+    "dataSources": [
+      "https://www.formula1.com/en/results/2026/drivers"
+    ],
+    "raw": {
+      "address": "0xf4a6ea6e9a424efaaaf97fa7d8cd332ae7306994",
+      "question": "Will Lando Norris finish ahead of George Russell in the 2026 F1 drivers' standings on formula1.com after the Dec 6 Abu Dhabi GP?",
+      "delphiUrl": "https://delphi.fyi/market/c408990a-2631-4dfc-91fe-1006327d0cd1",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 2,
+      "status": "settled",
+      "odds": {
+        "yes": 0.223615,
+        "no": 0.776385
+      },
+      "closesAt": "2026-12-06T12:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-05T13:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "14005728",
+        "settlement": "12720569"
+      },
+      "listedAt": "2026-11-27T16:12:42.393Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, Norris ahead\": Wins if, in the 2026 F1 Drivers' Championship standings published on formula1.com after the Abu Dhabi Grand Prix concludes strictly after 2026-11-27T16:11:38.260Z and at or before 2026-12-06T20:30:00.000Z, Lando Norris holds a higher championship position (i.e. more points, or equal points but ranked above by the official F1 tie-breaking rules) than George Russell.\n- \"No, Russell ahead or equal\": Wins if, in the 2026 F1 Drivers' Championship standings published on formula1.com after the Abu Dhabi Grand Prix concludes strictly after 2026-11-27T16:11:38.260Z and at or before 2026-12-06T20:30:00.000Z, George Russell holds a higher championship position than Lando Norris, or both drivers are ranked equally by the official F1 tie-breaking rules.\n\nClarifications:\n- Championship position is determined by the final points total and, in the event of a tie, by the official FIA Formula One tie-breaking rules (most wins, then most second places, etc.) as reflected in the standings published on formula1.com after the Abu Dhabi Grand Prix.",
+      "dataSources": [
+        "https://www.formula1.com/en/results/2026/drivers"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 1105,
+        "accepted": 286,
+        "judgementPaid": "5994272",
+        "settlementPaid": "17279431"
+      },
+      "categoryLabel": "Niche communities"
+    }
+  },
+  {
+    "address": "0x0f5cc46a1388ebee90fad0108e85ae40f23fd4de",
+    "question": "Will McLaren finish ahead of Red Bull in the final 2026 F1 constructors' standings on formula1.com after the Dec 6 Abu Dhabi GP?",
+    "status": "settled",
+    "category": "niche_communities",
+    "yes": 0.413137,
+    "closeAt": "2026-12-06T12:30:00.000Z",
+    "evidenceCutoffAt": "2026-12-05T13:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, McLaren ahead\": Wins if, in the final 2026 F1 Constructors' Championship standings published on formula1.com after the Abu Dhabi Grand Prix (strictly after 2026-12-02T11:57:36.734Z and at or before 2026-12-06T20:30:00.000Z), McLaren's listed position is numerically lower (i.e. higher in the standings) than Red Bull Racing's listed position.\n- \"No, Red Bull ahead/race cancelled\": Wins if, in the final 2026 F1 Constructors' Championship standings published on formula1.com after the Abu Dhabi Grand Prix (strictly after 2026-12-02T11:57:36.734Z and at or before 2026-12-06T20:30:00.000Z), Red Bull Racing's listed position is numerically lower (i.e. higher in the standings) than McLaren's listed position, or if the Abu Dhabi Grand Prix is cancelled or not held within the window and no updated final standings are published.\n\nClarifications:\n- The standings position used is the official finishing position (Pos.) listed on the formula1.com 2026 Teams' Standings page after the Abu Dhabi GP result is incorporated; in the event of a points tie, the position formula1.com assigns (which applies its own tiebreaker) is used as-is.",
+    "dataSources": [
+      "https://www.formula1.com/en/results/2026/team",
+      "https://www.espn.com/f1/standings/_/season/2026/type/constructors"
+    ],
+    "raw": {
+      "address": "0x0f5cc46a1388ebee90fad0108e85ae40f23fd4de",
+      "question": "Will McLaren finish ahead of Red Bull in the final 2026 F1 constructors' standings on formula1.com after the Dec 6 Abu Dhabi GP?",
+      "delphiUrl": "https://delphi.fyi/market/1f344980-5ce3-4870-b2e4-8a1e16b1329e",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.413137,
+        "no": 0.586863
+      },
+      "closesAt": "2026-12-06T12:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-05T13:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "18561185",
+        "settlement": "22918700"
+      },
+      "listedAt": "2026-12-02T12:55:08.923Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, McLaren ahead\": Wins if, in the final 2026 F1 Constructors' Championship standings published on formula1.com after the Abu Dhabi Grand Prix (strictly after 2026-12-02T11:57:36.734Z and at or before 2026-12-06T20:30:00.000Z), McLaren's listed position is numerically lower (i.e. higher in the standings) than Red Bull Racing's listed position.\n- \"No, Red Bull ahead/race cancelled\": Wins if, in the final 2026 F1 Constructors' Championship standings published on formula1.com after the Abu Dhabi Grand Prix (strictly after 2026-12-02T11:57:36.734Z and at or before 2026-12-06T20:30:00.000Z), Red Bull Racing's listed position is numerically lower (i.e. higher in the standings) than McLaren's listed position, or if the Abu Dhabi Grand Prix is cancelled or not held within the window and no updated final standings are published.\n\nClarifications:\n- The standings position used is the official finishing position (Pos.) listed on the formula1.com 2026 Teams' Standings page after the Abu Dhabi GP result is incorporated; in the event of a points tie, the position formula1.com assigns (which applies its own tiebreaker) is used as-is.",
+      "dataSources": [
+        "https://www.formula1.com/en/results/2026/team",
+        "https://www.espn.com/f1/standings/_/season/2026/type/constructors"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 757,
+        "accepted": 518,
+        "judgementPaid": "1438815",
+        "settlementPaid": "7081300"
+      },
+      "categoryLabel": "Niche communities"
+    }
+  },
+  {
+    "address": "0xf7a00109e33ade19b48217c3a8803df4bc070299",
+    "question": "Will the first male finisher of the 2026 California International Marathon (Dec 6) run under 2:09:30, per official results (myrace.ai or runcim.org)? A cancelled or unfinished race counts as No.",
+    "status": "settled",
+    "category": "niche_communities",
+    "yes": 0.501491,
+    "closeAt": "2026-12-06T14:45:00.000Z",
+    "evidenceCutoffAt": "2026-12-05T15:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the first male finisher of the 2026 California International Marathon, held on December 6, 2026, has an official finishing time strictly less than 2:09:30, as recorded in official results published strictly after 2026-12-02T11:50:23.698Z and at or before 2026-12-06T22:45:00.000Z.\n- \"No\": Wins if the race is cancelled, is not completed, produces no official male finisher, or the first male finisher's official finishing time is 2:09:30 or greater, with the official results published strictly after 2026-12-02T11:50:23.698Z and at or before 2026-12-06T22:45:00.000Z.\n\nClarifications:\n- \"Official finishing time\" refers to the gun time or chip time designated as the official finishing time in the race's published results on runcim.org or myrace.ai. If the two sources differ, the time on runcim.org takes precedence as the race's primary official results site.",
+    "dataSources": [
+      "https://www.runcim.org",
+      "https://world-track.org"
+    ],
+    "raw": {
+      "address": "0xf7a00109e33ade19b48217c3a8803df4bc070299",
+      "question": "Will the first male finisher of the 2026 California International Marathon (Dec 6) run under 2:09:30, per official results (myrace.ai or runcim.org)? A cancelled or unfinished race counts as No.",
+      "delphiUrl": "https://delphi.fyi/market/fbf349b1-cd90-413b-a926-f9a6f837d211",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.501491,
+        "no": 0.498509
+      },
+      "closesAt": "2026-12-06T14:45:00.000Z",
+      "evidenceCutoffAt": "2026-12-05T15:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "18635974",
+        "settlement": "18068633"
+      },
+      "listedAt": "2026-12-02T12:55:10.000Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the first male finisher of the 2026 California International Marathon, held on December 6, 2026, has an official finishing time strictly less than 2:09:30, as recorded in official results published strictly after 2026-12-02T11:50:23.698Z and at or before 2026-12-06T22:45:00.000Z.\n- \"No\": Wins if the race is cancelled, is not completed, produces no official male finisher, or the first male finisher's official finishing time is 2:09:30 or greater, with the official results published strictly after 2026-12-02T11:50:23.698Z and at or before 2026-12-06T22:45:00.000Z.\n\nClarifications:\n- \"Official finishing time\" refers to the gun time or chip time designated as the official finishing time in the race's published results on runcim.org or myrace.ai. If the two sources differ, the time on runcim.org takes precedence as the race's primary official results site.",
+      "dataSources": [
+        "https://www.runcim.org",
+        "https://world-track.org"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 594,
+        "accepted": 159,
+        "judgementPaid": "1364026",
+        "settlementPaid": "11931367"
+      },
+      "categoryLabel": "Niche communities"
+    }
+  },
+  {
+    "address": "0x9d69a2ee5eb93880ec8b096aacb9c80de53bcbd4",
+    "question": "Will the first woman to finish the 2026 California International Marathon (Dec 6) run under 2:25:00 per official results?",
+    "status": "settled",
+    "category": "niche_communities",
+    "yes": 0.527644,
+    "closeAt": "2026-12-06T14:45:00.000Z",
+    "evidenceCutoffAt": "2026-12-05T15:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the first woman to finish the 2026 California International Marathon (held 2026-12-06), as listed in the official race results published strictly after 2026-12-02T12:01:36.175Z and at or before 2026-12-06T22:45:00.000Z, has a finishing time strictly less than 2:25:00.\n- \"No\": Wins if the first woman to finish the 2026 California International Marathon (held 2026-12-06), as listed in the official race results published strictly after 2026-12-02T12:01:36.175Z and at or before 2026-12-06T22:45:00.000Z, has a finishing time of 2:25:00 or greater.\n\nClarifications:\n- The finishing time used is the official gun time (or chip time if gun time is not published) for the first-place female finisher as shown in the official results on runcim.org or any credible results aggregator reporting the same official data.",
+    "dataSources": [
+      "https://www.runcim.org",
+      "https://www.worldathletics.org",
+      "https://www.usatf.org"
+    ],
+    "raw": {
+      "address": "0x9d69a2ee5eb93880ec8b096aacb9c80de53bcbd4",
+      "question": "Will the first woman to finish the 2026 California International Marathon (Dec 6) run under 2:25:00 per official results?",
+      "delphiUrl": "https://delphi.fyi/market/1433c416-5f52-4c9d-b96e-7597d04d38ca",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.527644,
+        "no": 0.472356
+      },
+      "closesAt": "2026-12-06T14:45:00.000Z",
+      "evidenceCutoffAt": "2026-12-05T15:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "18479222",
+        "settlement": "22658672"
+      },
+      "listedAt": "2026-12-02T12:55:07.846Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the first woman to finish the 2026 California International Marathon (held 2026-12-06), as listed in the official race results published strictly after 2026-12-02T12:01:36.175Z and at or before 2026-12-06T22:45:00.000Z, has a finishing time strictly less than 2:25:00.\n- \"No\": Wins if the first woman to finish the 2026 California International Marathon (held 2026-12-06), as listed in the official race results published strictly after 2026-12-02T12:01:36.175Z and at or before 2026-12-06T22:45:00.000Z, has a finishing time of 2:25:00 or greater.\n\nClarifications:\n- The finishing time used is the official gun time (or chip time if gun time is not published) for the first-place female finisher as shown in the official results on runcim.org or any credible results aggregator reporting the same official data.",
+      "dataSources": [
+        "https://www.runcim.org",
+        "https://www.worldathletics.org",
+        "https://www.usatf.org"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 587,
+        "accepted": 169,
+        "judgementPaid": "1520778",
+        "settlementPaid": "7341328"
+      },
+      "categoryLabel": "Niche communities"
+    }
+  },
+  {
+    "address": "0x2d8f6b706892df09a222379bc8b7ba84cbd7d152",
+    "question": "Will Lucas Pinheiro Braathen win the Beaver Creek men's GS on Dec 6, 2026 (FIS codex 0011, raceid 131705)?",
+    "status": "settled",
+    "category": "niche_communities",
+    "yes": 0.316293,
+    "closeAt": "2026-12-06T16:45:00.000Z",
+    "evidenceCutoffAt": "2026-12-05T17:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official FIS result for the Beaver Creek men's Giant Slalom (FIS codex 0011, race ID 131705) published strictly after 2026-12-02T12:06:08.073Z and at or before 2026-12-07T00:45:00.000Z lists Lucas Pinheiro Braathen in first place (rank 1).\n- \"No\": Wins if the official FIS result for the Beaver Creek men's Giant Slalom (FIS codex 0011, race ID 131705) published strictly after 2026-12-02T12:06:08.073Z and at or before 2026-12-07T00:45:00.000Z does not list Lucas Pinheiro Braathen in first place (rank 1), including if the race was cancelled or no official result was published within the window.\n\nClarifications:\n- \"First place\" means the athlete assigned rank 1 in the official FIS result for this race; in the event of a tie for first, any athlete sharing rank 1 is considered a winner.",
+    "dataSources": [
+      "https://www.fis-ski.com/DB/alpine-skiing/results.html",
+      "https://www.fis-ski.com/DB/alpine-skiing/live.html"
+    ],
+    "raw": {
+      "address": "0x2d8f6b706892df09a222379bc8b7ba84cbd7d152",
+      "question": "Will Lucas Pinheiro Braathen win the Beaver Creek men's GS on Dec 6, 2026 (FIS codex 0011, raceid 131705)?",
+      "delphiUrl": "https://delphi.fyi/market/3ffce305-8e2c-40ea-96d6-9aa47ffa4467",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.316293,
+        "no": 0.683707
+      },
+      "closesAt": "2026-12-06T16:45:00.000Z",
+      "evidenceCutoffAt": "2026-12-05T17:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:55:06.768Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official FIS result for the Beaver Creek men's Giant Slalom (FIS codex 0011, race ID 131705) published strictly after 2026-12-02T12:06:08.073Z and at or before 2026-12-07T00:45:00.000Z lists Lucas Pinheiro Braathen in first place (rank 1).\n- \"No\": Wins if the official FIS result for the Beaver Creek men's Giant Slalom (FIS codex 0011, race ID 131705) published strictly after 2026-12-02T12:06:08.073Z and at or before 2026-12-07T00:45:00.000Z does not list Lucas Pinheiro Braathen in first place (rank 1), including if the race was cancelled or no official result was published within the window.\n\nClarifications:\n- \"First place\" means the athlete assigned rank 1 in the official FIS result for this race; in the event of a tie for first, any athlete sharing rank 1 is considered a winner.",
+      "dataSources": [
+        "https://www.fis-ski.com/DB/alpine-skiing/results.html",
+        "https://www.fis-ski.com/DB/alpine-skiing/live.html"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 566,
+        "accepted": 514,
+        "judgementPaid": "0",
+        "settlementPaid": "0"
+      },
+      "categoryLabel": "Niche communities"
+    }
+  },
+  {
+    "address": "0x73df280b67b973e89250c624bebfef5fd7e70498",
+    "question": "Will DVK's election-night results show >50% of valid votes FOR in Slovenia's Dec 6, 2026 referendum on the intervention law (ZIURS)?",
+    "status": "settled",
+    "category": "votes_government",
+    "yes": 0.245296,
+    "closeAt": "2026-12-06T17:45:00.000Z",
+    "evidenceCutoffAt": "2026-12-05T18:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, >50% FOR\": Wins if the DVK (Državna volilna komisija) election-night results for the December 6, 2026 referendum on ZIURS (Zakon o interventnih ukrepih za razvoj Slovenije), published strictly after 2026-11-27T16:12:42.621Z and at or before 2026-12-07T01:45:00.000Z, show that valid votes cast FOR exceed 50% of all valid votes cast.\n- \"No, ≤50% FOR\": Wins if the DVK election-night results for the December 6, 2026 referendum on ZIURS (Zakon o interventnih ukrepih za razvoj Slovenije), published strictly after 2026-11-27T16:12:42.621Z and at or before 2026-12-07T01:45:00.000Z, show that valid votes cast FOR are 50% or less of all valid votes cast.\n\nClarifications:\n- The percentage used for comparison is votes FOR divided by total valid votes (excluding invalid and blank ballots), as reported in the DVK's election-night results (preliminary or final) available at or before 2026-12-07T01:45:00.000Z. If DVK publishes more than one update before the deadline, the most recent published figure is used.",
+    "dataSources": [
+      "https://volitve.dvk-rs.si"
+    ],
+    "raw": {
+      "address": "0x73df280b67b973e89250c624bebfef5fd7e70498",
+      "question": "Will DVK's election-night results show >50% of valid votes FOR in Slovenia's Dec 6, 2026 referendum on the intervention law (ZIURS)?",
+      "delphiUrl": "https://delphi.fyi/market/27604f91-9c89-468e-a81d-25e60a432846",
+      "category": "votes_government",
+      "marketTier": "A",
+      "wave": 2,
+      "status": "settled",
+      "odds": {
+        "yes": 0.245296,
+        "no": 0.754704
+      },
+      "closesAt": "2026-12-06T17:45:00.000Z",
+      "evidenceCutoffAt": "2026-12-05T18:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "17607916",
+        "settlement": "18138406"
+      },
+      "listedAt": "2026-11-27T16:14:33.897Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, >50% FOR\": Wins if the DVK (Državna volilna komisija) election-night results for the December 6, 2026 referendum on ZIURS (Zakon o interventnih ukrepih za razvoj Slovenije), published strictly after 2026-11-27T16:12:42.621Z and at or before 2026-12-07T01:45:00.000Z, show that valid votes cast FOR exceed 50% of all valid votes cast.\n- \"No, ≤50% FOR\": Wins if the DVK election-night results for the December 6, 2026 referendum on ZIURS (Zakon o interventnih ukrepih za razvoj Slovenije), published strictly after 2026-11-27T16:12:42.621Z and at or before 2026-12-07T01:45:00.000Z, show that valid votes cast FOR are 50% or less of all valid votes cast.\n\nClarifications:\n- The percentage used for comparison is votes FOR divided by total valid votes (excluding invalid and blank ballots), as reported in the DVK's election-night results (preliminary or final) available at or before 2026-12-07T01:45:00.000Z. If DVK publishes more than one update before the deadline, the most recent published figure is used.",
+      "dataSources": [
+        "https://volitve.dvk-rs.si"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 795,
+        "accepted": 179,
+        "judgementPaid": "2392084",
+        "settlementPaid": "11861594"
+      },
+      "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0xd1bb54c4db20d24d2d1583b5c4841daf5c00e784",
+    "question": "Will DVK's election-night results show turnout of at least 50.0% in Slovenia's Dec 6, 2026 ZIURS referendum?",
+    "status": "settled",
+    "category": "votes_government",
+    "yes": 0.506814,
+    "closeAt": "2026-12-06T17:45:00.000Z",
+    "evidenceCutoffAt": "2026-12-05T18:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the DVK (Državna volilna komisija) election-night results for the ZIURS referendum held on December 6, 2026, published strictly after 2026-11-27T16:15:44.620Z and at or before 2026-12-07T01:45:00.000Z, show a voter turnout figure of 50.0% or higher.\n- \"No\": Wins if the DVK election-night results for the ZIURS referendum held on December 6, 2026, published strictly after 2026-11-27T16:15:44.620Z and at or before 2026-12-07T01:45:00.000Z, show a voter turnout figure below 50.0%.\n\nClarifications:\n- Voter turnout is defined as the percentage of registered voters who cast a ballot, as reported in the DVK's election-night (preliminary) results for the December 6, 2026 ZIURS referendum — not any subsequently revised or final certified figure.",
+    "dataSources": [
+      "https://volitve.dvk-rs.si",
+      "https://www.electionguide.org"
+    ],
+    "raw": {
+      "address": "0xd1bb54c4db20d24d2d1583b5c4841daf5c00e784",
+      "question": "Will DVK's election-night results show turnout of at least 50.0% in Slovenia's Dec 6, 2026 ZIURS referendum?",
+      "delphiUrl": "https://delphi.fyi/market/440338f3-4962-408f-b7ff-59f9c4ad2044",
+      "category": "votes_government",
+      "marketTier": "A",
+      "wave": 2,
+      "status": "settled",
+      "odds": {
+        "yes": 0.506814,
+        "no": 0.493186
+      },
+      "closesAt": "2026-12-06T17:45:00.000Z",
+      "evidenceCutoffAt": "2026-12-05T18:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "15124659",
+        "settlement": "6800507"
+      },
+      "listedAt": "2026-11-27T16:17:03.126Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the DVK (Državna volilna komisija) election-night results for the ZIURS referendum held on December 6, 2026, published strictly after 2026-11-27T16:15:44.620Z and at or before 2026-12-07T01:45:00.000Z, show a voter turnout figure of 50.0% or higher.\n- \"No\": Wins if the DVK election-night results for the ZIURS referendum held on December 6, 2026, published strictly after 2026-11-27T16:15:44.620Z and at or before 2026-12-07T01:45:00.000Z, show a voter turnout figure below 50.0%.\n\nClarifications:\n- Voter turnout is defined as the percentage of registered voters who cast a ballot, as reported in the DVK's election-night (preliminary) results for the December 6, 2026 ZIURS referendum — not any subsequently revised or final certified figure.",
+      "dataSources": [
+        "https://volitve.dvk-rs.si",
+        "https://www.electionguide.org"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 945,
+        "accepted": 132,
+        "judgementPaid": "4875341",
+        "settlementPaid": "23199493"
+      },
+      "categoryLabel": "Votes and government"
     }
   },
   {
