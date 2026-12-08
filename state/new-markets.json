@@ -1,29 +1,5 @@
 [
   {
-    "address": "0xfa44bc971e24f5ea1a4b7c7d79eeb1ba110146bc",
-    "question": "Will IBGE's PIM-PF Regional for Oct 2026 show seasonally adjusted output down m/m in 8+ of 15 areas, published by Dec 9, 2026 19:00 UTC?",
-    "firstSeen": "2026-12-08T01:58:36.153Z",
-    "cutoff": "2026-12-08T12:00:00.000Z"
-  },
-  {
-    "address": "0x00f14bc084a9d7c9762118ebd98d012733f9b1d8",
-    "question": "Will the Knesset repeal the 2025 Judicial Selection Committee law in final reading with 61+ votes by Dec 9, 2026 12:00 UTC?",
-    "firstSeen": "2026-12-08T01:58:36.153Z",
-    "cutoff": "2026-12-08T12:00:00.000Z"
-  },
-  {
-    "address": "0xf403e99006aa2bd7be6bc1a1ed54de3f68c63a21",
-    "question": "Will the Bundestag's Dec 9, 2026 final vote on the opt-out organ donation bill record at least 320 yes votes?",
-    "firstSeen": "2026-12-08T01:58:36.153Z",
-    "cutoff": "2026-12-08T16:00:00.000Z"
-  },
-  {
-    "address": "0xa843db14258eab8ed1bdd069e91e853eec1525ed",
-    "question": "Will Elexon Insights publish a GB INDO of 39,700 MW+ for Dec 9, 2026 settlement period 36 by Dec 10 01:15 UTC?",
-    "firstSeen": "2026-12-08T01:58:36.153Z",
-    "cutoff": "2026-12-08T18:00:00.000Z"
-  },
-  {
     "address": "0xb0313f249bda379c8871c27184b86d9401aaa172",
     "question": "Will Brazil's Federal Senate approve the streaming bill (PL 2.331/2022, Câmara substitute) in plenary by Dec 9, 2026 23:59 Brasília time?",
     "firstSeen": "2026-12-08T01:58:36.153Z",
@@ -94,11 +70,5 @@
     "question": "Will Korea Customs Service publish Dec 1-10, 2026 data showing total exports up 85.0% or more YoY by Dec 11, 2026 07:00 UTC?",
     "firstSeen": "2026-12-08T01:58:36.153Z",
     "cutoff": "2026-12-10T00:00:00.000Z"
-  },
-  {
-    "address": "0x26dd6a5627377f11510607ddb0ee92f961717c23",
-    "question": "Will Toronto City Council adopt the commercial parking levy (EX1.3, rec. 4) with at least 19 votes by Dec 10, 2026 11:59 PM ET?",
-    "firstSeen": "2026-12-08T01:58:36.153Z",
-    "cutoff": "2026-12-08T14:30:00.000Z"
   }
 ]

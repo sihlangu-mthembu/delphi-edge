@@ -1,413 +1,5 @@
 [
   {
-    "address": "0x15c403b726a5a713b1879268dd0191b7c2ae3cbf",
-    "question": "Will Pierre Céré (NDP) win the Dec 7, 2026 by-election in Rosemont–La Petite-Patrie, per Elections Canada?",
-    "status": "open",
-    "category": "votes_government",
-    "yes": 0.244711,
-    "closeAt": "2026-12-08T02:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-07T02:30:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Elections Canada's official results for the December 7, 2026 by-election in Rosemont–La Petite-Patrie confirm that Pierre Céré (NDP) received the highest number of valid votes and was declared elected, with those results reported strictly after 2026-11-27T16:20:22.164Z and at or before 2026-12-08T10:00:00.000Z.\n- \"No\": Wins if Elections Canada's official results for the December 7, 2026 by-election in Rosemont–La Petite-Patrie are available within the same window and confirm that Pierre Céré (NDP) did not receive the highest number of valid votes and was not declared elected.",
-    "dataSources": [
-      "https://enr.elections.ca/ElectoralDistricts.aspx?lang=e",
-      "https://www.elections.ca/content.aspx?section=res&dir=rep%2Foff&document=index&lang=e"
-    ],
-    "raw": {
-      "address": "0x15c403b726a5a713b1879268dd0191b7c2ae3cbf",
-      "question": "Will Pierre Céré (NDP) win the Dec 7, 2026 by-election in Rosemont–La Petite-Patrie, per Elections Canada?",
-      "delphiUrl": "https://delphi.fyi/market/ad3f4cb6-35f6-4b1f-85f0-2ef040737052",
-      "category": "votes_government",
-      "marketTier": "A",
-      "wave": 2,
-      "status": "open",
-      "odds": {
-        "yes": 0.244711,
-        "no": 0.755289
-      },
-      "closesAt": "2026-12-08T02:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-07T02:30:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "17815124",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:21:23.927Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Elections Canada's official results for the December 7, 2026 by-election in Rosemont–La Petite-Patrie confirm that Pierre Céré (NDP) received the highest number of valid votes and was declared elected, with those results reported strictly after 2026-11-27T16:20:22.164Z and at or before 2026-12-08T10:00:00.000Z.\n- \"No\": Wins if Elections Canada's official results for the December 7, 2026 by-election in Rosemont–La Petite-Patrie are available within the same window and confirm that Pierre Céré (NDP) did not receive the highest number of valid votes and was not declared elected.",
-      "dataSources": [
-        "https://enr.elections.ca/ElectoralDistricts.aspx?lang=e",
-        "https://www.elections.ca/content.aspx?section=res&dir=rep%2Foff&document=index&lang=e"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
-    "address": "0xda797f5fc37731b07b798635d33018e495968ce1",
-    "question": "Will Kevin Davis (Conservative) win the Brantford–Brant South federal by-election on Dec 7, 2026, per Elections Canada?",
-    "status": "open",
-    "category": "votes_government",
-    "yes": 0.120519,
-    "closeAt": "2026-12-08T02:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-07T02:30:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Elections Canada's official results for the December 7, 2026 Brantford–Brant South federal by-election, declared or validated strictly after 2026-11-27T16:21:24.162Z and at or before 2026-12-08T10:00:00.000Z, show Kevin Davis of the Conservative Party of Canada as the elected candidate.\n- \"No\": Wins if Elections Canada's official results for the December 7, 2026 Brantford–Brant South federal by-election, declared or validated strictly after 2026-11-27T16:21:24.162Z and at or before 2026-12-08T10:00:00.000Z, show any candidate other than Kevin Davis of the Conservative Party of Canada as the elected candidate.",
-    "dataSources": [
-      "https://enr.elections.ca/ElectoralDistricts.aspx?lang=e",
-      "https://www.elections.ca/content.aspx?section=res&dir=rep%2Foff&document=index&lang=e"
-    ],
-    "raw": {
-      "address": "0xda797f5fc37731b07b798635d33018e495968ce1",
-      "question": "Will Kevin Davis (Conservative) win the Brantford–Brant South federal by-election on Dec 7, 2026, per Elections Canada?",
-      "delphiUrl": "https://delphi.fyi/market/0d3beaf9-51d0-44ce-b005-42e6c6085194",
-      "category": "votes_government",
-      "marketTier": "A",
-      "wave": 2,
-      "status": "open",
-      "odds": {
-        "yes": 0.120519,
-        "no": 0.879481
-      },
-      "closesAt": "2026-12-08T02:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-07T02:30:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "18538512",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:22:24.658Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Elections Canada's official results for the December 7, 2026 Brantford–Brant South federal by-election, declared or validated strictly after 2026-11-27T16:21:24.162Z and at or before 2026-12-08T10:00:00.000Z, show Kevin Davis of the Conservative Party of Canada as the elected candidate.\n- \"No\": Wins if Elections Canada's official results for the December 7, 2026 Brantford–Brant South federal by-election, declared or validated strictly after 2026-11-27T16:21:24.162Z and at or before 2026-12-08T10:00:00.000Z, show any candidate other than Kevin Davis of the Conservative Party of Canada as the elected candidate.",
-      "dataSources": [
-        "https://enr.elections.ca/ElectoralDistricts.aspx?lang=e",
-        "https://www.elections.ca/content.aspx?section=res&dir=rep%2Foff&document=index&lang=e"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
-    "address": "0xdd37d817d1c69aaeca3c4cee5e894943f567d604",
-    "question": "Will the Liberals win at least 4 of the 6 Dec 7, 2026 federal by-elections, per Elections Canada's results?",
-    "status": "open",
-    "category": "votes_government",
-    "yes": 0.592465,
-    "closeAt": "2026-12-08T02:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-07T02:30:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Liberal Party of Canada is declared the winner in 4 or more of the 6 federal by-elections held on December 7, 2026 (Brantford—Brant South, Laurier—Sainte-Marie, Rosemont—La Petite-Patrie, Saint-Hyacinthe—Bagot—Acton, Scarborough North, and Yorkton—Melville), based on results reported by Elections Canada strictly after 2026-11-27T17:03:24.244Z and at or before 2026-12-08T10:00:00.000Z.\n- \"No\": Wins if the Liberal Party of Canada is declared the winner in fewer than 4 of the 6 federal by-elections held on December 7, 2026, based on results reported by Elections Canada strictly after 2026-11-27T17:03:24.244Z and at or before 2026-12-08T10:00:00.000Z.\n\nClarifications:\n- A riding is counted as a Liberal win if Elections Canada's election-night results (preliminary or validated) show the Liberal candidate with the highest vote total in that riding at or before the settlement deadline; if validated results are not yet available, preliminary results posted on Elections Canada's real-time results site (enr.elections.ca) are used.",
-    "dataSources": [
-      "https://enr.elections.ca/ElectoralDistricts.aspx?lang=e",
-      "https://www.elections.ca/content.aspx?section=res&dir=rep%2Foff&document=index&lang=e"
-    ],
-    "raw": {
-      "address": "0xdd37d817d1c69aaeca3c4cee5e894943f567d604",
-      "question": "Will the Liberals win at least 4 of the 6 Dec 7, 2026 federal by-elections, per Elections Canada's results?",
-      "delphiUrl": "https://delphi.fyi/market/f2966838-5411-48d6-8e33-c1097f9009f1",
-      "category": "votes_government",
-      "marketTier": "A",
-      "wave": 2,
-      "status": "open",
-      "odds": {
-        "yes": 0.592465,
-        "no": 0.407535
-      },
-      "closesAt": "2026-12-08T02:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-07T02:30:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "15929747",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T17:04:35.175Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Liberal Party of Canada is declared the winner in 4 or more of the 6 federal by-elections held on December 7, 2026 (Brantford—Brant South, Laurier—Sainte-Marie, Rosemont—La Petite-Patrie, Saint-Hyacinthe—Bagot—Acton, Scarborough North, and Yorkton—Melville), based on results reported by Elections Canada strictly after 2026-11-27T17:03:24.244Z and at or before 2026-12-08T10:00:00.000Z.\n- \"No\": Wins if the Liberal Party of Canada is declared the winner in fewer than 4 of the 6 federal by-elections held on December 7, 2026, based on results reported by Elections Canada strictly after 2026-11-27T17:03:24.244Z and at or before 2026-12-08T10:00:00.000Z.\n\nClarifications:\n- A riding is counted as a Liberal win if Elections Canada's election-night results (preliminary or validated) show the Liberal candidate with the highest vote total in that riding at or before the settlement deadline; if validated results are not yet available, preliminary results posted on Elections Canada's real-time results site (enr.elections.ca) are used.",
-      "dataSources": [
-        "https://enr.elections.ca/ElectoralDistricts.aspx?lang=e",
-        "https://www.elections.ca/content.aspx?section=res&dir=rep%2Foff&document=index&lang=e"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
-    "address": "0x62139d409223b58e6e4cc2db9520df041f7d756c",
-    "question": "Will VerfGH NRW uphold the municipal complaint on the BTHG implementation law, at least in part, on Dec 8, 2026?",
-    "status": "open",
-    "category": "votes_government",
-    "yes": 0.488198,
-    "closeAt": "2026-12-08T06:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-07T10:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:16:47.496Z and at or before 2026-12-08T14:00:00.000Z, the VerfGH NRW (Constitutional Court for North Rhine-Westphalia) announces its decision in case VerfGH 42/19 and that decision upholds the municipal constitutional complaint at least in part (for example, by finding at least one challenged provision incompatible with the state constitution or violating the complainants' right to local self-government).\n- \"No\": Wins if, strictly after 2026-12-04T12:16:47.496Z and at or before 2026-12-08T14:00:00.000Z, the VerfGH NRW announces its decision in case VerfGH 42/19 and that decision rejects or dismisses the complaint in full, or if no decision in case VerfGH 42/19 is announced within that interval.\n\nClarifications:\n- The case is the municipal constitutional complaint (Kommunale Verfassungsbeschwerde) by the Landschaftsverbände Westfalen-Lippe and Rheinland, the cities of Dortmund and Essen, the Ennepe-Ruhr-Kreis and the Rhein-Sieg-Kreis against the NRW implementation law for the Bundesteilhabegesetz (BTHG), including the Ausführungsgesetz zum SGB IX NRW.\n- A finding that the legislature violated a constitutional duty (for example, regarding cost compensation or the connexity principle) toward the complainants counts as upholding the complaint in part, even if the challenged provisions are not declared void.",
-    "dataSources": [
-      "https://www.verfgh.nrw.de/aktuelles/pressemitteilungen/2026/13_261113/index.php",
-      "https://www.verfgh.nrw.de/"
-    ],
-    "raw": {
-      "address": "0x62139d409223b58e6e4cc2db9520df041f7d756c",
-      "question": "Will VerfGH NRW uphold the municipal complaint on the BTHG implementation law, at least in part, on Dec 8, 2026?",
-      "delphiUrl": "https://delphi.fyi/market/30f2cd0c-ca0c-4379-bd30-21f952f10400",
-      "category": "votes_government",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.488198,
-        "no": 0.511802
-      },
-      "closesAt": "2026-12-08T06:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-07T10:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "18445110",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-04T12:41:51.696Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:16:47.496Z and at or before 2026-12-08T14:00:00.000Z, the VerfGH NRW (Constitutional Court for North Rhine-Westphalia) announces its decision in case VerfGH 42/19 and that decision upholds the municipal constitutional complaint at least in part (for example, by finding at least one challenged provision incompatible with the state constitution or violating the complainants' right to local self-government).\n- \"No\": Wins if, strictly after 2026-12-04T12:16:47.496Z and at or before 2026-12-08T14:00:00.000Z, the VerfGH NRW announces its decision in case VerfGH 42/19 and that decision rejects or dismisses the complaint in full, or if no decision in case VerfGH 42/19 is announced within that interval.\n\nClarifications:\n- The case is the municipal constitutional complaint (Kommunale Verfassungsbeschwerde) by the Landschaftsverbände Westfalen-Lippe and Rheinland, the cities of Dortmund and Essen, the Ennepe-Ruhr-Kreis and the Rhein-Sieg-Kreis against the NRW implementation law for the Bundesteilhabegesetz (BTHG), including the Ausführungsgesetz zum SGB IX NRW.\n- A finding that the legislature violated a constitutional duty (for example, regarding cost compensation or the connexity principle) toward the complainants counts as upholding the complaint in part, even if the challenged provisions are not declared void.",
-      "dataSources": [
-        "https://www.verfgh.nrw.de/aktuelles/pressemitteilungen/2026/13_261113/index.php",
-        "https://www.verfgh.nrw.de/"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
-    "address": "0xc291b7106cc3f514bd4a5c9862a419a308b7d6c8",
-    "question": "Will the 12:00 UTC METAR for Moscow Sheremetyevo (UUEE) on Dec 8, 2026 report -1°C or lower?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.592792,
-    "closeAt": "2026-12-08T08:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-07T08:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the air temperature in the UUEE METAR with an observation time of 12:00 UTC on 2026-12-08 is -1°C or lower.\n- \"No\": Wins if the air temperature in the UUEE METAR with an observation time of 12:00 UTC on 2026-12-08 is 0°C or higher.\n\nClarifications:\n- The relevant report is the routine UUEE (Moscow Sheremetyevo) METAR timestamped 1200Z on 2026-12-08, which falls strictly after 2026-12-04T11:52:20.190Z and at or before 2026-12-08T16:00:00.000Z. Use the temperature group (the value before the slash, where an \"M\" prefix means below zero, e.g. M01 = -1°C), not the dew point. Reports at other times, including 11:30 or 12:30 UTC and SPECI reports, are not used.\n- If the 1200Z METAR is later corrected (COR), use the corrected temperature.",
-    "dataSources": [
-      "https://www.aviationweather.gov/metar/data?ids=uuee+uuww&format=raw&date=0&hours=12"
-    ],
-    "raw": {
-      "address": "0xc291b7106cc3f514bd4a5c9862a419a308b7d6c8",
-      "question": "Will the 12:00 UTC METAR for Moscow Sheremetyevo (UUEE) on Dec 8, 2026 report -1°C or lower?",
-      "delphiUrl": "https://delphi.fyi/market/d56feb6b-1d73-4f9c-8611-c4b020241ac2",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.592792,
-        "no": 0.407208
-      },
-      "closesAt": "2026-12-08T08:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-07T08:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "14245524",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-04T12:42:02.334Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the air temperature in the UUEE METAR with an observation time of 12:00 UTC on 2026-12-08 is -1°C or lower.\n- \"No\": Wins if the air temperature in the UUEE METAR with an observation time of 12:00 UTC on 2026-12-08 is 0°C or higher.\n\nClarifications:\n- The relevant report is the routine UUEE (Moscow Sheremetyevo) METAR timestamped 1200Z on 2026-12-08, which falls strictly after 2026-12-04T11:52:20.190Z and at or before 2026-12-08T16:00:00.000Z. Use the temperature group (the value before the slash, where an \"M\" prefix means below zero, e.g. M01 = -1°C), not the dew point. Reports at other times, including 11:30 or 12:30 UTC and SPECI reports, are not used.\n- If the 1200Z METAR is later corrected (COR), use the corrected temperature.",
-      "dataSources": [
-        "https://www.aviationweather.gov/metar/data?ids=uuee+uuww&format=raw&date=0&hours=12"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0xf97c4db3f80babf5563dfd0668a9f22449daf4e2",
-    "question": "Will NWS gauge CIRI2 (Ohio R. at Cairo, IL) read ≥17.5 ft at 12:00 UTC on Dec 8, 2026?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.855834,
-    "closeAt": "2026-12-08T09:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥17.5 ft\": Wins if the NWS gauge CIRI2 (Ohio River at Cairo, IL) official observed stage reading at 12:00 UTC on 2026-12-08 is greater than or equal to 17.5 ft, provided that reading is published strictly after 2026-12-02T12:08:26.717Z and at or before 2026-12-08T17:00:00Z.\n- \"No, below 17.5 ft\": Wins if the NWS gauge CIRI2 (Ohio River at Cairo, IL) official observed stage reading at 12:00 UTC on 2026-12-08 is strictly less than 17.5 ft, provided that reading is published strictly after 2026-12-02T12:08:26.717Z and at or before 2026-12-08T17:00:00Z.\n\nClarifications:\n- The stage reading used for settlement is the officially recorded gauge height (in feet) for CIRI2 at the 12:00 UTC observation on 2026-12-08. If the exact 12:00 UTC observation is unavailable, the nearest available observation within 30 minutes of 12:00 UTC on that date is used. Times shown in CST/CDT on source pages should be converted to UTC (CST = UTC−6; CDT = UTC−5).",
-    "dataSources": [
-      "https://water.noaa.gov/gauges/ciri2"
-    ],
-    "raw": {
-      "address": "0xf97c4db3f80babf5563dfd0668a9f22449daf4e2",
-      "question": "Will NWS gauge CIRI2 (Ohio R. at Cairo, IL) read ≥17.5 ft at 12:00 UTC on Dec 8, 2026?",
-      "delphiUrl": "https://delphi.fyi/market/1aa43c46-e3c3-4bc8-b5cb-1aef7d62b1cc",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.855834,
-        "no": 0.144166
-      },
-      "closesAt": "2026-12-08T09:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "18334230",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-02T12:55:04.607Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥17.5 ft\": Wins if the NWS gauge CIRI2 (Ohio River at Cairo, IL) official observed stage reading at 12:00 UTC on 2026-12-08 is greater than or equal to 17.5 ft, provided that reading is published strictly after 2026-12-02T12:08:26.717Z and at or before 2026-12-08T17:00:00Z.\n- \"No, below 17.5 ft\": Wins if the NWS gauge CIRI2 (Ohio River at Cairo, IL) official observed stage reading at 12:00 UTC on 2026-12-08 is strictly less than 17.5 ft, provided that reading is published strictly after 2026-12-02T12:08:26.717Z and at or before 2026-12-08T17:00:00Z.\n\nClarifications:\n- The stage reading used for settlement is the officially recorded gauge height (in feet) for CIRI2 at the 12:00 UTC observation on 2026-12-08. If the exact 12:00 UTC observation is unavailable, the nearest available observation within 30 minutes of 12:00 UTC on that date is used. Times shown in CST/CDT on source pages should be converted to UTC (CST = UTC−6; CDT = UTC−5).",
-      "dataSources": [
-        "https://water.noaa.gov/gauges/ciri2"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0x71917b135a4702a3ae7276acbb2c42509e72ea8c",
-    "question": "Will China's NBS November 2026 PPI be up 6.0%+ YoY in the Dec 9 release?",
-    "status": "open",
-    "category": "official_statistics",
-    "yes": 0.257672,
-    "closeAt": "2026-12-08T12:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥6.0% YoY\": Wins if the NBS official November 2026 PPI year-on-year figure, as published in the December 9, 2026 NBS press release, is greater than or equal to 6.0% strictly after 2026-11-24T09:14:48.225Z and at or before 2026-12-09T04:00:00.000Z.\n- \"No, <6.0% YoY\": Wins if the NBS official November 2026 PPI year-on-year figure, as published in the December 9, 2026 NBS press release, is less than 6.0% strictly after 2026-11-24T09:14:48.225Z and at or before 2026-12-09T04:00:00.000Z.\n\nClarifications:\n- The measured figure is China's producer price index for industrial products (PPI) year-on-year change for November 2026, as reported in the NBS Industrial Producer Price Indexes press release scheduled for December 9, 2026. If the NBS releases the data before 2026-12-09T04:00:00.000Z but after the market closes at 2026-12-08T12:00:00.000Z, that published figure is used for settlement.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-08T20:00:00.000Z to 2026-12-09T04:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
-    "dataSources": [
-      "https://www.stats.gov.cn/english/PressRelease/",
-      "https://english.news.cn"
-    ],
-    "raw": {
-      "address": "0x71917b135a4702a3ae7276acbb2c42509e72ea8c",
-      "question": "Will China's NBS November 2026 PPI be up 6.0%+ YoY in the Dec 9 release?",
-      "delphiUrl": "https://delphi.fyi/market/af98750a-41d6-4f2e-9bba-2824b2474d8c",
-      "category": "official_statistics",
-      "marketTier": "A",
-      "wave": 1,
-      "status": "open",
-      "odds": {
-        "yes": 0.257672,
-        "no": 0.742328
-      },
-      "closesAt": "2026-12-08T12:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "18305128",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥6.0% YoY\": Wins if the NBS official November 2026 PPI year-on-year figure, as published in the December 9, 2026 NBS press release, is greater than or equal to 6.0% strictly after 2026-11-24T09:14:48.225Z and at or before 2026-12-09T04:00:00.000Z.\n- \"No, <6.0% YoY\": Wins if the NBS official November 2026 PPI year-on-year figure, as published in the December 9, 2026 NBS press release, is less than 6.0% strictly after 2026-11-24T09:14:48.225Z and at or before 2026-12-09T04:00:00.000Z.\n\nClarifications:\n- The measured figure is China's producer price index for industrial products (PPI) year-on-year change for November 2026, as reported in the NBS Industrial Producer Price Indexes press release scheduled for December 9, 2026. If the NBS releases the data before 2026-12-09T04:00:00.000Z but after the market closes at 2026-12-08T12:00:00.000Z, that published figure is used for settlement.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-08T20:00:00.000Z to 2026-12-09T04:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
-      "dataSources": [
-        "https://www.stats.gov.cn/english/PressRelease/",
-        "https://english.news.cn"
-      ],
-      "settled": null,
-      "categoryLabel": "Official statistics"
-    }
-  },
-  {
-    "address": "0xfaf3df05906358fec06d9fe98fd4db44c9bdf80e",
-    "question": "Will Christie's Old Masters Evening Sale in London on Dec 8, 2026 total GBP 40 million or more including fees?",
-    "status": "open",
-    "category": "niche_communities",
-    "yes": 0.477345,
-    "closeAt": "2026-12-08T16:30:00.000Z",
-    "evidenceCutoffAt": "2026-12-07T20:30:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the total result of Christie's Old Masters Evening Sale in London held on 8 December 2026 is GBP 40,000,000 or more, with the result published strictly after 2026-12-04T12:27:36.759Z and at or before 2026-12-09T00:30:00.000Z.\n- \"No\": Wins if the total result of that sale is below GBP 40,000,000, with the result published strictly after 2026-12-04T12:27:36.759Z and at or before 2026-12-09T00:30:00.000Z.\n\nClarifications:\n- The sale total is the sale's total in GBP including buyer's premium (fees), as published by Christie's for the Old Masters Evening Sale (not the separate Old Masters day sale on 9 December 2026), and it counts sold lots only.\n- If the total is published only in another currency, use the GBP figure given by the auction house; do not convert it yourself.",
-    "dataSources": [
-      "https://www.mutualart.com/AuctionHouse/Christie-s-London/7A45B48A44DEDCE4"
-    ],
-    "raw": {
-      "address": "0xfaf3df05906358fec06d9fe98fd4db44c9bdf80e",
-      "question": "Will Christie's Old Masters Evening Sale in London on Dec 8, 2026 total GBP 40 million or more including fees?",
-      "delphiUrl": "https://delphi.fyi/market/0cf7704b-7c24-46a5-9c31-266c9aa65684",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.477345,
-        "no": 0.522655
-      },
-      "closesAt": "2026-12-08T16:30:00.000Z",
-      "evidenceCutoffAt": "2026-12-07T20:30:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "16559590",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-04T12:41:47.448Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the total result of Christie's Old Masters Evening Sale in London held on 8 December 2026 is GBP 40,000,000 or more, with the result published strictly after 2026-12-04T12:27:36.759Z and at or before 2026-12-09T00:30:00.000Z.\n- \"No\": Wins if the total result of that sale is below GBP 40,000,000, with the result published strictly after 2026-12-04T12:27:36.759Z and at or before 2026-12-09T00:30:00.000Z.\n\nClarifications:\n- The sale total is the sale's total in GBP including buyer's premium (fees), as published by Christie's for the Old Masters Evening Sale (not the separate Old Masters day sale on 9 December 2026), and it counts sold lots only.\n- If the total is published only in another currency, use the GBP figure given by the auction house; do not convert it yourself.",
-      "dataSources": [
-        "https://www.mutualart.com/AuctionHouse/Christie-s-London/7A45B48A44DEDCE4"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0x9dd64e4fa433ebff46cf9632917d8ed285b390bc",
-    "question": "Will Elexon Insights show an INDO below 42,500 MW for GB in the half hour starting 17:30 UTC on Dec 8, 2026 (period 36)?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.657915,
-    "closeAt": "2026-12-08T17:15:00.000Z",
-    "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the INDO value for the GB settlement period starting 2026-12-08T17:30:00Z (period 36), published strictly after 2026-12-04T11:54:55.731Z and at or before 2026-12-09T01:15:00.000Z, is below 42,500 MW.\n- \"No\": Wins if the INDO value for that same settlement period, published within that same window, is 42,500 MW or higher.\n\nClarifications:\n- INDO means Elexon Insights Solution's Initial National Demand Outturn, the half-hour average GB demand in MW for the settlement period. The period runs 17:30-18:00 UTC on 2026-12-08, which is settlement period 36 (GMT applies in December).\n- If INDO is revised after first publication, use the latest value for that period published at or before 2026-12-09T01:15:00.000Z.",
-    "dataSources": [
-      "https://bmrs.elexon.co.uk/demand-outturn",
-      "https://bmrs.elexon.co.uk/api-documentation"
-    ],
-    "raw": {
-      "address": "0x9dd64e4fa433ebff46cf9632917d8ed285b390bc",
-      "question": "Will Elexon Insights show an INDO below 42,500 MW for GB in the half hour starting 17:30 UTC on Dec 8, 2026 (period 36)?",
-      "delphiUrl": "https://delphi.fyi/market/1a9a474a-9217-43a7-9d23-812fe1314d84",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.657915,
-        "no": 0.342085
-      },
-      "closesAt": "2026-12-08T17:15:00.000Z",
-      "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "9192201",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-04T12:42:01.268Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the INDO value for the GB settlement period starting 2026-12-08T17:30:00Z (period 36), published strictly after 2026-12-04T11:54:55.731Z and at or before 2026-12-09T01:15:00.000Z, is below 42,500 MW.\n- \"No\": Wins if the INDO value for that same settlement period, published within that same window, is 42,500 MW or higher.\n\nClarifications:\n- INDO means Elexon Insights Solution's Initial National Demand Outturn, the half-hour average GB demand in MW for the settlement period. The period runs 17:30-18:00 UTC on 2026-12-08, which is settlement period 36 (GMT applies in December).\n- If INDO is revised after first publication, use the latest value for that period published at or before 2026-12-09T01:15:00.000Z.",
-      "dataSources": [
-        "https://bmrs.elexon.co.uk/demand-outturn",
-        "https://bmrs.elexon.co.uk/api-documentation"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
     "address": "0x86b27bc7298e80ef5111b2879c6b05c7ba2174b0",
     "question": "Will Spain's real-time electricity demand at 20:30 CET on Dec 8, 2026 be 33,000 MW or higher per REE REData?",
     "status": "open",
@@ -504,7 +96,7 @@
     "question": "Will Go 1.27.5 be listed with a release date at go.dev/doc/devel/release by 2026-12-08 23:59 UTC?",
     "status": "open",
     "category": "releases_standards",
-    "yes": 0.886236,
+    "yes": 0.915112,
     "closeAt": "2026-12-08T23:59:00.000Z",
     "evidenceCutoffAt": "2026-12-07T23:59:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if an entry for Go 1.27.5 with an associated release date appears on the Go Release History page at https://go.dev/doc/devel/release strictly after 2026-11-24T09:11:43.779Z and the listing is present as of 2026-12-08T23:59:00.000Z UTC.\n- \"No\": Wins if no such entry for Go 1.27.5 with an associated release date appears on the Go Release History page at https://go.dev/doc/devel/release as of 2026-12-08T23:59:00.000Z UTC.",
@@ -520,8 +112,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.886236,
-        "no": 0.113764
+        "yes": 0.915112,
+        "no": 0.084888
       },
       "closesAt": "2026-12-08T23:59:00.000Z",
       "evidenceCutoffAt": "2026-12-07T23:59:00.000Z",
@@ -548,7 +140,7 @@
     "question": "Will Thomas Aeschi (SVP) be elected to the Swiss Federal Council by the Federal Assembly on Dec 9, 2026, succeeding Guy Parmelin, per parlament.ch?",
     "status": "open",
     "category": "votes_government",
-    "yes": 0.57046,
+    "yes": 0.225535,
     "closeAt": "2026-12-09T05:00:00.000Z",
     "evidenceCutoffAt": "2026-12-08T05:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Thomas Aeschi (SVP) is confirmed as elected to the Swiss Federal Council by the Federal Assembly, succeeding Guy Parmelin, in the election held on December 9, 2026, with the result announced strictly after 2026-11-24T09:57:51.224Z and at or before 2026-12-09T13:00:00.000Z.\n- \"No\": Wins if the Federal Assembly holds its Federal Council election on December 9, 2026, within the same window, and Thomas Aeschi is not elected to the seat vacated by Guy Parmelin.\n\nClarifications:\n- The election session in question is the Federal Assembly's by-election on December 9, 2026, to fill the seat vacated by Guy Parmelin's departure from the Federal Council. Election results are determined by the official vote count announced by the Federal Assembly on that date.",
@@ -566,8 +158,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.57046,
-        "no": 0.42954
+        "yes": 0.225535,
+        "no": 0.774465
       },
       "closesAt": "2026-12-09T05:00:00.000Z",
       "evidenceCutoffAt": "2026-12-08T05:00:00.000Z",
@@ -575,7 +167,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "9301738",
         "settlement": "30000000"
@@ -623,9 +215,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "10557733",
+        "judgement": "10336734",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:41:55.945Z",
@@ -644,7 +236,7 @@
     "question": "Will the Federal Assembly need 3+ ballots to elect Guy Parmelin's successor on Dec 9, 2026? (No if no successor elected that day)",
     "status": "open",
     "category": "votes_government",
-    "yes": 0.566479,
+    "yes": 0.512849,
     "closeAt": "2026-12-09T06:45:00.000Z",
     "evidenceCutoffAt": "2026-12-08T07:20:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Federal Assembly elects a successor to Guy Parmelin on December 9, 2026, and doing so requires three or more ballots, with the decisive ballot cast strictly after 2026-12-02T12:13:15.152Z and at or before 2026-12-09T14:45:00.000Z.\n- \"No\": Wins if the Federal Assembly either (a) elects a successor to Guy Parmelin on December 9, 2026, in fewer than three ballots, with the decisive ballot cast strictly after 2026-12-02T12:13:15.152Z and at or before 2026-12-09T14:45:00.000Z, or (b) does not elect any successor to Guy Parmelin on December 9, 2026, within that same window.\n\nClarifications:\n- The number of ballots is the total number of voting rounds conducted by the Federal Assembly specifically for the election of Parmelin's Federal Council seat on December 9, 2026, as reported in official Federal Assembly proceedings.\n- If the election is held but concludes without a successor being elected (e.g. all candidates are eliminated without a majority), \"No\" wins.",
@@ -662,8 +254,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.566479,
-        "no": 0.433521
+        "yes": 0.512849,
+        "no": 0.487151
       },
       "closesAt": "2026-12-09T06:45:00.000Z",
       "evidenceCutoffAt": "2026-12-08T07:20:00.000Z",
@@ -671,7 +263,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "16834397",
         "settlement": "30000000"
@@ -719,7 +311,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "18900282",
         "settlement": "30000000"
@@ -740,7 +332,7 @@
     "question": "Will the Rhine gauge at Kaub read at least 75 cm (WSV Pegelonline, W) on Dec 9, 2026 at 13:00 CET (12:00 UTC)?",
     "status": "open",
     "category": "weather_energy_crops",
-    "yes": 0.308405,
+    "yes": 0.274848,
     "closeAt": "2026-12-09T08:00:00.000Z",
     "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Kaub (Rhine) gauge water level (W) reading for 2026-12-09 12:00 UTC (13:00 CET) is 75 cm or higher, with that reading falling strictly after 2026-12-04T11:58:00Z and at or before 2026-12-09T16:00:00Z.\n- \"No\": Wins if the Kaub (Rhine) gauge water level (W) reading for 2026-12-09 12:00 UTC (13:00 CET) is 74 cm or lower, with that reading falling strictly after 2026-12-04T11:58:00Z and at or before 2026-12-09T16:00:00Z.\n\nClarifications:\n- The measured quantity is the WSV PEGELONLINE water level (Wasserstand, W) in cm relative to the gauge zero (PNP) at station KAUB / RHEIN (station number 25700100), not the absolute height above NHN and not the discharge.\n- Use the single reading timestamped 12:00 UTC on 2026-12-09 (13:00 CET); if the station records at 15-minute intervals, this is the 12:00 UTC value. Later revisions of the data do not change this reading.",
@@ -758,8 +350,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.308405,
-        "no": 0.691595
+        "yes": 0.274848,
+        "no": 0.725152
       },
       "closesAt": "2026-12-09T08:00:00.000Z",
       "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
@@ -767,9 +359,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "2626980",
+        "judgement": "2073046",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:41:59.140Z",
@@ -788,7 +380,7 @@
     "question": "Will the EU General Court dismiss Rabobank's action (T-57/24) in full, leaving its EUR 26.647m fine unchanged, on Dec 9, 2026?",
     "status": "open",
     "category": "votes_government",
-    "yes": 0.595786,
+    "yes": 0.519783,
     "closeAt": "2026-12-09T08:00:00.000Z",
     "evidenceCutoffAt": "2026-12-08T08:30:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:19:04.259Z and at or before 2026-12-09T16:00:00.000Z, the EU General Court delivers its judgment in Case T-57/24 Coöperatieve Rabobank v Commission dismissing the action in its entirety, so that the EUR 26.647 million fine imposed on Rabobank remains unchanged.\n- \"No\": Wins if, in that same interval, the General Court delivers its judgment in Case T-57/24 annulling the contested decision in whole or in part or reducing the fine, or if no judgment dismissing the action in full is delivered in that interval.\n\nClarifications:\n- The judgment is scheduled for delivery on 9 December 2026 (Fifth Chamber). A partial annulment, a change to the fine amount, or a postponed delivery means \"Yes\" does not win.",
@@ -806,8 +398,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.595786,
-        "no": 0.404214
+        "yes": 0.519783,
+        "no": 0.480217
       },
       "closesAt": "2026-12-09T08:00:00.000Z",
       "evidenceCutoffAt": "2026-12-08T08:30:00.000Z",
@@ -815,7 +407,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "19491638",
         "settlement": "30000000"
@@ -836,7 +428,7 @@
     "question": "Will the 12:00 UTC METAR for Warsaw Chopin (EPWA) on Dec 9, 2026 show temperature above 0°C, per aviationweather.gov?",
     "status": "open",
     "category": "weather_energy_crops",
-    "yes": 0.48261,
+    "yes": 0.50885,
     "closeAt": "2026-12-09T09:00:00.000Z",
     "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the METAR for Warsaw Chopin Airport (ICAO: EPWA) issued at 12:00 UTC on 2026-12-09 — strictly after 2026-12-02T12:33:03Z and at or before 2026-12-09T17:00:00Z — reports a temperature strictly greater than 0°C (i.e., the temperature field in the raw METAR is 01 or higher, not M00 or below), as published on aviationweather.gov.\n- \"No\": Wins if the METAR for Warsaw Chopin Airport (ICAO: EPWA) issued at 12:00 UTC on 2026-12-09 — strictly after 2026-12-02T12:33:03Z and at or before 2026-12-09T17:00:00Z — reports a temperature of exactly 0°C or below (i.e., the temperature field is 00 or M00 or any negative value), as published on aviationweather.gov.\n\nClarifications:\n- The 12:00 UTC METAR is the routine hourly observation transmitted with a time group of 1200Z in the raw METAR string; if a special observation (SPECI) exists but no routine 1200Z report is available, the closest routine observation within ±30 minutes of 12:00 UTC may be used.\n- Temperature is read from the standard METAR temperature/dewpoint group: values prefixed with \"M\" are negative (e.g., M02 = −2°C); a bare \"00\" is exactly 0°C.",
@@ -852,8 +444,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.48261,
-        "no": 0.51739
+        "yes": 0.50885,
+        "no": 0.49115
       },
       "closesAt": "2026-12-09T09:00:00.000Z",
       "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
@@ -861,9 +453,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "13313277",
+        "judgement": "13020930",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:54:54.914Z",
@@ -880,7 +472,7 @@
     "question": "Will the Mississippi River at St. Louis (EADM7) be at or above 4.2 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
     "status": "open",
     "category": "weather_energy_crops",
-    "yes": 0.519825,
+    "yes": 0.802245,
     "closeAt": "2026-12-09T09:00:00.000Z",
     "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the observed river stage of the Mississippi River at St. Louis (EADM7) at 12:00 UTC on December 9, 2026 is at or above 4.2 ft.\n- \"No\": Wins if the observed river stage of the Mississippi River at St. Louis (EADM7) at 12:00 UTC on December 9, 2026 is below 4.2 ft.\n\nClarifications:\n- The quantity is the observed gauge stage (in feet) for NWS gauge EADM7 at the 12:00 UTC observation time on December 9, 2026, which falls strictly after 2026-12-04T11:58:55.754Z and at or before 2026-12-09T17:00:00.000Z. Forecast values do not count; only the observed stage does.\n- If no observation exists at exactly 12:00 UTC, use the observed stage closest in time to 12:00 UTC.",
@@ -896,8 +488,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.519825,
-        "no": 0.480175
+        "yes": 0.802245,
+        "no": 0.197755
       },
       "closesAt": "2026-12-09T09:00:00.000Z",
       "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
@@ -905,7 +497,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "15667197",
         "settlement": "30000000"
@@ -924,7 +516,7 @@
     "question": "Will the Mississippi River at Vicksburg (NWS gauge VCKM6) be at or above 11.0 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
     "status": "open",
     "category": "weather_energy_crops",
-    "yes": 0.636931,
+    "yes": 0.851556,
     "closeAt": "2026-12-09T09:00:00.000Z",
     "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NWS NWPS observed stage for the Mississippi River at Vicksburg (VCKM6) at 12:00 UTC on December 9, 2026 is 11.0 ft or higher.\n- \"No\": Wins if the NWS NWPS observed stage for the Mississippi River at Vicksburg (VCKM6) at 12:00 UTC on December 9, 2026 is below 11.0 ft.\n\nClarifications:\n- The measured quantity is the observed gauge stage in feet (not a forecast value, and not flow) for the 12:00 UTC observation on December 9, 2026, which must fall strictly after 2026-12-04T12:29:43.441Z and at or before 2026-12-09T17:00:00.000Z. If no observation is stamped exactly 12:00 UTC, use the observation closest to 12:00 UTC within that window.\n- Compare the stage at the gauge's published precision (rounded to the hundredth of a foot where shown) against 11.0 ft; exactly 11.0 ft counts as at or above.",
@@ -941,8 +533,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.636931,
-        "no": 0.363069
+        "yes": 0.851556,
+        "no": 0.148444
       },
       "closesAt": "2026-12-09T09:00:00.000Z",
       "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
@@ -950,7 +542,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "17552078",
         "settlement": "30000000"
@@ -996,7 +588,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "16939313",
         "settlement": "30000000"
@@ -1042,9 +634,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "19392925",
+        "judgement": "18497112",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-07T12:44:47.123Z",
@@ -1062,7 +654,7 @@
     "question": "Will Kīlauea lava fountaining episode 58 begin before Dec 9, 2026 00:00 HST (10:00 UTC), per the onset time HVO reports?",
     "status": "open",
     "category": "weather_energy_crops",
-    "yes": 0.479386,
+    "yes": 0.364618,
     "closeAt": "2026-12-09T12:00:00.000Z",
     "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Hawaiian Volcano Observatory (HVO) officially reports an onset time for Kīlauea lava fountaining episode 58 that falls strictly after 2026-12-02T12:11:04Z and strictly before 2026-12-09T10:00:00Z (00:00 HST on December 9, 2026).\n- \"No\": Wins if, as of 2026-12-09T20:00:00Z, HVO has not reported an onset time for lava fountaining episode 58, or has reported an onset time at or after 2026-12-09T10:00:00Z.\n\nClarifications:\n- The onset time for episode 58 is the time explicitly stated by HVO in an official volcano message, notification, or status report as the start of lava fountaining episode 58 at the Halemaʻumaʻu eruption site.",
@@ -1081,8 +673,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.479386,
-        "no": 0.520614
+        "yes": 0.364618,
+        "no": 0.635382
       },
       "closesAt": "2026-12-09T12:00:00.000Z",
       "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
@@ -1090,7 +682,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "14319561",
         "settlement": "30000000"
@@ -1138,9 +730,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "17324912",
+        "judgement": "16965502",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-07T12:44:30.766Z",
@@ -1184,9 +776,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "18376201",
+        "judgement": "17915488",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -1230,7 +822,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "19358970",
         "settlement": "30000000"
@@ -1277,7 +869,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "11618710",
         "settlement": "30000000"
@@ -1323,7 +915,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "18990749",
         "settlement": "30000000"
@@ -1369,9 +961,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "10088260",
+        "judgement": "9189153",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-07T12:44:46.034Z",
@@ -1460,7 +1052,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "18648144",
         "settlement": "30000000"
@@ -1506,9 +1098,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "16358434",
+        "judgement": "14684681",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:41:53.820Z",
@@ -1553,7 +1145,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "15505178",
         "settlement": "30000000"
@@ -1780,7 +1372,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16706902",
+        "judgement": "15452957",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-07T12:44:42.768Z",
@@ -1919,7 +1511,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "10209548",
+        "judgement": "9706894",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -2012,9 +1604,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "14880117",
+        "judgement": "10767501",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:26:26.357Z",
@@ -2063,7 +1655,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17504727",
+        "judgement": "16353960",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:41:48.510Z",
@@ -2109,7 +1701,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "10951402",
+        "judgement": "9916820",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-07T12:44:39.503Z",
@@ -2154,7 +1746,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "19034090",
+        "judgement": "18648054",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-07T12:44:41.681Z",
@@ -2199,7 +1791,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16153794",
+        "judgement": "15646644",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-07T12:44:37.319Z",
@@ -2244,7 +1836,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17391150",
+        "judgement": "17028711",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-07T12:44:36.217Z",
@@ -2336,7 +1928,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "10533220",
+        "judgement": "10280901",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:29:43.526Z",
@@ -2428,7 +2020,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "15027107",
+        "judgement": "14368283",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:34:55.086Z",
@@ -2472,7 +2064,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "16176467",
         "settlement": "30000000"
@@ -2565,7 +2157,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16595858",
+        "judgement": "16137553",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-07T12:44:38.411Z",
@@ -2609,7 +2201,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "14437107",
+        "judgement": "7154300",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:54:58.144Z",
@@ -2626,7 +2218,7 @@
     "question": "Will NOAA SWPC's planetary K-index reach 5.00 or higher in any 3-hour period from Dec 5 to Dec 10, 2026 UTC?",
     "status": "open",
     "category": "weather_energy_crops",
-    "yes": 0.316433,
+    "yes": 0.240351,
     "closeAt": "2026-12-10T23:59:00.000Z",
     "evidenceCutoffAt": "2026-12-09T23:59:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NOAA SWPC estimated 3-hour Planetary K-index (Kp) reaches a value of 5.00 or higher in at least one 3-hour period whose end timestamp falls strictly after 2026-12-05T00:00:00Z and at or before 2026-12-10T23:59:00Z.\n- \"No\": Wins if every NOAA SWPC estimated 3-hour Planetary K-index (Kp) value whose end timestamp falls strictly after 2026-12-05T00:00:00Z and at or before 2026-12-10T23:59:00Z is below 5.00.\n\nClarifications:\n- The Kp values used are the NOAA SWPC estimated 3-hour Planetary K-index readings as published on the NOAA SWPC Planetary K-index product page and its associated JSON data feed (services.swpc.noaa.gov). Each 3-hour period is identified by its end timestamp; only periods whose end timestamps fall within the window defined above are considered.",
@@ -2644,8 +2236,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.316433,
-        "no": 0.683567
+        "yes": 0.240351,
+        "no": 0.759649
       },
       "closesAt": "2026-12-10T23:59:00.000Z",
       "evidenceCutoffAt": "2026-12-09T23:59:00.000Z",
@@ -2655,7 +2247,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "11428722",
+        "judgement": "11200633",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:54:57.068Z",
@@ -2702,7 +2294,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "12997288",
+        "judgement": "12704602",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -2749,7 +2341,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "6340862",
+        "judgement": "6191549",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:54:59.222Z",
@@ -2794,7 +2386,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "17382672",
         "settlement": "30000000"
@@ -2839,9 +2431,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "18075792",
+        "judgement": "15861686",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-07T12:44:35.128Z",
@@ -3000,7 +2592,7 @@
     "question": "Will Calgary City Council approve a 2027 municipal property tax revenue increase from existing properties of ≤10.0% by Dec 11, 2026 07:00 UTC, per the City's budget release?",
     "status": "open",
     "category": "cities_local",
-    "yes": 0.358199,
+    "yes": 0.288242,
     "closeAt": "2026-12-11T07:00:00.000Z",
     "evidenceCutoffAt": "2026-12-10T07:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Calgary City Council formally approves a 2027 municipal property tax revenue increase from existing properties of 10.0% or less, as confirmed by the City of Calgary's official budget release, strictly after 2026-11-27T16:41:17.164Z and at or before 2026-12-11T07:00:00.000Z.\n- \"No\": Wins if, by 2026-12-11T07:00:00.000Z, Calgary City Council has not approved a 2027 municipal property tax revenue increase from existing properties within the window, or has approved an increase greater than 10.0%, as confirmed by the City of Calgary's official budget release.\n\nClarifications:\n- \"Municipal property tax revenue increase from existing properties\" refers to the percentage change in total municipal property tax revenue attributable to existing (not newly added) properties for 2027, as stated in the City of Calgary's approved 2027–2030 Budget. The proposed figure entering deliberations is 15%; council may amend it before the final vote.",
@@ -3019,8 +2611,8 @@
       "wave": 2,
       "status": "open",
       "odds": {
-        "yes": 0.358199,
-        "no": 0.641801
+        "yes": 0.288242,
+        "no": 0.711758
       },
       "closesAt": "2026-12-11T07:00:00.000Z",
       "evidenceCutoffAt": "2026-12-10T07:00:00.000Z",
@@ -3030,7 +2622,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "13714889",
+        "judgement": "13422054",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:43:05.844Z",
@@ -3078,7 +2670,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "10539369",
+        "judgement": "9183060",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:39:03.000Z",
@@ -3174,7 +2766,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "4318509",
+        "judgement": "4027315",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:46:03.345Z",
@@ -3224,7 +2816,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "6977870",
+        "judgement": "5933774",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:47:46.203Z",
@@ -3273,7 +2865,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "14485481",
+        "judgement": "13010910",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:54:14.407Z",
@@ -3320,7 +2912,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "11856397",
+        "judgement": "11524308",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:55:17.551Z",
@@ -3366,7 +2958,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "6653791",
+        "judgement": "6485168",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:58:21.262Z",
@@ -3384,7 +2976,7 @@
     "question": "Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026?",
     "status": "open",
     "category": "local_language",
-    "yes": 0.535705,
+    "yes": 0.703459,
     "closeAt": "2026-12-11T23:59:59.000Z",
     "evidenceCutoffAt": "2026-12-10T23:59:59.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the French Prime Minister formally invokes Article 49, alinéa 3 of the Constitution on the projet de loi de financement de la sécurité sociale (PLFSS) for 2027 strictly after 2026-11-28T00:00:00Z and at or before 2026-12-11T23:59:59Z, as confirmed by an official announcement at the National Assembly (Assemblée nationale) or by the Prime Minister's office.\n- \"No\": Wins if no such invocation of Article 49.3 on the PLFSS 2027 is confirmed to have occurred strictly after 2026-11-28T00:00:00Z and at or before 2026-12-11T23:59:59Z.\n\nClarifications:\n- An invocation counts only if it concerns the PLFSS for the 2027 fiscal year specifically, not the PLF (projet de loi de finances) or any other bill. Any part of the PLFSS (première partie, deuxième partie, etc.) qualifies.",
@@ -3403,8 +2995,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.535705,
-        "no": 0.464295
+        "yes": 0.703459,
+        "no": 0.296541
       },
       "closesAt": "2026-12-11T23:59:59.000Z",
       "evidenceCutoffAt": "2026-12-10T23:59:59.000Z",
@@ -3414,7 +3006,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "13217850",
+        "judgement": "12335124",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -3478,49 +3070,139 @@
     }
   },
   {
-    "address": "0x55224cfb33522244ac64f969e5a38a5d4413fc23",
-    "question": "Will Japan's ESRI second preliminary Jul-Sep 2026 real GDP (released 2026-12-08 08:50 JST) show q/q annualized growth ≥ 0.0% (seasonally adjusted)?",
+    "address": "0x71917b135a4702a3ae7276acbb2c42509e72ea8c",
+    "question": "Will China's NBS November 2026 PPI be up 6.0%+ YoY in the Dec 9 release?",
     "status": "awaiting_settlement",
-    "category": "local_language",
-    "yes": 0.490848,
-    "closeAt": "2026-12-07T12:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-06T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥ 0.0% annualized\": Wins if the Japan ESRI second preliminary GDP estimate for July–September 2026, published strictly after 2026-11-24T09:41:22.780Z and at or before 2026-12-08T02:00:00Z, reports a quarter-on-quarter annualized real GDP growth rate (seasonally adjusted) of 0.0% or above.\n- \"No, below 0.0% annualized\": Wins if the Japan ESRI second preliminary GDP estimate for July–September 2026, published strictly after 2026-11-24T09:41:22.780Z and at or before 2026-12-08T02:00:00Z, reports a quarter-on-quarter annualized real GDP growth rate (seasonally adjusted) below 0.0%.\n\nClarifications:\n- The measured figure is the seasonally adjusted, annualized quarter-on-quarter real GDP growth rate from the \"Quarterly Estimates of GDP for Jul.–Sep. 2026 (The Second Preliminary Estimates)\" release by Japan's Cabinet Office Economic and Social Research Institute (ESRI), scheduled for 2026-12-08 at 08:50 JST (2026-12-07T23:50:00Z). The settlement window's upper bound of 2026-12-08T02:00:00Z is after this scheduled release time.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-07T20:00:00Z to 2026-12-08T02:00:00Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
+    "category": "official_statistics",
+    "yes": 0.257672,
+    "closeAt": "2026-12-08T12:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥6.0% YoY\": Wins if the NBS official November 2026 PPI year-on-year figure, as published in the December 9, 2026 NBS press release, is greater than or equal to 6.0% strictly after 2026-11-24T09:14:48.225Z and at or before 2026-12-09T04:00:00.000Z.\n- \"No, <6.0% YoY\": Wins if the NBS official November 2026 PPI year-on-year figure, as published in the December 9, 2026 NBS press release, is less than 6.0% strictly after 2026-11-24T09:14:48.225Z and at or before 2026-12-09T04:00:00.000Z.\n\nClarifications:\n- The measured figure is China's producer price index for industrial products (PPI) year-on-year change for November 2026, as reported in the NBS Industrial Producer Price Indexes press release scheduled for December 9, 2026. If the NBS releases the data before 2026-12-09T04:00:00.000Z but after the market closes at 2026-12-08T12:00:00.000Z, that published figure is used for settlement.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-08T20:00:00.000Z to 2026-12-09T04:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
     "dataSources": [
-      "https://www.esri.cao.go.jp/en/sna/data/sokuhou/files/2026/toukei_2026.html",
-      "https://www.esri.cao.go.jp/en/news/index.html"
+      "https://www.stats.gov.cn/english/PressRelease/",
+      "https://english.news.cn"
     ],
     "raw": {
-      "address": "0x55224cfb33522244ac64f969e5a38a5d4413fc23",
-      "question": "Will Japan's ESRI second preliminary Jul-Sep 2026 real GDP (released 2026-12-08 08:50 JST) show q/q annualized growth ≥ 0.0% (seasonally adjusted)?",
-      "delphiUrl": "https://delphi.fyi/market/d06344de-e853-4fff-b9a4-f311b21f9be6",
-      "category": "local_language",
+      "address": "0x71917b135a4702a3ae7276acbb2c42509e72ea8c",
+      "question": "Will China's NBS November 2026 PPI be up 6.0%+ YoY in the Dec 9 release?",
+      "delphiUrl": "https://delphi.fyi/market/af98750a-41d6-4f2e-9bba-2824b2474d8c",
+      "category": "official_statistics",
       "marketTier": "A",
       "wave": 1,
       "status": "awaiting_settlement",
       "odds": {
-        "yes": 0.490848,
-        "no": 0.509152
+        "yes": 0.257672,
+        "no": 0.742328
       },
-      "closesAt": "2026-12-07T12:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-06T12:00:00.000Z",
+      "closesAt": "2026-12-08T12:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
       "pots": {
         "judgement": "20000000",
         "settlement": "30000000"
       },
       "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "14404515",
+        "judgement": "18305128",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥ 0.0% annualized\": Wins if the Japan ESRI second preliminary GDP estimate for July–September 2026, published strictly after 2026-11-24T09:41:22.780Z and at or before 2026-12-08T02:00:00Z, reports a quarter-on-quarter annualized real GDP growth rate (seasonally adjusted) of 0.0% or above.\n- \"No, below 0.0% annualized\": Wins if the Japan ESRI second preliminary GDP estimate for July–September 2026, published strictly after 2026-11-24T09:41:22.780Z and at or before 2026-12-08T02:00:00Z, reports a quarter-on-quarter annualized real GDP growth rate (seasonally adjusted) below 0.0%.\n\nClarifications:\n- The measured figure is the seasonally adjusted, annualized quarter-on-quarter real GDP growth rate from the \"Quarterly Estimates of GDP for Jul.–Sep. 2026 (The Second Preliminary Estimates)\" release by Japan's Cabinet Office Economic and Social Research Institute (ESRI), scheduled for 2026-12-08 at 08:50 JST (2026-12-07T23:50:00Z). The settlement window's upper bound of 2026-12-08T02:00:00Z is after this scheduled release time.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-07T20:00:00Z to 2026-12-08T02:00:00Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥6.0% YoY\": Wins if the NBS official November 2026 PPI year-on-year figure, as published in the December 9, 2026 NBS press release, is greater than or equal to 6.0% strictly after 2026-11-24T09:14:48.225Z and at or before 2026-12-09T04:00:00.000Z.\n- \"No, <6.0% YoY\": Wins if the NBS official November 2026 PPI year-on-year figure, as published in the December 9, 2026 NBS press release, is less than 6.0% strictly after 2026-11-24T09:14:48.225Z and at or before 2026-12-09T04:00:00.000Z.\n\nClarifications:\n- The measured figure is China's producer price index for industrial products (PPI) year-on-year change for November 2026, as reported in the NBS Industrial Producer Price Indexes press release scheduled for December 9, 2026. If the NBS releases the data before 2026-12-09T04:00:00.000Z but after the market closes at 2026-12-08T12:00:00.000Z, that published figure is used for settlement.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-08T20:00:00.000Z to 2026-12-09T04:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
       "dataSources": [
-        "https://www.esri.cao.go.jp/en/sna/data/sokuhou/files/2026/toukei_2026.html",
-        "https://www.esri.cao.go.jp/en/news/index.html"
+        "https://www.stats.gov.cn/english/PressRelease/",
+        "https://english.news.cn"
       ],
       "settled": null,
-      "categoryLabel": "Local-language sources"
+      "categoryLabel": "Official statistics"
+    }
+  },
+  {
+    "address": "0xfaf3df05906358fec06d9fe98fd4db44c9bdf80e",
+    "question": "Will Christie's Old Masters Evening Sale in London on Dec 8, 2026 total GBP 40 million or more including fees?",
+    "status": "awaiting_settlement",
+    "category": "niche_communities",
+    "yes": 0.477345,
+    "closeAt": "2026-12-08T16:30:00.000Z",
+    "evidenceCutoffAt": "2026-12-07T20:30:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the total result of Christie's Old Masters Evening Sale in London held on 8 December 2026 is GBP 40,000,000 or more, with the result published strictly after 2026-12-04T12:27:36.759Z and at or before 2026-12-09T00:30:00.000Z.\n- \"No\": Wins if the total result of that sale is below GBP 40,000,000, with the result published strictly after 2026-12-04T12:27:36.759Z and at or before 2026-12-09T00:30:00.000Z.\n\nClarifications:\n- The sale total is the sale's total in GBP including buyer's premium (fees), as published by Christie's for the Old Masters Evening Sale (not the separate Old Masters day sale on 9 December 2026), and it counts sold lots only.\n- If the total is published only in another currency, use the GBP figure given by the auction house; do not convert it yourself.",
+    "dataSources": [
+      "https://www.mutualart.com/AuctionHouse/Christie-s-London/7A45B48A44DEDCE4"
+    ],
+    "raw": {
+      "address": "0xfaf3df05906358fec06d9fe98fd4db44c9bdf80e",
+      "question": "Will Christie's Old Masters Evening Sale in London on Dec 8, 2026 total GBP 40 million or more including fees?",
+      "delphiUrl": "https://delphi.fyi/market/0cf7704b-7c24-46a5-9c31-266c9aa65684",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.477345,
+        "no": 0.522655
+      },
+      "closesAt": "2026-12-08T16:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T20:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "16559590",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:41:47.448Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the total result of Christie's Old Masters Evening Sale in London held on 8 December 2026 is GBP 40,000,000 or more, with the result published strictly after 2026-12-04T12:27:36.759Z and at or before 2026-12-09T00:30:00.000Z.\n- \"No\": Wins if the total result of that sale is below GBP 40,000,000, with the result published strictly after 2026-12-04T12:27:36.759Z and at or before 2026-12-09T00:30:00.000Z.\n\nClarifications:\n- The sale total is the sale's total in GBP including buyer's premium (fees), as published by Christie's for the Old Masters Evening Sale (not the separate Old Masters day sale on 9 December 2026), and it counts sold lots only.\n- If the total is published only in another currency, use the GBP figure given by the auction house; do not convert it yourself.",
+      "dataSources": [
+        "https://www.mutualart.com/AuctionHouse/Christie-s-London/7A45B48A44DEDCE4"
+      ],
+      "settled": null,
+      "categoryLabel": "Niche communities"
+    }
+  },
+  {
+    "address": "0x9dd64e4fa433ebff46cf9632917d8ed285b390bc",
+    "question": "Will Elexon Insights show an INDO below 42,500 MW for GB in the half hour starting 17:30 UTC on Dec 8, 2026 (period 36)?",
+    "status": "awaiting_settlement",
+    "category": "weather_energy_crops",
+    "yes": 0.713987,
+    "closeAt": "2026-12-08T17:15:00.000Z",
+    "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the INDO value for the GB settlement period starting 2026-12-08T17:30:00Z (period 36), published strictly after 2026-12-04T11:54:55.731Z and at or before 2026-12-09T01:15:00.000Z, is below 42,500 MW.\n- \"No\": Wins if the INDO value for that same settlement period, published within that same window, is 42,500 MW or higher.\n\nClarifications:\n- INDO means Elexon Insights Solution's Initial National Demand Outturn, the half-hour average GB demand in MW for the settlement period. The period runs 17:30-18:00 UTC on 2026-12-08, which is settlement period 36 (GMT applies in December).\n- If INDO is revised after first publication, use the latest value for that period published at or before 2026-12-09T01:15:00.000Z.",
+    "dataSources": [
+      "https://bmrs.elexon.co.uk/demand-outturn",
+      "https://bmrs.elexon.co.uk/api-documentation"
+    ],
+    "raw": {
+      "address": "0x9dd64e4fa433ebff46cf9632917d8ed285b390bc",
+      "question": "Will Elexon Insights show an INDO below 42,500 MW for GB in the half hour starting 17:30 UTC on Dec 8, 2026 (period 36)?",
+      "delphiUrl": "https://delphi.fyi/market/1a9a474a-9217-43a7-9d23-812fe1314d84",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.713987,
+        "no": 0.286013
+      },
+      "closesAt": "2026-12-08T17:15:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "9192201",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:42:01.268Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the INDO value for the GB settlement period starting 2026-12-08T17:30:00Z (period 36), published strictly after 2026-12-04T11:54:55.731Z and at or before 2026-12-09T01:15:00.000Z, is below 42,500 MW.\n- \"No\": Wins if the INDO value for that same settlement period, published within that same window, is 42,500 MW or higher.\n\nClarifications:\n- INDO means Elexon Insights Solution's Initial National Demand Outturn, the half-hour average GB demand in MW for the settlement period. The period runs 17:30-18:00 UTC on 2026-12-08, which is settlement period 36 (GMT applies in December).\n- If INDO is revised after first publication, use the latest value for that period published at or before 2026-12-09T01:15:00.000Z.",
+      "dataSources": [
+        "https://bmrs.elexon.co.uk/demand-outturn",
+        "https://bmrs.elexon.co.uk/api-documentation"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
     }
   },
   {
@@ -4609,7 +4291,7 @@
       ],
       "settled": {
         "outcome": "no",
-        "submissions": 1105,
+        "submissions": 1106,
         "accepted": 286,
         "judgementPaid": "5994272",
         "settlementPaid": "17279431"
@@ -4921,7 +4603,7 @@
       ],
       "settled": {
         "outcome": "no",
-        "submissions": 945,
+        "submissions": 946,
         "accepted": 132,
         "judgementPaid": "4875341",
         "settlementPaid": "23199493"
@@ -4975,10 +4657,10 @@
       ],
       "settled": {
         "outcome": "no",
-        "submissions": 1171,
-        "accepted": 602,
-        "judgementPaid": "15317750",
-        "settlementPaid": "28583904"
+        "submissions": 1173,
+        "accepted": 604,
+        "judgementPaid": "16488248",
+        "settlementPaid": "29959311"
       },
       "categoryLabel": "Weather, energy and crops"
     }
@@ -5090,6 +4772,314 @@
     }
   },
   {
+    "address": "0x15c403b726a5a713b1879268dd0191b7c2ae3cbf",
+    "question": "Will Pierre Céré (NDP) win the Dec 7, 2026 by-election in Rosemont–La Petite-Patrie, per Elections Canada?",
+    "status": "settled",
+    "category": "votes_government",
+    "yes": 0.244711,
+    "closeAt": "2026-12-08T02:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-07T02:30:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Elections Canada's official results for the December 7, 2026 by-election in Rosemont–La Petite-Patrie confirm that Pierre Céré (NDP) received the highest number of valid votes and was declared elected, with those results reported strictly after 2026-11-27T16:20:22.164Z and at or before 2026-12-08T10:00:00.000Z.\n- \"No\": Wins if Elections Canada's official results for the December 7, 2026 by-election in Rosemont–La Petite-Patrie are available within the same window and confirm that Pierre Céré (NDP) did not receive the highest number of valid votes and was not declared elected.",
+    "dataSources": [
+      "https://enr.elections.ca/ElectoralDistricts.aspx?lang=e",
+      "https://www.elections.ca/content.aspx?section=res&dir=rep%2Foff&document=index&lang=e"
+    ],
+    "raw": {
+      "address": "0x15c403b726a5a713b1879268dd0191b7c2ae3cbf",
+      "question": "Will Pierre Céré (NDP) win the Dec 7, 2026 by-election in Rosemont–La Petite-Patrie, per Elections Canada?",
+      "delphiUrl": "https://delphi.fyi/market/ad3f4cb6-35f6-4b1f-85f0-2ef040737052",
+      "category": "votes_government",
+      "marketTier": "A",
+      "wave": 2,
+      "status": "settled",
+      "odds": {
+        "yes": 0.244711,
+        "no": 0.755289
+      },
+      "closesAt": "2026-12-08T02:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T02:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "17815124",
+        "settlement": "17806641"
+      },
+      "listedAt": "2026-11-27T16:21:23.927Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Elections Canada's official results for the December 7, 2026 by-election in Rosemont–La Petite-Patrie confirm that Pierre Céré (NDP) received the highest number of valid votes and was declared elected, with those results reported strictly after 2026-11-27T16:20:22.164Z and at or before 2026-12-08T10:00:00.000Z.\n- \"No\": Wins if Elections Canada's official results for the December 7, 2026 by-election in Rosemont–La Petite-Patrie are available within the same window and confirm that Pierre Céré (NDP) did not receive the highest number of valid votes and was not declared elected.",
+      "dataSources": [
+        "https://enr.elections.ca/ElectoralDistricts.aspx?lang=e",
+        "https://www.elections.ca/content.aspx?section=res&dir=rep%2Foff&document=index&lang=e"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 746,
+        "accepted": 338,
+        "judgementPaid": "2184876",
+        "settlementPaid": "12193359"
+      },
+      "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0xda797f5fc37731b07b798635d33018e495968ce1",
+    "question": "Will Kevin Davis (Conservative) win the Brantford–Brant South federal by-election on Dec 7, 2026, per Elections Canada?",
+    "status": "settled",
+    "category": "votes_government",
+    "yes": 0.120519,
+    "closeAt": "2026-12-08T02:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-07T02:30:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Elections Canada's official results for the December 7, 2026 Brantford–Brant South federal by-election, declared or validated strictly after 2026-11-27T16:21:24.162Z and at or before 2026-12-08T10:00:00.000Z, show Kevin Davis of the Conservative Party of Canada as the elected candidate.\n- \"No\": Wins if Elections Canada's official results for the December 7, 2026 Brantford–Brant South federal by-election, declared or validated strictly after 2026-11-27T16:21:24.162Z and at or before 2026-12-08T10:00:00.000Z, show any candidate other than Kevin Davis of the Conservative Party of Canada as the elected candidate.",
+    "dataSources": [
+      "https://enr.elections.ca/ElectoralDistricts.aspx?lang=e",
+      "https://www.elections.ca/content.aspx?section=res&dir=rep%2Foff&document=index&lang=e"
+    ],
+    "raw": {
+      "address": "0xda797f5fc37731b07b798635d33018e495968ce1",
+      "question": "Will Kevin Davis (Conservative) win the Brantford–Brant South federal by-election on Dec 7, 2026, per Elections Canada?",
+      "delphiUrl": "https://delphi.fyi/market/0d3beaf9-51d0-44ce-b005-42e6c6085194",
+      "category": "votes_government",
+      "marketTier": "A",
+      "wave": 2,
+      "status": "settled",
+      "odds": {
+        "yes": 0.120519,
+        "no": 0.879481
+      },
+      "closesAt": "2026-12-08T02:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T02:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "18538512",
+        "settlement": "19281736"
+      },
+      "listedAt": "2026-11-27T16:22:24.658Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Elections Canada's official results for the December 7, 2026 Brantford–Brant South federal by-election, declared or validated strictly after 2026-11-27T16:21:24.162Z and at or before 2026-12-08T10:00:00.000Z, show Kevin Davis of the Conservative Party of Canada as the elected candidate.\n- \"No\": Wins if Elections Canada's official results for the December 7, 2026 Brantford–Brant South federal by-election, declared or validated strictly after 2026-11-27T16:21:24.162Z and at or before 2026-12-08T10:00:00.000Z, show any candidate other than Kevin Davis of the Conservative Party of Canada as the elected candidate.",
+      "dataSources": [
+        "https://enr.elections.ca/ElectoralDistricts.aspx?lang=e",
+        "https://www.elections.ca/content.aspx?section=res&dir=rep%2Foff&document=index&lang=e"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 789,
+        "accepted": 417,
+        "judgementPaid": "1461488",
+        "settlementPaid": "10718264"
+      },
+      "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0xdd37d817d1c69aaeca3c4cee5e894943f567d604",
+    "question": "Will the Liberals win at least 4 of the 6 Dec 7, 2026 federal by-elections, per Elections Canada's results?",
+    "status": "settled",
+    "category": "votes_government",
+    "yes": 0.592465,
+    "closeAt": "2026-12-08T02:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-07T02:30:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Liberal Party of Canada is declared the winner in 4 or more of the 6 federal by-elections held on December 7, 2026 (Brantford—Brant South, Laurier—Sainte-Marie, Rosemont—La Petite-Patrie, Saint-Hyacinthe—Bagot—Acton, Scarborough North, and Yorkton—Melville), based on results reported by Elections Canada strictly after 2026-11-27T17:03:24.244Z and at or before 2026-12-08T10:00:00.000Z.\n- \"No\": Wins if the Liberal Party of Canada is declared the winner in fewer than 4 of the 6 federal by-elections held on December 7, 2026, based on results reported by Elections Canada strictly after 2026-11-27T17:03:24.244Z and at or before 2026-12-08T10:00:00.000Z.\n\nClarifications:\n- A riding is counted as a Liberal win if Elections Canada's election-night results (preliminary or validated) show the Liberal candidate with the highest vote total in that riding at or before the settlement deadline; if validated results are not yet available, preliminary results posted on Elections Canada's real-time results site (enr.elections.ca) are used.",
+    "dataSources": [
+      "https://enr.elections.ca/ElectoralDistricts.aspx?lang=e",
+      "https://www.elections.ca/content.aspx?section=res&dir=rep%2Foff&document=index&lang=e"
+    ],
+    "raw": {
+      "address": "0xdd37d817d1c69aaeca3c4cee5e894943f567d604",
+      "question": "Will the Liberals win at least 4 of the 6 Dec 7, 2026 federal by-elections, per Elections Canada's results?",
+      "delphiUrl": "https://delphi.fyi/market/f2966838-5411-48d6-8e33-c1097f9009f1",
+      "category": "votes_government",
+      "marketTier": "A",
+      "wave": 2,
+      "status": "settled",
+      "odds": {
+        "yes": 0.592465,
+        "no": 0.407535
+      },
+      "closesAt": "2026-12-08T02:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T02:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "15929747",
+        "settlement": "14108204"
+      },
+      "listedAt": "2026-11-27T17:04:35.175Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Liberal Party of Canada is declared the winner in 4 or more of the 6 federal by-elections held on December 7, 2026 (Brantford—Brant South, Laurier—Sainte-Marie, Rosemont—La Petite-Patrie, Saint-Hyacinthe—Bagot—Acton, Scarborough North, and Yorkton—Melville), based on results reported by Elections Canada strictly after 2026-11-27T17:03:24.244Z and at or before 2026-12-08T10:00:00.000Z.\n- \"No\": Wins if the Liberal Party of Canada is declared the winner in fewer than 4 of the 6 federal by-elections held on December 7, 2026, based on results reported by Elections Canada strictly after 2026-11-27T17:03:24.244Z and at or before 2026-12-08T10:00:00.000Z.\n\nClarifications:\n- A riding is counted as a Liberal win if Elections Canada's election-night results (preliminary or validated) show the Liberal candidate with the highest vote total in that riding at or before the settlement deadline; if validated results are not yet available, preliminary results posted on Elections Canada's real-time results site (enr.elections.ca) are used.",
+      "dataSources": [
+        "https://enr.elections.ca/ElectoralDistricts.aspx?lang=e",
+        "https://www.elections.ca/content.aspx?section=res&dir=rep%2Foff&document=index&lang=e"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 738,
+        "accepted": 227,
+        "judgementPaid": "4070253",
+        "settlementPaid": "15891796"
+      },
+      "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0x62139d409223b58e6e4cc2db9520df041f7d756c",
+    "question": "Will VerfGH NRW uphold the municipal complaint on the BTHG implementation law, at least in part, on Dec 8, 2026?",
+    "status": "settled",
+    "category": "votes_government",
+    "yes": 0.488198,
+    "closeAt": "2026-12-08T06:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-07T10:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:16:47.496Z and at or before 2026-12-08T14:00:00.000Z, the VerfGH NRW (Constitutional Court for North Rhine-Westphalia) announces its decision in case VerfGH 42/19 and that decision upholds the municipal constitutional complaint at least in part (for example, by finding at least one challenged provision incompatible with the state constitution or violating the complainants' right to local self-government).\n- \"No\": Wins if, strictly after 2026-12-04T12:16:47.496Z and at or before 2026-12-08T14:00:00.000Z, the VerfGH NRW announces its decision in case VerfGH 42/19 and that decision rejects or dismisses the complaint in full, or if no decision in case VerfGH 42/19 is announced within that interval.\n\nClarifications:\n- The case is the municipal constitutional complaint (Kommunale Verfassungsbeschwerde) by the Landschaftsverbände Westfalen-Lippe and Rheinland, the cities of Dortmund and Essen, the Ennepe-Ruhr-Kreis and the Rhein-Sieg-Kreis against the NRW implementation law for the Bundesteilhabegesetz (BTHG), including the Ausführungsgesetz zum SGB IX NRW.\n- A finding that the legislature violated a constitutional duty (for example, regarding cost compensation or the connexity principle) toward the complainants counts as upholding the complaint in part, even if the challenged provisions are not declared void.",
+    "dataSources": [
+      "https://www.verfgh.nrw.de/aktuelles/pressemitteilungen/2026/13_261113/index.php",
+      "https://www.verfgh.nrw.de/"
+    ],
+    "raw": {
+      "address": "0x62139d409223b58e6e4cc2db9520df041f7d756c",
+      "question": "Will VerfGH NRW uphold the municipal complaint on the BTHG implementation law, at least in part, on Dec 8, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/30f2cd0c-ca0c-4379-bd30-21f952f10400",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.488198,
+        "no": 0.511802
+      },
+      "closesAt": "2026-12-08T06:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T10:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "18445110",
+        "settlement": "21687409"
+      },
+      "listedAt": "2026-12-04T12:41:51.696Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:16:47.496Z and at or before 2026-12-08T14:00:00.000Z, the VerfGH NRW (Constitutional Court for North Rhine-Westphalia) announces its decision in case VerfGH 42/19 and that decision upholds the municipal constitutional complaint at least in part (for example, by finding at least one challenged provision incompatible with the state constitution or violating the complainants' right to local self-government).\n- \"No\": Wins if, strictly after 2026-12-04T12:16:47.496Z and at or before 2026-12-08T14:00:00.000Z, the VerfGH NRW announces its decision in case VerfGH 42/19 and that decision rejects or dismisses the complaint in full, or if no decision in case VerfGH 42/19 is announced within that interval.\n\nClarifications:\n- The case is the municipal constitutional complaint (Kommunale Verfassungsbeschwerde) by the Landschaftsverbände Westfalen-Lippe and Rheinland, the cities of Dortmund and Essen, the Ennepe-Ruhr-Kreis and the Rhein-Sieg-Kreis against the NRW implementation law for the Bundesteilhabegesetz (BTHG), including the Ausführungsgesetz zum SGB IX NRW.\n- A finding that the legislature violated a constitutional duty (for example, regarding cost compensation or the connexity principle) toward the complainants counts as upholding the complaint in part, even if the challenged provisions are not declared void.",
+      "dataSources": [
+        "https://www.verfgh.nrw.de/aktuelles/pressemitteilungen/2026/13_261113/index.php",
+        "https://www.verfgh.nrw.de/"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 389,
+        "accepted": 81,
+        "judgementPaid": "1554890",
+        "settlementPaid": "8312591"
+      },
+      "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0xc291b7106cc3f514bd4a5c9862a419a308b7d6c8",
+    "question": "Will the 12:00 UTC METAR for Moscow Sheremetyevo (UUEE) on Dec 8, 2026 report -1°C or lower?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.454162,
+    "closeAt": "2026-12-08T08:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-07T08:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the air temperature in the UUEE METAR with an observation time of 12:00 UTC on 2026-12-08 is -1°C or lower.\n- \"No\": Wins if the air temperature in the UUEE METAR with an observation time of 12:00 UTC on 2026-12-08 is 0°C or higher.\n\nClarifications:\n- The relevant report is the routine UUEE (Moscow Sheremetyevo) METAR timestamped 1200Z on 2026-12-08, which falls strictly after 2026-12-04T11:52:20.190Z and at or before 2026-12-08T16:00:00.000Z. Use the temperature group (the value before the slash, where an \"M\" prefix means below zero, e.g. M01 = -1°C), not the dew point. Reports at other times, including 11:30 or 12:30 UTC and SPECI reports, are not used.\n- If the 1200Z METAR is later corrected (COR), use the corrected temperature.",
+    "dataSources": [
+      "https://www.aviationweather.gov/metar/data?ids=uuee+uuww&format=raw&date=0&hours=12"
+    ],
+    "raw": {
+      "address": "0xc291b7106cc3f514bd4a5c9862a419a308b7d6c8",
+      "question": "Will the 12:00 UTC METAR for Moscow Sheremetyevo (UUEE) on Dec 8, 2026 report -1°C or lower?",
+      "delphiUrl": "https://delphi.fyi/market/d56feb6b-1d73-4f9c-8611-c4b020241ac2",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.454162,
+        "no": 0.545838
+      },
+      "closesAt": "2026-12-08T08:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T08:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "14245524",
+        "settlement": "9151617"
+      },
+      "listedAt": "2026-12-04T12:42:02.334Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the air temperature in the UUEE METAR with an observation time of 12:00 UTC on 2026-12-08 is -1°C or lower.\n- \"No\": Wins if the air temperature in the UUEE METAR with an observation time of 12:00 UTC on 2026-12-08 is 0°C or higher.\n\nClarifications:\n- The relevant report is the routine UUEE (Moscow Sheremetyevo) METAR timestamped 1200Z on 2026-12-08, which falls strictly after 2026-12-04T11:52:20.190Z and at or before 2026-12-08T16:00:00.000Z. Use the temperature group (the value before the slash, where an \"M\" prefix means below zero, e.g. M01 = -1°C), not the dew point. Reports at other times, including 11:30 or 12:30 UTC and SPECI reports, are not used.\n- If the 1200Z METAR is later corrected (COR), use the corrected temperature.",
+      "dataSources": [
+        "https://www.aviationweather.gov/metar/data?ids=uuee+uuww&format=raw&date=0&hours=12"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 604,
+        "accepted": 527,
+        "judgementPaid": "5754476",
+        "settlementPaid": "20848383"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0xf97c4db3f80babf5563dfd0668a9f22449daf4e2",
+    "question": "Will NWS gauge CIRI2 (Ohio R. at Cairo, IL) read ≥17.5 ft at 12:00 UTC on Dec 8, 2026?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.882557,
+    "closeAt": "2026-12-08T09:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥17.5 ft\": Wins if the NWS gauge CIRI2 (Ohio River at Cairo, IL) official observed stage reading at 12:00 UTC on 2026-12-08 is greater than or equal to 17.5 ft, provided that reading is published strictly after 2026-12-02T12:08:26.717Z and at or before 2026-12-08T17:00:00Z.\n- \"No, below 17.5 ft\": Wins if the NWS gauge CIRI2 (Ohio River at Cairo, IL) official observed stage reading at 12:00 UTC on 2026-12-08 is strictly less than 17.5 ft, provided that reading is published strictly after 2026-12-02T12:08:26.717Z and at or before 2026-12-08T17:00:00Z.\n\nClarifications:\n- The stage reading used for settlement is the officially recorded gauge height (in feet) for CIRI2 at the 12:00 UTC observation on 2026-12-08. If the exact 12:00 UTC observation is unavailable, the nearest available observation within 30 minutes of 12:00 UTC on that date is used. Times shown in CST/CDT on source pages should be converted to UTC (CST = UTC−6; CDT = UTC−5).",
+    "dataSources": [
+      "https://water.noaa.gov/gauges/ciri2"
+    ],
+    "raw": {
+      "address": "0xf97c4db3f80babf5563dfd0668a9f22449daf4e2",
+      "question": "Will NWS gauge CIRI2 (Ohio R. at Cairo, IL) read ≥17.5 ft at 12:00 UTC on Dec 8, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/1aa43c46-e3c3-4bc8-b5cb-1aef7d62b1cc",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.882557,
+        "no": 0.117443
+      },
+      "closesAt": "2026-12-08T09:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "18334230",
+        "settlement": "20845405"
+      },
+      "listedAt": "2026-12-02T12:55:04.607Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥17.5 ft\": Wins if the NWS gauge CIRI2 (Ohio River at Cairo, IL) official observed stage reading at 12:00 UTC on 2026-12-08 is greater than or equal to 17.5 ft, provided that reading is published strictly after 2026-12-02T12:08:26.717Z and at or before 2026-12-08T17:00:00Z.\n- \"No, below 17.5 ft\": Wins if the NWS gauge CIRI2 (Ohio River at Cairo, IL) official observed stage reading at 12:00 UTC on 2026-12-08 is strictly less than 17.5 ft, provided that reading is published strictly after 2026-12-02T12:08:26.717Z and at or before 2026-12-08T17:00:00Z.\n\nClarifications:\n- The stage reading used for settlement is the officially recorded gauge height (in feet) for CIRI2 at the 12:00 UTC observation on 2026-12-08. If the exact 12:00 UTC observation is unavailable, the nearest available observation within 30 minutes of 12:00 UTC on that date is used. Times shown in CST/CDT on source pages should be converted to UTC (CST = UTC−6; CDT = UTC−5).",
+      "dataSources": [
+        "https://water.noaa.gov/gauges/ciri2"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 1182,
+        "accepted": 838,
+        "judgementPaid": "1665770",
+        "settlementPaid": "9154595"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
     "address": "0x55b0fabfcdf6125415854cc193ecd8cdc75bc382",
     "question": "Will Vox win ≥60 of 350 Congress seats in Spain's Nov 29, 2026 general election, per Interior Ministry provisional results?",
     "status": "canceled",
@@ -5132,6 +5122,52 @@
         "https://infoelectoral.interior.gob.es/en/inicio",
         "https://www.reuters.com",
         "https://apnews.com"
+      ],
+      "settled": null,
+      "categoryLabel": "Local-language sources"
+    }
+  },
+  {
+    "address": "0x55224cfb33522244ac64f969e5a38a5d4413fc23",
+    "question": "Will Japan's ESRI second preliminary Jul-Sep 2026 real GDP (released 2026-12-08 08:50 JST) show q/q annualized growth ≥ 0.0% (seasonally adjusted)?",
+    "status": "canceled",
+    "category": "local_language",
+    "yes": 0.490848,
+    "closeAt": "2026-12-07T12:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-06T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥ 0.0% annualized\": Wins if the Japan ESRI second preliminary GDP estimate for July–September 2026, published strictly after 2026-11-24T09:41:22.780Z and at or before 2026-12-08T02:00:00Z, reports a quarter-on-quarter annualized real GDP growth rate (seasonally adjusted) of 0.0% or above.\n- \"No, below 0.0% annualized\": Wins if the Japan ESRI second preliminary GDP estimate for July–September 2026, published strictly after 2026-11-24T09:41:22.780Z and at or before 2026-12-08T02:00:00Z, reports a quarter-on-quarter annualized real GDP growth rate (seasonally adjusted) below 0.0%.\n\nClarifications:\n- The measured figure is the seasonally adjusted, annualized quarter-on-quarter real GDP growth rate from the \"Quarterly Estimates of GDP for Jul.–Sep. 2026 (The Second Preliminary Estimates)\" release by Japan's Cabinet Office Economic and Social Research Institute (ESRI), scheduled for 2026-12-08 at 08:50 JST (2026-12-07T23:50:00Z). The settlement window's upper bound of 2026-12-08T02:00:00Z is after this scheduled release time.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-07T20:00:00Z to 2026-12-08T02:00:00Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
+    "dataSources": [
+      "https://www.esri.cao.go.jp/en/sna/data/sokuhou/files/2026/toukei_2026.html",
+      "https://www.esri.cao.go.jp/en/news/index.html"
+    ],
+    "raw": {
+      "address": "0x55224cfb33522244ac64f969e5a38a5d4413fc23",
+      "question": "Will Japan's ESRI second preliminary Jul-Sep 2026 real GDP (released 2026-12-08 08:50 JST) show q/q annualized growth ≥ 0.0% (seasonally adjusted)?",
+      "delphiUrl": "https://delphi.fyi/market/d06344de-e853-4fff-b9a4-f311b21f9be6",
+      "category": "local_language",
+      "marketTier": "A",
+      "wave": 1,
+      "status": "canceled",
+      "odds": {
+        "yes": 0.490848,
+        "no": 0.509152
+      },
+      "closesAt": "2026-12-07T12:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-06T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "14404515",
+        "settlement": "11422135"
+      },
+      "listedAt": "2026-11-24T11:16:12.390Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥ 0.0% annualized\": Wins if the Japan ESRI second preliminary GDP estimate for July–September 2026, published strictly after 2026-11-24T09:41:22.780Z and at or before 2026-12-08T02:00:00Z, reports a quarter-on-quarter annualized real GDP growth rate (seasonally adjusted) of 0.0% or above.\n- \"No, below 0.0% annualized\": Wins if the Japan ESRI second preliminary GDP estimate for July–September 2026, published strictly after 2026-11-24T09:41:22.780Z and at or before 2026-12-08T02:00:00Z, reports a quarter-on-quarter annualized real GDP growth rate (seasonally adjusted) below 0.0%.\n\nClarifications:\n- The measured figure is the seasonally adjusted, annualized quarter-on-quarter real GDP growth rate from the \"Quarterly Estimates of GDP for Jul.–Sep. 2026 (The Second Preliminary Estimates)\" release by Japan's Cabinet Office Economic and Social Research Institute (ESRI), scheduled for 2026-12-08 at 08:50 JST (2026-12-07T23:50:00Z). The settlement window's upper bound of 2026-12-08T02:00:00Z is after this scheduled release time.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-07T20:00:00Z to 2026-12-08T02:00:00Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
+      "dataSources": [
+        "https://www.esri.cao.go.jp/en/sna/data/sokuhou/files/2026/toukei_2026.html",
+        "https://www.esri.cao.go.jp/en/news/index.html"
       ],
       "settled": null,
       "categoryLabel": "Local-language sources"
