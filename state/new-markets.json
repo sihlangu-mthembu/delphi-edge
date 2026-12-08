@@ -1,1 +1,104 @@
-[]
+[
+  {
+    "address": "0xfa44bc971e24f5ea1a4b7c7d79eeb1ba110146bc",
+    "question": "Will IBGE's PIM-PF Regional for Oct 2026 show seasonally adjusted output down m/m in 8+ of 15 areas, published by Dec 9, 2026 19:00 UTC?",
+    "firstSeen": "2026-12-08T01:58:36.153Z",
+    "cutoff": "2026-12-08T12:00:00.000Z"
+  },
+  {
+    "address": "0x00f14bc084a9d7c9762118ebd98d012733f9b1d8",
+    "question": "Will the Knesset repeal the 2025 Judicial Selection Committee law in final reading with 61+ votes by Dec 9, 2026 12:00 UTC?",
+    "firstSeen": "2026-12-08T01:58:36.153Z",
+    "cutoff": "2026-12-08T12:00:00.000Z"
+  },
+  {
+    "address": "0xf403e99006aa2bd7be6bc1a1ed54de3f68c63a21",
+    "question": "Will the Bundestag's Dec 9, 2026 final vote on the opt-out organ donation bill record at least 320 yes votes?",
+    "firstSeen": "2026-12-08T01:58:36.153Z",
+    "cutoff": "2026-12-08T16:00:00.000Z"
+  },
+  {
+    "address": "0xa843db14258eab8ed1bdd069e91e853eec1525ed",
+    "question": "Will Elexon Insights publish a GB INDO of 39,700 MW+ for Dec 9, 2026 settlement period 36 by Dec 10 01:15 UTC?",
+    "firstSeen": "2026-12-08T01:58:36.153Z",
+    "cutoff": "2026-12-08T18:00:00.000Z"
+  },
+  {
+    "address": "0xb0313f249bda379c8871c27184b86d9401aaa172",
+    "question": "Will Brazil's Federal Senate approve the streaming bill (PL 2.331/2022, Câmara substitute) in plenary by Dec 9, 2026 23:59 Brasília time?",
+    "firstSeen": "2026-12-08T01:58:36.153Z",
+    "cutoff": "2026-12-09T02:59:00.000Z"
+  },
+  {
+    "address": "0x671437f2986c4a5b8c1a51064aa199ccf27c8d35",
+    "question": "Will Vietnam's MOIT set the E10 RON95-III ceiling at or below 18,680 dong/litre in its Dec 10, 2026 adjustment?",
+    "firstSeen": "2026-12-08T01:58:36.153Z",
+    "cutoff": "2026-12-09T08:00:00.000Z"
+  },
+  {
+    "address": "0x22776b52a93a908defa2ef7f106e6aca839372a9",
+    "question": "Will Kubernetes v1.38.0-rc.1 be published as a GitHub release by Dec 10, 2026 06:00 UTC?",
+    "firstSeen": "2026-12-08T01:58:36.153Z",
+    "cutoff": "2026-12-09T06:00:00.000Z"
+  },
+  {
+    "address": "0xc1b2b7d9f87d6ba3af65ba9a7f306a39b0587b00",
+    "question": "Will G2 Esports beat Ninjas in Pyjamas in the PGL Major Singapore playoff quarter-final on Dec 10, 2026?",
+    "firstSeen": "2026-12-08T01:58:36.153Z",
+    "cutoff": "2026-12-09T11:30:00.000Z"
+  },
+  {
+    "address": "0xa44c6d3fdd2a12a4ab72d3b7a478cf5214cce877",
+    "question": "Will FUT Esports beat Natus Vincere in the PGL Major Singapore quarter-final (Bo3) on Dec 10, 2026?",
+    "firstSeen": "2026-12-08T01:58:36.153Z",
+    "cutoff": "2026-12-09T15:00:00.000Z"
+  },
+  {
+    "address": "0x92de723b5305ec3256dab11b1bd0a8dff993c07c",
+    "question": "Will Drupal 12.0.0 stable be published on drupal.org by Dec 10, 2026 12:00 UTC?",
+    "firstSeen": "2026-12-08T01:58:36.153Z",
+    "cutoff": "2026-12-09T12:00:00.000Z"
+  },
+  {
+    "address": "0x4191a2c015de3bd64338f5188a797667b5c57556",
+    "question": "Will USDA publish by Dec 10, 2026 20:30 UTC a Weekly Export Sales report showing 2026/27 US corn net sales above 1,450,000 MT for week ending Dec 3?",
+    "firstSeen": "2026-12-08T01:58:36.153Z",
+    "cutoff": "2026-12-09T13:30:00.000Z"
+  },
+  {
+    "address": "0x4a586ca4be82ddc553d079b5583848acdb8cd6d9",
+    "question": "Will USDM publish by Dec 10, 2026 20:30 UTC its Dec 8 map showing under 15.7% of Illinois in D2+ drought?",
+    "firstSeen": "2026-12-08T01:58:36.153Z",
+    "cutoff": "2026-12-09T13:30:00.000Z"
+  },
+  {
+    "address": "0x2afbefac1ec3f58bf6a6ebe6a0b7bcb2b869bf41",
+    "question": "Will USDM publish by Dec 10, 2026 20:30 UTC its Dec 8 map showing 68.4%+ of Mississippi in D3+ drought?",
+    "firstSeen": "2026-12-08T01:58:36.153Z",
+    "cutoff": "2026-12-09T13:30:00.000Z"
+  },
+  {
+    "address": "0x787ccc4ef4dd5ff630b5c92e2832166d13b6e582",
+    "question": "Will BLS publish Nov 2026 CPI showing a 12-month all-items increase of 3.7% or more by Dec 10, 2026 21:30 UTC?",
+    "firstSeen": "2026-12-08T01:58:36.153Z",
+    "cutoff": "2026-12-09T13:30:00.000Z"
+  },
+  {
+    "address": "0xdc9fd89e18bfd15d182173c2b65a31e598b52ebb",
+    "question": "Will Austria's Nationalrat pass the Strompreiskrisenmechanismus-Gesetz with a two-thirds majority by Dec 10, 2026 23:59 Vienna time?",
+    "firstSeen": "2026-12-08T01:58:36.153Z",
+    "cutoff": "2026-12-09T22:59:00.000Z"
+  },
+  {
+    "address": "0xd72c4bb648e881c2b5fe17f55db0c7caaa0a0bfd",
+    "question": "Will Korea Customs Service publish Dec 1-10, 2026 data showing total exports up 85.0% or more YoY by Dec 11, 2026 07:00 UTC?",
+    "firstSeen": "2026-12-08T01:58:36.153Z",
+    "cutoff": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "address": "0x26dd6a5627377f11510607ddb0ee92f961717c23",
+    "question": "Will Toronto City Council adopt the commercial parking levy (EX1.3, rec. 4) with at least 19 votes by Dec 10, 2026 11:59 PM ET?",
+    "firstSeen": "2026-12-08T01:58:36.153Z",
+    "cutoff": "2026-12-08T14:30:00.000Z"
+  }
+]
