@@ -2,7 +2,7 @@
   "submitsPerHour": 5,
   "submissionsPerMarket": 3,
   "submitsLeftThisHour": 5,
-  "hourEndsAt": "2026-12-08T19:00:00.000Z",
+  "hourEndsAt": "2026-12-09T12:00:00.000Z",
   "dailyCapLeft": "1000000000",
   "dailyCapResetAt": null,
   "duplicateRefundsLeft": 10,
@@ -30,5 +30,5 @@
       "blockAt": 10
     }
   },
-  "requestId": "02155779-5cad-41b9-9042-168f0b165c95"
+  "requestId": "09e2c5fb-5065-406c-be36-d39f3a24f859"
 }

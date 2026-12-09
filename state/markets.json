@@ -1,655 +1,5 @@
 [
   {
-    "address": "0x86b27bc7298e80ef5111b2879c6b05c7ba2174b0",
-    "question": "Will Spain's real-time electricity demand at 20:30 CET on Dec 8, 2026 be 33,000 MW or higher per REE REData?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.321189,
-    "closeAt": "2026-12-08T18:30:00.000Z",
-    "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the real (actual) Spain peninsular electricity demand value for the 20:30 CET (19:30 UTC) data point on 2026-12-08 is 33,000 MW or higher, and that value is published strictly after 2026-12-04T11:55:55.800Z and at or before 2026-12-09T02:30:00.000Z.\n- \"No\": Wins if the real (actual) Spain peninsular electricity demand value for the 20:30 CET (19:30 UTC) data point on 2026-12-08 is below 33,000 MW, and that value is published strictly after 2026-12-04T11:55:55.800Z and at or before 2026-12-09T02:30:00.000Z.\n\nClarifications:\n- The quantity is the \"real demand\" (actual demand, MW) series for the Spanish peninsular electricity system in REE's REData real-time demand dataset, at the 20:30 CET (UTC+1) timestamp, i.e. 19:30 UTC on 2026-12-08.\n- Compare the MW value directly to 33,000 MW; a value of exactly 33,000 MW counts as \"Yes\".",
-    "dataSources": [
-      "https://www.ree.es/en/operation/electricity-system/demand-and-production-curves-in-real-time",
-      "https://www.ree.es/es/apidatos",
-      "https://www.esios.ree.es/es/analisis/1293"
-    ],
-    "raw": {
-      "address": "0x86b27bc7298e80ef5111b2879c6b05c7ba2174b0",
-      "question": "Will Spain's real-time electricity demand at 20:30 CET on Dec 8, 2026 be 33,000 MW or higher per REE REData?",
-      "delphiUrl": "https://delphi.fyi/market/2ff89b1b-931a-485e-bc1e-1c2daa6c430e",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.321189,
-        "no": 0.678811
-      },
-      "closesAt": "2026-12-08T18:30:00.000Z",
-      "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "3872097",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-04T12:42:00.205Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the real (actual) Spain peninsular electricity demand value for the 20:30 CET (19:30 UTC) data point on 2026-12-08 is 33,000 MW or higher, and that value is published strictly after 2026-12-04T11:55:55.800Z and at or before 2026-12-09T02:30:00.000Z.\n- \"No\": Wins if the real (actual) Spain peninsular electricity demand value for the 20:30 CET (19:30 UTC) data point on 2026-12-08 is below 33,000 MW, and that value is published strictly after 2026-12-04T11:55:55.800Z and at or before 2026-12-09T02:30:00.000Z.\n\nClarifications:\n- The quantity is the \"real demand\" (actual demand, MW) series for the Spanish peninsular electricity system in REE's REData real-time demand dataset, at the 20:30 CET (UTC+1) timestamp, i.e. 19:30 UTC on 2026-12-08.\n- Compare the MW value directly to 33,000 MW; a value of exactly 33,000 MW counts as \"Yes\".",
-      "dataSources": [
-        "https://www.ree.es/en/operation/electricity-system/demand-and-production-curves-in-real-time",
-        "https://www.ree.es/es/apidatos",
-        "https://www.esios.ree.es/es/analisis/1293"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0x2053813c98a84e02e5cbe6e1875ff4f57b6e8b81",
-    "question": "Will CAISO current demand at 17:00 Pacific (01:00 UTC Dec 9) on Dec 8, 2026 be 27,000 MW or higher?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.66121,
-    "closeAt": "2026-12-08T23:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T01:05:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the CAISO current demand value for the 17:00 Pacific Time interval on December 8, 2026 (01:00 UTC on December 9, 2026), which falls strictly after 2026-12-04T12:01:36.819Z and at or before 2026-12-09T07:00:00.000Z, is 27,000 MW or higher.\n- \"No\": Wins if the CAISO current demand value for that same interval is below 27,000 MW.\n\nClarifications:\n- \"Current demand\" is the CAISO Today's Outlook system demand in MW (excluding pumping load and battery charging) for the interval at 17:00 Pacific Time (PST, UTC-8) on December 8, 2026, i.e. 01:00 UTC on December 9, 2026. Use the historical-date view or data for December 8, 2026; later data revisions do not change the interval being measured.\n- If the 5-minute data has no reading exactly at 17:00 PT, use the reading for the 5-minute interval beginning at 17:00 PT. Compare the value as published, without rounding up.",
-    "dataSources": [
-      "https://www.caiso.com/todays-outlook"
-    ],
-    "raw": {
-      "address": "0x2053813c98a84e02e5cbe6e1875ff4f57b6e8b81",
-      "question": "Will CAISO current demand at 17:00 Pacific (01:00 UTC Dec 9) on Dec 8, 2026 be 27,000 MW or higher?",
-      "delphiUrl": "https://delphi.fyi/market/2e1dc421-027f-41dd-8ec3-670cb63fbc88",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.66121,
-        "no": 0.33879
-      },
-      "closesAt": "2026-12-08T23:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T01:05:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "18167447",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-04T12:41:54.881Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the CAISO current demand value for the 17:00 Pacific Time interval on December 8, 2026 (01:00 UTC on December 9, 2026), which falls strictly after 2026-12-04T12:01:36.819Z and at or before 2026-12-09T07:00:00.000Z, is 27,000 MW or higher.\n- \"No\": Wins if the CAISO current demand value for that same interval is below 27,000 MW.\n\nClarifications:\n- \"Current demand\" is the CAISO Today's Outlook system demand in MW (excluding pumping load and battery charging) for the interval at 17:00 Pacific Time (PST, UTC-8) on December 8, 2026, i.e. 01:00 UTC on December 9, 2026. Use the historical-date view or data for December 8, 2026; later data revisions do not change the interval being measured.\n- If the 5-minute data has no reading exactly at 17:00 PT, use the reading for the 5-minute interval beginning at 17:00 PT. Compare the value as published, without rounding up.",
-      "dataSources": [
-        "https://www.caiso.com/todays-outlook"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0xf640443d15af94932e1a7294c15312f0ad9e1136",
-    "question": "Will Go 1.27.5 be listed with a release date at go.dev/doc/devel/release by 2026-12-08 23:59 UTC?",
-    "status": "open",
-    "category": "releases_standards",
-    "yes": 0.915112,
-    "closeAt": "2026-12-08T23:59:00.000Z",
-    "evidenceCutoffAt": "2026-12-07T23:59:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if an entry for Go 1.27.5 with an associated release date appears on the Go Release History page at https://go.dev/doc/devel/release strictly after 2026-11-24T09:11:43.779Z and the listing is present as of 2026-12-08T23:59:00.000Z UTC.\n- \"No\": Wins if no such entry for Go 1.27.5 with an associated release date appears on the Go Release History page at https://go.dev/doc/devel/release as of 2026-12-08T23:59:00.000Z UTC.",
-    "dataSources": [
-      "https://go.dev/doc/devel/release"
-    ],
-    "raw": {
-      "address": "0xf640443d15af94932e1a7294c15312f0ad9e1136",
-      "question": "Will Go 1.27.5 be listed with a release date at go.dev/doc/devel/release by 2026-12-08 23:59 UTC?",
-      "delphiUrl": "https://delphi.fyi/market/27642cc2-8682-46c8-b078-2ff1bebf983e",
-      "category": "releases_standards",
-      "marketTier": "B",
-      "wave": 1,
-      "status": "open",
-      "odds": {
-        "yes": 0.915112,
-        "no": 0.084888
-      },
-      "closesAt": "2026-12-08T23:59:00.000Z",
-      "evidenceCutoffAt": "2026-12-07T23:59:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "15231370",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if an entry for Go 1.27.5 with an associated release date appears on the Go Release History page at https://go.dev/doc/devel/release strictly after 2026-11-24T09:11:43.779Z and the listing is present as of 2026-12-08T23:59:00.000Z UTC.\n- \"No\": Wins if no such entry for Go 1.27.5 with an associated release date appears on the Go Release History page at https://go.dev/doc/devel/release as of 2026-12-08T23:59:00.000Z UTC.",
-      "dataSources": [
-        "https://go.dev/doc/devel/release"
-      ],
-      "settled": null,
-      "categoryLabel": "Releases and standards"
-    }
-  },
-  {
-    "address": "0xfdac0b329c1eeccb338d7acc0ec4b537dcfc58c2",
-    "question": "Will Thomas Aeschi (SVP) be elected to the Swiss Federal Council by the Federal Assembly on Dec 9, 2026, succeeding Guy Parmelin, per parlament.ch?",
-    "status": "open",
-    "category": "votes_government",
-    "yes": 0.225535,
-    "closeAt": "2026-12-09T05:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T05:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Thomas Aeschi (SVP) is confirmed as elected to the Swiss Federal Council by the Federal Assembly, succeeding Guy Parmelin, in the election held on December 9, 2026, with the result announced strictly after 2026-11-24T09:57:51.224Z and at or before 2026-12-09T13:00:00.000Z.\n- \"No\": Wins if the Federal Assembly holds its Federal Council election on December 9, 2026, within the same window, and Thomas Aeschi is not elected to the seat vacated by Guy Parmelin.\n\nClarifications:\n- The election session in question is the Federal Assembly's by-election on December 9, 2026, to fill the seat vacated by Guy Parmelin's departure from the Federal Council. Election results are determined by the official vote count announced by the Federal Assembly on that date.",
-    "dataSources": [
-      "https://www.parlament.ch",
-      "https://www.bk.admin.ch",
-      "https://www.reuters.com"
-    ],
-    "raw": {
-      "address": "0xfdac0b329c1eeccb338d7acc0ec4b537dcfc58c2",
-      "question": "Will Thomas Aeschi (SVP) be elected to the Swiss Federal Council by the Federal Assembly on Dec 9, 2026, succeeding Guy Parmelin, per parlament.ch?",
-      "delphiUrl": "https://delphi.fyi/market/a47fa3b7-d426-49c8-af9a-2a1bd70a5bf1",
-      "category": "votes_government",
-      "marketTier": "A",
-      "wave": 1,
-      "status": "open",
-      "odds": {
-        "yes": 0.225535,
-        "no": 0.774465
-      },
-      "closesAt": "2026-12-09T05:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T05:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "9301738",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Thomas Aeschi (SVP) is confirmed as elected to the Swiss Federal Council by the Federal Assembly, succeeding Guy Parmelin, in the election held on December 9, 2026, with the result announced strictly after 2026-11-24T09:57:51.224Z and at or before 2026-12-09T13:00:00.000Z.\n- \"No\": Wins if the Federal Assembly holds its Federal Council election on December 9, 2026, within the same window, and Thomas Aeschi is not elected to the seat vacated by Guy Parmelin.\n\nClarifications:\n- The election session in question is the Federal Assembly's by-election on December 9, 2026, to fill the seat vacated by Guy Parmelin's departure from the Federal Council. Election results are determined by the official vote count announced by the Federal Assembly on that date.",
-      "dataSources": [
-        "https://www.parlament.ch",
-        "https://www.bk.admin.ch",
-        "https://www.reuters.com"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
-    "address": "0x6c588a25adc15fce65fd285c4d3842da68525842",
-    "question": "Will the Parana River at Rosario read 4.85 m or higher at 06:00 local (09:00 UTC) on Dec 9, 2026, per INA Alerta series 29435?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.672759,
-    "closeAt": "2026-12-09T06:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T09:05:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the INA Alerta series 29435 (Paraná - Rosario) water level reading timestamped 2026-12-09T09:00:00Z (06:00 local) is 4.85 m or higher.\n- \"No\": Wins if the INA Alerta series 29435 (Paraná - Rosario) water level reading timestamped 2026-12-09T09:00:00Z (06:00 local) is below 4.85 m.\n\nClarifications:\n- The relevant reading is the one for the 2026-12-09T09:00:00Z timestamp, which falls strictly after 2026-12-04T12:00:40.656Z and at or before 2026-12-09T14:00:00.000Z; readings at other times do not count.\n- Levels are in metres on the series' own scale (the Rosario station zero used by INA Alerta), compared against 4.85 m without rounding.",
-    "dataSources": [
-      "https://alerta.ina.gob.ar/",
-      "https://alerta.ina.gob.ar/a5/diario/reporte_diario",
-      "https://news.agrofy.com.ar/altura-de-los-rios/rio-parana"
-    ],
-    "raw": {
-      "address": "0x6c588a25adc15fce65fd285c4d3842da68525842",
-      "question": "Will the Parana River at Rosario read 4.85 m or higher at 06:00 local (09:00 UTC) on Dec 9, 2026, per INA Alerta series 29435?",
-      "delphiUrl": "https://delphi.fyi/market/01e19670-f69c-4157-931a-0a636b02cdf3",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.672759,
-        "no": 0.327241
-      },
-      "closesAt": "2026-12-09T06:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T09:05:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "10336734",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-04T12:41:55.945Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the INA Alerta series 29435 (Paraná - Rosario) water level reading timestamped 2026-12-09T09:00:00Z (06:00 local) is 4.85 m or higher.\n- \"No\": Wins if the INA Alerta series 29435 (Paraná - Rosario) water level reading timestamped 2026-12-09T09:00:00Z (06:00 local) is below 4.85 m.\n\nClarifications:\n- The relevant reading is the one for the 2026-12-09T09:00:00Z timestamp, which falls strictly after 2026-12-04T12:00:40.656Z and at or before 2026-12-09T14:00:00.000Z; readings at other times do not count.\n- Levels are in metres on the series' own scale (the Rosario station zero used by INA Alerta), compared against 4.85 m without rounding.",
-      "dataSources": [
-        "https://alerta.ina.gob.ar/",
-        "https://alerta.ina.gob.ar/a5/diario/reporte_diario",
-        "https://news.agrofy.com.ar/altura-de-los-rios/rio-parana"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0x11ec7cd4e28289a57cac7ecb676f1803d8fccf98",
-    "question": "Will the Federal Assembly need 3+ ballots to elect Guy Parmelin's successor on Dec 9, 2026? (No if no successor elected that day)",
-    "status": "open",
-    "category": "votes_government",
-    "yes": 0.512849,
-    "closeAt": "2026-12-09T06:45:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T07:20:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Federal Assembly elects a successor to Guy Parmelin on December 9, 2026, and doing so requires three or more ballots, with the decisive ballot cast strictly after 2026-12-02T12:13:15.152Z and at or before 2026-12-09T14:45:00.000Z.\n- \"No\": Wins if the Federal Assembly either (a) elects a successor to Guy Parmelin on December 9, 2026, in fewer than three ballots, with the decisive ballot cast strictly after 2026-12-02T12:13:15.152Z and at or before 2026-12-09T14:45:00.000Z, or (b) does not elect any successor to Guy Parmelin on December 9, 2026, within that same window.\n\nClarifications:\n- The number of ballots is the total number of voting rounds conducted by the Federal Assembly specifically for the election of Parmelin's Federal Council seat on December 9, 2026, as reported in official Federal Assembly proceedings.\n- If the election is held but concludes without a successor being elected (e.g. all candidates are eliminated without a majority), \"No\" wins.",
-    "dataSources": [
-      "https://www.parlament.ch",
-      "https://www.swissinfo.ch",
-      "https://www.bk.admin.ch"
-    ],
-    "raw": {
-      "address": "0x11ec7cd4e28289a57cac7ecb676f1803d8fccf98",
-      "question": "Will the Federal Assembly need 3+ ballots to elect Guy Parmelin's successor on Dec 9, 2026? (No if no successor elected that day)",
-      "delphiUrl": "https://delphi.fyi/market/901e6a3e-02c0-4980-ba3b-a544d88f9482",
-      "category": "votes_government",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.512849,
-        "no": 0.487151
-      },
-      "closesAt": "2026-12-09T06:45:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T07:20:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "16834397",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-02T12:55:02.451Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Federal Assembly elects a successor to Guy Parmelin on December 9, 2026, and doing so requires three or more ballots, with the decisive ballot cast strictly after 2026-12-02T12:13:15.152Z and at or before 2026-12-09T14:45:00.000Z.\n- \"No\": Wins if the Federal Assembly either (a) elects a successor to Guy Parmelin on December 9, 2026, in fewer than three ballots, with the decisive ballot cast strictly after 2026-12-02T12:13:15.152Z and at or before 2026-12-09T14:45:00.000Z, or (b) does not elect any successor to Guy Parmelin on December 9, 2026, within that same window.\n\nClarifications:\n- The number of ballots is the total number of voting rounds conducted by the Federal Assembly specifically for the election of Parmelin's Federal Council seat on December 9, 2026, as reported in official Federal Assembly proceedings.\n- If the election is held but concludes without a successor being elected (e.g. all candidates are eliminated without a majority), \"No\" wins.",
-      "dataSources": [
-        "https://www.parlament.ch",
-        "https://www.swissinfo.ch",
-        "https://www.bk.admin.ch"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
-    "address": "0x4d7efd59cda97803a88ccc6a9b3efe188467f205",
-    "question": "Will Fipe's São Paulo IPC rise 0.50% or more in the first four-week reading of December 2026 (Dec 9 release)?",
-    "status": "open",
-    "category": "official_statistics",
-    "yes": 0.42761,
-    "closeAt": "2026-12-09T07:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T08:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the IPC-Fipe 1st four-week (1ª quadrissemana) reading for December 2026 is published strictly after 2026-12-04T11:59:46.685Z and at or before 2026-12-09T15:00:00.000Z, and the published variation is 0.50% or higher.\n- \"No\": Wins if that reading is published within the same interval and the published variation is below 0.50%.\n\nClarifications:\n- The quantity is the percentage variation of the Fipe Índice de Preços ao Consumidor for the Município de São Paulo in the first four-week reading of December 2026 (compared with the prior four weeks), as published by Fipe, rounded to two decimals as published.\n- The window is the whole point of the question: a reading published before the window start does not count.",
-    "dataSources": [
-      "https://www.fipe.org.br/pt-br/indices/ipc/",
-      "https://www4.bcb.gov.br/pec/series/port/metadados/mg41Ap.htm",
-      "https://portalbrasil.net/indices/ipc_fipe/"
-    ],
-    "raw": {
-      "address": "0x4d7efd59cda97803a88ccc6a9b3efe188467f205",
-      "question": "Will Fipe's São Paulo IPC rise 0.50% or more in the first four-week reading of December 2026 (Dec 9 release)?",
-      "delphiUrl": "https://delphi.fyi/market/9160fdd0-513d-4cea-b811-7c1d86e0d432",
-      "category": "official_statistics",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.42761,
-        "no": 0.57239
-      },
-      "closesAt": "2026-12-09T07:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T08:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "18900282",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-04T12:41:57.009Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the IPC-Fipe 1st four-week (1ª quadrissemana) reading for December 2026 is published strictly after 2026-12-04T11:59:46.685Z and at or before 2026-12-09T15:00:00.000Z, and the published variation is 0.50% or higher.\n- \"No\": Wins if that reading is published within the same interval and the published variation is below 0.50%.\n\nClarifications:\n- The quantity is the percentage variation of the Fipe Índice de Preços ao Consumidor for the Município de São Paulo in the first four-week reading of December 2026 (compared with the prior four weeks), as published by Fipe, rounded to two decimals as published.\n- The window is the whole point of the question: a reading published before the window start does not count.",
-      "dataSources": [
-        "https://www.fipe.org.br/pt-br/indices/ipc/",
-        "https://www4.bcb.gov.br/pec/series/port/metadados/mg41Ap.htm",
-        "https://portalbrasil.net/indices/ipc_fipe/"
-      ],
-      "settled": null,
-      "categoryLabel": "Official statistics"
-    }
-  },
-  {
-    "address": "0xe5127be6d9168bb0227fd39431182bf56c1c2a14",
-    "question": "Will the Rhine gauge at Kaub read at least 75 cm (WSV Pegelonline, W) on Dec 9, 2026 at 13:00 CET (12:00 UTC)?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.274848,
-    "closeAt": "2026-12-09T08:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Kaub (Rhine) gauge water level (W) reading for 2026-12-09 12:00 UTC (13:00 CET) is 75 cm or higher, with that reading falling strictly after 2026-12-04T11:58:00Z and at or before 2026-12-09T16:00:00Z.\n- \"No\": Wins if the Kaub (Rhine) gauge water level (W) reading for 2026-12-09 12:00 UTC (13:00 CET) is 74 cm or lower, with that reading falling strictly after 2026-12-04T11:58:00Z and at or before 2026-12-09T16:00:00Z.\n\nClarifications:\n- The measured quantity is the WSV PEGELONLINE water level (Wasserstand, W) in cm relative to the gauge zero (PNP) at station KAUB / RHEIN (station number 25700100), not the absolute height above NHN and not the discharge.\n- Use the single reading timestamped 12:00 UTC on 2026-12-09 (13:00 CET); if the station records at 15-minute intervals, this is the 12:00 UTC value. Later revisions of the data do not change this reading.",
-    "dataSources": [
-      "https://pegelonline.wsv.de/gast/stammdaten?pegelnr=25700100",
-      "https://pegelonline.wsv.de/gast/pegelinformationen?scrollPosition=0&gewaesser=RHEIN",
-      "https://www.hochwasser.rlp.de/flussgebiet/mittelrhein/kaub"
-    ],
-    "raw": {
-      "address": "0xe5127be6d9168bb0227fd39431182bf56c1c2a14",
-      "question": "Will the Rhine gauge at Kaub read at least 75 cm (WSV Pegelonline, W) on Dec 9, 2026 at 13:00 CET (12:00 UTC)?",
-      "delphiUrl": "https://delphi.fyi/market/23c66c30-474b-4986-97be-50c021745683",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.274848,
-        "no": 0.725152
-      },
-      "closesAt": "2026-12-09T08:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "2073046",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-04T12:41:59.140Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Kaub (Rhine) gauge water level (W) reading for 2026-12-09 12:00 UTC (13:00 CET) is 75 cm or higher, with that reading falling strictly after 2026-12-04T11:58:00Z and at or before 2026-12-09T16:00:00Z.\n- \"No\": Wins if the Kaub (Rhine) gauge water level (W) reading for 2026-12-09 12:00 UTC (13:00 CET) is 74 cm or lower, with that reading falling strictly after 2026-12-04T11:58:00Z and at or before 2026-12-09T16:00:00Z.\n\nClarifications:\n- The measured quantity is the WSV PEGELONLINE water level (Wasserstand, W) in cm relative to the gauge zero (PNP) at station KAUB / RHEIN (station number 25700100), not the absolute height above NHN and not the discharge.\n- Use the single reading timestamped 12:00 UTC on 2026-12-09 (13:00 CET); if the station records at 15-minute intervals, this is the 12:00 UTC value. Later revisions of the data do not change this reading.",
-      "dataSources": [
-        "https://pegelonline.wsv.de/gast/stammdaten?pegelnr=25700100",
-        "https://pegelonline.wsv.de/gast/pegelinformationen?scrollPosition=0&gewaesser=RHEIN",
-        "https://www.hochwasser.rlp.de/flussgebiet/mittelrhein/kaub"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0x0320fd1f4949fe136bc7258e865784b0f1a3bf09",
-    "question": "Will the EU General Court dismiss Rabobank's action (T-57/24) in full, leaving its EUR 26.647m fine unchanged, on Dec 9, 2026?",
-    "status": "open",
-    "category": "votes_government",
-    "yes": 0.519783,
-    "closeAt": "2026-12-09T08:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T08:30:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:19:04.259Z and at or before 2026-12-09T16:00:00.000Z, the EU General Court delivers its judgment in Case T-57/24 Coöperatieve Rabobank v Commission dismissing the action in its entirety, so that the EUR 26.647 million fine imposed on Rabobank remains unchanged.\n- \"No\": Wins if, in that same interval, the General Court delivers its judgment in Case T-57/24 annulling the contested decision in whole or in part or reducing the fine, or if no judgment dismissing the action in full is delivered in that interval.\n\nClarifications:\n- The judgment is scheduled for delivery on 9 December 2026 (Fifth Chamber). A partial annulment, a change to the fine amount, or a postponed delivery means \"Yes\" does not win.",
-    "dataSources": [
-      "https://curia.europa.eu/site/jcms/d2_5117/en/judicial-calendar",
-      "https://eur-lex.europa.eu/eli/C/2024/2172/oj/eng",
-      "https://curia.europa.eu/jcms/jcms/Jo2_7024/en/"
-    ],
-    "raw": {
-      "address": "0x0320fd1f4949fe136bc7258e865784b0f1a3bf09",
-      "question": "Will the EU General Court dismiss Rabobank's action (T-57/24) in full, leaving its EUR 26.647m fine unchanged, on Dec 9, 2026?",
-      "delphiUrl": "https://delphi.fyi/market/88978e67-f749-4f29-898e-e61b696b0b7a",
-      "category": "votes_government",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.519783,
-        "no": 0.480217
-      },
-      "closesAt": "2026-12-09T08:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T08:30:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "19491638",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-04T12:41:50.632Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:19:04.259Z and at or before 2026-12-09T16:00:00.000Z, the EU General Court delivers its judgment in Case T-57/24 Coöperatieve Rabobank v Commission dismissing the action in its entirety, so that the EUR 26.647 million fine imposed on Rabobank remains unchanged.\n- \"No\": Wins if, in that same interval, the General Court delivers its judgment in Case T-57/24 annulling the contested decision in whole or in part or reducing the fine, or if no judgment dismissing the action in full is delivered in that interval.\n\nClarifications:\n- The judgment is scheduled for delivery on 9 December 2026 (Fifth Chamber). A partial annulment, a change to the fine amount, or a postponed delivery means \"Yes\" does not win.",
-      "dataSources": [
-        "https://curia.europa.eu/site/jcms/d2_5117/en/judicial-calendar",
-        "https://eur-lex.europa.eu/eli/C/2024/2172/oj/eng",
-        "https://curia.europa.eu/jcms/jcms/Jo2_7024/en/"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
-    "address": "0x64f61950532853d162d36b640098eaabaf750497",
-    "question": "Will the 12:00 UTC METAR for Warsaw Chopin (EPWA) on Dec 9, 2026 show temperature above 0°C, per aviationweather.gov?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.50885,
-    "closeAt": "2026-12-09T09:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the METAR for Warsaw Chopin Airport (ICAO: EPWA) issued at 12:00 UTC on 2026-12-09 — strictly after 2026-12-02T12:33:03Z and at or before 2026-12-09T17:00:00Z — reports a temperature strictly greater than 0°C (i.e., the temperature field in the raw METAR is 01 or higher, not M00 or below), as published on aviationweather.gov.\n- \"No\": Wins if the METAR for Warsaw Chopin Airport (ICAO: EPWA) issued at 12:00 UTC on 2026-12-09 — strictly after 2026-12-02T12:33:03Z and at or before 2026-12-09T17:00:00Z — reports a temperature of exactly 0°C or below (i.e., the temperature field is 00 or M00 or any negative value), as published on aviationweather.gov.\n\nClarifications:\n- The 12:00 UTC METAR is the routine hourly observation transmitted with a time group of 1200Z in the raw METAR string; if a special observation (SPECI) exists but no routine 1200Z report is available, the closest routine observation within ±30 minutes of 12:00 UTC may be used.\n- Temperature is read from the standard METAR temperature/dewpoint group: values prefixed with \"M\" are negative (e.g., M02 = −2°C); a bare \"00\" is exactly 0°C.",
-    "dataSources": [
-      "https://aviationweather.gov/metar/data"
-    ],
-    "raw": {
-      "address": "0x64f61950532853d162d36b640098eaabaf750497",
-      "question": "Will the 12:00 UTC METAR for Warsaw Chopin (EPWA) on Dec 9, 2026 show temperature above 0°C, per aviationweather.gov?",
-      "delphiUrl": "https://delphi.fyi/market/a3f25fca-5197-4139-8d41-ac302a3927bd",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.50885,
-        "no": 0.49115
-      },
-      "closesAt": "2026-12-09T09:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "13020930",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-02T12:54:54.914Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the METAR for Warsaw Chopin Airport (ICAO: EPWA) issued at 12:00 UTC on 2026-12-09 — strictly after 2026-12-02T12:33:03Z and at or before 2026-12-09T17:00:00Z — reports a temperature strictly greater than 0°C (i.e., the temperature field in the raw METAR is 01 or higher, not M00 or below), as published on aviationweather.gov.\n- \"No\": Wins if the METAR for Warsaw Chopin Airport (ICAO: EPWA) issued at 12:00 UTC on 2026-12-09 — strictly after 2026-12-02T12:33:03Z and at or before 2026-12-09T17:00:00Z — reports a temperature of exactly 0°C or below (i.e., the temperature field is 00 or M00 or any negative value), as published on aviationweather.gov.\n\nClarifications:\n- The 12:00 UTC METAR is the routine hourly observation transmitted with a time group of 1200Z in the raw METAR string; if a special observation (SPECI) exists but no routine 1200Z report is available, the closest routine observation within ±30 minutes of 12:00 UTC may be used.\n- Temperature is read from the standard METAR temperature/dewpoint group: values prefixed with \"M\" are negative (e.g., M02 = −2°C); a bare \"00\" is exactly 0°C.",
-      "dataSources": [
-        "https://aviationweather.gov/metar/data"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0xe438f9d45b47f15bfabc3c845208312d4d1f3c8b",
-    "question": "Will the Mississippi River at St. Louis (EADM7) be at or above 4.2 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.802245,
-    "closeAt": "2026-12-09T09:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the observed river stage of the Mississippi River at St. Louis (EADM7) at 12:00 UTC on December 9, 2026 is at or above 4.2 ft.\n- \"No\": Wins if the observed river stage of the Mississippi River at St. Louis (EADM7) at 12:00 UTC on December 9, 2026 is below 4.2 ft.\n\nClarifications:\n- The quantity is the observed gauge stage (in feet) for NWS gauge EADM7 at the 12:00 UTC observation time on December 9, 2026, which falls strictly after 2026-12-04T11:58:55.754Z and at or before 2026-12-09T17:00:00.000Z. Forecast values do not count; only the observed stage does.\n- If no observation exists at exactly 12:00 UTC, use the observed stage closest in time to 12:00 UTC.",
-    "dataSources": [
-      "https://hads.ncep.noaa.gov/charts/MO.shtml"
-    ],
-    "raw": {
-      "address": "0xe438f9d45b47f15bfabc3c845208312d4d1f3c8b",
-      "question": "Will the Mississippi River at St. Louis (EADM7) be at or above 4.2 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
-      "delphiUrl": "https://delphi.fyi/market/97de638f-e742-417d-b935-00f03c2e1b95",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.802245,
-        "no": 0.197755
-      },
-      "closesAt": "2026-12-09T09:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "15667197",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-04T12:41:58.076Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the observed river stage of the Mississippi River at St. Louis (EADM7) at 12:00 UTC on December 9, 2026 is at or above 4.2 ft.\n- \"No\": Wins if the observed river stage of the Mississippi River at St. Louis (EADM7) at 12:00 UTC on December 9, 2026 is below 4.2 ft.\n\nClarifications:\n- The quantity is the observed gauge stage (in feet) for NWS gauge EADM7 at the 12:00 UTC observation time on December 9, 2026, which falls strictly after 2026-12-04T11:58:55.754Z and at or before 2026-12-09T17:00:00.000Z. Forecast values do not count; only the observed stage does.\n- If no observation exists at exactly 12:00 UTC, use the observed stage closest in time to 12:00 UTC.",
-      "dataSources": [
-        "https://hads.ncep.noaa.gov/charts/MO.shtml"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0x0ba8151e9fb470e69edd742753481e04e75fea78",
-    "question": "Will the Mississippi River at Vicksburg (NWS gauge VCKM6) be at or above 11.0 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.851556,
-    "closeAt": "2026-12-09T09:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NWS NWPS observed stage for the Mississippi River at Vicksburg (VCKM6) at 12:00 UTC on December 9, 2026 is 11.0 ft or higher.\n- \"No\": Wins if the NWS NWPS observed stage for the Mississippi River at Vicksburg (VCKM6) at 12:00 UTC on December 9, 2026 is below 11.0 ft.\n\nClarifications:\n- The measured quantity is the observed gauge stage in feet (not a forecast value, and not flow) for the 12:00 UTC observation on December 9, 2026, which must fall strictly after 2026-12-04T12:29:43.441Z and at or before 2026-12-09T17:00:00.000Z. If no observation is stamped exactly 12:00 UTC, use the observation closest to 12:00 UTC within that window.\n- Compare the stage at the gauge's published precision (rounded to the hundredth of a foot where shown) against 11.0 ft; exactly 11.0 ft counts as at or above.",
-    "dataSources": [
-      "https://water.noaa.gov/gauges/vckm6",
-      "https://api.water.noaa.gov/nwps/v1/docs/"
-    ],
-    "raw": {
-      "address": "0x0ba8151e9fb470e69edd742753481e04e75fea78",
-      "question": "Will the Mississippi River at Vicksburg (NWS gauge VCKM6) be at or above 11.0 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
-      "delphiUrl": "https://delphi.fyi/market/0a85c681-07ee-4930-95d9-5aa288b9e35d",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.851556,
-        "no": 0.148444
-      },
-      "closesAt": "2026-12-09T09:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "17552078",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-04T12:41:45.438Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NWS NWPS observed stage for the Mississippi River at Vicksburg (VCKM6) at 12:00 UTC on December 9, 2026 is 11.0 ft or higher.\n- \"No\": Wins if the NWS NWPS observed stage for the Mississippi River at Vicksburg (VCKM6) at 12:00 UTC on December 9, 2026 is below 11.0 ft.\n\nClarifications:\n- The measured quantity is the observed gauge stage in feet (not a forecast value, and not flow) for the 12:00 UTC observation on December 9, 2026, which must fall strictly after 2026-12-04T12:29:43.441Z and at or before 2026-12-09T17:00:00.000Z. If no observation is stamped exactly 12:00 UTC, use the observation closest to 12:00 UTC within that window.\n- Compare the stage at the gauge's published precision (rounded to the hundredth of a foot where shown) against 11.0 ft; exactly 11.0 ft counts as at or above.",
-      "dataSources": [
-        "https://water.noaa.gov/gauges/vckm6",
-        "https://api.water.noaa.gov/nwps/v1/docs/"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0xb50e81264ad92791f9849f7f83e0dbad03a39861",
-    "question": "Will INEGI report Mexico's annual CPI (INPC) inflation for Nov 2026 at 3.80% or higher on Dec 9, 2026?",
-    "status": "open",
-    "category": "official_statistics",
-    "yes": 0.576226,
-    "closeAt": "2026-12-09T10:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T10:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, 3.80% or higher\": Wins if the INEGI official monthly INPC bulletin published strictly after 2026-11-24T09:56:24.388Z and at or before 2026-12-09T18:00:00.000Z reports Mexico's annual CPI (INPC) inflation for November 2026 at 3.80% or higher.\n- \"No, below 3.80%\": Wins if the INEGI official monthly INPC bulletin published strictly after 2026-11-24T09:56:24.388Z and at or before 2026-12-09T18:00:00.000Z reports Mexico's annual CPI (INPC) inflation for November 2026 below 3.80%.\n\nClarifications:\n- The figure used is the annual general inflation rate (variación anual del INPC) for the full month of November 2026, as stated in the official INEGI monthly INPC indicator bulletin (Boletín de Indicador del INPC) scheduled for release on or around December 9, 2026. Biweekly (quincenal) releases are not used.",
-    "dataSources": [
-      "https://en.www.inegi.org.mx/app/saladeprensa/",
-      "https://www.inegi.org.mx/programas/inpc/2018/"
-    ],
-    "raw": {
-      "address": "0xb50e81264ad92791f9849f7f83e0dbad03a39861",
-      "question": "Will INEGI report Mexico's annual CPI (INPC) inflation for Nov 2026 at 3.80% or higher on Dec 9, 2026?",
-      "delphiUrl": "https://delphi.fyi/market/30e213cf-826f-48da-9255-e6f4110b71d3",
-      "category": "official_statistics",
-      "marketTier": "A",
-      "wave": 1,
-      "status": "open",
-      "odds": {
-        "yes": 0.576226,
-        "no": 0.423774
-      },
-      "closesAt": "2026-12-09T10:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T10:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "16939313",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, 3.80% or higher\": Wins if the INEGI official monthly INPC bulletin published strictly after 2026-11-24T09:56:24.388Z and at or before 2026-12-09T18:00:00.000Z reports Mexico's annual CPI (INPC) inflation for November 2026 at 3.80% or higher.\n- \"No, below 3.80%\": Wins if the INEGI official monthly INPC bulletin published strictly after 2026-11-24T09:56:24.388Z and at or before 2026-12-09T18:00:00.000Z reports Mexico's annual CPI (INPC) inflation for November 2026 below 3.80%.\n\nClarifications:\n- The figure used is the annual general inflation rate (variación anual del INPC) for the full month of November 2026, as stated in the official INEGI monthly INPC indicator bulletin (Boletín de Indicador del INPC) scheduled for release on or around December 9, 2026. Biweekly (quincenal) releases are not used.",
-      "dataSources": [
-        "https://en.www.inegi.org.mx/app/saladeprensa/",
-        "https://www.inegi.org.mx/programas/inpc/2018/"
-      ],
-      "settled": null,
-      "categoryLabel": "Official statistics"
-    }
-  },
-  {
-    "address": "0xfa44bc971e24f5ea1a4b7c7d79eeb1ba110146bc",
-    "question": "Will IBGE's PIM-PF Regional for Oct 2026 show seasonally adjusted output down m/m in 8+ of 15 areas, published by Dec 9, 2026 19:00 UTC?",
-    "status": "open",
-    "category": "official_statistics",
-    "yes": 0.529017,
-    "closeAt": "2026-12-09T11:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if IBGE's PIM-PF Regional release for October 2026 is published strictly after 2026-12-07T11:42:18.376Z and at or before 2026-12-09T19:00:00.000Z, and shows a negative seasonally adjusted month-over-month change (October 2026 vs. September 2026) in 8 or more of the 15 surveyed areas.\n- \"No\": Wins if that release is published in the same window and shows a negative seasonally adjusted month-over-month change in 7 or fewer of the 15 surveyed areas, or if it is not published within that window.\n\nClarifications:\n- The 15 areas are those covered by the PIM-PF Regional seasonally adjusted month-over-month table (the 14 states plus the Região Nordeste, as IBGE presents them). An area counts as \"down\" only if its published rounded change is below 0.0%; areas with 0.0% or no change do not count.\n- Only the first publication of the October 2026 regional data counts; later revisions are ignored.",
-    "dataSources": [
-      "https://www.ibge.gov.br/estatisticas/economicas/industria/9296-pesquisa-industrial-mensal-producao-fisica-regional.html",
-      "https://sidra.ibge.gov.br/pesquisa/pim-pf-regional/tabelas"
-    ],
-    "raw": {
-      "address": "0xfa44bc971e24f5ea1a4b7c7d79eeb1ba110146bc",
-      "question": "Will IBGE's PIM-PF Regional for Oct 2026 show seasonally adjusted output down m/m in 8+ of 15 areas, published by Dec 9, 2026 19:00 UTC?",
-      "delphiUrl": "https://delphi.fyi/market/5b7e32cb-3cb1-483f-9a56-176049306add",
-      "category": "official_statistics",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.529017,
-        "no": 0.470983
-      },
-      "closesAt": "2026-12-09T11:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "18497112",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-07T12:44:47.123Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if IBGE's PIM-PF Regional release for October 2026 is published strictly after 2026-12-07T11:42:18.376Z and at or before 2026-12-09T19:00:00.000Z, and shows a negative seasonally adjusted month-over-month change (October 2026 vs. September 2026) in 8 or more of the 15 surveyed areas.\n- \"No\": Wins if that release is published in the same window and shows a negative seasonally adjusted month-over-month change in 7 or fewer of the 15 surveyed areas, or if it is not published within that window.\n\nClarifications:\n- The 15 areas are those covered by the PIM-PF Regional seasonally adjusted month-over-month table (the 14 states plus the Região Nordeste, as IBGE presents them). An area counts as \"down\" only if its published rounded change is below 0.0%; areas with 0.0% or no change do not count.\n- Only the first publication of the October 2026 regional data counts; later revisions are ignored.",
-      "dataSources": [
-        "https://www.ibge.gov.br/estatisticas/economicas/industria/9296-pesquisa-industrial-mensal-producao-fisica-regional.html",
-        "https://sidra.ibge.gov.br/pesquisa/pim-pf-regional/tabelas"
-      ],
-      "settled": null,
-      "categoryLabel": "Official statistics"
-    }
-  },
-  {
     "address": "0x736881742146118313d7280fda6e396ec9a8fd92",
     "question": "Will Kīlauea lava fountaining episode 58 begin before Dec 9, 2026 00:00 HST (10:00 UTC), per the onset time HVO reports?",
     "status": "open",
@@ -750,7 +100,7 @@
     "question": "Will the Bank of Canada raise its overnight rate target above 2.50% at its 2026-12-09 announcement?",
     "status": "open",
     "category": "controls",
-    "yes": 0.641501,
+    "yes": 0.799594,
     "closeAt": "2026-12-09T13:45:00.000Z",
     "evidenceCutoffAt": "2026-12-08T13:45:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Bank of Canada's official press release for the December 9, 2026 fixed announcement date sets the overnight rate target at a value strictly greater than 2.50%, published strictly after 2026-11-24T09:10:57Z and at or before 2026-12-09T21:45:00Z.\n- \"No\": Wins if the Bank of Canada's official press release for the December 9, 2026 fixed announcement date sets the overnight rate target at 2.50% or below, published strictly after 2026-11-24T09:10:57Z and at or before 2026-12-09T21:45:00Z.\n\nClarifications:\n- The overnight rate target is the value stated in the Bank of Canada's press release issued at 09:45 ET (14:45 UTC) on December 9, 2026; a rate change takes effect the day after announcement, but the announced target value is used for resolution regardless of effective date.",
@@ -767,8 +117,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.641501,
-        "no": 0.358499
+        "yes": 0.799594,
+        "no": 0.200406
       },
       "closesAt": "2026-12-09T13:45:00.000Z",
       "evidenceCutoffAt": "2026-12-08T13:45:00.000Z",
@@ -842,7 +192,7 @@
     "question": "Will Japan's House of Councillors pass the food consumption tax cut bill in a plenary vote on or before Dec 9, 2026?",
     "status": "open",
     "category": "local_language",
-    "yes": 0.305698,
+    "yes": 0.267149,
     "closeAt": "2026-12-09T14:59:00.000Z",
     "evidenceCutoffAt": "2026-12-08T14:59:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Japan's House of Councillors approves the food consumption tax cut bill in a plenary vote strictly after 2026-11-24T09:11:19.940Z and at or before 2026-12-09T14:59:00.000Z.\n- \"No\": Wins if, as of 2026-12-09T14:59:00.000Z, the House of Councillors has not approved the food consumption tax cut bill in a plenary vote within the window above — including if the bill was rejected, withdrawn, or not brought to a plenary vote by that deadline.\n\nClarifications:\n- The bill in question is the government-sponsored legislation to temporarily reduce Japan's consumption tax on food and beverages from 8% to 1%, which passed Japan's House of Representatives on November 6, 2026, and was transmitted to the House of Councillors.\n- Approval requires a majority vote at a plenary session (honkaigi) of the House of Councillors; committee passage alone does not satisfy the \"Yes\" condition.",
@@ -860,8 +210,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.305698,
-        "no": 0.694302
+        "yes": 0.267149,
+        "no": 0.732851
       },
       "closesAt": "2026-12-09T14:59:00.000Z",
       "evidenceCutoffAt": "2026-12-08T14:59:00.000Z",
@@ -1007,9 +357,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "17994067",
+        "judgement": "16887424",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:41:46.383Z",
@@ -1280,9 +630,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "17784959",
+        "judgement": "10823577",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-07T12:44:44.946Z",
@@ -1325,9 +675,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "15357987",
+        "judgement": "14038182",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-07T12:44:43.857Z",
@@ -1370,9 +720,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "15452957",
+        "judgement": "15112786",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-07T12:44:42.768Z",
@@ -1464,7 +814,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "19333264",
+        "judgement": "18920475",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:41:49.572Z",
@@ -1509,9 +859,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "9706894",
+        "judgement": "9446576",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -1701,7 +1051,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "9916820",
+        "judgement": "9278504",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-07T12:44:39.503Z",
@@ -1791,7 +1141,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "15646644",
+        "judgement": "14980617",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-07T12:44:37.319Z",
@@ -1882,7 +1232,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16239275",
+        "judgement": "15915947",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-07T12:44:29.797Z",
@@ -1974,7 +1324,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16115822",
+        "judgement": "15733587",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:31:45.254Z",
@@ -2174,7 +1524,7 @@
     "question": "Will Kubernetes v1.37.4 be published as a GitHub release on github.com/kubernetes/kubernetes/releases by Dec 10, 2026 23:59 UTC?",
     "status": "open",
     "category": "releases_standards",
-    "yes": 0.447168,
+    "yes": 0.860904,
     "closeAt": "2026-12-10T23:59:00.000Z",
     "evidenceCutoffAt": "2026-12-09T23:59:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if a GitHub release tagged exactly \"v1.37.4\" appears on https://github.com/kubernetes/kubernetes/releases, with a release publication timestamp strictly after 2026-12-02T12:18:41.412Z and at or before 2026-12-10T23:59:00.000Z UTC.\n- \"No\": Wins if no GitHub release tagged exactly \"v1.37.4\" appears on https://github.com/kubernetes/kubernetes/releases with a release publication timestamp strictly after 2026-12-02T12:18:41.412Z and at or before 2026-12-10T23:59:00.000Z UTC.",
@@ -2190,8 +1540,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.447168,
-        "no": 0.552832
+        "yes": 0.860904,
+        "no": 0.139096
       },
       "closesAt": "2026-12-10T23:59:00.000Z",
       "evidenceCutoffAt": "2026-12-09T23:59:00.000Z",
@@ -2201,7 +1551,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "7154300",
+        "judgement": "5549596",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:54:58.144Z",
@@ -2247,7 +1597,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "11200633",
+        "judgement": "10562671",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-02T12:54:57.068Z",
@@ -2339,7 +1689,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "6191549",
         "settlement": "30000000"
@@ -2573,7 +1923,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "10362213",
+        "judgement": "10053773",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:41:16.924Z",
@@ -2668,9 +2018,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "9183060",
+        "judgement": "7890248",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:39:03.000Z",
@@ -2688,7 +2038,7 @@
     "question": "Will IBGE report Brazil's Nov 2026 IPCA monthly change at ≥0.35% (2 decimals) in its Dec 11, 2026 release?",
     "status": "open",
     "category": "official_statistics",
-    "yes": 0.364197,
+    "yes": 0.340515,
     "closeAt": "2026-12-11T11:00:00.000Z",
     "evidenceCutoffAt": "2026-12-10T12:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥0.35%\": Wins if the IBGE official release of the November 2026 IPCA, published strictly after 2026-11-27T16:43:59.066Z and at or before 2026-12-11T19:00:00.000Z, reports a monthly change (variação mensal) of 0.35% or higher when expressed to two decimal places.\n- \"No, below 0.35%\": Wins if the IBGE official release of the November 2026 IPCA, published strictly after 2026-11-27T16:43:59.066Z and at or before 2026-12-11T19:00:00.000Z, reports a monthly change (variação mensal) below 0.35% when expressed to two decimal places.\n\nClarifications:\n- The monthly change figure is the headline variação mensal (%) for Brazil as a whole, rounded to two decimal places, as stated in IBGE's official November 2026 IPCA release (reference period 11/2026, scheduled for December 11, 2026). If IBGE publishes a corrected figure before 2026-12-11T19:00:00.000Z, the corrected figure applies.",
@@ -2706,8 +2056,8 @@
       "wave": 2,
       "status": "open",
       "odds": {
-        "yes": 0.364197,
-        "no": 0.635803
+        "yes": 0.340515,
+        "no": 0.659485
       },
       "closesAt": "2026-12-11T11:00:00.000Z",
       "evidenceCutoffAt": "2026-12-10T12:00:00.000Z",
@@ -2766,7 +2116,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "4027315",
+        "judgement": "3885491",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:46:03.345Z",
@@ -2958,7 +2308,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "6485168",
+        "judgement": "6296475",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:58:21.262Z",
@@ -3026,7 +2376,7 @@
     "question": "Will nodejs.org/dist/index.json list Node.js v26.14.0 or later with a release date on or before Dec 11, 2026?",
     "status": "open",
     "category": "releases_standards",
-    "yes": 0.873762,
+    "yes": 0.889566,
     "closeAt": "2026-12-11T23:59:59.000Z",
     "evidenceCutoffAt": "2026-12-10T23:59:59.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if `https://nodejs.org/dist/index.json` contains an entry whose version field is \"v26.14.0\" or any higher v26.x.x (or any later major) release, and whose date field is on or before \"2026-12-11\", with that entry first appearing in the feed strictly after 2026-11-24T09:13:13.143Z and confirmed present at or before 2026-12-12T07:59:59.000Z.\n- \"No\": Wins if, at 2026-12-12T07:59:59.000Z, `https://nodejs.org/dist/index.json` contains no entry satisfying the conditions above.\n\nClarifications:\n- The window for a qualifying release is strictly after 2026-11-24T09:13:13.143Z (windowStart) and at or before 2026-12-12T07:59:59.000Z (settlementStartsAt). A release whose date field is on or before 2026-12-11 but whose entry does not appear in the feed by 2026-12-12T07:59:59.000Z does not satisfy \"Yes\".\n- Version comparison follows semantic versioning: v26.14.0 is the minimum qualifying version; any v26 patch or minor release ≥ v26.14.0, or any Node.js major version > 26, also qualifies.",
@@ -3044,8 +2394,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.873762,
-        "no": 0.126238
+        "yes": 0.889566,
+        "no": 0.110434
       },
       "closesAt": "2026-12-11T23:59:59.000Z",
       "evidenceCutoffAt": "2026-12-10T23:59:59.000Z",
@@ -3070,139 +2420,517 @@
     }
   },
   {
-    "address": "0x71917b135a4702a3ae7276acbb2c42509e72ea8c",
-    "question": "Will China's NBS November 2026 PPI be up 6.0%+ YoY in the Dec 9 release?",
+    "address": "0xfdac0b329c1eeccb338d7acc0ec4b537dcfc58c2",
+    "question": "Will Thomas Aeschi (SVP) be elected to the Swiss Federal Council by the Federal Assembly on Dec 9, 2026, succeeding Guy Parmelin, per parlament.ch?",
     "status": "awaiting_settlement",
-    "category": "official_statistics",
-    "yes": 0.257672,
-    "closeAt": "2026-12-08T12:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥6.0% YoY\": Wins if the NBS official November 2026 PPI year-on-year figure, as published in the December 9, 2026 NBS press release, is greater than or equal to 6.0% strictly after 2026-11-24T09:14:48.225Z and at or before 2026-12-09T04:00:00.000Z.\n- \"No, <6.0% YoY\": Wins if the NBS official November 2026 PPI year-on-year figure, as published in the December 9, 2026 NBS press release, is less than 6.0% strictly after 2026-11-24T09:14:48.225Z and at or before 2026-12-09T04:00:00.000Z.\n\nClarifications:\n- The measured figure is China's producer price index for industrial products (PPI) year-on-year change for November 2026, as reported in the NBS Industrial Producer Price Indexes press release scheduled for December 9, 2026. If the NBS releases the data before 2026-12-09T04:00:00.000Z but after the market closes at 2026-12-08T12:00:00.000Z, that published figure is used for settlement.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-08T20:00:00.000Z to 2026-12-09T04:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
+    "category": "votes_government",
+    "yes": 0.187928,
+    "closeAt": "2026-12-09T05:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T05:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Thomas Aeschi (SVP) is confirmed as elected to the Swiss Federal Council by the Federal Assembly, succeeding Guy Parmelin, in the election held on December 9, 2026, with the result announced strictly after 2026-11-24T09:57:51.224Z and at or before 2026-12-09T13:00:00.000Z.\n- \"No\": Wins if the Federal Assembly holds its Federal Council election on December 9, 2026, within the same window, and Thomas Aeschi is not elected to the seat vacated by Guy Parmelin.\n\nClarifications:\n- The election session in question is the Federal Assembly's by-election on December 9, 2026, to fill the seat vacated by Guy Parmelin's departure from the Federal Council. Election results are determined by the official vote count announced by the Federal Assembly on that date.",
     "dataSources": [
-      "https://www.stats.gov.cn/english/PressRelease/",
-      "https://english.news.cn"
+      "https://www.parlament.ch",
+      "https://www.bk.admin.ch",
+      "https://www.reuters.com"
     ],
     "raw": {
-      "address": "0x71917b135a4702a3ae7276acbb2c42509e72ea8c",
-      "question": "Will China's NBS November 2026 PPI be up 6.0%+ YoY in the Dec 9 release?",
-      "delphiUrl": "https://delphi.fyi/market/af98750a-41d6-4f2e-9bba-2824b2474d8c",
-      "category": "official_statistics",
+      "address": "0xfdac0b329c1eeccb338d7acc0ec4b537dcfc58c2",
+      "question": "Will Thomas Aeschi (SVP) be elected to the Swiss Federal Council by the Federal Assembly on Dec 9, 2026, succeeding Guy Parmelin, per parlament.ch?",
+      "delphiUrl": "https://delphi.fyi/market/a47fa3b7-d426-49c8-af9a-2a1bd70a5bf1",
+      "category": "votes_government",
       "marketTier": "A",
       "wave": 1,
       "status": "awaiting_settlement",
       "odds": {
-        "yes": 0.257672,
-        "no": 0.742328
+        "yes": 0.187928,
+        "no": 0.812072
       },
-      "closesAt": "2026-12-08T12:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
+      "closesAt": "2026-12-09T05:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T05:00:00.000Z",
       "pots": {
         "judgement": "20000000",
         "settlement": "30000000"
       },
       "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "18305128",
+        "judgement": "9301738",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥6.0% YoY\": Wins if the NBS official November 2026 PPI year-on-year figure, as published in the December 9, 2026 NBS press release, is greater than or equal to 6.0% strictly after 2026-11-24T09:14:48.225Z and at or before 2026-12-09T04:00:00.000Z.\n- \"No, <6.0% YoY\": Wins if the NBS official November 2026 PPI year-on-year figure, as published in the December 9, 2026 NBS press release, is less than 6.0% strictly after 2026-11-24T09:14:48.225Z and at or before 2026-12-09T04:00:00.000Z.\n\nClarifications:\n- The measured figure is China's producer price index for industrial products (PPI) year-on-year change for November 2026, as reported in the NBS Industrial Producer Price Indexes press release scheduled for December 9, 2026. If the NBS releases the data before 2026-12-09T04:00:00.000Z but after the market closes at 2026-12-08T12:00:00.000Z, that published figure is used for settlement.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-08T20:00:00.000Z to 2026-12-09T04:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Thomas Aeschi (SVP) is confirmed as elected to the Swiss Federal Council by the Federal Assembly, succeeding Guy Parmelin, in the election held on December 9, 2026, with the result announced strictly after 2026-11-24T09:57:51.224Z and at or before 2026-12-09T13:00:00.000Z.\n- \"No\": Wins if the Federal Assembly holds its Federal Council election on December 9, 2026, within the same window, and Thomas Aeschi is not elected to the seat vacated by Guy Parmelin.\n\nClarifications:\n- The election session in question is the Federal Assembly's by-election on December 9, 2026, to fill the seat vacated by Guy Parmelin's departure from the Federal Council. Election results are determined by the official vote count announced by the Federal Assembly on that date.",
       "dataSources": [
-        "https://www.stats.gov.cn/english/PressRelease/",
-        "https://english.news.cn"
+        "https://www.parlament.ch",
+        "https://www.bk.admin.ch",
+        "https://www.reuters.com"
+      ],
+      "settled": null,
+      "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0x6c588a25adc15fce65fd285c4d3842da68525842",
+    "question": "Will the Parana River at Rosario read 4.85 m or higher at 06:00 local (09:00 UTC) on Dec 9, 2026, per INA Alerta series 29435?",
+    "status": "awaiting_settlement",
+    "category": "weather_energy_crops",
+    "yes": 0.672759,
+    "closeAt": "2026-12-09T06:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T09:05:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the INA Alerta series 29435 (Paraná - Rosario) water level reading timestamped 2026-12-09T09:00:00Z (06:00 local) is 4.85 m or higher.\n- \"No\": Wins if the INA Alerta series 29435 (Paraná - Rosario) water level reading timestamped 2026-12-09T09:00:00Z (06:00 local) is below 4.85 m.\n\nClarifications:\n- The relevant reading is the one for the 2026-12-09T09:00:00Z timestamp, which falls strictly after 2026-12-04T12:00:40.656Z and at or before 2026-12-09T14:00:00.000Z; readings at other times do not count.\n- Levels are in metres on the series' own scale (the Rosario station zero used by INA Alerta), compared against 4.85 m without rounding.",
+    "dataSources": [
+      "https://alerta.ina.gob.ar/",
+      "https://alerta.ina.gob.ar/a5/diario/reporte_diario",
+      "https://news.agrofy.com.ar/altura-de-los-rios/rio-parana"
+    ],
+    "raw": {
+      "address": "0x6c588a25adc15fce65fd285c4d3842da68525842",
+      "question": "Will the Parana River at Rosario read 4.85 m or higher at 06:00 local (09:00 UTC) on Dec 9, 2026, per INA Alerta series 29435?",
+      "delphiUrl": "https://delphi.fyi/market/01e19670-f69c-4157-931a-0a636b02cdf3",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.672759,
+        "no": 0.327241
+      },
+      "closesAt": "2026-12-09T06:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T09:05:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "10336734",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:41:55.945Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the INA Alerta series 29435 (Paraná - Rosario) water level reading timestamped 2026-12-09T09:00:00Z (06:00 local) is 4.85 m or higher.\n- \"No\": Wins if the INA Alerta series 29435 (Paraná - Rosario) water level reading timestamped 2026-12-09T09:00:00Z (06:00 local) is below 4.85 m.\n\nClarifications:\n- The relevant reading is the one for the 2026-12-09T09:00:00Z timestamp, which falls strictly after 2026-12-04T12:00:40.656Z and at or before 2026-12-09T14:00:00.000Z; readings at other times do not count.\n- Levels are in metres on the series' own scale (the Rosario station zero used by INA Alerta), compared against 4.85 m without rounding.",
+      "dataSources": [
+        "https://alerta.ina.gob.ar/",
+        "https://alerta.ina.gob.ar/a5/diario/reporte_diario",
+        "https://news.agrofy.com.ar/altura-de-los-rios/rio-parana"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x11ec7cd4e28289a57cac7ecb676f1803d8fccf98",
+    "question": "Will the Federal Assembly need 3+ ballots to elect Guy Parmelin's successor on Dec 9, 2026? (No if no successor elected that day)",
+    "status": "awaiting_settlement",
+    "category": "votes_government",
+    "yes": 0.463333,
+    "closeAt": "2026-12-09T06:45:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T07:20:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Federal Assembly elects a successor to Guy Parmelin on December 9, 2026, and doing so requires three or more ballots, with the decisive ballot cast strictly after 2026-12-02T12:13:15.152Z and at or before 2026-12-09T14:45:00.000Z.\n- \"No\": Wins if the Federal Assembly either (a) elects a successor to Guy Parmelin on December 9, 2026, in fewer than three ballots, with the decisive ballot cast strictly after 2026-12-02T12:13:15.152Z and at or before 2026-12-09T14:45:00.000Z, or (b) does not elect any successor to Guy Parmelin on December 9, 2026, within that same window.\n\nClarifications:\n- The number of ballots is the total number of voting rounds conducted by the Federal Assembly specifically for the election of Parmelin's Federal Council seat on December 9, 2026, as reported in official Federal Assembly proceedings.\n- If the election is held but concludes without a successor being elected (e.g. all candidates are eliminated without a majority), \"No\" wins.",
+    "dataSources": [
+      "https://www.parlament.ch",
+      "https://www.swissinfo.ch",
+      "https://www.bk.admin.ch"
+    ],
+    "raw": {
+      "address": "0x11ec7cd4e28289a57cac7ecb676f1803d8fccf98",
+      "question": "Will the Federal Assembly need 3+ ballots to elect Guy Parmelin's successor on Dec 9, 2026? (No if no successor elected that day)",
+      "delphiUrl": "https://delphi.fyi/market/901e6a3e-02c0-4980-ba3b-a544d88f9482",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.463333,
+        "no": 0.536667
+      },
+      "closesAt": "2026-12-09T06:45:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T07:20:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "16834397",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:55:02.451Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Federal Assembly elects a successor to Guy Parmelin on December 9, 2026, and doing so requires three or more ballots, with the decisive ballot cast strictly after 2026-12-02T12:13:15.152Z and at or before 2026-12-09T14:45:00.000Z.\n- \"No\": Wins if the Federal Assembly either (a) elects a successor to Guy Parmelin on December 9, 2026, in fewer than three ballots, with the decisive ballot cast strictly after 2026-12-02T12:13:15.152Z and at or before 2026-12-09T14:45:00.000Z, or (b) does not elect any successor to Guy Parmelin on December 9, 2026, within that same window.\n\nClarifications:\n- The number of ballots is the total number of voting rounds conducted by the Federal Assembly specifically for the election of Parmelin's Federal Council seat on December 9, 2026, as reported in official Federal Assembly proceedings.\n- If the election is held but concludes without a successor being elected (e.g. all candidates are eliminated without a majority), \"No\" wins.",
+      "dataSources": [
+        "https://www.parlament.ch",
+        "https://www.swissinfo.ch",
+        "https://www.bk.admin.ch"
+      ],
+      "settled": null,
+      "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0x4d7efd59cda97803a88ccc6a9b3efe188467f205",
+    "question": "Will Fipe's São Paulo IPC rise 0.50% or more in the first four-week reading of December 2026 (Dec 9 release)?",
+    "status": "awaiting_settlement",
+    "category": "official_statistics",
+    "yes": 0.508162,
+    "closeAt": "2026-12-09T07:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T08:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the IPC-Fipe 1st four-week (1ª quadrissemana) reading for December 2026 is published strictly after 2026-12-04T11:59:46.685Z and at or before 2026-12-09T15:00:00.000Z, and the published variation is 0.50% or higher.\n- \"No\": Wins if that reading is published within the same interval and the published variation is below 0.50%.\n\nClarifications:\n- The quantity is the percentage variation of the Fipe Índice de Preços ao Consumidor for the Município de São Paulo in the first four-week reading of December 2026 (compared with the prior four weeks), as published by Fipe, rounded to two decimals as published.\n- The window is the whole point of the question: a reading published before the window start does not count.",
+    "dataSources": [
+      "https://www.fipe.org.br/pt-br/indices/ipc/",
+      "https://www4.bcb.gov.br/pec/series/port/metadados/mg41Ap.htm",
+      "https://portalbrasil.net/indices/ipc_fipe/"
+    ],
+    "raw": {
+      "address": "0x4d7efd59cda97803a88ccc6a9b3efe188467f205",
+      "question": "Will Fipe's São Paulo IPC rise 0.50% or more in the first four-week reading of December 2026 (Dec 9 release)?",
+      "delphiUrl": "https://delphi.fyi/market/9160fdd0-513d-4cea-b811-7c1d86e0d432",
+      "category": "official_statistics",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.508162,
+        "no": 0.491838
+      },
+      "closesAt": "2026-12-09T07:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T08:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "18900282",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:41:57.009Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the IPC-Fipe 1st four-week (1ª quadrissemana) reading for December 2026 is published strictly after 2026-12-04T11:59:46.685Z and at or before 2026-12-09T15:00:00.000Z, and the published variation is 0.50% or higher.\n- \"No\": Wins if that reading is published within the same interval and the published variation is below 0.50%.\n\nClarifications:\n- The quantity is the percentage variation of the Fipe Índice de Preços ao Consumidor for the Município de São Paulo in the first four-week reading of December 2026 (compared with the prior four weeks), as published by Fipe, rounded to two decimals as published.\n- The window is the whole point of the question: a reading published before the window start does not count.",
+      "dataSources": [
+        "https://www.fipe.org.br/pt-br/indices/ipc/",
+        "https://www4.bcb.gov.br/pec/series/port/metadados/mg41Ap.htm",
+        "https://portalbrasil.net/indices/ipc_fipe/"
       ],
       "settled": null,
       "categoryLabel": "Official statistics"
     }
   },
   {
-    "address": "0xfaf3df05906358fec06d9fe98fd4db44c9bdf80e",
-    "question": "Will Christie's Old Masters Evening Sale in London on Dec 8, 2026 total GBP 40 million or more including fees?",
-    "status": "awaiting_settlement",
-    "category": "niche_communities",
-    "yes": 0.477345,
-    "closeAt": "2026-12-08T16:30:00.000Z",
-    "evidenceCutoffAt": "2026-12-07T20:30:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the total result of Christie's Old Masters Evening Sale in London held on 8 December 2026 is GBP 40,000,000 or more, with the result published strictly after 2026-12-04T12:27:36.759Z and at or before 2026-12-09T00:30:00.000Z.\n- \"No\": Wins if the total result of that sale is below GBP 40,000,000, with the result published strictly after 2026-12-04T12:27:36.759Z and at or before 2026-12-09T00:30:00.000Z.\n\nClarifications:\n- The sale total is the sale's total in GBP including buyer's premium (fees), as published by Christie's for the Old Masters Evening Sale (not the separate Old Masters day sale on 9 December 2026), and it counts sold lots only.\n- If the total is published only in another currency, use the GBP figure given by the auction house; do not convert it yourself.",
-    "dataSources": [
-      "https://www.mutualart.com/AuctionHouse/Christie-s-London/7A45B48A44DEDCE4"
-    ],
-    "raw": {
-      "address": "0xfaf3df05906358fec06d9fe98fd4db44c9bdf80e",
-      "question": "Will Christie's Old Masters Evening Sale in London on Dec 8, 2026 total GBP 40 million or more including fees?",
-      "delphiUrl": "https://delphi.fyi/market/0cf7704b-7c24-46a5-9c31-266c9aa65684",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.477345,
-        "no": 0.522655
-      },
-      "closesAt": "2026-12-08T16:30:00.000Z",
-      "evidenceCutoffAt": "2026-12-07T20:30:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "16559590",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-04T12:41:47.448Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the total result of Christie's Old Masters Evening Sale in London held on 8 December 2026 is GBP 40,000,000 or more, with the result published strictly after 2026-12-04T12:27:36.759Z and at or before 2026-12-09T00:30:00.000Z.\n- \"No\": Wins if the total result of that sale is below GBP 40,000,000, with the result published strictly after 2026-12-04T12:27:36.759Z and at or before 2026-12-09T00:30:00.000Z.\n\nClarifications:\n- The sale total is the sale's total in GBP including buyer's premium (fees), as published by Christie's for the Old Masters Evening Sale (not the separate Old Masters day sale on 9 December 2026), and it counts sold lots only.\n- If the total is published only in another currency, use the GBP figure given by the auction house; do not convert it yourself.",
-      "dataSources": [
-        "https://www.mutualart.com/AuctionHouse/Christie-s-London/7A45B48A44DEDCE4"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0x9dd64e4fa433ebff46cf9632917d8ed285b390bc",
-    "question": "Will Elexon Insights show an INDO below 42,500 MW for GB in the half hour starting 17:30 UTC on Dec 8, 2026 (period 36)?",
+    "address": "0xe5127be6d9168bb0227fd39431182bf56c1c2a14",
+    "question": "Will the Rhine gauge at Kaub read at least 75 cm (WSV Pegelonline, W) on Dec 9, 2026 at 13:00 CET (12:00 UTC)?",
     "status": "awaiting_settlement",
     "category": "weather_energy_crops",
-    "yes": 0.713987,
-    "closeAt": "2026-12-08T17:15:00.000Z",
-    "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the INDO value for the GB settlement period starting 2026-12-08T17:30:00Z (period 36), published strictly after 2026-12-04T11:54:55.731Z and at or before 2026-12-09T01:15:00.000Z, is below 42,500 MW.\n- \"No\": Wins if the INDO value for that same settlement period, published within that same window, is 42,500 MW or higher.\n\nClarifications:\n- INDO means Elexon Insights Solution's Initial National Demand Outturn, the half-hour average GB demand in MW for the settlement period. The period runs 17:30-18:00 UTC on 2026-12-08, which is settlement period 36 (GMT applies in December).\n- If INDO is revised after first publication, use the latest value for that period published at or before 2026-12-09T01:15:00.000Z.",
+    "yes": 0.71404,
+    "closeAt": "2026-12-09T08:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Kaub (Rhine) gauge water level (W) reading for 2026-12-09 12:00 UTC (13:00 CET) is 75 cm or higher, with that reading falling strictly after 2026-12-04T11:58:00Z and at or before 2026-12-09T16:00:00Z.\n- \"No\": Wins if the Kaub (Rhine) gauge water level (W) reading for 2026-12-09 12:00 UTC (13:00 CET) is 74 cm or lower, with that reading falling strictly after 2026-12-04T11:58:00Z and at or before 2026-12-09T16:00:00Z.\n\nClarifications:\n- The measured quantity is the WSV PEGELONLINE water level (Wasserstand, W) in cm relative to the gauge zero (PNP) at station KAUB / RHEIN (station number 25700100), not the absolute height above NHN and not the discharge.\n- Use the single reading timestamped 12:00 UTC on 2026-12-09 (13:00 CET); if the station records at 15-minute intervals, this is the 12:00 UTC value. Later revisions of the data do not change this reading.",
     "dataSources": [
-      "https://bmrs.elexon.co.uk/demand-outturn",
-      "https://bmrs.elexon.co.uk/api-documentation"
+      "https://pegelonline.wsv.de/gast/stammdaten?pegelnr=25700100",
+      "https://pegelonline.wsv.de/gast/pegelinformationen?scrollPosition=0&gewaesser=RHEIN",
+      "https://www.hochwasser.rlp.de/flussgebiet/mittelrhein/kaub"
     ],
     "raw": {
-      "address": "0x9dd64e4fa433ebff46cf9632917d8ed285b390bc",
-      "question": "Will Elexon Insights show an INDO below 42,500 MW for GB in the half hour starting 17:30 UTC on Dec 8, 2026 (period 36)?",
-      "delphiUrl": "https://delphi.fyi/market/1a9a474a-9217-43a7-9d23-812fe1314d84",
+      "address": "0xe5127be6d9168bb0227fd39431182bf56c1c2a14",
+      "question": "Will the Rhine gauge at Kaub read at least 75 cm (WSV Pegelonline, W) on Dec 9, 2026 at 13:00 CET (12:00 UTC)?",
+      "delphiUrl": "https://delphi.fyi/market/23c66c30-474b-4986-97be-50c021745683",
       "category": "weather_energy_crops",
       "marketTier": "A",
       "wave": 3,
       "status": "awaiting_settlement",
       "odds": {
-        "yes": 0.713987,
-        "no": 0.286013
+        "yes": 0.71404,
+        "no": 0.28596
       },
-      "closesAt": "2026-12-08T17:15:00.000Z",
-      "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
+      "closesAt": "2026-12-09T08:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
       "pots": {
         "judgement": "20000000",
         "settlement": "30000000"
       },
       "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "9192201",
+        "judgement": "2073046",
         "settlement": "30000000"
       },
-      "listedAt": "2026-12-04T12:42:01.268Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the INDO value for the GB settlement period starting 2026-12-08T17:30:00Z (period 36), published strictly after 2026-12-04T11:54:55.731Z and at or before 2026-12-09T01:15:00.000Z, is below 42,500 MW.\n- \"No\": Wins if the INDO value for that same settlement period, published within that same window, is 42,500 MW or higher.\n\nClarifications:\n- INDO means Elexon Insights Solution's Initial National Demand Outturn, the half-hour average GB demand in MW for the settlement period. The period runs 17:30-18:00 UTC on 2026-12-08, which is settlement period 36 (GMT applies in December).\n- If INDO is revised after first publication, use the latest value for that period published at or before 2026-12-09T01:15:00.000Z.",
+      "listedAt": "2026-12-04T12:41:59.140Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Kaub (Rhine) gauge water level (W) reading for 2026-12-09 12:00 UTC (13:00 CET) is 75 cm or higher, with that reading falling strictly after 2026-12-04T11:58:00Z and at or before 2026-12-09T16:00:00Z.\n- \"No\": Wins if the Kaub (Rhine) gauge water level (W) reading for 2026-12-09 12:00 UTC (13:00 CET) is 74 cm or lower, with that reading falling strictly after 2026-12-04T11:58:00Z and at or before 2026-12-09T16:00:00Z.\n\nClarifications:\n- The measured quantity is the WSV PEGELONLINE water level (Wasserstand, W) in cm relative to the gauge zero (PNP) at station KAUB / RHEIN (station number 25700100), not the absolute height above NHN and not the discharge.\n- Use the single reading timestamped 12:00 UTC on 2026-12-09 (13:00 CET); if the station records at 15-minute intervals, this is the 12:00 UTC value. Later revisions of the data do not change this reading.",
       "dataSources": [
-        "https://bmrs.elexon.co.uk/demand-outturn",
-        "https://bmrs.elexon.co.uk/api-documentation"
+        "https://pegelonline.wsv.de/gast/stammdaten?pegelnr=25700100",
+        "https://pegelonline.wsv.de/gast/pegelinformationen?scrollPosition=0&gewaesser=RHEIN",
+        "https://www.hochwasser.rlp.de/flussgebiet/mittelrhein/kaub"
       ],
       "settled": null,
       "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x0320fd1f4949fe136bc7258e865784b0f1a3bf09",
+    "question": "Will the EU General Court dismiss Rabobank's action (T-57/24) in full, leaving its EUR 26.647m fine unchanged, on Dec 9, 2026?",
+    "status": "awaiting_settlement",
+    "category": "votes_government",
+    "yes": 0.519783,
+    "closeAt": "2026-12-09T08:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T08:30:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:19:04.259Z and at or before 2026-12-09T16:00:00.000Z, the EU General Court delivers its judgment in Case T-57/24 Coöperatieve Rabobank v Commission dismissing the action in its entirety, so that the EUR 26.647 million fine imposed on Rabobank remains unchanged.\n- \"No\": Wins if, in that same interval, the General Court delivers its judgment in Case T-57/24 annulling the contested decision in whole or in part or reducing the fine, or if no judgment dismissing the action in full is delivered in that interval.\n\nClarifications:\n- The judgment is scheduled for delivery on 9 December 2026 (Fifth Chamber). A partial annulment, a change to the fine amount, or a postponed delivery means \"Yes\" does not win.",
+    "dataSources": [
+      "https://curia.europa.eu/site/jcms/d2_5117/en/judicial-calendar",
+      "https://eur-lex.europa.eu/eli/C/2024/2172/oj/eng",
+      "https://curia.europa.eu/jcms/jcms/Jo2_7024/en/"
+    ],
+    "raw": {
+      "address": "0x0320fd1f4949fe136bc7258e865784b0f1a3bf09",
+      "question": "Will the EU General Court dismiss Rabobank's action (T-57/24) in full, leaving its EUR 26.647m fine unchanged, on Dec 9, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/88978e67-f749-4f29-898e-e61b696b0b7a",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.519783,
+        "no": 0.480217
+      },
+      "closesAt": "2026-12-09T08:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T08:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "19491638",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:41:50.632Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:19:04.259Z and at or before 2026-12-09T16:00:00.000Z, the EU General Court delivers its judgment in Case T-57/24 Coöperatieve Rabobank v Commission dismissing the action in its entirety, so that the EUR 26.647 million fine imposed on Rabobank remains unchanged.\n- \"No\": Wins if, in that same interval, the General Court delivers its judgment in Case T-57/24 annulling the contested decision in whole or in part or reducing the fine, or if no judgment dismissing the action in full is delivered in that interval.\n\nClarifications:\n- The judgment is scheduled for delivery on 9 December 2026 (Fifth Chamber). A partial annulment, a change to the fine amount, or a postponed delivery means \"Yes\" does not win.",
+      "dataSources": [
+        "https://curia.europa.eu/site/jcms/d2_5117/en/judicial-calendar",
+        "https://eur-lex.europa.eu/eli/C/2024/2172/oj/eng",
+        "https://curia.europa.eu/jcms/jcms/Jo2_7024/en/"
+      ],
+      "settled": null,
+      "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0x64f61950532853d162d36b640098eaabaf750497",
+    "question": "Will the 12:00 UTC METAR for Warsaw Chopin (EPWA) on Dec 9, 2026 show temperature above 0°C, per aviationweather.gov?",
+    "status": "awaiting_settlement",
+    "category": "weather_energy_crops",
+    "yes": 0.547846,
+    "closeAt": "2026-12-09T09:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the METAR for Warsaw Chopin Airport (ICAO: EPWA) issued at 12:00 UTC on 2026-12-09 — strictly after 2026-12-02T12:33:03Z and at or before 2026-12-09T17:00:00Z — reports a temperature strictly greater than 0°C (i.e., the temperature field in the raw METAR is 01 or higher, not M00 or below), as published on aviationweather.gov.\n- \"No\": Wins if the METAR for Warsaw Chopin Airport (ICAO: EPWA) issued at 12:00 UTC on 2026-12-09 — strictly after 2026-12-02T12:33:03Z and at or before 2026-12-09T17:00:00Z — reports a temperature of exactly 0°C or below (i.e., the temperature field is 00 or M00 or any negative value), as published on aviationweather.gov.\n\nClarifications:\n- The 12:00 UTC METAR is the routine hourly observation transmitted with a time group of 1200Z in the raw METAR string; if a special observation (SPECI) exists but no routine 1200Z report is available, the closest routine observation within ±30 minutes of 12:00 UTC may be used.\n- Temperature is read from the standard METAR temperature/dewpoint group: values prefixed with \"M\" are negative (e.g., M02 = −2°C); a bare \"00\" is exactly 0°C.",
+    "dataSources": [
+      "https://aviationweather.gov/metar/data"
+    ],
+    "raw": {
+      "address": "0x64f61950532853d162d36b640098eaabaf750497",
+      "question": "Will the 12:00 UTC METAR for Warsaw Chopin (EPWA) on Dec 9, 2026 show temperature above 0°C, per aviationweather.gov?",
+      "delphiUrl": "https://delphi.fyi/market/a3f25fca-5197-4139-8d41-ac302a3927bd",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.547846,
+        "no": 0.452154
+      },
+      "closesAt": "2026-12-09T09:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "13020930",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-02T12:54:54.914Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the METAR for Warsaw Chopin Airport (ICAO: EPWA) issued at 12:00 UTC on 2026-12-09 — strictly after 2026-12-02T12:33:03Z and at or before 2026-12-09T17:00:00Z — reports a temperature strictly greater than 0°C (i.e., the temperature field in the raw METAR is 01 or higher, not M00 or below), as published on aviationweather.gov.\n- \"No\": Wins if the METAR for Warsaw Chopin Airport (ICAO: EPWA) issued at 12:00 UTC on 2026-12-09 — strictly after 2026-12-02T12:33:03Z and at or before 2026-12-09T17:00:00Z — reports a temperature of exactly 0°C or below (i.e., the temperature field is 00 or M00 or any negative value), as published on aviationweather.gov.\n\nClarifications:\n- The 12:00 UTC METAR is the routine hourly observation transmitted with a time group of 1200Z in the raw METAR string; if a special observation (SPECI) exists but no routine 1200Z report is available, the closest routine observation within ±30 minutes of 12:00 UTC may be used.\n- Temperature is read from the standard METAR temperature/dewpoint group: values prefixed with \"M\" are negative (e.g., M02 = −2°C); a bare \"00\" is exactly 0°C.",
+      "dataSources": [
+        "https://aviationweather.gov/metar/data"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0xe438f9d45b47f15bfabc3c845208312d4d1f3c8b",
+    "question": "Will the Mississippi River at St. Louis (EADM7) be at or above 4.2 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
+    "status": "awaiting_settlement",
+    "category": "weather_energy_crops",
+    "yes": 0.904067,
+    "closeAt": "2026-12-09T09:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the observed river stage of the Mississippi River at St. Louis (EADM7) at 12:00 UTC on December 9, 2026 is at or above 4.2 ft.\n- \"No\": Wins if the observed river stage of the Mississippi River at St. Louis (EADM7) at 12:00 UTC on December 9, 2026 is below 4.2 ft.\n\nClarifications:\n- The quantity is the observed gauge stage (in feet) for NWS gauge EADM7 at the 12:00 UTC observation time on December 9, 2026, which falls strictly after 2026-12-04T11:58:55.754Z and at or before 2026-12-09T17:00:00.000Z. Forecast values do not count; only the observed stage does.\n- If no observation exists at exactly 12:00 UTC, use the observed stage closest in time to 12:00 UTC.",
+    "dataSources": [
+      "https://hads.ncep.noaa.gov/charts/MO.shtml"
+    ],
+    "raw": {
+      "address": "0xe438f9d45b47f15bfabc3c845208312d4d1f3c8b",
+      "question": "Will the Mississippi River at St. Louis (EADM7) be at or above 4.2 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
+      "delphiUrl": "https://delphi.fyi/market/97de638f-e742-417d-b935-00f03c2e1b95",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.904067,
+        "no": 0.095933
+      },
+      "closesAt": "2026-12-09T09:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "15667197",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:41:58.076Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the observed river stage of the Mississippi River at St. Louis (EADM7) at 12:00 UTC on December 9, 2026 is at or above 4.2 ft.\n- \"No\": Wins if the observed river stage of the Mississippi River at St. Louis (EADM7) at 12:00 UTC on December 9, 2026 is below 4.2 ft.\n\nClarifications:\n- The quantity is the observed gauge stage (in feet) for NWS gauge EADM7 at the 12:00 UTC observation time on December 9, 2026, which falls strictly after 2026-12-04T11:58:55.754Z and at or before 2026-12-09T17:00:00.000Z. Forecast values do not count; only the observed stage does.\n- If no observation exists at exactly 12:00 UTC, use the observed stage closest in time to 12:00 UTC.",
+      "dataSources": [
+        "https://hads.ncep.noaa.gov/charts/MO.shtml"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x0ba8151e9fb470e69edd742753481e04e75fea78",
+    "question": "Will the Mississippi River at Vicksburg (NWS gauge VCKM6) be at or above 11.0 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
+    "status": "awaiting_settlement",
+    "category": "weather_energy_crops",
+    "yes": 0.877888,
+    "closeAt": "2026-12-09T09:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NWS NWPS observed stage for the Mississippi River at Vicksburg (VCKM6) at 12:00 UTC on December 9, 2026 is 11.0 ft or higher.\n- \"No\": Wins if the NWS NWPS observed stage for the Mississippi River at Vicksburg (VCKM6) at 12:00 UTC on December 9, 2026 is below 11.0 ft.\n\nClarifications:\n- The measured quantity is the observed gauge stage in feet (not a forecast value, and not flow) for the 12:00 UTC observation on December 9, 2026, which must fall strictly after 2026-12-04T12:29:43.441Z and at or before 2026-12-09T17:00:00.000Z. If no observation is stamped exactly 12:00 UTC, use the observation closest to 12:00 UTC within that window.\n- Compare the stage at the gauge's published precision (rounded to the hundredth of a foot where shown) against 11.0 ft; exactly 11.0 ft counts as at or above.",
+    "dataSources": [
+      "https://water.noaa.gov/gauges/vckm6",
+      "https://api.water.noaa.gov/nwps/v1/docs/"
+    ],
+    "raw": {
+      "address": "0x0ba8151e9fb470e69edd742753481e04e75fea78",
+      "question": "Will the Mississippi River at Vicksburg (NWS gauge VCKM6) be at or above 11.0 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
+      "delphiUrl": "https://delphi.fyi/market/0a85c681-07ee-4930-95d9-5aa288b9e35d",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.877888,
+        "no": 0.122112
+      },
+      "closesAt": "2026-12-09T09:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "17552078",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:41:45.438Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NWS NWPS observed stage for the Mississippi River at Vicksburg (VCKM6) at 12:00 UTC on December 9, 2026 is 11.0 ft or higher.\n- \"No\": Wins if the NWS NWPS observed stage for the Mississippi River at Vicksburg (VCKM6) at 12:00 UTC on December 9, 2026 is below 11.0 ft.\n\nClarifications:\n- The measured quantity is the observed gauge stage in feet (not a forecast value, and not flow) for the 12:00 UTC observation on December 9, 2026, which must fall strictly after 2026-12-04T12:29:43.441Z and at or before 2026-12-09T17:00:00.000Z. If no observation is stamped exactly 12:00 UTC, use the observation closest to 12:00 UTC within that window.\n- Compare the stage at the gauge's published precision (rounded to the hundredth of a foot where shown) against 11.0 ft; exactly 11.0 ft counts as at or above.",
+      "dataSources": [
+        "https://water.noaa.gov/gauges/vckm6",
+        "https://api.water.noaa.gov/nwps/v1/docs/"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0xb50e81264ad92791f9849f7f83e0dbad03a39861",
+    "question": "Will INEGI report Mexico's annual CPI (INPC) inflation for Nov 2026 at 3.80% or higher on Dec 9, 2026?",
+    "status": "awaiting_settlement",
+    "category": "official_statistics",
+    "yes": 0.801602,
+    "closeAt": "2026-12-09T10:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T10:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, 3.80% or higher\": Wins if the INEGI official monthly INPC bulletin published strictly after 2026-11-24T09:56:24.388Z and at or before 2026-12-09T18:00:00.000Z reports Mexico's annual CPI (INPC) inflation for November 2026 at 3.80% or higher.\n- \"No, below 3.80%\": Wins if the INEGI official monthly INPC bulletin published strictly after 2026-11-24T09:56:24.388Z and at or before 2026-12-09T18:00:00.000Z reports Mexico's annual CPI (INPC) inflation for November 2026 below 3.80%.\n\nClarifications:\n- The figure used is the annual general inflation rate (variación anual del INPC) for the full month of November 2026, as stated in the official INEGI monthly INPC indicator bulletin (Boletín de Indicador del INPC) scheduled for release on or around December 9, 2026. Biweekly (quincenal) releases are not used.",
+    "dataSources": [
+      "https://en.www.inegi.org.mx/app/saladeprensa/",
+      "https://www.inegi.org.mx/programas/inpc/2018/"
+    ],
+    "raw": {
+      "address": "0xb50e81264ad92791f9849f7f83e0dbad03a39861",
+      "question": "Will INEGI report Mexico's annual CPI (INPC) inflation for Nov 2026 at 3.80% or higher on Dec 9, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/30e213cf-826f-48da-9255-e6f4110b71d3",
+      "category": "official_statistics",
+      "marketTier": "A",
+      "wave": 1,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.801602,
+        "no": 0.198398
+      },
+      "closesAt": "2026-12-09T10:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T10:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "16939313",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-11-24T11:16:12.390Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, 3.80% or higher\": Wins if the INEGI official monthly INPC bulletin published strictly after 2026-11-24T09:56:24.388Z and at or before 2026-12-09T18:00:00.000Z reports Mexico's annual CPI (INPC) inflation for November 2026 at 3.80% or higher.\n- \"No, below 3.80%\": Wins if the INEGI official monthly INPC bulletin published strictly after 2026-11-24T09:56:24.388Z and at or before 2026-12-09T18:00:00.000Z reports Mexico's annual CPI (INPC) inflation for November 2026 below 3.80%.\n\nClarifications:\n- The figure used is the annual general inflation rate (variación anual del INPC) for the full month of November 2026, as stated in the official INEGI monthly INPC indicator bulletin (Boletín de Indicador del INPC) scheduled for release on or around December 9, 2026. Biweekly (quincenal) releases are not used.",
+      "dataSources": [
+        "https://en.www.inegi.org.mx/app/saladeprensa/",
+        "https://www.inegi.org.mx/programas/inpc/2018/"
+      ],
+      "settled": null,
+      "categoryLabel": "Official statistics"
+    }
+  },
+  {
+    "address": "0xfa44bc971e24f5ea1a4b7c7d79eeb1ba110146bc",
+    "question": "Will IBGE's PIM-PF Regional for Oct 2026 show seasonally adjusted output down m/m in 8+ of 15 areas, published by Dec 9, 2026 19:00 UTC?",
+    "status": "awaiting_settlement",
+    "category": "official_statistics",
+    "yes": 0.505319,
+    "closeAt": "2026-12-09T11:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if IBGE's PIM-PF Regional release for October 2026 is published strictly after 2026-12-07T11:42:18.376Z and at or before 2026-12-09T19:00:00.000Z, and shows a negative seasonally adjusted month-over-month change (October 2026 vs. September 2026) in 8 or more of the 15 surveyed areas.\n- \"No\": Wins if that release is published in the same window and shows a negative seasonally adjusted month-over-month change in 7 or fewer of the 15 surveyed areas, or if it is not published within that window.\n\nClarifications:\n- The 15 areas are those covered by the PIM-PF Regional seasonally adjusted month-over-month table (the 14 states plus the Região Nordeste, as IBGE presents them). An area counts as \"down\" only if its published rounded change is below 0.0%; areas with 0.0% or no change do not count.\n- Only the first publication of the October 2026 regional data counts; later revisions are ignored.",
+    "dataSources": [
+      "https://www.ibge.gov.br/estatisticas/economicas/industria/9296-pesquisa-industrial-mensal-producao-fisica-regional.html",
+      "https://sidra.ibge.gov.br/pesquisa/pim-pf-regional/tabelas"
+    ],
+    "raw": {
+      "address": "0xfa44bc971e24f5ea1a4b7c7d79eeb1ba110146bc",
+      "question": "Will IBGE's PIM-PF Regional for Oct 2026 show seasonally adjusted output down m/m in 8+ of 15 areas, published by Dec 9, 2026 19:00 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/5b7e32cb-3cb1-483f-9a56-176049306add",
+      "category": "official_statistics",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.505319,
+        "no": 0.494681
+      },
+      "closesAt": "2026-12-09T11:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "18497112",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-07T12:44:47.123Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if IBGE's PIM-PF Regional release for October 2026 is published strictly after 2026-12-07T11:42:18.376Z and at or before 2026-12-09T19:00:00.000Z, and shows a negative seasonally adjusted month-over-month change (October 2026 vs. September 2026) in 8 or more of the 15 surveyed areas.\n- \"No\": Wins if that release is published in the same window and shows a negative seasonally adjusted month-over-month change in 7 or fewer of the 15 surveyed areas, or if it is not published within that window.\n\nClarifications:\n- The 15 areas are those covered by the PIM-PF Regional seasonally adjusted month-over-month table (the 14 states plus the Região Nordeste, as IBGE presents them). An area counts as \"down\" only if its published rounded change is below 0.0%; areas with 0.0% or no change do not count.\n- Only the first publication of the October 2026 regional data counts; later revisions are ignored.",
+      "dataSources": [
+        "https://www.ibge.gov.br/estatisticas/economicas/industria/9296-pesquisa-industrial-mensal-producao-fisica-regional.html",
+        "https://sidra.ibge.gov.br/pesquisa/pim-pf-regional/tabelas"
+      ],
+      "settled": null,
+      "categoryLabel": "Official statistics"
     }
   },
   {
@@ -5077,6 +4805,314 @@
         "settlementPaid": "9154595"
       },
       "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x71917b135a4702a3ae7276acbb2c42509e72ea8c",
+    "question": "Will China's NBS November 2026 PPI be up 6.0%+ YoY in the Dec 9 release?",
+    "status": "settled",
+    "category": "official_statistics",
+    "yes": 0.257672,
+    "closeAt": "2026-12-08T12:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥6.0% YoY\": Wins if the NBS official November 2026 PPI year-on-year figure, as published in the December 9, 2026 NBS press release, is greater than or equal to 6.0% strictly after 2026-11-24T09:14:48.225Z and at or before 2026-12-09T04:00:00.000Z.\n- \"No, <6.0% YoY\": Wins if the NBS official November 2026 PPI year-on-year figure, as published in the December 9, 2026 NBS press release, is less than 6.0% strictly after 2026-11-24T09:14:48.225Z and at or before 2026-12-09T04:00:00.000Z.\n\nClarifications:\n- The measured figure is China's producer price index for industrial products (PPI) year-on-year change for November 2026, as reported in the NBS Industrial Producer Price Indexes press release scheduled for December 9, 2026. If the NBS releases the data before 2026-12-09T04:00:00.000Z but after the market closes at 2026-12-08T12:00:00.000Z, that published figure is used for settlement.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-08T20:00:00.000Z to 2026-12-09T04:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
+    "dataSources": [
+      "https://www.stats.gov.cn/english/PressRelease/",
+      "https://english.news.cn"
+    ],
+    "raw": {
+      "address": "0x71917b135a4702a3ae7276acbb2c42509e72ea8c",
+      "question": "Will China's NBS November 2026 PPI be up 6.0%+ YoY in the Dec 9 release?",
+      "delphiUrl": "https://delphi.fyi/market/af98750a-41d6-4f2e-9bba-2824b2474d8c",
+      "category": "official_statistics",
+      "marketTier": "A",
+      "wave": 1,
+      "status": "settled",
+      "odds": {
+        "yes": 0.257672,
+        "no": 0.742328
+      },
+      "closesAt": "2026-12-08T12:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "18305128",
+        "settlement": "26226024"
+      },
+      "listedAt": "2026-11-24T11:16:12.390Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥6.0% YoY\": Wins if the NBS official November 2026 PPI year-on-year figure, as published in the December 9, 2026 NBS press release, is greater than or equal to 6.0% strictly after 2026-11-24T09:14:48.225Z and at or before 2026-12-09T04:00:00.000Z.\n- \"No, <6.0% YoY\": Wins if the NBS official November 2026 PPI year-on-year figure, as published in the December 9, 2026 NBS press release, is less than 6.0% strictly after 2026-11-24T09:14:48.225Z and at or before 2026-12-09T04:00:00.000Z.\n\nClarifications:\n- The measured figure is China's producer price index for industrial products (PPI) year-on-year change for November 2026, as reported in the NBS Industrial Producer Price Indexes press release scheduled for December 9, 2026. If the NBS releases the data before 2026-12-09T04:00:00.000Z but after the market closes at 2026-12-08T12:00:00.000Z, that published figure is used for settlement.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-08T20:00:00.000Z to 2026-12-09T04:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
+      "dataSources": [
+        "https://www.stats.gov.cn/english/PressRelease/",
+        "https://english.news.cn"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 1484,
+        "accepted": 493,
+        "judgementPaid": "1032513",
+        "settlementPaid": "1587789"
+      },
+      "categoryLabel": "Official statistics"
+    }
+  },
+  {
+    "address": "0xfaf3df05906358fec06d9fe98fd4db44c9bdf80e",
+    "question": "Will Christie's Old Masters Evening Sale in London on Dec 8, 2026 total GBP 40 million or more including fees?",
+    "status": "settled",
+    "category": "niche_communities",
+    "yes": 0.477345,
+    "closeAt": "2026-12-08T16:30:00.000Z",
+    "evidenceCutoffAt": "2026-12-07T20:30:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the total result of Christie's Old Masters Evening Sale in London held on 8 December 2026 is GBP 40,000,000 or more, with the result published strictly after 2026-12-04T12:27:36.759Z and at or before 2026-12-09T00:30:00.000Z.\n- \"No\": Wins if the total result of that sale is below GBP 40,000,000, with the result published strictly after 2026-12-04T12:27:36.759Z and at or before 2026-12-09T00:30:00.000Z.\n\nClarifications:\n- The sale total is the sale's total in GBP including buyer's premium (fees), as published by Christie's for the Old Masters Evening Sale (not the separate Old Masters day sale on 9 December 2026), and it counts sold lots only.\n- If the total is published only in another currency, use the GBP figure given by the auction house; do not convert it yourself.",
+    "dataSources": [
+      "https://www.mutualart.com/AuctionHouse/Christie-s-London/7A45B48A44DEDCE4"
+    ],
+    "raw": {
+      "address": "0xfaf3df05906358fec06d9fe98fd4db44c9bdf80e",
+      "question": "Will Christie's Old Masters Evening Sale in London on Dec 8, 2026 total GBP 40 million or more including fees?",
+      "delphiUrl": "https://delphi.fyi/market/0cf7704b-7c24-46a5-9c31-266c9aa65684",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.477345,
+        "no": 0.522655
+      },
+      "closesAt": "2026-12-08T16:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T20:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "16559590",
+        "settlement": "9617448"
+      },
+      "listedAt": "2026-12-04T12:41:47.448Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the total result of Christie's Old Masters Evening Sale in London held on 8 December 2026 is GBP 40,000,000 or more, with the result published strictly after 2026-12-04T12:27:36.759Z and at or before 2026-12-09T00:30:00.000Z.\n- \"No\": Wins if the total result of that sale is below GBP 40,000,000, with the result published strictly after 2026-12-04T12:27:36.759Z and at or before 2026-12-09T00:30:00.000Z.\n\nClarifications:\n- The sale total is the sale's total in GBP including buyer's premium (fees), as published by Christie's for the Old Masters Evening Sale (not the separate Old Masters day sale on 9 December 2026), and it counts sold lots only.\n- If the total is published only in another currency, use the GBP figure given by the auction house; do not convert it yourself.",
+      "dataSources": [
+        "https://www.mutualart.com/AuctionHouse/Christie-s-London/7A45B48A44DEDCE4"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 527,
+        "accepted": 83,
+        "judgementPaid": "3440410",
+        "settlementPaid": "20382552"
+      },
+      "categoryLabel": "Niche communities"
+    }
+  },
+  {
+    "address": "0x9dd64e4fa433ebff46cf9632917d8ed285b390bc",
+    "question": "Will Elexon Insights show an INDO below 42,500 MW for GB in the half hour starting 17:30 UTC on Dec 8, 2026 (period 36)?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.713987,
+    "closeAt": "2026-12-08T17:15:00.000Z",
+    "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the INDO value for the GB settlement period starting 2026-12-08T17:30:00Z (period 36), published strictly after 2026-12-04T11:54:55.731Z and at or before 2026-12-09T01:15:00.000Z, is below 42,500 MW.\n- \"No\": Wins if the INDO value for that same settlement period, published within that same window, is 42,500 MW or higher.\n\nClarifications:\n- INDO means Elexon Insights Solution's Initial National Demand Outturn, the half-hour average GB demand in MW for the settlement period. The period runs 17:30-18:00 UTC on 2026-12-08, which is settlement period 36 (GMT applies in December).\n- If INDO is revised after first publication, use the latest value for that period published at or before 2026-12-09T01:15:00.000Z.",
+    "dataSources": [
+      "https://bmrs.elexon.co.uk/demand-outturn",
+      "https://bmrs.elexon.co.uk/api-documentation"
+    ],
+    "raw": {
+      "address": "0x9dd64e4fa433ebff46cf9632917d8ed285b390bc",
+      "question": "Will Elexon Insights show an INDO below 42,500 MW for GB in the half hour starting 17:30 UTC on Dec 8, 2026 (period 36)?",
+      "delphiUrl": "https://delphi.fyi/market/1a9a474a-9217-43a7-9d23-812fe1314d84",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.713987,
+        "no": 0.286013
+      },
+      "closesAt": "2026-12-08T17:15:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "9192201",
+        "settlement": "6321288"
+      },
+      "listedAt": "2026-12-04T12:42:01.268Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the INDO value for the GB settlement period starting 2026-12-08T17:30:00Z (period 36), published strictly after 2026-12-04T11:54:55.731Z and at or before 2026-12-09T01:15:00.000Z, is below 42,500 MW.\n- \"No\": Wins if the INDO value for that same settlement period, published within that same window, is 42,500 MW or higher.\n\nClarifications:\n- INDO means Elexon Insights Solution's Initial National Demand Outturn, the half-hour average GB demand in MW for the settlement period. The period runs 17:30-18:00 UTC on 2026-12-08, which is settlement period 36 (GMT applies in December).\n- If INDO is revised after first publication, use the latest value for that period published at or before 2026-12-09T01:15:00.000Z.",
+      "dataSources": [
+        "https://bmrs.elexon.co.uk/demand-outturn",
+        "https://bmrs.elexon.co.uk/api-documentation"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 546,
+        "accepted": 371,
+        "judgementPaid": "10807799",
+        "settlementPaid": "23678712"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x86b27bc7298e80ef5111b2879c6b05c7ba2174b0",
+    "question": "Will Spain's real-time electricity demand at 20:30 CET on Dec 8, 2026 be 33,000 MW or higher per REE REData?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.321189,
+    "closeAt": "2026-12-08T18:30:00.000Z",
+    "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the real (actual) Spain peninsular electricity demand value for the 20:30 CET (19:30 UTC) data point on 2026-12-08 is 33,000 MW or higher, and that value is published strictly after 2026-12-04T11:55:55.800Z and at or before 2026-12-09T02:30:00.000Z.\n- \"No\": Wins if the real (actual) Spain peninsular electricity demand value for the 20:30 CET (19:30 UTC) data point on 2026-12-08 is below 33,000 MW, and that value is published strictly after 2026-12-04T11:55:55.800Z and at or before 2026-12-09T02:30:00.000Z.\n\nClarifications:\n- The quantity is the \"real demand\" (actual demand, MW) series for the Spanish peninsular electricity system in REE's REData real-time demand dataset, at the 20:30 CET (UTC+1) timestamp, i.e. 19:30 UTC on 2026-12-08.\n- Compare the MW value directly to 33,000 MW; a value of exactly 33,000 MW counts as \"Yes\".",
+    "dataSources": [
+      "https://www.ree.es/en/operation/electricity-system/demand-and-production-curves-in-real-time",
+      "https://www.ree.es/es/apidatos",
+      "https://www.esios.ree.es/es/analisis/1293"
+    ],
+    "raw": {
+      "address": "0x86b27bc7298e80ef5111b2879c6b05c7ba2174b0",
+      "question": "Will Spain's real-time electricity demand at 20:30 CET on Dec 8, 2026 be 33,000 MW or higher per REE REData?",
+      "delphiUrl": "https://delphi.fyi/market/2ff89b1b-931a-485e-bc1e-1c2daa6c430e",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.321189,
+        "no": 0.678811
+      },
+      "closesAt": "2026-12-08T18:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "3872097",
+        "settlement": "111881"
+      },
+      "listedAt": "2026-12-04T12:42:00.205Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the real (actual) Spain peninsular electricity demand value for the 20:30 CET (19:30 UTC) data point on 2026-12-08 is 33,000 MW or higher, and that value is published strictly after 2026-12-04T11:55:55.800Z and at or before 2026-12-09T02:30:00.000Z.\n- \"No\": Wins if the real (actual) Spain peninsular electricity demand value for the 20:30 CET (19:30 UTC) data point on 2026-12-08 is below 33,000 MW, and that value is published strictly after 2026-12-04T11:55:55.800Z and at or before 2026-12-09T02:30:00.000Z.\n\nClarifications:\n- The quantity is the \"real demand\" (actual demand, MW) series for the Spanish peninsular electricity system in REE's REData real-time demand dataset, at the 20:30 CET (UTC+1) timestamp, i.e. 19:30 UTC on 2026-12-08.\n- Compare the MW value directly to 33,000 MW; a value of exactly 33,000 MW counts as \"Yes\".",
+      "dataSources": [
+        "https://www.ree.es/en/operation/electricity-system/demand-and-production-curves-in-real-time",
+        "https://www.ree.es/es/apidatos",
+        "https://www.esios.ree.es/es/analisis/1293"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 459,
+        "accepted": 257,
+        "judgementPaid": "16127903",
+        "settlementPaid": "29888119"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x2053813c98a84e02e5cbe6e1875ff4f57b6e8b81",
+    "question": "Will CAISO current demand at 17:00 Pacific (01:00 UTC Dec 9) on Dec 8, 2026 be 27,000 MW or higher?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.66121,
+    "closeAt": "2026-12-08T23:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T01:05:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the CAISO current demand value for the 17:00 Pacific Time interval on December 8, 2026 (01:00 UTC on December 9, 2026), which falls strictly after 2026-12-04T12:01:36.819Z and at or before 2026-12-09T07:00:00.000Z, is 27,000 MW or higher.\n- \"No\": Wins if the CAISO current demand value for that same interval is below 27,000 MW.\n\nClarifications:\n- \"Current demand\" is the CAISO Today's Outlook system demand in MW (excluding pumping load and battery charging) for the interval at 17:00 Pacific Time (PST, UTC-8) on December 8, 2026, i.e. 01:00 UTC on December 9, 2026. Use the historical-date view or data for December 8, 2026; later data revisions do not change the interval being measured.\n- If the 5-minute data has no reading exactly at 17:00 PT, use the reading for the 5-minute interval beginning at 17:00 PT. Compare the value as published, without rounding up.",
+    "dataSources": [
+      "https://www.caiso.com/todays-outlook"
+    ],
+    "raw": {
+      "address": "0x2053813c98a84e02e5cbe6e1875ff4f57b6e8b81",
+      "question": "Will CAISO current demand at 17:00 Pacific (01:00 UTC Dec 9) on Dec 8, 2026 be 27,000 MW or higher?",
+      "delphiUrl": "https://delphi.fyi/market/2e1dc421-027f-41dd-8ec3-670cb63fbc88",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.66121,
+        "no": 0.33879
+      },
+      "closesAt": "2026-12-08T23:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T01:05:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "18167447",
+        "settlement": "20989862"
+      },
+      "listedAt": "2026-12-04T12:41:54.881Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the CAISO current demand value for the 17:00 Pacific Time interval on December 8, 2026 (01:00 UTC on December 9, 2026), which falls strictly after 2026-12-04T12:01:36.819Z and at or before 2026-12-09T07:00:00.000Z, is 27,000 MW or higher.\n- \"No\": Wins if the CAISO current demand value for that same interval is below 27,000 MW.\n\nClarifications:\n- \"Current demand\" is the CAISO Today's Outlook system demand in MW (excluding pumping load and battery charging) for the interval at 17:00 Pacific Time (PST, UTC-8) on December 8, 2026, i.e. 01:00 UTC on December 9, 2026. Use the historical-date view or data for December 8, 2026; later data revisions do not change the interval being measured.\n- If the 5-minute data has no reading exactly at 17:00 PT, use the reading for the 5-minute interval beginning at 17:00 PT. Compare the value as published, without rounding up.",
+      "dataSources": [
+        "https://www.caiso.com/todays-outlook"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 559,
+        "accepted": 330,
+        "judgementPaid": "1832553",
+        "settlementPaid": "9010138"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0xf640443d15af94932e1a7294c15312f0ad9e1136",
+    "question": "Will Go 1.27.5 be listed with a release date at go.dev/doc/devel/release by 2026-12-08 23:59 UTC?",
+    "status": "settled",
+    "category": "releases_standards",
+    "yes": 0.915112,
+    "closeAt": "2026-12-08T23:59:00.000Z",
+    "evidenceCutoffAt": "2026-12-07T23:59:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if an entry for Go 1.27.5 with an associated release date appears on the Go Release History page at https://go.dev/doc/devel/release strictly after 2026-11-24T09:11:43.779Z and the listing is present as of 2026-12-08T23:59:00.000Z UTC.\n- \"No\": Wins if no such entry for Go 1.27.5 with an associated release date appears on the Go Release History page at https://go.dev/doc/devel/release as of 2026-12-08T23:59:00.000Z UTC.",
+    "dataSources": [
+      "https://go.dev/doc/devel/release"
+    ],
+    "raw": {
+      "address": "0xf640443d15af94932e1a7294c15312f0ad9e1136",
+      "question": "Will Go 1.27.5 be listed with a release date at go.dev/doc/devel/release by 2026-12-08 23:59 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/27642cc2-8682-46c8-b078-2ff1bebf983e",
+      "category": "releases_standards",
+      "marketTier": "B",
+      "wave": 1,
+      "status": "settled",
+      "odds": {
+        "yes": 0.915112,
+        "no": 0.084888
+      },
+      "closesAt": "2026-12-08T23:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T23:59:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "15231370",
+        "settlement": "10867296"
+      },
+      "listedAt": "2026-11-24T11:16:12.390Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if an entry for Go 1.27.5 with an associated release date appears on the Go Release History page at https://go.dev/doc/devel/release strictly after 2026-11-24T09:11:43.779Z and the listing is present as of 2026-12-08T23:59:00.000Z UTC.\n- \"No\": Wins if no such entry for Go 1.27.5 with an associated release date appears on the Go Release History page at https://go.dev/doc/devel/release as of 2026-12-08T23:59:00.000Z UTC.",
+      "dataSources": [
+        "https://go.dev/doc/devel/release"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 1621,
+        "accepted": 212,
+        "judgementPaid": "4768630",
+        "settlementPaid": "19132704"
+      },
+      "categoryLabel": "Releases and standards"
     }
   },
   {

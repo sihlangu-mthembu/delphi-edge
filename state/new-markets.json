@@ -1,23 +1,5 @@
 [
   {
-    "address": "0xb0313f249bda379c8871c27184b86d9401aaa172",
-    "question": "Will Brazil's Federal Senate approve the streaming bill (PL 2.331/2022, Câmara substitute) in plenary by Dec 9, 2026 23:59 Brasília time?",
-    "firstSeen": "2026-12-08T01:58:36.153Z",
-    "cutoff": "2026-12-09T02:59:00.000Z"
-  },
-  {
-    "address": "0x671437f2986c4a5b8c1a51064aa199ccf27c8d35",
-    "question": "Will Vietnam's MOIT set the E10 RON95-III ceiling at or below 18,680 dong/litre in its Dec 10, 2026 adjustment?",
-    "firstSeen": "2026-12-08T01:58:36.153Z",
-    "cutoff": "2026-12-09T08:00:00.000Z"
-  },
-  {
-    "address": "0x22776b52a93a908defa2ef7f106e6aca839372a9",
-    "question": "Will Kubernetes v1.38.0-rc.1 be published as a GitHub release by Dec 10, 2026 06:00 UTC?",
-    "firstSeen": "2026-12-08T01:58:36.153Z",
-    "cutoff": "2026-12-09T06:00:00.000Z"
-  },
-  {
     "address": "0xc1b2b7d9f87d6ba3af65ba9a7f306a39b0587b00",
     "question": "Will G2 Esports beat Ninjas in Pyjamas in the PGL Major Singapore playoff quarter-final on Dec 10, 2026?",
     "firstSeen": "2026-12-08T01:58:36.153Z",
