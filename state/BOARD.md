@@ -1,18 +1,27 @@
 # Research board
 
-Updated 2026-12-10T02:59:22.264Z. 12 markets open to us, best first.
+## New markets (first seen in the last 48h)
+
+- 2026-12-10T22:39Z `0x25b02550aac4ad2647a7a079dec2a69e164fcd1a` Will a French athlete finish top 3 in the men's 12.5 km pursuit at Le Grand-Bornand World Cup on Dec 12, 2026?
+- 2026-12-10T22:39Z `0x59e06230f8d86b1b0e35c87330c479012f2137b2` Will huggingface/transformers publish a GitHub release (not pre-release) tagged v5.28.0 or later by Dec 12, 2026 16:00 UTC?
+- 2026-12-10T22:39Z `0xd373c7b5ca850f5411146d394e777558c2167695` Will the Tokyo Haneda (RJTT) METAR timed 03:00 UTC on Dec 13, 2026 report a temperature of 11°C or higher?
+- 2026-12-10T22:39Z `0xb0a0ed092c667bb15c8ed07e99bdc52e6810aae9` Will Mitsubishi Sagamihara DynaBoars beat Yokohama Canon Eagles in Japan Rugby League One on Dec 13, 2026?
+- 2026-12-10T22:39Z `0x93f26ea6aee35f953e1a64956c6073740bce67a5` Will GT Maika or Pulvinar win the Hanshin Juvenile Fillies at Hanshin on Dec 13, 2026?
+- 2026-12-10T22:39Z `0xdf81387495ee2f1b6983d9b5e8869dddc584a150` Will the 12:00 UTC METAR for Chicago O'Hare (KORD) on Dec 13, 2026 report a temperature of 2°C or higher?
+- 2026-12-10T22:39Z `0x378dab7916c2b99098772d904e9abb795493939a` Will the KDEN METAR timed 12:00 UTC on Dec 13, 2026 report a temperature of -8°C or lower?
+- 2026-12-10T22:39Z `0x3f0041d3ae9ff2bfe792aa5e2ac8d93faadedc3d` Will a Norwegian athlete win the men's 15 km mass start at Le Grand-Bornand World Cup on Dec 13, 2026?
+
+Updated 2026-12-10T22:39:12.651Z. 10 markets open to us, best first.
 
 | # | score | yes | cutoff (UTC) | our side | left | judgment pot | pot activity | next event | card | question | market |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 91.6 | 34% | 2026-12-10T12:00 | — | 3 | 15.96 | no drops seen | — | — | Will IBGE report Brazil's Nov 2026 IPCA monthly change at ≥0.35% (2 decimals) in its Dec 11, 2026 release? | `0x829818f0b3fdf066746c9824331f9f9c6f5b14f0` |
-| 2 | 88.4 | 62% | 2026-12-10T06:00 | — | 3 | 19.02 | 2 other drops, last 33h ago | — | — | Will UK ONS report monthly GDP growth ≥0.1% for Oct 2026 (first estimate, MoM) in its Dec 11 release? | `0x10d5075e3fb5b43f3d67205cd89694b97a92d0e1` |
-| 3 | 84.4 | 77% | 2026-12-10T14:00 | — | 3 | 13.01 | no drops seen | — | — | Will either Gukesh or Sindarov have at least 7.5 points after Game 14 (Dec 11, 2026), making tiebreaks unneces | `0x36f7937d5210adb8e04ebc01c2cb029be57d8f69` |
-| 4 | 78.2 | 48% | 2026-12-10T06:00 | — | 3 | 9.85 | 9 other drops, last 0h ago | — | — | Will the Riigikogu pass Estonia's 2027 State Budget Act (1037 SE) in its third reading vote by Dec 11, 2026 06 | `0x1506b63964c03013bb2de1564fa790945193779d` |
-| 5 | 78.2 | 70% | 2026-12-10T23:59 | — | 3 | 12.34 | 7 other drops, last 16h ago | — | yes | Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026? | `0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94` |
-| 6 | 75.7 | 39% | 2026-12-10T14:59 | — | 3 | 10.99 | 1 other drop, last 0h ago | — | — | Will Japan's House of Representatives vote to extend the current Diet session beyond Dec 12 by Dec 11, 2026 14 | `0xfee878bd1cbb4ce4c56466242200ed29cbc2c5a9` |
-| 7 | 73.7 | 29% | 2026-12-10T07:00 | — | 3 | 13.15 | 1 other drop, last 0h ago | — | — | Will Calgary City Council approve a 2027 municipal property tax revenue increase from existing properties of ≤ | `0xa0dc997ab509a48819f3920c4d35f010e8bd17c8` |
-| 8 | 72.5 | 52% | 2026-12-10T06:00 | — | 3 | 4.12 | 10 other drops, last 0h ago | — | yes | Will the German Bundestag pass the Pflegeneuordnungsgesetz (PNOG, BT-Drs. 21/8869) in its final third-reading  | `0x2b7c2f3fc81678be6b7bae7ac24cf5f99b6e0326` |
-| 9 | 71.7 | 53% | 2026-12-10T12:00 | — | 3 | 3.75 | 10 other drops, last 0h ago | — | — | Will the Knesset pass a confidence vote approving a new government led by Gadi Eisenkot by Dec 11, 2026 12:00  | `0xfcea3adcca7457feee5c95323f1440dd1b150f18` |
-| 10 | 71.2 | 40% | 2026-12-10T18:30 | — | 3 | 6.08 | 1 other drop, last 0h ago | — | — | Will CAQM issue an order invoking GRAP Stage III or IV for Delhi-NCR between Dec 2, 2026 00:00 UTC and Dec 11, | `0x2a157ad1591cec9d7e96e6d818bf510249e4a108` |
-| 11 | 68.4 | 34% | 2026-12-10T12:00 | — | 3 | 5.81 | 1 other drop, last 0h ago | — | — | Will South Korea's National Assembly pass a motion to impeach Chief Justice Jo Hee-de by Dec 11, 2026 12:00 UT | `0x99b2f78a85247799ce862d80ea32c5eca0868ab3` |
-| 12 | 47.3 | 89% | 2026-12-10T23:59 | YES | 3 | 15.29 | no drops seen | — | yes | Will nodejs.org/dist/index.json list Node.js v26.14.0 or later with a release date on or before Dec 11, 2026? | `0x3c8a98eb4ebca3156af93bf85c76bb3ac13ab4b0` |
+| 1 | 99.7 | 56% | 2026-12-11T16:00 | — | 3 | 20.00 | no drops seen | — | — | Will GT Maika or Pulvinar win the Hanshin Juvenile Fillies at Hanshin on Dec 13, 2026? | `0x93f26ea6aee35f953e1a64956c6073740bce67a5` |
+| 2 | 98.6 | 41% | 2026-12-11T16:00 | — | 3 | 20.00 | no drops seen | — | — | Will a Norwegian athlete win the men's 15 km mass start at Le Grand-Bornand World Cup on Dec 13, 2026? | `0x3f0041d3ae9ff2bfe792aa5e2ac8d93faadedc3d` |
+| 3 | 98.3 | 42% | 2026-12-11T16:00 | — | 3 | 19.54 | no drops seen | — | — | Will Mitsubishi Sagamihara DynaBoars beat Yokohama Canon Eagles in Japan Rugby League One on Dec 13, 2026? | `0xb0a0ed092c667bb15c8ed07e99bdc52e6810aae9` |
+| 4 | 96.4 | 55% | 2026-12-11T16:00 | — | 3 | 16.34 | no drops seen | — | — | Will huggingface/transformers publish a GitHub release (not pre-release) tagged v5.28.0 or later by Dec 12, 20 | `0x59e06230f8d86b1b0e35c87330c479012f2137b2` |
+| 5 | 96.2 | 43% | 2026-12-11T16:00 | — | 3 | 17.00 | no drops seen | — | — | Will the Tokyo Haneda (RJTT) METAR timed 03:00 UTC on Dec 13, 2026 report a temperature of 11°C or higher? | `0xd373c7b5ca850f5411146d394e777558c2167695` |
+| 6 | 94.3 | 66% | 2026-12-11T16:00 | — | 3 | 18.81 | no drops seen | — | — | Will a French athlete finish top 3 in the men's 12.5 km pursuit at Le Grand-Bornand World Cup on Dec 12, 2026? | `0x25b02550aac4ad2647a7a079dec2a69e164fcd1a` |
+| 7 | 90.8 | 63% | 2026-12-11T16:00 | — | 3 | 13.93 | no drops seen | — | — | Will the KDEN METAR timed 12:00 UTC on Dec 13, 2026 report a temperature of -8°C or lower? | `0x378dab7916c2b99098772d904e9abb795493939a` |
+| 8 | 88.7 | 63% | 2026-12-11T16:00 | — | 3 | 11.72 | no drops seen | — | — | Will the 12:00 UTC METAR for Chicago O'Hare (KORD) on Dec 13, 2026 report a temperature of 2°C or higher? | `0xdf81387495ee2f1b6983d9b5e8869dddc584a150` |
+| 9 | 40.4 | 77% | 2026-12-10T23:59 | — | 3 | 12.34 | 7 other drops, last 35h ago | — | yes | Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026? | `0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94` |
+| 10 | 12.3 | 89% | 2026-12-10T23:59 | YES | 3 | 15.29 | no drops seen | — | yes | Will nodejs.org/dist/index.json list Node.js v26.14.0 or later with a release date on or before Dec 11, 2026? | `0x3c8a98eb4ebca3156af93bf85c76bb3ac13ab4b0` |

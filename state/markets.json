@@ -1,794 +1,10 @@
 [
   {
-    "address": "0x671437f2986c4a5b8c1a51064aa199ccf27c8d35",
-    "question": "Will Vietnam's MOIT set the E10 RON95-III ceiling at or below 18,680 dong/litre in its Dec 10, 2026 adjustment?",
-    "status": "open",
-    "category": "official_statistics",
-    "yes": 0.684066,
-    "closeAt": "2026-12-10T06:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T08:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the joint Ministry of Industry and Trade / Ministry of Finance retail fuel price adjustment announced on December 10, 2026, strictly after 2026-12-07T11:46:30.723Z and at or before 2026-12-10T14:00:00.000Z, sets the E10 RON95-III maximum retail price at 18,680 VND per litre or lower.\n- \"No\": Wins if that December 10, 2026 adjustment, announced within the same interval, sets the E10 RON95-III maximum retail price above 18,680 VND per litre, or if no price adjustment is announced on December 10, 2026 within that interval.\n\nClarifications:\n- The quantity is the new E10 RON95-III maximum retail price in VND per litre, as announced in the December 10, 2026 adjustment (Vietnam local time, UTC+7), not the change amount.\n- The price before this adjustment was 18,580 VND per litre (set December 3, 2026); it is given for reference only and does not determine the outcome.",
-    "dataSources": [
-      "https://dtinews.dantri.com.vn/vietnam-today/vietnam-cuts-fuel-prices-for-seventh-straight-session-20261203150025547.htm"
-    ],
-    "raw": {
-      "address": "0x671437f2986c4a5b8c1a51064aa199ccf27c8d35",
-      "question": "Will Vietnam's MOIT set the E10 RON95-III ceiling at or below 18,680 dong/litre in its Dec 10, 2026 adjustment?",
-      "delphiUrl": "https://delphi.fyi/market/fb198d10-0d2f-41f6-859c-215b3ee19696",
-      "category": "official_statistics",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.684066,
-        "no": 0.315934
-      },
-      "closesAt": "2026-12-10T06:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T08:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "14038182",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-07T12:44:43.857Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the joint Ministry of Industry and Trade / Ministry of Finance retail fuel price adjustment announced on December 10, 2026, strictly after 2026-12-07T11:46:30.723Z and at or before 2026-12-10T14:00:00.000Z, sets the E10 RON95-III maximum retail price at 18,680 VND per litre or lower.\n- \"No\": Wins if that December 10, 2026 adjustment, announced within the same interval, sets the E10 RON95-III maximum retail price above 18,680 VND per litre, or if no price adjustment is announced on December 10, 2026 within that interval.\n\nClarifications:\n- The quantity is the new E10 RON95-III maximum retail price in VND per litre, as announced in the December 10, 2026 adjustment (Vietnam local time, UTC+7), not the change amount.\n- The price before this adjustment was 18,580 VND per litre (set December 3, 2026); it is given for reference only and does not determine the outcome.",
-      "dataSources": [
-        "https://dtinews.dantri.com.vn/vietnam-today/vietnam-cuts-fuel-prices-for-seventh-straight-session-20261203150025547.htm"
-      ],
-      "settled": null,
-      "categoryLabel": "Official statistics"
-    }
-  },
-  {
-    "address": "0x22776b52a93a908defa2ef7f106e6aca839372a9",
-    "question": "Will Kubernetes v1.38.0-rc.1 be published as a GitHub release by Dec 10, 2026 06:00 UTC?",
-    "status": "open",
-    "category": "releases_standards",
-    "yes": 0.954005,
-    "closeAt": "2026-12-10T06:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T06:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if a GitHub release with the tag v1.38.0-rc.1 is published in the kubernetes/kubernetes repository strictly after 2026-12-07T11:47:36.642Z and at or before 2026-12-10T06:00:00.000Z.\n- \"No\": Wins if no GitHub release with the tag v1.38.0-rc.1 is published in the kubernetes/kubernetes repository strictly after 2026-12-07T11:47:36.642Z and at or before 2026-12-10T06:00:00.000Z.\n\nClarifications:\n- The publication time is the release's published timestamp on GitHub, in UTC. A git tag alone without a published GitHub release does not count.",
-    "dataSources": [
-      "https://github.com/kubernetes/kubernetes/releases",
-      "https://releasebot.io/updates/kubernetes"
-    ],
-    "raw": {
-      "address": "0x22776b52a93a908defa2ef7f106e6aca839372a9",
-      "question": "Will Kubernetes v1.38.0-rc.1 be published as a GitHub release by Dec 10, 2026 06:00 UTC?",
-      "delphiUrl": "https://delphi.fyi/market/d9425137-e682-437c-a2c8-cd7e2bdc2ef3",
-      "category": "releases_standards",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.954005,
-        "no": 0.045995
-      },
-      "closesAt": "2026-12-10T06:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T06:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "15112786",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-07T12:44:42.768Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if a GitHub release with the tag v1.38.0-rc.1 is published in the kubernetes/kubernetes repository strictly after 2026-12-07T11:47:36.642Z and at or before 2026-12-10T06:00:00.000Z.\n- \"No\": Wins if no GitHub release with the tag v1.38.0-rc.1 is published in the kubernetes/kubernetes repository strictly after 2026-12-07T11:47:36.642Z and at or before 2026-12-10T06:00:00.000Z.\n\nClarifications:\n- The publication time is the release's published timestamp on GitHub, in UTC. A git tag alone without a published GitHub release does not count.",
-      "dataSources": [
-        "https://github.com/kubernetes/kubernetes/releases",
-        "https://releasebot.io/updates/kubernetes"
-      ],
-      "settled": null,
-      "categoryLabel": "Releases and standards"
-    }
-  },
-  {
-    "address": "0xc1b2b7d9f87d6ba3af65ba9a7f306a39b0587b00",
-    "question": "Will G2 Esports beat Ninjas in Pyjamas in the PGL Major Singapore playoff quarter-final on Dec 10, 2026?",
-    "status": "open",
-    "category": "niche_communities",
-    "yes": 0.601221,
-    "closeAt": "2026-12-10T08:45:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T11:30:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if G2 Esports wins the PGL Major Singapore 2026 playoff quarter-final match against Ninjas in Pyjamas (the match is concluded strictly after 2026-12-07T12:18:29.390Z and at or before 2026-12-10T16:45:00.000Z).\n- \"No\": Wins if Ninjas in Pyjamas wins that quarter-final match against G2 Esports within the same interval, or if the match is not won by G2 Esports within that interval for any other confirmed reason (for example, G2 Esports are confirmed eliminated or the match is confirmed cancelled or not played).\n\nClarifications:\n- The match is the best-of-three playoff quarter-final between G2 Esports and Ninjas in Pyjamas; the winner is the team that wins the series per the official result, including forfeits or walkovers.\n- If the match is not played between these two teams in the window, \"Yes\" does not win.",
-    "dataSources": [
-      "https://liquipedia.net/counterstrike/PGL/2026/Singapore/Playoffs",
-      "https://liquipedia.net/counterstrike/PGL/2026/Singapore"
-    ],
-    "raw": {
-      "address": "0xc1b2b7d9f87d6ba3af65ba9a7f306a39b0587b00",
-      "question": "Will G2 Esports beat Ninjas in Pyjamas in the PGL Major Singapore playoff quarter-final on Dec 10, 2026?",
-      "delphiUrl": "https://delphi.fyi/market/89387563-6f2a-46fa-a80f-650d62a46c72",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.601221,
-        "no": 0.398779
-      },
-      "closesAt": "2026-12-10T08:45:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T11:30:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-07T12:44:32.948Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if G2 Esports wins the PGL Major Singapore 2026 playoff quarter-final match against Ninjas in Pyjamas (the match is concluded strictly after 2026-12-07T12:18:29.390Z and at or before 2026-12-10T16:45:00.000Z).\n- \"No\": Wins if Ninjas in Pyjamas wins that quarter-final match against G2 Esports within the same interval, or if the match is not won by G2 Esports within that interval for any other confirmed reason (for example, G2 Esports are confirmed eliminated or the match is confirmed cancelled or not played).\n\nClarifications:\n- The match is the best-of-three playoff quarter-final between G2 Esports and Ninjas in Pyjamas; the winner is the team that wins the series per the official result, including forfeits or walkovers.\n- If the match is not played between these two teams in the window, \"Yes\" does not win.",
-      "dataSources": [
-        "https://liquipedia.net/counterstrike/PGL/2026/Singapore/Playoffs",
-        "https://liquipedia.net/counterstrike/PGL/2026/Singapore"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0x30e56b064ccaf3447d626366d9e8c37153d9ae50",
-    "question": "Will Brighton & Hove City Council's Cabinet decide on Dec 10, 2026 to proceed with building the Withdean pool by approving extra capital?",
-    "status": "open",
-    "category": "cities_local",
-    "yes": 0.367845,
-    "closeAt": "2026-12-10T09:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T13:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:21:17.153Z and at or before 2026-12-10T17:00:00.000Z, Brighton & Hove City Council's Cabinet votes to proceed with building the Withdean community swimming pool and approves additional capital funding for it.\n- \"No\": Wins if, in that same interval, the Cabinet does not approve both proceeding with the pool and additional capital funding, including by pausing the scheme for review, stopping the project, deferring or withdrawing the item, or not meeting.\n\nClarifications:\n- The window is the point of the question: only a Cabinet decision made within the stated interval counts; earlier approvals (such as the July 2025 budget approval) do not.\n- Approval of additional capital means an increase in the capital budget above the previously agreed £6.88m budget, such as the roughly £2.2m option in the Cabinet report.",
-    "dataSources": [
-      "https://sussex.news/top-post/withdean-community-swimming-pool/47428/",
-      "https://brightontimes.co.uk/withdean-swimming-pool-cabinet-decision/"
-    ],
-    "raw": {
-      "address": "0x30e56b064ccaf3447d626366d9e8c37153d9ae50",
-      "question": "Will Brighton & Hove City Council's Cabinet decide on Dec 10, 2026 to proceed with building the Withdean pool by approving extra capital?",
-      "delphiUrl": "https://delphi.fyi/market/825d6487-5334-4b60-a6d8-97a38009f3d5",
-      "category": "cities_local",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.367845,
-        "no": 0.632155
-      },
-      "closesAt": "2026-12-10T09:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T13:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "18920475",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-04T12:41:49.572Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:21:17.153Z and at or before 2026-12-10T17:00:00.000Z, Brighton & Hove City Council's Cabinet votes to proceed with building the Withdean community swimming pool and approves additional capital funding for it.\n- \"No\": Wins if, in that same interval, the Cabinet does not approve both proceeding with the pool and additional capital funding, including by pausing the scheme for review, stopping the project, deferring or withdrawing the item, or not meeting.\n\nClarifications:\n- The window is the point of the question: only a Cabinet decision made within the stated interval counts; earlier approvals (such as the July 2025 budget approval) do not.\n- Approval of additional capital means an increase in the capital budget above the previously agreed £6.88m budget, such as the roughly £2.2m option in the Cabinet report.",
-      "dataSources": [
-        "https://sussex.news/top-post/withdean-community-swimming-pool/47428/",
-        "https://brightontimes.co.uk/withdean-swimming-pool-cabinet-decision/"
-      ],
-      "settled": null,
-      "categoryLabel": "Cities and local"
-    }
-  },
-  {
-    "address": "0x7a17b76f7f1cda20e8bc5a88166c4732e6db39f5",
-    "question": "Will English Wikipedia siteinfo API show ≥7,275,500 articles at 12:00 UTC on Dec 10, 2026?",
-    "status": "open",
-    "category": "niche_communities",
-    "yes": 0.884005,
-    "closeAt": "2026-12-10T11:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T11:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥7,275,500 articles\": Wins if the `articles` field returned by the English Wikipedia siteinfo API (`https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json`) is greater than or equal to 7,275,500 when queried at 2026-12-10T12:00:00Z, provided that query time falls strictly after 2026-11-24T09:56:34Z and at or before 2026-12-10T19:00:00Z.\n- \"No, fewer than 7,275,500\": Wins if the `articles` field returned by the same API is less than 7,275,500 when queried at 2026-12-10T12:00:00Z, provided that query time falls strictly after 2026-11-24T09:56:34Z and at or before 2026-12-10T19:00:00Z.\n\nClarifications:\n- The article count is the value of `query.statistics.articles` in the JSON response from `https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json`; this counts only content pages in the main namespace that contain at least one internal wikilink and are not redirects, as defined by MediaWiki's article-count methodology.",
-    "dataSources": [
-      "https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json",
-      "https://www.mediawiki.org/wiki/API:Siteinfo",
-      "https://en.wikipedia.org/wiki/Special:Statistics"
-    ],
-    "raw": {
-      "address": "0x7a17b76f7f1cda20e8bc5a88166c4732e6db39f5",
-      "question": "Will English Wikipedia siteinfo API show ≥7,275,500 articles at 12:00 UTC on Dec 10, 2026?",
-      "delphiUrl": "https://delphi.fyi/market/895eec8d-4442-45c5-bec6-72b94a5eef89",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 1,
-      "status": "open",
-      "odds": {
-        "yes": 0.884005,
-        "no": 0.115995
-      },
-      "closesAt": "2026-12-10T11:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T11:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "9446576",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥7,275,500 articles\": Wins if the `articles` field returned by the English Wikipedia siteinfo API (`https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json`) is greater than or equal to 7,275,500 when queried at 2026-12-10T12:00:00Z, provided that query time falls strictly after 2026-11-24T09:56:34Z and at or before 2026-12-10T19:00:00Z.\n- \"No, fewer than 7,275,500\": Wins if the `articles` field returned by the same API is less than 7,275,500 when queried at 2026-12-10T12:00:00Z, provided that query time falls strictly after 2026-11-24T09:56:34Z and at or before 2026-12-10T19:00:00Z.\n\nClarifications:\n- The article count is the value of `query.statistics.articles` in the JSON response from `https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json`; this counts only content pages in the main namespace that contain at least one internal wikilink and are not redirects, as defined by MediaWiki's article-count methodology.",
-      "dataSources": [
-        "https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json",
-        "https://www.mediawiki.org/wiki/API:Siteinfo",
-        "https://en.wikipedia.org/wiki/Special:Statistics"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0xa44c6d3fdd2a12a4ab72d3b7a478cf5214cce877",
-    "question": "Will FUT Esports beat Natus Vincere in the PGL Major Singapore quarter-final (Bo3) on Dec 10, 2026?",
-    "status": "open",
-    "category": "niche_communities",
-    "yes": 0.391336,
-    "closeAt": "2026-12-10T11:45:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T15:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if FUT Esports wins the PGL Major Singapore playoff quarter-final Bo3 against Natus Vincere, with the series concluding strictly after 2026-12-07T11:58:37.687Z and at or before 2026-12-10T19:45:00.000Z.\n- \"No\": Wins if Natus Vincere wins that quarter-final Bo3 against FUT Esports within the same interval, or if FUT Esports and Natus Vincere do not play each other in a completed quarter-final series within that interval (for example, the match is cancelled or one team is replaced), or if the series is won by a team other than FUT Esports.\n\nClarifications:\n- The question asks only about the FUT Esports vs Natus Vincere quarter-final series scheduled for Dec 10, 2026; the winner is the team that wins the series (Bo3), including by forfeit or disqualification as recorded in the official bracket.\n- Results of other matches or earlier stages do not count.",
-    "dataSources": [
-      "https://liquipedia.net/counterstrike/PGL/2026/Singapore/Playoffs",
-      "https://liquipedia.net/counterstrike/PGL/2026/Singapore"
-    ],
-    "raw": {
-      "address": "0xa44c6d3fdd2a12a4ab72d3b7a478cf5214cce877",
-      "question": "Will FUT Esports beat Natus Vincere in the PGL Major Singapore quarter-final (Bo3) on Dec 10, 2026?",
-      "delphiUrl": "https://delphi.fyi/market/aadd50b4-903a-4f3b-a179-af7461812330",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.391336,
-        "no": 0.608664
-      },
-      "closesAt": "2026-12-10T11:45:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T15:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "17703301",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-07T12:44:40.591Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if FUT Esports wins the PGL Major Singapore playoff quarter-final Bo3 against Natus Vincere, with the series concluding strictly after 2026-12-07T11:58:37.687Z and at or before 2026-12-10T19:45:00.000Z.\n- \"No\": Wins if Natus Vincere wins that quarter-final Bo3 against FUT Esports within the same interval, or if FUT Esports and Natus Vincere do not play each other in a completed quarter-final series within that interval (for example, the match is cancelled or one team is replaced), or if the series is won by a team other than FUT Esports.\n\nClarifications:\n- The question asks only about the FUT Esports vs Natus Vincere quarter-final series scheduled for Dec 10, 2026; the winner is the team that wins the series (Bo3), including by forfeit or disqualification as recorded in the official bracket.\n- Results of other matches or earlier stages do not count.",
-      "dataSources": [
-        "https://liquipedia.net/counterstrike/PGL/2026/Singapore/Playoffs",
-        "https://liquipedia.net/counterstrike/PGL/2026/Singapore"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0x516fe83b5bc73293937c4a1d2bbc777cfdec40f3",
-    "question": "Will Go-Ahead Brighton & Hove Buses drivers strike on Dec 10, 2026, as confirmed by Unite or the operator?",
-    "status": "open",
-    "category": "cities_local",
-    "yes": 0.536342,
-    "closeAt": "2026-12-10T12:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T18:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Go-Ahead Brighton & Hove Buses drivers carry out a strike on 10 December 2026, with the strike confirmed as having taken place strictly after 2026-11-27T16:25:15.996Z and at or before 2026-12-10T20:00:00.000Z by an official announcement or statement from Unite or Go-Ahead / Brighton & Hove Buses, or credibly reported by an established news outlet citing either party.\n- \"No\": Wins if, as of 2026-12-10T20:00:00.000Z, no such strike by Go-Ahead Brighton & Hove Buses drivers took place on 10 December 2026 — for example because the action was called off, suspended, or settled before the walkout began.\n\nClarifications:\n- The strike is confirmed as having taken place if drivers actively walked out (i.e., the industrial action was not called off, suspended, or resolved before it began); a mere reaffirmation of a planned strike that is later cancelled does not satisfy the \"Yes\" condition.\n- If the action was partially suspended (e.g., some depots strike, others do not), \"Yes\" wins provided Brighton & Hove Buses drivers specifically participated in the walkout.",
-    "dataSources": [
-      "https://www.unitetheunion.org/news-events/news/",
-      "https://www.buses.co.uk",
-      "https://www.brightonandhovenews.org",
-      "https://www.bbc.co.uk/news/england/sussex"
-    ],
-    "raw": {
-      "address": "0x516fe83b5bc73293937c4a1d2bbc777cfdec40f3",
-      "question": "Will Go-Ahead Brighton & Hove Buses drivers strike on Dec 10, 2026, as confirmed by Unite or the operator?",
-      "delphiUrl": "https://delphi.fyi/market/2fb9f3d3-b572-4887-b7f5-81e4360718e5",
-      "category": "cities_local",
-      "marketTier": "B",
-      "wave": 2,
-      "status": "open",
-      "odds": {
-        "yes": 0.536342,
-        "no": 0.463658
-      },
-      "closesAt": "2026-12-10T12:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T18:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "10767501",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:26:26.357Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Go-Ahead Brighton & Hove Buses drivers carry out a strike on 10 December 2026, with the strike confirmed as having taken place strictly after 2026-11-27T16:25:15.996Z and at or before 2026-12-10T20:00:00.000Z by an official announcement or statement from Unite or Go-Ahead / Brighton & Hove Buses, or credibly reported by an established news outlet citing either party.\n- \"No\": Wins if, as of 2026-12-10T20:00:00.000Z, no such strike by Go-Ahead Brighton & Hove Buses drivers took place on 10 December 2026 — for example because the action was called off, suspended, or settled before the walkout began.\n\nClarifications:\n- The strike is confirmed as having taken place if drivers actively walked out (i.e., the industrial action was not called off, suspended, or resolved before it began); a mere reaffirmation of a planned strike that is later cancelled does not satisfy the \"Yes\" condition.\n- If the action was partially suspended (e.g., some depots strike, others do not), \"Yes\" wins provided Brighton & Hove Buses drivers specifically participated in the walkout.",
-      "dataSources": [
-        "https://www.unitetheunion.org/news-events/news/",
-        "https://www.buses.co.uk",
-        "https://www.brightonandhovenews.org",
-        "https://www.bbc.co.uk/news/england/sussex"
-      ],
-      "settled": null,
-      "categoryLabel": "Cities and local"
-    }
-  },
-  {
-    "address": "0xe8683d5cbcc13a77cc3d18bbf1981f5698993f49",
-    "question": "Will the UN Security Council renew the Sudan (1591) sanctions regime on Dec 10, 2026 with all 15 members voting in favor?",
-    "status": "open",
-    "category": "votes_government",
-    "yes": 0.421264,
-    "closeAt": "2026-12-10T12:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T16:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:22:02.383Z and at or before 2026-12-10T20:00:00.000Z, the UN Security Council adopts a resolution renewing or extending the 1591 (2005) Sudan sanctions regime on 10 December 2026 (UTC) with all 15 members voting in favor (15-0-0).\n- \"No\": Wins if \"Yes\" does not occur, including if no such renewal resolution is adopted on 10 December 2026 (UTC) within that interval, or if one is adopted that day with any member voting against, abstaining, or not voting in favor.\n\nClarifications:\n- Renewal means a Security Council resolution that extends the sanctions measures (arms embargo, travel ban, assets freeze) and/or the mandate of the Panel of Experts assisting the 1591 Sudan Sanctions Committee. Adoption by consensus without a recorded vote counts as unanimous only if the meeting record or press release states it was adopted unanimously.\n- A renewal adopted on any date other than 10 December 2026 (UTC) does not satisfy \"Yes\".",
-    "dataSources": [
-      "https://main.un.org/securitycouncil/en/sanctions/1591",
-      "https://press.un.org/en/2026/sc16351.doc.htm",
-      "https://www.securitycouncilreport.org/un-documents/sudan/"
-    ],
-    "raw": {
-      "address": "0xe8683d5cbcc13a77cc3d18bbf1981f5698993f49",
-      "question": "Will the UN Security Council renew the Sudan (1591) sanctions regime on Dec 10, 2026 with all 15 members voting in favor?",
-      "delphiUrl": "https://delphi.fyi/market/38f41a5c-219f-4109-a9b3-3e7324400106",
-      "category": "votes_government",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.421264,
-        "no": 0.578736
-      },
-      "closesAt": "2026-12-10T12:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T16:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "15905835",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-04T12:41:48.510Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:22:02.383Z and at or before 2026-12-10T20:00:00.000Z, the UN Security Council adopts a resolution renewing or extending the 1591 (2005) Sudan sanctions regime on 10 December 2026 (UTC) with all 15 members voting in favor (15-0-0).\n- \"No\": Wins if \"Yes\" does not occur, including if no such renewal resolution is adopted on 10 December 2026 (UTC) within that interval, or if one is adopted that day with any member voting against, abstaining, or not voting in favor.\n\nClarifications:\n- Renewal means a Security Council resolution that extends the sanctions measures (arms embargo, travel ban, assets freeze) and/or the mandate of the Panel of Experts assisting the 1591 Sudan Sanctions Committee. Adoption by consensus without a recorded vote counts as unanimous only if the meeting record or press release states it was adopted unanimously.\n- A renewal adopted on any date other than 10 December 2026 (UTC) does not satisfy \"Yes\".",
-      "dataSources": [
-        "https://main.un.org/securitycouncil/en/sanctions/1591",
-        "https://press.un.org/en/2026/sc16351.doc.htm",
-        "https://www.securitycouncilreport.org/un-documents/sudan/"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
-    "address": "0x92de723b5305ec3256dab11b1bd0a8dff993c07c",
-    "question": "Will Drupal 12.0.0 stable be published on drupal.org by Dec 10, 2026 12:00 UTC?",
-    "status": "open",
-    "category": "releases_standards",
-    "yes": 0.671106,
-    "closeAt": "2026-12-10T12:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Drupal core version 12.0.0 (a stable release, not alpha, beta or rc) is published as a release on drupal.org strictly after 2026-12-07T12:04:54.057Z and at or before 2026-12-10T12:00:00.000Z.\n- \"No\": Wins if no stable Drupal core 12.0.0 release is published on drupal.org in that interval (strictly after 2026-12-07T12:04:54.057Z and at or before 2026-12-10T12:00:00.000Z).\n\nClarifications:\n- Pre-releases such as 12.0.0-alpha1, 12.0.0-beta1 and 12.0.0-rc1 do not count; only the tag 12.0.0 counts.\n- The release time is the publication timestamp of 12.0.0 on the drupal.org Drupal core release page, expressed in UTC.",
-    "dataSources": [
-      "https://www.drupal.org/about/core/policies/core-release-cycles/schedule"
-    ],
-    "raw": {
-      "address": "0x92de723b5305ec3256dab11b1bd0a8dff993c07c",
-      "question": "Will Drupal 12.0.0 stable be published on drupal.org by Dec 10, 2026 12:00 UTC?",
-      "delphiUrl": "https://delphi.fyi/market/b4247a11-0c05-4e28-9442-cae28dcb6128",
-      "category": "releases_standards",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.671106,
-        "no": 0.328894
-      },
-      "closesAt": "2026-12-10T12:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T12:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "8791273",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-07T12:44:39.503Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Drupal core version 12.0.0 (a stable release, not alpha, beta or rc) is published as a release on drupal.org strictly after 2026-12-07T12:04:54.057Z and at or before 2026-12-10T12:00:00.000Z.\n- \"No\": Wins if no stable Drupal core 12.0.0 release is published on drupal.org in that interval (strictly after 2026-12-07T12:04:54.057Z and at or before 2026-12-10T12:00:00.000Z).\n\nClarifications:\n- Pre-releases such as 12.0.0-alpha1, 12.0.0-beta1 and 12.0.0-rc1 do not count; only the tag 12.0.0 counts.\n- The release time is the publication timestamp of 12.0.0 on the drupal.org Drupal core release page, expressed in UTC.",
-      "dataSources": [
-        "https://www.drupal.org/about/core/policies/core-release-cycles/schedule"
-      ],
-      "settled": null,
-      "categoryLabel": "Releases and standards"
-    }
-  },
-  {
-    "address": "0x4191a2c015de3bd64338f5188a797667b5c57556",
-    "question": "Will USDA publish by Dec 10, 2026 20:30 UTC a Weekly Export Sales report showing 2026/27 US corn net sales above 1,450,000 MT for week ending Dec 3?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.536215,
-    "closeAt": "2026-12-10T12:30:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T13:30:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T11:57:00.766Z and at or before 2026-12-10T20:30:00.000Z, USDA publishes a Weekly Export Sales report for the week ending December 3, 2026 showing 2026/27 marketing-year US corn net sales greater than 1,450,000 metric tons.\n- \"No\": Wins if, in that same interval, USDA publishes that report and the 2026/27 US corn net sales figure is 1,450,000 metric tons or less, or USDA does not publish that report within that interval.\n\nClarifications:\n- The quantity is the \"Net Sales\" figure for current marketing year (2026/27) corn for the week ending December 3, 2026, in the initial release for that week, in metric tons; next-marketing-year (2027/28) sales are excluded and later revisions do not count.",
-    "dataSources": [
-      "https://www.fas.usda.gov/programs/export-sales-reporting-program",
-      "https://apps.fas.usda.gov/esrqs/"
-    ],
-    "raw": {
-      "address": "0x4191a2c015de3bd64338f5188a797667b5c57556",
-      "question": "Will USDA publish by Dec 10, 2026 20:30 UTC a Weekly Export Sales report showing 2026/27 US corn net sales above 1,450,000 MT for week ending Dec 3?",
-      "delphiUrl": "https://delphi.fyi/market/ba8fc010-2e44-4b39-9433-588b02c8d5d1",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.536215,
-        "no": 0.463785
-      },
-      "closesAt": "2026-12-10T12:30:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T13:30:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "18648054",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-07T12:44:41.681Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T11:57:00.766Z and at or before 2026-12-10T20:30:00.000Z, USDA publishes a Weekly Export Sales report for the week ending December 3, 2026 showing 2026/27 marketing-year US corn net sales greater than 1,450,000 metric tons.\n- \"No\": Wins if, in that same interval, USDA publishes that report and the 2026/27 US corn net sales figure is 1,450,000 metric tons or less, or USDA does not publish that report within that interval.\n\nClarifications:\n- The quantity is the \"Net Sales\" figure for current marketing year (2026/27) corn for the week ending December 3, 2026, in the initial release for that week, in metric tons; next-marketing-year (2027/28) sales are excluded and later revisions do not count.",
-      "dataSources": [
-        "https://www.fas.usda.gov/programs/export-sales-reporting-program",
-        "https://apps.fas.usda.gov/esrqs/"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0x4a586ca4be82ddc553d079b5583848acdb8cd6d9",
-    "question": "Will USDM publish by Dec 10, 2026 20:30 UTC its Dec 8 map showing under 15.7% of Illinois in D2+ drought?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.561285,
-    "closeAt": "2026-12-10T12:30:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T13:30:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the U.S. Drought Monitor map valid December 8, 2026 is published strictly after 2026-12-07T12:06:55.105Z and at or before 2026-12-10T20:30:00.000Z, and shows less than 15.7% of Illinois in D2 (Severe Drought) or worse (D2-D4).\n- \"No\": Wins if that map is not published within that interval, or is published within that interval and shows 15.7% or more of Illinois in D2-D4.\n\nClarifications:\n- The quantity is the Illinois \"D2-D4\" cumulative percent-area figure for the \"Current\" row of the U.S. Drought Monitor's Illinois state drought conditions table for the map valid December 8, 2026, compared to the 15.7% threshold without rounding beyond the published two decimals.\n- Only the first publication of the December 8, 2026 map counts; later revisions or maps valid on other dates do not.",
-    "dataSources": [
-      "https://droughtmonitor.unl.edu/About.aspx"
-    ],
-    "raw": {
-      "address": "0x4a586ca4be82ddc553d079b5583848acdb8cd6d9",
-      "question": "Will USDM publish by Dec 10, 2026 20:30 UTC its Dec 8 map showing under 15.7% of Illinois in D2+ drought?",
-      "delphiUrl": "https://delphi.fyi/market/27e2e194-6dda-46a9-805e-5d7aa9e0f510",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.561285,
-        "no": 0.438715
-      },
-      "closesAt": "2026-12-10T12:30:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T13:30:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "14980617",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-07T12:44:37.319Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the U.S. Drought Monitor map valid December 8, 2026 is published strictly after 2026-12-07T12:06:55.105Z and at or before 2026-12-10T20:30:00.000Z, and shows less than 15.7% of Illinois in D2 (Severe Drought) or worse (D2-D4).\n- \"No\": Wins if that map is not published within that interval, or is published within that interval and shows 15.7% or more of Illinois in D2-D4.\n\nClarifications:\n- The quantity is the Illinois \"D2-D4\" cumulative percent-area figure for the \"Current\" row of the U.S. Drought Monitor's Illinois state drought conditions table for the map valid December 8, 2026, compared to the 15.7% threshold without rounding beyond the published two decimals.\n- Only the first publication of the December 8, 2026 map counts; later revisions or maps valid on other dates do not.",
-      "dataSources": [
-        "https://droughtmonitor.unl.edu/About.aspx"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0x2afbefac1ec3f58bf6a6ebe6a0b7bcb2b869bf41",
-    "question": "Will USDM publish by Dec 10, 2026 20:30 UTC its Dec 8 map showing 68.4%+ of Mississippi in D3+ drought?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.555256,
-    "closeAt": "2026-12-10T12:30:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T13:30:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the U.S. Drought Monitor map valid December 8, 2026 is published strictly after 2026-12-07T12:08:28.838Z and at or before 2026-12-10T20:30:00.000Z, and its Mississippi statistics show D3-D4 area of 68.4% or more.\n- \"No\": Wins if that map is not published within that interval, or it is published and its Mississippi D3-D4 area is below 68.4%.\n\nClarifications:\n- The quantity is the percent of Mississippi's area in Extreme (D3) or Exceptional (D4) drought (the cumulative \"D3-D4\" column in the USDM Mississippi state statistics) for the map valid December 8, 2026. The value is compared as published, to the reported precision, with no rounding beyond that.",
-    "dataSources": [
-      "https://www.drought.gov/states/mississippi",
-      "https://www.plantmaps.com/interactive-mississippi-drought-monitor-map.php"
-    ],
-    "raw": {
-      "address": "0x2afbefac1ec3f58bf6a6ebe6a0b7bcb2b869bf41",
-      "question": "Will USDM publish by Dec 10, 2026 20:30 UTC its Dec 8 map showing 68.4%+ of Mississippi in D3+ drought?",
-      "delphiUrl": "https://delphi.fyi/market/d7c2a4a1-c366-4a10-accd-e11561c74010",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.555256,
-        "no": 0.444744
-      },
-      "closesAt": "2026-12-10T12:30:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T13:30:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "17028711",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-07T12:44:36.217Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the U.S. Drought Monitor map valid December 8, 2026 is published strictly after 2026-12-07T12:08:28.838Z and at or before 2026-12-10T20:30:00.000Z, and its Mississippi statistics show D3-D4 area of 68.4% or more.\n- \"No\": Wins if that map is not published within that interval, or it is published and its Mississippi D3-D4 area is below 68.4%.\n\nClarifications:\n- The quantity is the percent of Mississippi's area in Extreme (D3) or Exceptional (D4) drought (the cumulative \"D3-D4\" column in the USDM Mississippi state statistics) for the map valid December 8, 2026. The value is compared as published, to the reported precision, with no rounding beyond that.",
-      "dataSources": [
-        "https://www.drought.gov/states/mississippi",
-        "https://www.plantmaps.com/interactive-mississippi-drought-monitor-map.php"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0x787ccc4ef4dd5ff630b5c92e2832166d13b6e582",
-    "question": "Will BLS publish Nov 2026 CPI showing a 12-month all-items increase of 3.7% or more by Dec 10, 2026 21:30 UTC?",
-    "status": "open",
-    "category": "official_statistics",
-    "yes": 0.767074,
-    "closeAt": "2026-12-10T13:30:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T13:30:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if BLS publishes the November 2026 CPI release strictly after 2026-12-07T12:31:41.903Z and at or before 2026-12-10T21:30:00.000Z, and the 12-month all-items CPI-U increase reported in it is 3.7% or more.\n- \"No\": Wins if BLS publishes the November 2026 CPI release in that same window and the reported 12-month all-items CPI-U increase is below 3.7%, or if BLS does not publish the November 2026 CPI release in that window.\n\nClarifications:\n- The measured quantity is the headline 12-month percentage change in the all-items CPI-U, not seasonally adjusted, as stated in the initial BLS November 2026 CPI release, rounded to one decimal place as published. Later revisions or corrections are ignored.",
-    "dataSources": [
-      "https://www.bls.gov/cpi/news.htm",
-      "https://www.bls.gov/bls/news-release/cpi.htm"
-    ],
-    "raw": {
-      "address": "0x787ccc4ef4dd5ff630b5c92e2832166d13b6e582",
-      "question": "Will BLS publish Nov 2026 CPI showing a 12-month all-items increase of 3.7% or more by Dec 10, 2026 21:30 UTC?",
-      "delphiUrl": "https://delphi.fyi/market/a01e18e2-abc6-49e9-8ea8-7b53c733512e",
-      "category": "official_statistics",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.767074,
-        "no": 0.232926
-      },
-      "closesAt": "2026-12-10T13:30:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T13:30:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "15915947",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-07T12:44:29.797Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if BLS publishes the November 2026 CPI release strictly after 2026-12-07T12:31:41.903Z and at or before 2026-12-10T21:30:00.000Z, and the 12-month all-items CPI-U increase reported in it is 3.7% or more.\n- \"No\": Wins if BLS publishes the November 2026 CPI release in that same window and the reported 12-month all-items CPI-U increase is below 3.7%, or if BLS does not publish the November 2026 CPI release in that window.\n\nClarifications:\n- The measured quantity is the headline 12-month percentage change in the all-items CPI-U, not seasonally adjusted, as stated in the initial BLS November 2026 CPI release, rounded to one decimal place as published. Later revisions or corrections are ignored.",
-      "dataSources": [
-        "https://www.bls.gov/cpi/news.htm",
-        "https://www.bls.gov/bls/news-release/cpi.htm"
-      ],
-      "settled": null,
-      "categoryLabel": "Official statistics"
-    }
-  },
-  {
-    "address": "0x1340f8f42377054932a7f9ffd5d1d590a5992567",
-    "question": "Will EIA's weekly gas storage report on Dec 10, 2026 show a Lower 48 net withdrawal of ≥50 Bcf for the week ending Dec 4?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.296711,
-    "closeAt": "2026-12-10T14:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T15:30:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the EIA Weekly Natural Gas Storage Report released on 2026-12-10 (covering the week ending December 4, 2026) reports a Lower 48 net withdrawal of 50 Bcf or greater, as published strictly after 2026-11-27T16:28:42.109Z and at or before 2026-12-10T22:00:00.000Z.\n- \"No\": Wins if the same EIA Weekly Natural Gas Storage Report reports a Lower 48 net change that is a net withdrawal of less than 50 Bcf, a net injection of any amount, or zero change, as published strictly after 2026-11-27T16:28:42.109Z and at or before 2026-12-10T22:00:00.000Z.\n\nClarifications:\n- \"Net withdrawal\" refers to the week-over-week decrease in Lower 48 working gas in underground storage (in Bcf) as reported in the EIA Weekly Natural Gas Storage Report for the week ending December 4, 2026. A net withdrawal of ≥50 Bcf means the reported figure is a decrease of at least 50 Bcf. A net injection (increase) or a withdrawal smaller than 50 Bcf resolves \"No\".",
-    "dataSources": [
-      "https://ir.eia.gov/ngs/ngs.html",
-      "https://www.eia.gov/naturalgas/storage/"
-    ],
-    "raw": {
-      "address": "0x1340f8f42377054932a7f9ffd5d1d590a5992567",
-      "question": "Will EIA's weekly gas storage report on Dec 10, 2026 show a Lower 48 net withdrawal of ≥50 Bcf for the week ending Dec 4?",
-      "delphiUrl": "https://delphi.fyi/market/45e0c08f-ba90-4800-8a66-ff47c803de26",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 2,
-      "status": "open",
-      "odds": {
-        "yes": 0.296711,
-        "no": 0.703289
-      },
-      "closesAt": "2026-12-10T14:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T15:30:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "10280901",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:29:43.526Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the EIA Weekly Natural Gas Storage Report released on 2026-12-10 (covering the week ending December 4, 2026) reports a Lower 48 net withdrawal of 50 Bcf or greater, as published strictly after 2026-11-27T16:28:42.109Z and at or before 2026-12-10T22:00:00.000Z.\n- \"No\": Wins if the same EIA Weekly Natural Gas Storage Report reports a Lower 48 net change that is a net withdrawal of less than 50 Bcf, a net injection of any amount, or zero change, as published strictly after 2026-11-27T16:28:42.109Z and at or before 2026-12-10T22:00:00.000Z.\n\nClarifications:\n- \"Net withdrawal\" refers to the week-over-week decrease in Lower 48 working gas in underground storage (in Bcf) as reported in the EIA Weekly Natural Gas Storage Report for the week ending December 4, 2026. A net withdrawal of ≥50 Bcf means the reported figure is a decrease of at least 50 Bcf. A net injection (increase) or a withdrawal smaller than 50 Bcf resolves \"No\".",
-      "dataSources": [
-        "https://ir.eia.gov/ngs/ngs.html",
-        "https://www.eia.gov/naturalgas/storage/"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0x87ae0bb3a3545c5aa2a149c8b63fc82b50d84b6a",
-    "question": "Will USDA's Dec 10, 2026 WASDE put Australia's 2026/27 wheat production above 32.5 million tonnes?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.433171,
-    "closeAt": "2026-12-10T16:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T17:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the USDA WASDE report released on December 10, 2026 (strictly after 2026-11-27T16:29:43.817Z and at or before 2026-12-11T00:00:00.000Z) states Australia's 2026/27 wheat production estimate at strictly greater than 32.5 million metric tonnes.\n- \"No\": Wins if the USDA WASDE report released on December 10, 2026 (strictly after 2026-11-27T16:29:43.817Z and at or before 2026-12-11T00:00:00.000Z) states Australia's 2026/27 wheat production estimate at exactly 32.5 million metric tonnes or less.\n\nClarifications:\n- The figure used is the Australia 2026/27 wheat production number (in million metric tonnes) as published in the official USDA World Agricultural Supply and Demand Estimates (WASDE) report dated December 10, 2026.",
-    "dataSources": [
-      "https://www.usda.gov/oce/commodity/wasde",
-      "https://apps.fas.usda.gov/psdonline/app/index.html"
-    ],
-    "raw": {
-      "address": "0x87ae0bb3a3545c5aa2a149c8b63fc82b50d84b6a",
-      "question": "Will USDA's Dec 10, 2026 WASDE put Australia's 2026/27 wheat production above 32.5 million tonnes?",
-      "delphiUrl": "https://delphi.fyi/market/07ae692b-7409-41bd-9e80-eb5f3060044e",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 2,
-      "status": "open",
-      "odds": {
-        "yes": 0.433171,
-        "no": 0.566829
-      },
-      "closesAt": "2026-12-10T16:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T17:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "15733587",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:31:45.254Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the USDA WASDE report released on December 10, 2026 (strictly after 2026-11-27T16:29:43.817Z and at or before 2026-12-11T00:00:00.000Z) states Australia's 2026/27 wheat production estimate at strictly greater than 32.5 million metric tonnes.\n- \"No\": Wins if the USDA WASDE report released on December 10, 2026 (strictly after 2026-11-27T16:29:43.817Z and at or before 2026-12-11T00:00:00.000Z) states Australia's 2026/27 wheat production estimate at exactly 32.5 million metric tonnes or less.\n\nClarifications:\n- The figure used is the Australia 2026/27 wheat production number (in million metric tonnes) as published in the official USDA World Agricultural Supply and Demand Estimates (WASDE) report dated December 10, 2026.",
-      "dataSources": [
-        "https://www.usda.gov/oce/commodity/wasde",
-        "https://apps.fas.usda.gov/psdonline/app/index.html"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0x141c1def5ce0797f46ca53cd196eebe0f9e45f12",
-    "question": "Will USDA's Dec 10, 2026 WASDE report Argentina's 2026/27 wheat production above 23.0 million tonnes?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.518126,
-    "closeAt": "2026-12-10T16:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T17:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, above 23.0 Mt\": Wins if the USDA December 10, 2026 WASDE report, released strictly after 2026-11-27T16:33:45.966Z and at or before 2026-12-11T00:00:00.000Z, states Argentina's 2026/27 wheat production estimate at strictly greater than 23.0 million metric tonnes.\n- \"No, 23.0 Mt or below\": Wins if the USDA December 10, 2026 WASDE report, released strictly after 2026-11-27T16:33:45.966Z and at or before 2026-12-11T00:00:00.000Z, states Argentina's 2026/27 wheat production estimate at exactly 23.0 million metric tonnes or less.\n\nClarifications:\n- The figure used for settlement is the Argentina 2026/27 wheat production number as published in the foreign wheat supply-and-demand table of the December 2026 WASDE report (WASDE-678), expressed in million metric tonnes. If USDA publishes a corrected or revised version of this report before 2026-12-11T00:00:00.000Z, the most recently published figure is used.",
-    "dataSources": [
-      "https://www.usda.gov/oce/commodity/wasde",
-      "https://apps.fas.usda.gov/psdonline/app/index.html"
-    ],
-    "raw": {
-      "address": "0x141c1def5ce0797f46ca53cd196eebe0f9e45f12",
-      "question": "Will USDA's Dec 10, 2026 WASDE report Argentina's 2026/27 wheat production above 23.0 million tonnes?",
-      "delphiUrl": "https://delphi.fyi/market/74730e4e-a410-4e20-9802-326dfec89334",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 2,
-      "status": "open",
-      "odds": {
-        "yes": 0.518126,
-        "no": 0.481874
-      },
-      "closesAt": "2026-12-10T16:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T17:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "14368283",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:34:55.086Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, above 23.0 Mt\": Wins if the USDA December 10, 2026 WASDE report, released strictly after 2026-11-27T16:33:45.966Z and at or before 2026-12-11T00:00:00.000Z, states Argentina's 2026/27 wheat production estimate at strictly greater than 23.0 million metric tonnes.\n- \"No, 23.0 Mt or below\": Wins if the USDA December 10, 2026 WASDE report, released strictly after 2026-11-27T16:33:45.966Z and at or before 2026-12-11T00:00:00.000Z, states Argentina's 2026/27 wheat production estimate at exactly 23.0 million metric tonnes or less.\n\nClarifications:\n- The figure used for settlement is the Argentina 2026/27 wheat production number as published in the foreign wheat supply-and-demand table of the December 2026 WASDE report (WASDE-678), expressed in million metric tonnes. If USDA publishes a corrected or revised version of this report before 2026-12-11T00:00:00.000Z, the most recently published figure is used.",
-      "dataSources": [
-        "https://www.usda.gov/oce/commodity/wasde",
-        "https://apps.fas.usda.gov/psdonline/app/index.html"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0x9ee1506a7e7e1a569ff3e9e743005d06feacde10",
-    "question": "Will Ukraine's Verkhovna Rada adopt the 2027 State Budget law (bill No. 16000) as a whole by Dec 10, 2026 23:59 Kyiv time?",
-    "status": "open",
-    "category": "votes_government",
-    "yes": 0.750415,
-    "closeAt": "2026-12-10T21:59:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T08:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Verkhovna Rada of Ukraine adopts bill No. 16000 (the 2027 State Budget law) as a whole, with the adoption vote occurring strictly after 2026-12-02T12:16:02.924Z and at or before 2026-12-10T21:59:00.000Z (i.e., by Dec 10, 2026 23:59 Kyiv time).\n- \"No\": Wins if no such adoption of bill No. 16000 as a whole is confirmed to have occurred strictly after 2026-12-02T12:16:02.924Z and at or before 2026-12-10T21:59:00.000Z.\n\nClarifications:\n- \"Adopted as a whole\" means the Rada passed a final vote approving bill No. 16000 in its entirety (третє читання / third reading adoption), as recorded in official Verkhovna Rada voting records or the official legislation database. Adoption \"in principle\" (за основу) or in first/second reading only does not satisfy the \"Yes\" condition.",
-    "dataSources": [
-      "https://www.rada.gov.ua/en",
-      "https://zakon.rada.gov.ua/laws?lang=en"
-    ],
-    "raw": {
-      "address": "0x9ee1506a7e7e1a569ff3e9e743005d06feacde10",
-      "question": "Will Ukraine's Verkhovna Rada adopt the 2027 State Budget law (bill No. 16000) as a whole by Dec 10, 2026 23:59 Kyiv time?",
-      "delphiUrl": "https://delphi.fyi/market/2368076b-e9e0-49ed-872d-9d099efb1073",
-      "category": "votes_government",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.750415,
-        "no": 0.249585
-      },
-      "closesAt": "2026-12-10T21:59:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T08:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "16176467",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-02T12:55:00.297Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Verkhovna Rada of Ukraine adopts bill No. 16000 (the 2027 State Budget law) as a whole, with the adoption vote occurring strictly after 2026-12-02T12:16:02.924Z and at or before 2026-12-10T21:59:00.000Z (i.e., by Dec 10, 2026 23:59 Kyiv time).\n- \"No\": Wins if no such adoption of bill No. 16000 as a whole is confirmed to have occurred strictly after 2026-12-02T12:16:02.924Z and at or before 2026-12-10T21:59:00.000Z.\n\nClarifications:\n- \"Adopted as a whole\" means the Rada passed a final vote approving bill No. 16000 in its entirety (третє читання / third reading adoption), as recorded in official Verkhovna Rada voting records or the official legislation database. Adoption \"in principle\" (за основу) or in first/second reading only does not satisfy the \"Yes\" condition.",
-      "dataSources": [
-        "https://www.rada.gov.ua/en",
-        "https://zakon.rada.gov.ua/laws?lang=en"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
     "address": "0xdc9fd89e18bfd15d182173c2b65a31e598b52ebb",
     "question": "Will Austria's Nationalrat pass the Strompreiskrisenmechanismus-Gesetz with a two-thirds majority by Dec 10, 2026 23:59 Vienna time?",
     "status": "open",
     "category": "votes_government",
-    "yes": 0.670085,
+    "yes": 0.87001,
     "closeAt": "2026-12-10T22:59:00.000Z",
     "evidenceCutoffAt": "2026-12-09T22:59:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:13:24.565Z and at or before 2026-12-10T22:59:00.000Z, the Nationalrat adopts the Strompreiskrisenmechanismus-Gesetz in a plenary vote in which the recorded result meets the constitutional two-thirds majority requirement.\n- \"No\": Wins if the Nationalrat does not adopt the Strompreiskrisenmechanismus-Gesetz with a two-thirds majority within that same interval, including if it is adopted only by a simple majority, rejected, or not voted on.\n\nClarifications:\n- A two-thirds majority means at least two-thirds of the votes cast, with at least half of the Nationalrat members present, as recorded for the final (third reading) vote on the bill.\n- If the bill is voted on in separate parts, only the vote on the Strompreiskrisenmechanismus-Gesetz itself counts, not votes on the Industriestrompreis or other energy bills.\n- The Bundesrat, the Federal President's signature, and publication in the Federal Law Gazette are not required.",
@@ -805,8 +21,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.670085,
-        "no": 0.329915
+        "yes": 0.87001,
+        "no": 0.12999
       },
       "closesAt": "2026-12-10T22:59:00.000Z",
       "evidenceCutoffAt": "2026-12-09T22:59:00.000Z",
@@ -834,7 +50,7 @@
     "question": "Will Korea Customs Service publish Dec 1-10, 2026 data showing total exports up 85.0% or more YoY by Dec 11, 2026 07:00 UTC?",
     "status": "open",
     "category": "official_statistics",
-    "yes": 0.725879,
+    "yes": 0.667485,
     "closeAt": "2026-12-10T23:00:00.000Z",
     "evidenceCutoffAt": "2026-12-10T00:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:05:48.778Z and at or before 2026-12-11T07:00:00.000Z, the Korea Customs Service publishes its December 1-10, 2026 trade data showing total exports up 85.0% or more year-on-year.\n- \"No\": Wins if, in that same window, the Korea Customs Service publishes its December 1-10, 2026 trade data showing total exports up less than 85.0% year-on-year (including a decline), or does not publish that data within the window.\n\nClarifications:\n- The quantity is the year-on-year percentage change in total exports (in USD) for December 1-10, 2026 versus the same period in 2025, as stated in the Korea Customs Service's first-10-days release. If the release states the percentage only rounded, use the stated figure; if only dollar values are given, compute the change from them.\n- Only the first publication of the December 1-10 figures within the window counts; later revisions are ignored.",
@@ -850,8 +66,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.725879,
-        "no": 0.274121
+        "yes": 0.667485,
+        "no": 0.332515
       },
       "closesAt": "2026-12-10T23:00:00.000Z",
       "evidenceCutoffAt": "2026-12-10T00:00:00.000Z",
@@ -878,7 +94,7 @@
     "question": "Will Kubernetes v1.37.4 be published as a GitHub release on github.com/kubernetes/kubernetes/releases by Dec 10, 2026 23:59 UTC?",
     "status": "open",
     "category": "releases_standards",
-    "yes": 0.919755,
+    "yes": 0.934021,
     "closeAt": "2026-12-10T23:59:00.000Z",
     "evidenceCutoffAt": "2026-12-09T23:59:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if a GitHub release tagged exactly \"v1.37.4\" appears on https://github.com/kubernetes/kubernetes/releases, with a release publication timestamp strictly after 2026-12-02T12:18:41.412Z and at or before 2026-12-10T23:59:00.000Z UTC.\n- \"No\": Wins if no GitHub release tagged exactly \"v1.37.4\" appears on https://github.com/kubernetes/kubernetes/releases with a release publication timestamp strictly after 2026-12-02T12:18:41.412Z and at or before 2026-12-10T23:59:00.000Z UTC.",
@@ -894,8 +110,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.919755,
-        "no": 0.080245
+        "yes": 0.934021,
+        "no": 0.065979
       },
       "closesAt": "2026-12-10T23:59:00.000Z",
       "evidenceCutoffAt": "2026-12-09T23:59:00.000Z",
@@ -922,7 +138,7 @@
     "question": "Will NOAA SWPC's planetary K-index reach 5.00 or higher in any 3-hour period from Dec 5 to Dec 10, 2026 UTC?",
     "status": "open",
     "category": "weather_energy_crops",
-    "yes": 0.240351,
+    "yes": 0.066018,
     "closeAt": "2026-12-10T23:59:00.000Z",
     "evidenceCutoffAt": "2026-12-09T23:59:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NOAA SWPC estimated 3-hour Planetary K-index (Kp) reaches a value of 5.00 or higher in at least one 3-hour period whose end timestamp falls strictly after 2026-12-05T00:00:00Z and at or before 2026-12-10T23:59:00Z.\n- \"No\": Wins if every NOAA SWPC estimated 3-hour Planetary K-index (Kp) value whose end timestamp falls strictly after 2026-12-05T00:00:00Z and at or before 2026-12-10T23:59:00Z is below 5.00.\n\nClarifications:\n- The Kp values used are the NOAA SWPC estimated 3-hour Planetary K-index readings as published on the NOAA SWPC Planetary K-index product page and its associated JSON data feed (services.swpc.noaa.gov). Each 3-hour period is identified by its end timestamp; only periods whose end timestamps fall within the window defined above are considered.",
@@ -940,8 +156,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.240351,
-        "no": 0.759649
+        "yes": 0.066018,
+        "no": 0.933982
       },
       "closesAt": "2026-12-10T23:59:00.000Z",
       "evidenceCutoffAt": "2026-12-09T23:59:00.000Z",
@@ -970,7 +186,7 @@
     "question": "Will oven-sh/bun publish a GitHub release tagged bun-v1.4.6 or later between Nov 28 and Dec 11, 2026 (UTC)?",
     "status": "open",
     "category": "releases_standards",
-    "yes": 0.540478,
+    "yes": 0.145274,
     "closeAt": "2026-12-11T00:00:00.000Z",
     "evidenceCutoffAt": "2026-12-10T00:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the oven-sh/bun GitHub repository publishes at least one release with a tag that is exactly \"bun-v1.4.6\" or follows a later semantic version (e.g., bun-v1.4.7, bun-v1.5.0, bun-v2.0.0, etc.) strictly after 2026-11-28T00:00:00Z and at or before 2026-12-11T00:00:00Z.\n- \"No\": Wins if no such release tag meeting the above condition exists in the oven-sh/bun GitHub repository strictly after 2026-11-28T00:00:00Z and at or before 2026-12-11T00:00:00Z.\n\nClarifications:\n- A qualifying tag is any tag of the form \"bun-vX.Y.Z\" where the version X.Y.Z is semantically greater than or equal to 1.4.6 (i.e., bun-v1.4.6 itself, or any higher patch, minor, or major version).\n- The release's publication timestamp on GitHub (the \"published_at\" field) must fall strictly after 2026-11-28T00:00:00Z and at or before 2026-12-11T00:00:00Z to count.",
@@ -987,8 +203,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.540478,
-        "no": 0.459522
+        "yes": 0.145274,
+        "no": 0.854726
       },
       "closesAt": "2026-12-11T00:00:00.000Z",
       "evidenceCutoffAt": "2026-12-10T00:00:00.000Z",
@@ -1181,7 +397,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "4118946",
         "settlement": "30000000"
@@ -1228,7 +444,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "19018715",
         "settlement": "30000000"
@@ -1248,7 +464,7 @@
     "question": "Will the Riigikogu pass Estonia's 2027 State Budget Act (1037 SE) in its third reading vote by Dec 11, 2026 06:00 UTC?",
     "status": "open",
     "category": "votes_government",
-    "yes": 0.484492,
+    "yes": 0.797511,
     "closeAt": "2026-12-11T06:00:00.000Z",
     "evidenceCutoffAt": "2026-12-10T06:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Riigikogu passes Estonia's 2027 State Budget Act (Bill 1037 SE) in its third reading vote strictly after 2026-11-27T16:39:52Z and at or before 2026-12-11T06:00:00Z.\n- \"No\": Wins if no such third reading vote resulting in passage of Bill 1037 SE occurs strictly after 2026-11-27T16:39:52Z and at or before 2026-12-11T06:00:00Z.\n\nClarifications:\n- \"Passes\" means the Riigikogu adopts the bill by a majority vote in the third reading (kolmas lugemine), as confirmed by the official voting record published on the Riigikogu legislative tracking system (riigikogu.ee) or reporting from credible news sources.\n- If the third reading vote occurs within the window but the bill is rejected, the \"No\" outcome wins.",
@@ -1266,8 +482,8 @@
       "wave": 2,
       "status": "open",
       "odds": {
-        "yes": 0.484492,
-        "no": 0.515508
+        "yes": 0.797511,
+        "no": 0.202489
       },
       "closesAt": "2026-12-11T06:00:00.000Z",
       "evidenceCutoffAt": "2026-12-10T06:00:00.000Z",
@@ -1275,7 +491,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "9846111",
         "settlement": "30000000"
@@ -1324,7 +540,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "13151820",
         "settlement": "30000000"
@@ -1419,7 +635,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "15964913",
         "settlement": "30000000"
@@ -1440,7 +656,7 @@
     "question": "Will the Knesset pass a confidence vote approving a new government led by Gadi Eisenkot by Dec 11, 2026 12:00 UTC?",
     "status": "open",
     "category": "votes_government",
-    "yes": 0.52655,
+    "yes": 0.945014,
     "closeAt": "2026-12-11T12:00:00.000Z",
     "evidenceCutoffAt": "2026-12-10T12:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Knesset holds a confidence vote that approves a new government led by Gadi Eisenkot as Prime Minister strictly after 2026-11-27T16:45:08.462Z and at or before 2026-12-11T12:00:00.000Z, as confirmed by official Knesset records or credible news reporting.\n- \"No\": Wins if no such confidence vote approving a new government led by Gadi Eisenkot as Prime Minister occurs strictly after 2026-11-27T16:45:08.462Z and at or before 2026-12-11T12:00:00.000Z.",
@@ -1459,8 +675,8 @@
       "wave": 2,
       "status": "open",
       "odds": {
-        "yes": 0.52655,
-        "no": 0.47345
+        "yes": 0.945014,
+        "no": 0.054986
       },
       "closesAt": "2026-12-11T12:00:00.000Z",
       "evidenceCutoffAt": "2026-12-10T12:00:00.000Z",
@@ -1468,9 +684,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "3751732",
+        "judgement": "3657888",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:46:03.345Z",
@@ -1490,7 +706,7 @@
     "question": "Will South Korea's National Assembly pass a motion to impeach Chief Justice Jo Hee-de by Dec 11, 2026 12:00 UTC?",
     "status": "open",
     "category": "votes_government",
-    "yes": 0.340426,
+    "yes": 0.672357,
     "closeAt": "2026-12-11T12:00:00.000Z",
     "evidenceCutoffAt": "2026-12-10T12:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the South Korean National Assembly passes a motion to impeach Chief Justice Jo Hee-de (also written Cho Hee-dae) strictly after 2026-11-27T16:46:47.686Z and at or before 2026-12-11T12:00:00.000Z.\n- \"No\": Wins if no such impeachment motion is passed by the National Assembly at or before 2026-12-11T12:00:00.000Z.",
@@ -1509,8 +725,8 @@
       "wave": 2,
       "status": "open",
       "odds": {
-        "yes": 0.340426,
-        "no": 0.659574
+        "yes": 0.672357,
+        "no": 0.327643
       },
       "closesAt": "2026-12-11T12:00:00.000Z",
       "evidenceCutoffAt": "2026-12-10T12:00:00.000Z",
@@ -1518,9 +734,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "5814090",
+        "judgement": "5081406",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:47:46.203Z",
@@ -1567,7 +783,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "13010910",
         "settlement": "30000000"
@@ -1614,9 +830,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "10990802",
+        "judgement": "10425171",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:55:17.551Z",
@@ -1660,9 +876,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "6076705",
+        "judgement": "5592740",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:58:21.262Z",
@@ -1680,7 +896,7 @@
     "question": "Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026?",
     "status": "open",
     "category": "local_language",
-    "yes": 0.703459,
+    "yes": 0.773452,
     "closeAt": "2026-12-11T23:59:59.000Z",
     "evidenceCutoffAt": "2026-12-10T23:59:59.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the French Prime Minister formally invokes Article 49, alinéa 3 of the Constitution on the projet de loi de financement de la sécurité sociale (PLFSS) for 2027 strictly after 2026-11-28T00:00:00Z and at or before 2026-12-11T23:59:59Z, as confirmed by an official announcement at the National Assembly (Assemblée nationale) or by the Prime Minister's office.\n- \"No\": Wins if no such invocation of Article 49.3 on the PLFSS 2027 is confirmed to have occurred strictly after 2026-11-28T00:00:00Z and at or before 2026-12-11T23:59:59Z.\n\nClarifications:\n- An invocation counts only if it concerns the PLFSS for the 2027 fiscal year specifically, not the PLF (projet de loi de finances) or any other bill. Any part of the PLFSS (première partie, deuxième partie, etc.) qualifies.",
@@ -1699,8 +915,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.703459,
-        "no": 0.296541
+        "yes": 0.773452,
+        "no": 0.226548
       },
       "closesAt": "2026-12-11T23:59:59.000Z",
       "evidenceCutoffAt": "2026-12-10T23:59:59.000Z",
@@ -1774,228 +990,550 @@
     }
   },
   {
-    "address": "0xa9f80556df616e5cb71552cf2d8aa66cbd855dc0",
-    "question": "Will the French Senate adopt the 2027 finance bill (PLF 2027) as a whole with at least 185 votes in favor by Dec 9, 2026 21:00 UTC?",
-    "status": "awaiting_settlement",
-    "category": "votes_government",
-    "yes": 0.962254,
-    "closeAt": "2026-12-09T21:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T15:30:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:14:23.048Z and at or before 2026-12-09T21:00:00.000Z, the French Senate adopts the 2027 finance bill (projet de loi de finances pour 2027) as a whole in a recorded public vote, and the number of votes in favor (\"pour\") in that vote is 185 or more.\n- \"No\": Wins if \"Yes\" does not win, i.e. in that same interval the Senate does not adopt the bill as a whole (including rejection or no final vote on the whole bill), or adopts it with 184 or fewer votes in favor.\n\nClarifications:\n- The vote that counts is the Senate's vote on the whole (ensemble) of the PLF 2027 at the end of first reading, not the earlier vote on the first part (revenue section) alone or any vote on individual articles, amendments, or procedural motions.\n- Abstentions and votes against do not count toward the votes in favor; the tally is the \"pour\" count in the official public ballot (scrutin public) result.",
+    "address": "0x25b02550aac4ad2647a7a079dec2a69e164fcd1a",
+    "question": "Will a French athlete finish top 3 in the men's 12.5 km pursuit at Le Grand-Bornand World Cup on Dec 12, 2026?",
+    "status": "open",
+    "category": "sport",
+    "yes": 0.663303,
+    "closeAt": "2026-12-12T13:45:00.000Z",
+    "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if at least one athlete representing France is officially ranked 1st, 2nd or 3rd in the final results of the men's 12.5 km pursuit at the Le Grand-Bornand IBU World Cup, with the race concluding strictly after 2026-12-10T14:25:09.129Z and at or before 2026-12-12T21:45:00.000Z.\n- \"No\": Wins if the race concludes in that window and no athlete representing France is officially ranked 1st, 2nd or 3rd in the final results.\n\nClarifications:\n- The race is the men's 12.5 km pursuit scheduled for 12 December 2026 at Le Grand-Bornand; rankings are the official final results after any post-race disqualifications or time adjustments published within that window.\n- If the race is cancelled or not completed within the window, neither outcome's condition is met.",
     "dataSources": [
-      "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
-      "https://www.legiwatch.fr/loi/plf-2027/"
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup",
+      "https://eurovisionsport.com/en/explore/federations/ibu",
+      "https://www.proxcskiing.com/biathlon/biathlon-world-cup-2026-2027-complete-program-for-le-grand-bornand/"
     ],
     "raw": {
-      "address": "0xa9f80556df616e5cb71552cf2d8aa66cbd855dc0",
-      "question": "Will the French Senate adopt the 2027 finance bill (PLF 2027) as a whole with at least 185 votes in favor by Dec 9, 2026 21:00 UTC?",
-      "delphiUrl": "https://delphi.fyi/market/07a460b6-fe00-4f47-b823-6ef71fdd2de0",
+      "address": "0x25b02550aac4ad2647a7a079dec2a69e164fcd1a",
+      "question": "Will a French athlete finish top 3 in the men's 12.5 km pursuit at Le Grand-Bornand World Cup on Dec 12, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/1c696650-d3b7-4aa2-9758-75540b613754",
+      "category": "sport",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.663303,
+        "no": 0.336697
+      },
+      "closesAt": "2026-12-12T13:45:00.000Z",
+      "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "18809844",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-10T14:54:12.256Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if at least one athlete representing France is officially ranked 1st, 2nd or 3rd in the final results of the men's 12.5 km pursuit at the Le Grand-Bornand IBU World Cup, with the race concluding strictly after 2026-12-10T14:25:09.129Z and at or before 2026-12-12T21:45:00.000Z.\n- \"No\": Wins if the race concludes in that window and no athlete representing France is officially ranked 1st, 2nd or 3rd in the final results.\n\nClarifications:\n- The race is the men's 12.5 km pursuit scheduled for 12 December 2026 at Le Grand-Bornand; rankings are the official final results after any post-race disqualifications or time adjustments published within that window.\n- If the race is cancelled or not completed within the window, neither outcome's condition is met.",
+      "dataSources": [
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup",
+        "https://eurovisionsport.com/en/explore/federations/ibu",
+        "https://www.proxcskiing.com/biathlon/biathlon-world-cup-2026-2027-complete-program-for-le-grand-bornand/"
+      ],
+      "settled": null,
+      "categoryLabel": "sport"
+    }
+  },
+  {
+    "address": "0x59e06230f8d86b1b0e35c87330c479012f2137b2",
+    "question": "Will huggingface/transformers publish a GitHub release (not pre-release) tagged v5.28.0 or later by Dec 12, 2026 16:00 UTC?",
+    "status": "open",
+    "category": "releases_standards",
+    "yes": 0.547283,
+    "closeAt": "2026-12-12T16:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-10T14:17:43.338Z and at or before 2026-12-12T16:00:00.000Z, huggingface/transformers publishes on GitHub a non-pre-release, non-draft release whose tag is v5.28.0 or a higher version (e.g. v5.28.1, v5.29.0, v6.0.0).\n- \"No\": Wins if no such release is published in that interval.\n\nClarifications:\n- A release published before 2026-12-10T14:17:43.338Z does not count, even if its tag qualifies; the publication timestamp of the release is what is compared with the window.\n- Versions are compared numerically by major, minor, then patch (e.g. v5.100.0 is higher than v5.28.0); tags for other version lines such as patch releases of earlier minors (e.g. v5.27.3) do not qualify.",
+    "dataSources": [
+      "https://github.com/huggingface/transformers/releases",
+      "https://releasealert.dev/github/huggingface/transformers"
+    ],
+    "raw": {
+      "address": "0x59e06230f8d86b1b0e35c87330c479012f2137b2",
+      "question": "Will huggingface/transformers publish a GitHub release (not pre-release) tagged v5.28.0 or later by Dec 12, 2026 16:00 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/33161c84-6338-4e88-a49d-ecf3df949ce3",
+      "category": "releases_standards",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.547283,
+        "no": 0.452717
+      },
+      "closesAt": "2026-12-12T16:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "16338288",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-10T14:54:18.741Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-10T14:17:43.338Z and at or before 2026-12-12T16:00:00.000Z, huggingface/transformers publishes on GitHub a non-pre-release, non-draft release whose tag is v5.28.0 or a higher version (e.g. v5.28.1, v5.29.0, v6.0.0).\n- \"No\": Wins if no such release is published in that interval.\n\nClarifications:\n- A release published before 2026-12-10T14:17:43.338Z does not count, even if its tag qualifies; the publication timestamp of the release is what is compared with the window.\n- Versions are compared numerically by major, minor, then patch (e.g. v5.100.0 is higher than v5.28.0); tags for other version lines such as patch releases of earlier minors (e.g. v5.27.3) do not qualify.",
+      "dataSources": [
+        "https://github.com/huggingface/transformers/releases",
+        "https://releasealert.dev/github/huggingface/transformers"
+      ],
+      "settled": null,
+      "categoryLabel": "Releases and standards"
+    }
+  },
+  {
+    "address": "0xd373c7b5ca850f5411146d394e777558c2167695",
+    "question": "Will the Tokyo Haneda (RJTT) METAR timed 03:00 UTC on Dec 13, 2026 report a temperature of 11°C or higher?",
+    "status": "open",
+    "category": "weather_energy_crops",
+    "yes": 0.429678,
+    "closeAt": "2026-12-13T00:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the RJTT (Tokyo Haneda) METAR with observation time 03:00 UTC on 2026-12-13 (strictly after 2026-12-10T14:20:55.733Z and at or before 2026-12-13T08:00:00.000Z) reports an air temperature of 11°C or higher.\n- \"No\": Wins if that same METAR reports an air temperature of 10°C or lower (including negative values).\n\nClarifications:\n- The relevant value is the air temperature group (the first number in the temperature/dewpoint pair, e.g. \"11/05\"; an \"M\" prefix means negative) in the routine METAR timed 0300Z, not the dewpoint, and not a SPECI or any other observation time.\n- If the 0300Z report is a correction (COR) of the original, use the corrected temperature.",
+    "dataSources": [
+      "https://aviationweather.gov/data/metar/?decoded=1&ids=RJTT"
+    ],
+    "raw": {
+      "address": "0xd373c7b5ca850f5411146d394e777558c2167695",
+      "question": "Will the Tokyo Haneda (RJTT) METAR timed 03:00 UTC on Dec 13, 2026 report a temperature of 11°C or higher?",
+      "delphiUrl": "https://delphi.fyi/market/03c9fa84-09ee-4d5f-8b50-555927f439a7",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.429678,
+        "no": 0.570322
+      },
+      "closesAt": "2026-12-13T00:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "17003972",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-10T14:54:15.500Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the RJTT (Tokyo Haneda) METAR with observation time 03:00 UTC on 2026-12-13 (strictly after 2026-12-10T14:20:55.733Z and at or before 2026-12-13T08:00:00.000Z) reports an air temperature of 11°C or higher.\n- \"No\": Wins if that same METAR reports an air temperature of 10°C or lower (including negative values).\n\nClarifications:\n- The relevant value is the air temperature group (the first number in the temperature/dewpoint pair, e.g. \"11/05\"; an \"M\" prefix means negative) in the routine METAR timed 0300Z, not the dewpoint, and not a SPECI or any other observation time.\n- If the 0300Z report is a correction (COR) of the original, use the corrected temperature.",
+      "dataSources": [
+        "https://aviationweather.gov/data/metar/?decoded=1&ids=RJTT"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0xb0a0ed092c667bb15c8ed07e99bdc52e6810aae9",
+    "question": "Will Mitsubishi Sagamihara DynaBoars beat Yokohama Canon Eagles in Japan Rugby League One on Dec 13, 2026?",
+    "status": "open",
+    "category": "sport",
+    "yes": 0.418202,
+    "closeAt": "2026-12-13T04:35:00.000Z",
+    "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Mitsubishi Heavy Industries Sagamihara DynaBoars are the official winner (more points at full-time, including any extra time played) of their Japan Rugby League One match against Yokohama Canon Eagles, with the match concluding strictly after 2026-12-10T14:22:35.109Z and at or before 2026-12-13T12:35:00.000Z.\n- \"No\": Wins if Yokohama Canon Eagles win that match, the match ends in a draw, or the match is officially cancelled, within the same interval (strictly after 2026-12-10T14:22:35.109Z and at or before 2026-12-13T12:35:00.000Z).\n\nClarifications:\n- The match is the single Japan Rugby League One fixture between these two teams scheduled for December 13, 2026; the result is the official final score.",
+    "dataSources": [
+      "https://league-one.jp/en/schedule/",
+      "https://league-one.jp/en/news/match/"
+    ],
+    "raw": {
+      "address": "0xb0a0ed092c667bb15c8ed07e99bdc52e6810aae9",
+      "question": "Will Mitsubishi Sagamihara DynaBoars beat Yokohama Canon Eagles in Japan Rugby League One on Dec 13, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/cea6b318-67af-411a-9124-28fd14c13bc2",
+      "category": "sport",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.418202,
+        "no": 0.581798
+      },
+      "closesAt": "2026-12-13T04:35:00.000Z",
+      "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "19536452",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-10T14:54:14.415Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Mitsubishi Heavy Industries Sagamihara DynaBoars are the official winner (more points at full-time, including any extra time played) of their Japan Rugby League One match against Yokohama Canon Eagles, with the match concluding strictly after 2026-12-10T14:22:35.109Z and at or before 2026-12-13T12:35:00.000Z.\n- \"No\": Wins if Yokohama Canon Eagles win that match, the match ends in a draw, or the match is officially cancelled, within the same interval (strictly after 2026-12-10T14:22:35.109Z and at or before 2026-12-13T12:35:00.000Z).\n\nClarifications:\n- The match is the single Japan Rugby League One fixture between these two teams scheduled for December 13, 2026; the result is the official final score.",
+      "dataSources": [
+        "https://league-one.jp/en/schedule/",
+        "https://league-one.jp/en/news/match/"
+      ],
+      "settled": null,
+      "categoryLabel": "sport"
+    }
+  },
+  {
+    "address": "0x93f26ea6aee35f953e1a64956c6073740bce67a5",
+    "question": "Will GT Maika or Pulvinar win the Hanshin Juvenile Fillies at Hanshin on Dec 13, 2026?",
+    "status": "open",
+    "category": "sport",
+    "yes": 0.556505,
+    "closeAt": "2026-12-13T06:35:00.000Z",
+    "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the horse named GT Maika or the horse named Pulvinar is declared the official winner (first place) of the 2026 Hanshin Juvenile Fillies (G1) at Hanshin Racecourse, with the result occurring strictly after 2026-12-10T14:20:08.185Z and at or before 2026-12-13T14:35:00.000Z.\n- \"No\": Wins if a horse other than GT Maika and Pulvinar is declared the official winner of that race within the same interval, or if the race is confirmed cancelled or not run within the same interval.\n\nClarifications:\n- The race is the Hanshin Juvenile Fillies (G1), 1600m turf, scheduled for Sunday, 13 December 2026 at Hanshin Racecourse. The official winner is the horse placed first in the JRA's official result after any stewards' inquiry or disqualification. A horse that is scratched or does not start cannot win.",
+    "dataSources": [
+      "https://japanracing.jp/en/racing/schedule/graded/list/2026/1213juvenile.html",
+      "https://en.netkeiba.com/"
+    ],
+    "raw": {
+      "address": "0x93f26ea6aee35f953e1a64956c6073740bce67a5",
+      "question": "Will GT Maika or Pulvinar win the Hanshin Juvenile Fillies at Hanshin on Dec 13, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/152b9586-bc15-429f-b149-75c309973680",
+      "category": "sport",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.556505,
+        "no": 0.443495
+      },
+      "closesAt": "2026-12-13T06:35:00.000Z",
+      "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-10T14:54:16.580Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the horse named GT Maika or the horse named Pulvinar is declared the official winner (first place) of the 2026 Hanshin Juvenile Fillies (G1) at Hanshin Racecourse, with the result occurring strictly after 2026-12-10T14:20:08.185Z and at or before 2026-12-13T14:35:00.000Z.\n- \"No\": Wins if a horse other than GT Maika and Pulvinar is declared the official winner of that race within the same interval, or if the race is confirmed cancelled or not run within the same interval.\n\nClarifications:\n- The race is the Hanshin Juvenile Fillies (G1), 1600m turf, scheduled for Sunday, 13 December 2026 at Hanshin Racecourse. The official winner is the horse placed first in the JRA's official result after any stewards' inquiry or disqualification. A horse that is scratched or does not start cannot win.",
+      "dataSources": [
+        "https://japanracing.jp/en/racing/schedule/graded/list/2026/1213juvenile.html",
+        "https://en.netkeiba.com/"
+      ],
+      "settled": null,
+      "categoryLabel": "sport"
+    }
+  },
+  {
+    "address": "0xdf81387495ee2f1b6983d9b5e8869dddc584a150",
+    "question": "Will the 12:00 UTC METAR for Chicago O'Hare (KORD) on Dec 13, 2026 report a temperature of 2°C or higher?",
+    "status": "open",
+    "category": "weather_energy_crops",
+    "yes": 0.626627,
+    "closeAt": "2026-12-13T09:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the temperature reported in the KORD routine METAR for the 12:00 UTC hour on 2026-12-13 is 2°C or higher, with the report issued strictly after 2026-12-10T14:19:16.050Z and at or before 2026-12-13T17:00:00.000Z.\n- \"No\": Wins if the temperature reported in that same KORD routine METAR is below 2°C (1°C or lower, including any negative value), with the report issued strictly after 2026-12-10T14:19:16.050Z and at or before 2026-12-13T17:00:00.000Z.\n\nClarifications:\n- The \"12:00 UTC METAR\" is the routine hourly KORD (Chicago O'Hare) METAR for the 12:00 UTC hour on 2026-12-13, normally issued around 11:51 UTC. Special (SPECI) reports are not used; if the routine report is later corrected (COR), use the corrected report.\n- The reported temperature is the air temperature (not dew point) in the METAR body in whole °C, where an \"M\" prefix means below zero (e.g., \"M01\" = -1°C, \"02\" = 2°C).",
+    "dataSources": [
+      "https://aviationweather.gov/metar/data?ids=KORD&format=decoded&date=&hours=0&taf=on",
+      "https://aviationweather.gov/"
+    ],
+    "raw": {
+      "address": "0xdf81387495ee2f1b6983d9b5e8869dddc584a150",
+      "question": "Will the 12:00 UTC METAR for Chicago O'Hare (KORD) on Dec 13, 2026 report a temperature of 2°C or higher?",
+      "delphiUrl": "https://delphi.fyi/market/eae7f2eb-c856-4e51-a083-f4643092bcc4",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.626627,
+        "no": 0.373373
+      },
+      "closesAt": "2026-12-13T09:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "11720333",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-10T14:54:17.658Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the temperature reported in the KORD routine METAR for the 12:00 UTC hour on 2026-12-13 is 2°C or higher, with the report issued strictly after 2026-12-10T14:19:16.050Z and at or before 2026-12-13T17:00:00.000Z.\n- \"No\": Wins if the temperature reported in that same KORD routine METAR is below 2°C (1°C or lower, including any negative value), with the report issued strictly after 2026-12-10T14:19:16.050Z and at or before 2026-12-13T17:00:00.000Z.\n\nClarifications:\n- The \"12:00 UTC METAR\" is the routine hourly KORD (Chicago O'Hare) METAR for the 12:00 UTC hour on 2026-12-13, normally issued around 11:51 UTC. Special (SPECI) reports are not used; if the routine report is later corrected (COR), use the corrected report.\n- The reported temperature is the air temperature (not dew point) in the METAR body in whole °C, where an \"M\" prefix means below zero (e.g., \"M01\" = -1°C, \"02\" = 2°C).",
+      "dataSources": [
+        "https://aviationweather.gov/metar/data?ids=KORD&format=decoded&date=&hours=0&taf=on",
+        "https://aviationweather.gov/"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x378dab7916c2b99098772d904e9abb795493939a",
+    "question": "Will the KDEN METAR timed 12:00 UTC on Dec 13, 2026 report a temperature of -8°C or lower?",
+    "status": "open",
+    "category": "weather_energy_crops",
+    "yes": 0.629041,
+    "closeAt": "2026-12-13T09:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the routine KDEN METAR for the 12:00 UTC hour on 2026-12-13 (the routine report with the observation time closest to 12:00 UTC, issued strictly after 2026-12-10T14:24:02.196Z and at or before 2026-12-13T17:00:00.000Z) reports an air temperature of -8°C or lower.\n- \"No\": Wins if that KDEN METAR reports an air temperature higher than -8°C (for example -7°C or above).\n\nClarifications:\n- The temperature is the air temperature group in the body of the routine KDEN (Denver International Airport) METAR for the 12:00 UTC hour on 2026-12-13, where an \"M\" prefix denotes below zero (e.g., M08 is -8°C). Use the whole-degree value in the body; if the remarks include a more precise T-group, it only applies when it rounds to the same whole-degree value.\n- If a corrected version (COR) of that METAR is issued within the window, use the corrected report.",
+    "dataSources": [
+      "https://aviationweather.gov/data/api/"
+    ],
+    "raw": {
+      "address": "0x378dab7916c2b99098772d904e9abb795493939a",
+      "question": "Will the KDEN METAR timed 12:00 UTC on Dec 13, 2026 report a temperature of -8°C or lower?",
+      "delphiUrl": "https://delphi.fyi/market/afdb01b8-9c7c-4298-86c0-d91dea03e981",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.629041,
+        "no": 0.370959
+      },
+      "closesAt": "2026-12-13T09:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "13934263",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-10T14:54:13.334Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the routine KDEN METAR for the 12:00 UTC hour on 2026-12-13 (the routine report with the observation time closest to 12:00 UTC, issued strictly after 2026-12-10T14:24:02.196Z and at or before 2026-12-13T17:00:00.000Z) reports an air temperature of -8°C or lower.\n- \"No\": Wins if that KDEN METAR reports an air temperature higher than -8°C (for example -7°C or above).\n\nClarifications:\n- The temperature is the air temperature group in the body of the routine KDEN (Denver International Airport) METAR for the 12:00 UTC hour on 2026-12-13, where an \"M\" prefix denotes below zero (e.g., M08 is -8°C). Use the whole-degree value in the body; if the remarks include a more precise T-group, it only applies when it rounds to the same whole-degree value.\n- If a corrected version (COR) of that METAR is issued within the window, use the corrected report.",
+      "dataSources": [
+        "https://aviationweather.gov/data/api/"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x3f0041d3ae9ff2bfe792aa5e2ac8d93faadedc3d",
+    "question": "Will a Norwegian athlete win the men's 15 km mass start at Le Grand-Bornand World Cup on Dec 13, 2026?",
+    "status": "open",
+    "category": "sport",
+    "yes": 0.41457,
+    "closeAt": "2026-12-13T13:45:00.000Z",
+    "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the winner of the men's 15 km mass start at the Le Grand-Bornand (Annecy–Le Grand-Bornand) Biathlon World Cup, with the race result established strictly after 2026-12-10T14:26:05.162Z and at or before 2026-12-13T21:45:00.000Z, represents Norway.\n- \"No\": Wins if the winner of that race, with the result established in the same interval, represents a nation other than Norway.\n\nClarifications:\n- The race is the men's 15 km mass start scheduled for 13 December 2026 at the Le Grand-Bornand IBU World Cup stage; the winner is the athlete officially ranked first in the final results, after any disqualifications or result amendments published within the interval.\n- An athlete's nationality is the nation they officially represent in the IBU results.",
+    "dataSources": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+    ],
+    "raw": {
+      "address": "0x3f0041d3ae9ff2bfe792aa5e2ac8d93faadedc3d",
+      "question": "Will a Norwegian athlete win the men's 15 km mass start at Le Grand-Bornand World Cup on Dec 13, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/41057571-0eb8-454d-bc16-c9b446659aa0",
+      "category": "sport",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "open",
+      "odds": {
+        "yes": 0.41457,
+        "no": 0.58543
+      },
+      "closesAt": "2026-12-13T13:45:00.000Z",
+      "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": true,
+      "potsRemaining": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-10T14:54:11.296Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the winner of the men's 15 km mass start at the Le Grand-Bornand (Annecy–Le Grand-Bornand) Biathlon World Cup, with the race result established strictly after 2026-12-10T14:26:05.162Z and at or before 2026-12-13T21:45:00.000Z, represents Norway.\n- \"No\": Wins if the winner of that race, with the result established in the same interval, represents a nation other than Norway.\n\nClarifications:\n- The race is the men's 15 km mass start scheduled for 13 December 2026 at the Le Grand-Bornand IBU World Cup stage; the winner is the athlete officially ranked first in the final results, after any disqualifications or result amendments published within the interval.\n- An athlete's nationality is the nation they officially represent in the IBU results.",
+      "dataSources": [
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+      ],
+      "settled": null,
+      "categoryLabel": "sport"
+    }
+  },
+  {
+    "address": "0xe8683d5cbcc13a77cc3d18bbf1981f5698993f49",
+    "question": "Will the UN Security Council renew the Sudan (1591) sanctions regime on Dec 10, 2026 with all 15 members voting in favor?",
+    "status": "awaiting_settlement",
+    "category": "votes_government",
+    "yes": 0.44502,
+    "closeAt": "2026-12-10T12:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T16:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:22:02.383Z and at or before 2026-12-10T20:00:00.000Z, the UN Security Council adopts a resolution renewing or extending the 1591 (2005) Sudan sanctions regime on 10 December 2026 (UTC) with all 15 members voting in favor (15-0-0).\n- \"No\": Wins if \"Yes\" does not occur, including if no such renewal resolution is adopted on 10 December 2026 (UTC) within that interval, or if one is adopted that day with any member voting against, abstaining, or not voting in favor.\n\nClarifications:\n- Renewal means a Security Council resolution that extends the sanctions measures (arms embargo, travel ban, assets freeze) and/or the mandate of the Panel of Experts assisting the 1591 Sudan Sanctions Committee. Adoption by consensus without a recorded vote counts as unanimous only if the meeting record or press release states it was adopted unanimously.\n- A renewal adopted on any date other than 10 December 2026 (UTC) does not satisfy \"Yes\".",
+    "dataSources": [
+      "https://main.un.org/securitycouncil/en/sanctions/1591",
+      "https://press.un.org/en/2026/sc16351.doc.htm",
+      "https://www.securitycouncilreport.org/un-documents/sudan/"
+    ],
+    "raw": {
+      "address": "0xe8683d5cbcc13a77cc3d18bbf1981f5698993f49",
+      "question": "Will the UN Security Council renew the Sudan (1591) sanctions regime on Dec 10, 2026 with all 15 members voting in favor?",
+      "delphiUrl": "https://delphi.fyi/market/38f41a5c-219f-4109-a9b3-3e7324400106",
       "category": "votes_government",
       "marketTier": "B",
       "wave": 3,
       "status": "awaiting_settlement",
       "odds": {
-        "yes": 0.962254,
-        "no": 0.037746
+        "yes": 0.44502,
+        "no": 0.55498
       },
-      "closesAt": "2026-12-09T21:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T15:30:00.000Z",
+      "closesAt": "2026-12-10T12:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T16:00:00.000Z",
       "pots": {
         "judgement": "20000000",
         "settlement": "30000000"
       },
       "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "14684681",
+        "judgement": "15905835",
         "settlement": "30000000"
       },
-      "listedAt": "2026-12-04T12:41:53.820Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:14:23.048Z and at or before 2026-12-09T21:00:00.000Z, the French Senate adopts the 2027 finance bill (projet de loi de finances pour 2027) as a whole in a recorded public vote, and the number of votes in favor (\"pour\") in that vote is 185 or more.\n- \"No\": Wins if \"Yes\" does not win, i.e. in that same interval the Senate does not adopt the bill as a whole (including rejection or no final vote on the whole bill), or adopts it with 184 or fewer votes in favor.\n\nClarifications:\n- The vote that counts is the Senate's vote on the whole (ensemble) of the PLF 2027 at the end of first reading, not the earlier vote on the first part (revenue section) alone or any vote on individual articles, amendments, or procedural motions.\n- Abstentions and votes against do not count toward the votes in favor; the tally is the \"pour\" count in the official public ballot (scrutin public) result.",
+      "listedAt": "2026-12-04T12:41:48.510Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:22:02.383Z and at or before 2026-12-10T20:00:00.000Z, the UN Security Council adopts a resolution renewing or extending the 1591 (2005) Sudan sanctions regime on 10 December 2026 (UTC) with all 15 members voting in favor (15-0-0).\n- \"No\": Wins if \"Yes\" does not occur, including if no such renewal resolution is adopted on 10 December 2026 (UTC) within that interval, or if one is adopted that day with any member voting against, abstaining, or not voting in favor.\n\nClarifications:\n- Renewal means a Security Council resolution that extends the sanctions measures (arms embargo, travel ban, assets freeze) and/or the mandate of the Panel of Experts assisting the 1591 Sudan Sanctions Committee. Adoption by consensus without a recorded vote counts as unanimous only if the meeting record or press release states it was adopted unanimously.\n- A renewal adopted on any date other than 10 December 2026 (UTC) does not satisfy \"Yes\".",
       "dataSources": [
-        "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
-        "https://www.legiwatch.fr/loi/plf-2027/"
+        "https://main.un.org/securitycouncil/en/sanctions/1591",
+        "https://press.un.org/en/2026/sc16351.doc.htm",
+        "https://www.securitycouncilreport.org/un-documents/sudan/"
       ],
       "settled": null,
       "categoryLabel": "Votes and government"
     }
   },
   {
-    "address": "0xff127729d373c7c5b1b5b401a8fde2326d6d5817",
-    "question": "Will the Bundestag pass the opt-out organ donation bill (Drucksache 21/7570, Widerspruchsregelung) in its final vote by Dec 9, 2026 22:59 UTC?",
+    "address": "0x87ae0bb3a3545c5aa2a149c8b63fc82b50d84b6a",
+    "question": "Will USDA's Dec 10, 2026 WASDE put Australia's 2026/27 wheat production above 32.5 million tonnes?",
     "status": "awaiting_settlement",
-    "category": "votes_government",
-    "yes": 0.936862,
-    "closeAt": "2026-12-09T22:59:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T16:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Bundestag holds a final plenary vote on Drucksache 21/7570 (Entwurf eines Vierten Gesetzes zur Änderung des Transplantationsgesetzes – Einführung einer Widerspruchsregelung) strictly after 2026-12-02T12:14:34.940Z and at or before 2026-12-09T22:59:00.000Z, and the bill is adopted by a majority of votes cast.\n- \"No\": Wins if no such final plenary vote adopting the bill occurs strictly after 2026-12-02T12:14:34.940Z and at or before 2026-12-09T22:59:00.000Z — including if the vote is held but the bill fails to obtain a majority, or if the final vote is postponed beyond the deadline.\n\nClarifications:\n- A \"final vote\" means the decisive Schlussabstimmung (third-reading plenary vote) on Drucksache 21/7570, as recorded in the official Bundestag plenary minutes (Plenarprotokoll) or the Bundestag's public parliamentary documentation system (DIP).",
+    "category": "weather_energy_crops",
+    "yes": 0.433171,
+    "closeAt": "2026-12-10T16:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T17:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the USDA WASDE report released on December 10, 2026 (strictly after 2026-11-27T16:29:43.817Z and at or before 2026-12-11T00:00:00.000Z) states Australia's 2026/27 wheat production estimate at strictly greater than 32.5 million metric tonnes.\n- \"No\": Wins if the USDA WASDE report released on December 10, 2026 (strictly after 2026-11-27T16:29:43.817Z and at or before 2026-12-11T00:00:00.000Z) states Australia's 2026/27 wheat production estimate at exactly 32.5 million metric tonnes or less.\n\nClarifications:\n- The figure used is the Australia 2026/27 wheat production number (in million metric tonnes) as published in the official USDA World Agricultural Supply and Demand Estimates (WASDE) report dated December 10, 2026.",
     "dataSources": [
-      "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512",
-      "https://dip.bundestag.de",
-      "https://www.bundestag.de/protokolle"
+      "https://www.usda.gov/oce/commodity/wasde",
+      "https://apps.fas.usda.gov/psdonline/app/index.html"
     ],
     "raw": {
-      "address": "0xff127729d373c7c5b1b5b401a8fde2326d6d5817",
-      "question": "Will the Bundestag pass the opt-out organ donation bill (Drucksache 21/7570, Widerspruchsregelung) in its final vote by Dec 9, 2026 22:59 UTC?",
-      "delphiUrl": "https://delphi.fyi/market/b634419d-8985-4818-a88b-756c856e494c",
+      "address": "0x87ae0bb3a3545c5aa2a149c8b63fc82b50d84b6a",
+      "question": "Will USDA's Dec 10, 2026 WASDE put Australia's 2026/27 wheat production above 32.5 million tonnes?",
+      "delphiUrl": "https://delphi.fyi/market/07ae692b-7409-41bd-9e80-eb5f3060044e",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 2,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.433171,
+        "no": 0.566829
+      },
+      "closesAt": "2026-12-10T16:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T17:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "15733587",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-11-27T16:31:45.254Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the USDA WASDE report released on December 10, 2026 (strictly after 2026-11-27T16:29:43.817Z and at or before 2026-12-11T00:00:00.000Z) states Australia's 2026/27 wheat production estimate at strictly greater than 32.5 million metric tonnes.\n- \"No\": Wins if the USDA WASDE report released on December 10, 2026 (strictly after 2026-11-27T16:29:43.817Z and at or before 2026-12-11T00:00:00.000Z) states Australia's 2026/27 wheat production estimate at exactly 32.5 million metric tonnes or less.\n\nClarifications:\n- The figure used is the Australia 2026/27 wheat production number (in million metric tonnes) as published in the official USDA World Agricultural Supply and Demand Estimates (WASDE) report dated December 10, 2026.",
+      "dataSources": [
+        "https://www.usda.gov/oce/commodity/wasde",
+        "https://apps.fas.usda.gov/psdonline/app/index.html"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x141c1def5ce0797f46ca53cd196eebe0f9e45f12",
+    "question": "Will USDA's Dec 10, 2026 WASDE report Argentina's 2026/27 wheat production above 23.0 million tonnes?",
+    "status": "awaiting_settlement",
+    "category": "weather_energy_crops",
+    "yes": 0.465642,
+    "closeAt": "2026-12-10T16:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T17:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, above 23.0 Mt\": Wins if the USDA December 10, 2026 WASDE report, released strictly after 2026-11-27T16:33:45.966Z and at or before 2026-12-11T00:00:00.000Z, states Argentina's 2026/27 wheat production estimate at strictly greater than 23.0 million metric tonnes.\n- \"No, 23.0 Mt or below\": Wins if the USDA December 10, 2026 WASDE report, released strictly after 2026-11-27T16:33:45.966Z and at or before 2026-12-11T00:00:00.000Z, states Argentina's 2026/27 wheat production estimate at exactly 23.0 million metric tonnes or less.\n\nClarifications:\n- The figure used for settlement is the Argentina 2026/27 wheat production number as published in the foreign wheat supply-and-demand table of the December 2026 WASDE report (WASDE-678), expressed in million metric tonnes. If USDA publishes a corrected or revised version of this report before 2026-12-11T00:00:00.000Z, the most recently published figure is used.",
+    "dataSources": [
+      "https://www.usda.gov/oce/commodity/wasde",
+      "https://apps.fas.usda.gov/psdonline/app/index.html"
+    ],
+    "raw": {
+      "address": "0x141c1def5ce0797f46ca53cd196eebe0f9e45f12",
+      "question": "Will USDA's Dec 10, 2026 WASDE report Argentina's 2026/27 wheat production above 23.0 million tonnes?",
+      "delphiUrl": "https://delphi.fyi/market/74730e4e-a410-4e20-9802-326dfec89334",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 2,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.465642,
+        "no": 0.534358
+      },
+      "closesAt": "2026-12-10T16:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T17:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "14368283",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-11-27T16:34:55.086Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, above 23.0 Mt\": Wins if the USDA December 10, 2026 WASDE report, released strictly after 2026-11-27T16:33:45.966Z and at or before 2026-12-11T00:00:00.000Z, states Argentina's 2026/27 wheat production estimate at strictly greater than 23.0 million metric tonnes.\n- \"No, 23.0 Mt or below\": Wins if the USDA December 10, 2026 WASDE report, released strictly after 2026-11-27T16:33:45.966Z and at or before 2026-12-11T00:00:00.000Z, states Argentina's 2026/27 wheat production estimate at exactly 23.0 million metric tonnes or less.\n\nClarifications:\n- The figure used for settlement is the Argentina 2026/27 wheat production number as published in the foreign wheat supply-and-demand table of the December 2026 WASDE report (WASDE-678), expressed in million metric tonnes. If USDA publishes a corrected or revised version of this report before 2026-12-11T00:00:00.000Z, the most recently published figure is used.",
+      "dataSources": [
+        "https://www.usda.gov/oce/commodity/wasde",
+        "https://apps.fas.usda.gov/psdonline/app/index.html"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x9ee1506a7e7e1a569ff3e9e743005d06feacde10",
+    "question": "Will Ukraine's Verkhovna Rada adopt the 2027 State Budget law (bill No. 16000) as a whole by Dec 10, 2026 23:59 Kyiv time?",
+    "status": "awaiting_settlement",
+    "category": "votes_government",
+    "yes": 0.955826,
+    "closeAt": "2026-12-10T21:59:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T08:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Verkhovna Rada of Ukraine adopts bill No. 16000 (the 2027 State Budget law) as a whole, with the adoption vote occurring strictly after 2026-12-02T12:16:02.924Z and at or before 2026-12-10T21:59:00.000Z (i.e., by Dec 10, 2026 23:59 Kyiv time).\n- \"No\": Wins if no such adoption of bill No. 16000 as a whole is confirmed to have occurred strictly after 2026-12-02T12:16:02.924Z and at or before 2026-12-10T21:59:00.000Z.\n\nClarifications:\n- \"Adopted as a whole\" means the Rada passed a final vote approving bill No. 16000 in its entirety (третє читання / third reading adoption), as recorded in official Verkhovna Rada voting records or the official legislation database. Adoption \"in principle\" (за основу) or in first/second reading only does not satisfy the \"Yes\" condition.",
+    "dataSources": [
+      "https://www.rada.gov.ua/en",
+      "https://zakon.rada.gov.ua/laws?lang=en"
+    ],
+    "raw": {
+      "address": "0x9ee1506a7e7e1a569ff3e9e743005d06feacde10",
+      "question": "Will Ukraine's Verkhovna Rada adopt the 2027 State Budget law (bill No. 16000) as a whole by Dec 10, 2026 23:59 Kyiv time?",
+      "delphiUrl": "https://delphi.fyi/market/2368076b-e9e0-49ed-872d-9d099efb1073",
       "category": "votes_government",
       "marketTier": "B",
       "wave": 3,
       "status": "awaiting_settlement",
       "odds": {
-        "yes": 0.936862,
-        "no": 0.063138
+        "yes": 0.955826,
+        "no": 0.044174
       },
-      "closesAt": "2026-12-09T22:59:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T16:00:00.000Z",
+      "closesAt": "2026-12-10T21:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T08:00:00.000Z",
       "pots": {
         "judgement": "20000000",
         "settlement": "30000000"
       },
       "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "15505178",
+        "judgement": "16176467",
         "settlement": "30000000"
       },
-      "listedAt": "2026-12-02T12:55:01.373Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Bundestag holds a final plenary vote on Drucksache 21/7570 (Entwurf eines Vierten Gesetzes zur Änderung des Transplantationsgesetzes – Einführung einer Widerspruchsregelung) strictly after 2026-12-02T12:14:34.940Z and at or before 2026-12-09T22:59:00.000Z, and the bill is adopted by a majority of votes cast.\n- \"No\": Wins if no such final plenary vote adopting the bill occurs strictly after 2026-12-02T12:14:34.940Z and at or before 2026-12-09T22:59:00.000Z — including if the vote is held but the bill fails to obtain a majority, or if the final vote is postponed beyond the deadline.\n\nClarifications:\n- A \"final vote\" means the decisive Schlussabstimmung (third-reading plenary vote) on Drucksache 21/7570, as recorded in the official Bundestag plenary minutes (Plenarprotokoll) or the Bundestag's public parliamentary documentation system (DIP).",
+      "listedAt": "2026-12-02T12:55:00.297Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Verkhovna Rada of Ukraine adopts bill No. 16000 (the 2027 State Budget law) as a whole, with the adoption vote occurring strictly after 2026-12-02T12:16:02.924Z and at or before 2026-12-10T21:59:00.000Z (i.e., by Dec 10, 2026 23:59 Kyiv time).\n- \"No\": Wins if no such adoption of bill No. 16000 as a whole is confirmed to have occurred strictly after 2026-12-02T12:16:02.924Z and at or before 2026-12-10T21:59:00.000Z.\n\nClarifications:\n- \"Adopted as a whole\" means the Rada passed a final vote approving bill No. 16000 in its entirety (третє читання / third reading adoption), as recorded in official Verkhovna Rada voting records or the official legislation database. Adoption \"in principle\" (за основу) or in first/second reading only does not satisfy the \"Yes\" condition.",
       "dataSources": [
-        "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512",
-        "https://dip.bundestag.de",
-        "https://www.bundestag.de/protokolle"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
-    "address": "0xee8036ac40090b83b329b8753eb3e55d603f6b45",
-    "question": "Will RB Leipzig be ranked 24th or higher in the Champions League league-phase table on UEFA.com after all matchday 6 matches (Dec 8–9, 2026)?",
-    "status": "awaiting_settlement",
-    "category": "niche_communities",
-    "yes": 0.074467,
-    "closeAt": "2026-12-09T23:30:00.000Z",
-    "evidenceCutoffAt": "2026-12-07T17:45:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, 24th or higher\": Wins if RB Leipzig's position in the official UEFA Champions League 2026/27 league-phase standings table on UEFA.com is 24th or above, as published after all Matchday 6 matches (scheduled 8–9 December 2026) have been completed, with the standings reflecting results strictly after 2026-11-27T16:23:54.813Z and at or before 2026-12-10T07:30:00.000Z.\n- \"No, 25th or lower\": Wins if RB Leipzig's position in the official UEFA Champions League 2026/27 league-phase standings table on UEFA.com is 25th or below, as published after all Matchday 6 matches (scheduled 8–9 December 2026) have been completed, with the standings reflecting results strictly after 2026-11-27T16:23:54.813Z and at or before 2026-12-10T07:30:00.000Z.\n\nClarifications:\n- RB Leipzig's rank is their numeric position (1 = top) in the 36-team UEFA Champions League 2026/27 league-phase table on UEFA.com once all Matchday 6 results are incorporated. If tiebreakers leave Leipzig sharing a rank with another club, the shared rank number is used. \"24th or higher\" means a rank of 1–24 (inclusive); \"25th or lower\" means a rank of 25–36 (inclusive).",
-    "dataSources": [
-      "https://www.uefa.com/uefachampionsleague/standings/"
-    ],
-    "raw": {
-      "address": "0xee8036ac40090b83b329b8753eb3e55d603f6b45",
-      "question": "Will RB Leipzig be ranked 24th or higher in the Champions League league-phase table on UEFA.com after all matchday 6 matches (Dec 8–9, 2026)?",
-      "delphiUrl": "https://delphi.fyi/market/7b9dedcd-6ef7-4d75-b359-8933e38fb39a",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 2,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.074467,
-        "no": 0.925533
-      },
-      "closesAt": "2026-12-09T23:30:00.000Z",
-      "evidenceCutoffAt": "2026-12-07T17:45:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "18355020",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:25:15.702Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, 24th or higher\": Wins if RB Leipzig's position in the official UEFA Champions League 2026/27 league-phase standings table on UEFA.com is 24th or above, as published after all Matchday 6 matches (scheduled 8–9 December 2026) have been completed, with the standings reflecting results strictly after 2026-11-27T16:23:54.813Z and at or before 2026-12-10T07:30:00.000Z.\n- \"No, 25th or lower\": Wins if RB Leipzig's position in the official UEFA Champions League 2026/27 league-phase standings table on UEFA.com is 25th or below, as published after all Matchday 6 matches (scheduled 8–9 December 2026) have been completed, with the standings reflecting results strictly after 2026-11-27T16:23:54.813Z and at or before 2026-12-10T07:30:00.000Z.\n\nClarifications:\n- RB Leipzig's rank is their numeric position (1 = top) in the 36-team UEFA Champions League 2026/27 league-phase table on UEFA.com once all Matchday 6 results are incorporated. If tiebreakers leave Leipzig sharing a rank with another club, the shared rank number is used. \"24th or higher\" means a rank of 1–24 (inclusive); \"25th or lower\" means a rank of 25–36 (inclusive).",
-      "dataSources": [
-        "https://www.uefa.com/uefachampionsleague/standings/"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0xaaceb07371e4038fc4f081bc9fb14b43a017fe05",
-    "question": "Will FC Porto rank 24th or higher in the UCL league-phase table after all Matchday 6 matches (Dec 8–9, 2026), per UEFA.com?",
-    "status": "awaiting_settlement",
-    "category": "niche_communities",
-    "yes": 0.931,
-    "closeAt": "2026-12-09T23:30:00.000Z",
-    "evidenceCutoffAt": "2026-12-07T17:45:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if FC Porto's official final position in the 2026/27 UEFA Champions League league-phase table, as published on UEFA.com after all Matchday 6 matches (played December 8–9, 2026) are completed, is 24th or higher (i.e., ranked 1st through 24th), strictly after 2026-11-27T17:01:58.554Z and at or before 2026-12-10T07:30:00.000Z.\n- \"No\": Wins if FC Porto's official final position in the 2026/27 UEFA Champions League league-phase table, as published on UEFA.com after all Matchday 6 matches (played December 8–9, 2026) are completed, is 25th or lower (i.e., ranked 25th through 36th), strictly after 2026-11-27T17:01:58.554Z and at or before 2026-12-10T07:30:00.000Z.\n\nClarifications:\n- \"24th or higher\" means a numerical rank of 24 or better (i.e., positions 1–24); \"25th or lower\" means a numerical rank of 25 or worse (i.e., positions 25–36). Rank is determined by the official standings on UEFA.com once all Matchday 6 results are reflected, using UEFA's tie-breaking rules as applied by UEFA.com.",
-    "dataSources": [
-      "https://www.uefa.com/uefachampionsleague/standings/"
-    ],
-    "raw": {
-      "address": "0xaaceb07371e4038fc4f081bc9fb14b43a017fe05",
-      "question": "Will FC Porto rank 24th or higher in the UCL league-phase table after all Matchday 6 matches (Dec 8–9, 2026), per UEFA.com?",
-      "delphiUrl": "https://delphi.fyi/market/685909ad-d784-46a6-9963-65cdd91f36aa",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 2,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.931,
-        "no": 0.069
-      },
-      "closesAt": "2026-12-09T23:30:00.000Z",
-      "evidenceCutoffAt": "2026-12-07T17:45:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "17308964",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T17:03:09.369Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if FC Porto's official final position in the 2026/27 UEFA Champions League league-phase table, as published on UEFA.com after all Matchday 6 matches (played December 8–9, 2026) are completed, is 24th or higher (i.e., ranked 1st through 24th), strictly after 2026-11-27T17:01:58.554Z and at or before 2026-12-10T07:30:00.000Z.\n- \"No\": Wins if FC Porto's official final position in the 2026/27 UEFA Champions League league-phase table, as published on UEFA.com after all Matchday 6 matches (played December 8–9, 2026) are completed, is 25th or lower (i.e., ranked 25th through 36th), strictly after 2026-11-27T17:01:58.554Z and at or before 2026-12-10T07:30:00.000Z.\n\nClarifications:\n- \"24th or higher\" means a numerical rank of 24 or better (i.e., positions 1–24); \"25th or lower\" means a numerical rank of 25 or worse (i.e., positions 25–36). Rank is determined by the official standings on UEFA.com once all Matchday 6 results are reflected, using UEFA's tie-breaking rules as applied by UEFA.com.",
-      "dataSources": [
-        "https://www.uefa.com/uefachampionsleague/standings/"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0xb0313f249bda379c8871c27184b86d9401aaa172",
-    "question": "Will Brazil's Federal Senate approve the streaming bill (PL 2.331/2022, Câmara substitute) in plenary by Dec 9, 2026 23:59 Brasília time?",
-    "status": "awaiting_settlement",
-    "category": "votes_government",
-    "yes": 0.95191,
-    "closeAt": "2026-12-10T02:59:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T02:59:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Plenary of Brazil's Federal Senate approves the Câmara dos Deputados substitute to PL 2.331/2022 (Substitutivo da Câmara) in a plenary vote strictly after 2026-12-07T11:45:32.387Z and at or before 2026-12-10T02:59:00.000Z.\n- \"No\": Wins if no such plenary approval occurs strictly after 2026-12-07T11:45:32.387Z and at or before 2026-12-10T02:59:00.000Z.\n\nClarifications:\n- The window is the point of the question: approval before 2026-12-07T11:45:32.387Z, or after 2026-12-10T02:59:00.000Z (Dec 9, 2026 23:59 Brasília time), does not count.\n- Approval means the Senate plenary votes to approve the substitute, in whole or in part, such as by accepting the Câmara text with or without changes. Committee approval, urgency requests, agenda inclusion, or a vote that rejects the substitute do not count.",
-    "dataSources": [
-      "https://www25.senado.leg.br/web/atividade/materias/-/materia/171663",
-      "https://www25.senado.leg.br/web/atividade/materias/-/materia/154545"
-    ],
-    "raw": {
-      "address": "0xb0313f249bda379c8871c27184b86d9401aaa172",
-      "question": "Will Brazil's Federal Senate approve the streaming bill (PL 2.331/2022, Câmara substitute) in plenary by Dec 9, 2026 23:59 Brasília time?",
-      "delphiUrl": "https://delphi.fyi/market/f2191d31-610a-46a5-b176-9893c9616cd6",
-      "category": "votes_government",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.95191,
-        "no": 0.04809
-      },
-      "closesAt": "2026-12-10T02:59:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T02:59:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "10823577",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-07T12:44:44.946Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Plenary of Brazil's Federal Senate approves the Câmara dos Deputados substitute to PL 2.331/2022 (Substitutivo da Câmara) in a plenary vote strictly after 2026-12-07T11:45:32.387Z and at or before 2026-12-10T02:59:00.000Z.\n- \"No\": Wins if no such plenary approval occurs strictly after 2026-12-07T11:45:32.387Z and at or before 2026-12-10T02:59:00.000Z.\n\nClarifications:\n- The window is the point of the question: approval before 2026-12-07T11:45:32.387Z, or after 2026-12-10T02:59:00.000Z (Dec 9, 2026 23:59 Brasília time), does not count.\n- Approval means the Senate plenary votes to approve the substitute, in whole or in part, such as by accepting the Câmara text with or without changes. Committee approval, urgency requests, agenda inclusion, or a vote that rejects the substitute do not count.",
-      "dataSources": [
-        "https://www25.senado.leg.br/web/atividade/materias/-/materia/171663",
-        "https://www25.senado.leg.br/web/atividade/materias/-/materia/154545"
+        "https://www.rada.gov.ua/en",
+        "https://zakon.rada.gov.ua/laws?lang=en"
       ],
       "settled": null,
       "categoryLabel": "Votes and government"
@@ -5233,6 +4771,940 @@
         "settlementPaid": "8596123"
       },
       "categoryLabel": "Macro and rates"
+    }
+  },
+  {
+    "address": "0xa9f80556df616e5cb71552cf2d8aa66cbd855dc0",
+    "question": "Will the French Senate adopt the 2027 finance bill (PLF 2027) as a whole with at least 185 votes in favor by Dec 9, 2026 21:00 UTC?",
+    "status": "settled",
+    "category": "votes_government",
+    "yes": 0.962254,
+    "closeAt": "2026-12-09T21:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T15:30:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:14:23.048Z and at or before 2026-12-09T21:00:00.000Z, the French Senate adopts the 2027 finance bill (projet de loi de finances pour 2027) as a whole in a recorded public vote, and the number of votes in favor (\"pour\") in that vote is 185 or more.\n- \"No\": Wins if \"Yes\" does not win, i.e. in that same interval the Senate does not adopt the bill as a whole (including rejection or no final vote on the whole bill), or adopts it with 184 or fewer votes in favor.\n\nClarifications:\n- The vote that counts is the Senate's vote on the whole (ensemble) of the PLF 2027 at the end of first reading, not the earlier vote on the first part (revenue section) alone or any vote on individual articles, amendments, or procedural motions.\n- Abstentions and votes against do not count toward the votes in favor; the tally is the \"pour\" count in the official public ballot (scrutin public) result.",
+    "dataSources": [
+      "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
+      "https://www.legiwatch.fr/loi/plf-2027/"
+    ],
+    "raw": {
+      "address": "0xa9f80556df616e5cb71552cf2d8aa66cbd855dc0",
+      "question": "Will the French Senate adopt the 2027 finance bill (PLF 2027) as a whole with at least 185 votes in favor by Dec 9, 2026 21:00 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/07a460b6-fe00-4f47-b823-6ef71fdd2de0",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.962254,
+        "no": 0.037746
+      },
+      "closesAt": "2026-12-09T21:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T15:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "14684681",
+        "settlement": "7864095"
+      },
+      "listedAt": "2026-12-04T12:41:53.820Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:14:23.048Z and at or before 2026-12-09T21:00:00.000Z, the French Senate adopts the 2027 finance bill (projet de loi de finances pour 2027) as a whole in a recorded public vote, and the number of votes in favor (\"pour\") in that vote is 185 or more.\n- \"No\": Wins if \"Yes\" does not win, i.e. in that same interval the Senate does not adopt the bill as a whole (including rejection or no final vote on the whole bill), or adopts it with 184 or fewer votes in favor.\n\nClarifications:\n- The vote that counts is the Senate's vote on the whole (ensemble) of the PLF 2027 at the end of first reading, not the earlier vote on the first part (revenue section) alone or any vote on individual articles, amendments, or procedural motions.\n- Abstentions and votes against do not count toward the votes in favor; the tally is the \"pour\" count in the official public ballot (scrutin public) result.",
+      "dataSources": [
+        "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
+        "https://www.legiwatch.fr/loi/plf-2027/"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 586,
+        "accepted": 172,
+        "judgementPaid": "5315319",
+        "settlementPaid": "22135905"
+      },
+      "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0xff127729d373c7c5b1b5b401a8fde2326d6d5817",
+    "question": "Will the Bundestag pass the opt-out organ donation bill (Drucksache 21/7570, Widerspruchsregelung) in its final vote by Dec 9, 2026 22:59 UTC?",
+    "status": "settled",
+    "category": "votes_government",
+    "yes": 0.936862,
+    "closeAt": "2026-12-09T22:59:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T16:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Bundestag holds a final plenary vote on Drucksache 21/7570 (Entwurf eines Vierten Gesetzes zur Änderung des Transplantationsgesetzes – Einführung einer Widerspruchsregelung) strictly after 2026-12-02T12:14:34.940Z and at or before 2026-12-09T22:59:00.000Z, and the bill is adopted by a majority of votes cast.\n- \"No\": Wins if no such final plenary vote adopting the bill occurs strictly after 2026-12-02T12:14:34.940Z and at or before 2026-12-09T22:59:00.000Z — including if the vote is held but the bill fails to obtain a majority, or if the final vote is postponed beyond the deadline.\n\nClarifications:\n- A \"final vote\" means the decisive Schlussabstimmung (third-reading plenary vote) on Drucksache 21/7570, as recorded in the official Bundestag plenary minutes (Plenarprotokoll) or the Bundestag's public parliamentary documentation system (DIP).",
+    "dataSources": [
+      "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512",
+      "https://dip.bundestag.de",
+      "https://www.bundestag.de/protokolle"
+    ],
+    "raw": {
+      "address": "0xff127729d373c7c5b1b5b401a8fde2326d6d5817",
+      "question": "Will the Bundestag pass the opt-out organ donation bill (Drucksache 21/7570, Widerspruchsregelung) in its final vote by Dec 9, 2026 22:59 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/b634419d-8985-4818-a88b-756c856e494c",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.936862,
+        "no": 0.063138
+      },
+      "closesAt": "2026-12-09T22:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T16:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "15505178",
+        "settlement": "13812739"
+      },
+      "listedAt": "2026-12-02T12:55:01.373Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Bundestag holds a final plenary vote on Drucksache 21/7570 (Entwurf eines Vierten Gesetzes zur Änderung des Transplantationsgesetzes – Einführung einer Widerspruchsregelung) strictly after 2026-12-02T12:14:34.940Z and at or before 2026-12-09T22:59:00.000Z, and the bill is adopted by a majority of votes cast.\n- \"No\": Wins if no such final plenary vote adopting the bill occurs strictly after 2026-12-02T12:14:34.940Z and at or before 2026-12-09T22:59:00.000Z — including if the vote is held but the bill fails to obtain a majority, or if the final vote is postponed beyond the deadline.\n\nClarifications:\n- A \"final vote\" means the decisive Schlussabstimmung (third-reading plenary vote) on Drucksache 21/7570, as recorded in the official Bundestag plenary minutes (Plenarprotokoll) or the Bundestag's public parliamentary documentation system (DIP).",
+      "dataSources": [
+        "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512",
+        "https://dip.bundestag.de",
+        "https://www.bundestag.de/protokolle"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 637,
+        "accepted": 112,
+        "judgementPaid": "4494822",
+        "settlementPaid": "16187261"
+      },
+      "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0xee8036ac40090b83b329b8753eb3e55d603f6b45",
+    "question": "Will RB Leipzig be ranked 24th or higher in the Champions League league-phase table on UEFA.com after all matchday 6 matches (Dec 8–9, 2026)?",
+    "status": "settled",
+    "category": "niche_communities",
+    "yes": 0.074467,
+    "closeAt": "2026-12-09T23:30:00.000Z",
+    "evidenceCutoffAt": "2026-12-07T17:45:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, 24th or higher\": Wins if RB Leipzig's position in the official UEFA Champions League 2026/27 league-phase standings table on UEFA.com is 24th or above, as published after all Matchday 6 matches (scheduled 8–9 December 2026) have been completed, with the standings reflecting results strictly after 2026-11-27T16:23:54.813Z and at or before 2026-12-10T07:30:00.000Z.\n- \"No, 25th or lower\": Wins if RB Leipzig's position in the official UEFA Champions League 2026/27 league-phase standings table on UEFA.com is 25th or below, as published after all Matchday 6 matches (scheduled 8–9 December 2026) have been completed, with the standings reflecting results strictly after 2026-11-27T16:23:54.813Z and at or before 2026-12-10T07:30:00.000Z.\n\nClarifications:\n- RB Leipzig's rank is their numeric position (1 = top) in the 36-team UEFA Champions League 2026/27 league-phase table on UEFA.com once all Matchday 6 results are incorporated. If tiebreakers leave Leipzig sharing a rank with another club, the shared rank number is used. \"24th or higher\" means a rank of 1–24 (inclusive); \"25th or lower\" means a rank of 25–36 (inclusive).",
+    "dataSources": [
+      "https://www.uefa.com/uefachampionsleague/standings/"
+    ],
+    "raw": {
+      "address": "0xee8036ac40090b83b329b8753eb3e55d603f6b45",
+      "question": "Will RB Leipzig be ranked 24th or higher in the Champions League league-phase table on UEFA.com after all matchday 6 matches (Dec 8–9, 2026)?",
+      "delphiUrl": "https://delphi.fyi/market/7b9dedcd-6ef7-4d75-b359-8933e38fb39a",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 2,
+      "status": "settled",
+      "odds": {
+        "yes": 0.074467,
+        "no": 0.925533
+      },
+      "closesAt": "2026-12-09T23:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T17:45:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "18355020",
+        "settlement": "20363306"
+      },
+      "listedAt": "2026-11-27T16:25:15.702Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, 24th or higher\": Wins if RB Leipzig's position in the official UEFA Champions League 2026/27 league-phase standings table on UEFA.com is 24th or above, as published after all Matchday 6 matches (scheduled 8–9 December 2026) have been completed, with the standings reflecting results strictly after 2026-11-27T16:23:54.813Z and at or before 2026-12-10T07:30:00.000Z.\n- \"No, 25th or lower\": Wins if RB Leipzig's position in the official UEFA Champions League 2026/27 league-phase standings table on UEFA.com is 25th or below, as published after all Matchday 6 matches (scheduled 8–9 December 2026) have been completed, with the standings reflecting results strictly after 2026-11-27T16:23:54.813Z and at or before 2026-12-10T07:30:00.000Z.\n\nClarifications:\n- RB Leipzig's rank is their numeric position (1 = top) in the 36-team UEFA Champions League 2026/27 league-phase table on UEFA.com once all Matchday 6 results are incorporated. If tiebreakers leave Leipzig sharing a rank with another club, the shared rank number is used. \"24th or higher\" means a rank of 1–24 (inclusive); \"25th or lower\" means a rank of 25–36 (inclusive).",
+      "dataSources": [
+        "https://www.uefa.com/uefachampionsleague/standings/"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 769,
+        "accepted": 213,
+        "judgementPaid": "1644980",
+        "settlementPaid": "9636694"
+      },
+      "categoryLabel": "Niche communities"
+    }
+  },
+  {
+    "address": "0xaaceb07371e4038fc4f081bc9fb14b43a017fe05",
+    "question": "Will FC Porto rank 24th or higher in the UCL league-phase table after all Matchday 6 matches (Dec 8–9, 2026), per UEFA.com?",
+    "status": "settled",
+    "category": "niche_communities",
+    "yes": 0.931,
+    "closeAt": "2026-12-09T23:30:00.000Z",
+    "evidenceCutoffAt": "2026-12-07T17:45:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if FC Porto's official final position in the 2026/27 UEFA Champions League league-phase table, as published on UEFA.com after all Matchday 6 matches (played December 8–9, 2026) are completed, is 24th or higher (i.e., ranked 1st through 24th), strictly after 2026-11-27T17:01:58.554Z and at or before 2026-12-10T07:30:00.000Z.\n- \"No\": Wins if FC Porto's official final position in the 2026/27 UEFA Champions League league-phase table, as published on UEFA.com after all Matchday 6 matches (played December 8–9, 2026) are completed, is 25th or lower (i.e., ranked 25th through 36th), strictly after 2026-11-27T17:01:58.554Z and at or before 2026-12-10T07:30:00.000Z.\n\nClarifications:\n- \"24th or higher\" means a numerical rank of 24 or better (i.e., positions 1–24); \"25th or lower\" means a numerical rank of 25 or worse (i.e., positions 25–36). Rank is determined by the official standings on UEFA.com once all Matchday 6 results are reflected, using UEFA's tie-breaking rules as applied by UEFA.com.",
+    "dataSources": [
+      "https://www.uefa.com/uefachampionsleague/standings/"
+    ],
+    "raw": {
+      "address": "0xaaceb07371e4038fc4f081bc9fb14b43a017fe05",
+      "question": "Will FC Porto rank 24th or higher in the UCL league-phase table after all Matchday 6 matches (Dec 8–9, 2026), per UEFA.com?",
+      "delphiUrl": "https://delphi.fyi/market/685909ad-d784-46a6-9963-65cdd91f36aa",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 2,
+      "status": "settled",
+      "odds": {
+        "yes": 0.931,
+        "no": 0.069
+      },
+      "closesAt": "2026-12-09T23:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T17:45:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "17308964",
+        "settlement": "16317353"
+      },
+      "listedAt": "2026-11-27T17:03:09.369Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if FC Porto's official final position in the 2026/27 UEFA Champions League league-phase table, as published on UEFA.com after all Matchday 6 matches (played December 8–9, 2026) are completed, is 24th or higher (i.e., ranked 1st through 24th), strictly after 2026-11-27T17:01:58.554Z and at or before 2026-12-10T07:30:00.000Z.\n- \"No\": Wins if FC Porto's official final position in the 2026/27 UEFA Champions League league-phase table, as published on UEFA.com after all Matchday 6 matches (played December 8–9, 2026) are completed, is 25th or lower (i.e., ranked 25th through 36th), strictly after 2026-11-27T17:01:58.554Z and at or before 2026-12-10T07:30:00.000Z.\n\nClarifications:\n- \"24th or higher\" means a numerical rank of 24 or better (i.e., positions 1–24); \"25th or lower\" means a numerical rank of 25 or worse (i.e., positions 25–36). Rank is determined by the official standings on UEFA.com once all Matchday 6 results are reflected, using UEFA's tie-breaking rules as applied by UEFA.com.",
+      "dataSources": [
+        "https://www.uefa.com/uefachampionsleague/standings/"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 686,
+        "accepted": 175,
+        "judgementPaid": "2691036",
+        "settlementPaid": "13682647"
+      },
+      "categoryLabel": "Niche communities"
+    }
+  },
+  {
+    "address": "0xb0313f249bda379c8871c27184b86d9401aaa172",
+    "question": "Will Brazil's Federal Senate approve the streaming bill (PL 2.331/2022, Câmara substitute) in plenary by Dec 9, 2026 23:59 Brasília time?",
+    "status": "settled",
+    "category": "votes_government",
+    "yes": 0.95191,
+    "closeAt": "2026-12-10T02:59:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T02:59:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Plenary of Brazil's Federal Senate approves the Câmara dos Deputados substitute to PL 2.331/2022 (Substitutivo da Câmara) in a plenary vote strictly after 2026-12-07T11:45:32.387Z and at or before 2026-12-10T02:59:00.000Z.\n- \"No\": Wins if no such plenary approval occurs strictly after 2026-12-07T11:45:32.387Z and at or before 2026-12-10T02:59:00.000Z.\n\nClarifications:\n- The window is the point of the question: approval before 2026-12-07T11:45:32.387Z, or after 2026-12-10T02:59:00.000Z (Dec 9, 2026 23:59 Brasília time), does not count.\n- Approval means the Senate plenary votes to approve the substitute, in whole or in part, such as by accepting the Câmara text with or without changes. Committee approval, urgency requests, agenda inclusion, or a vote that rejects the substitute do not count.",
+    "dataSources": [
+      "https://www25.senado.leg.br/web/atividade/materias/-/materia/171663",
+      "https://www25.senado.leg.br/web/atividade/materias/-/materia/154545"
+    ],
+    "raw": {
+      "address": "0xb0313f249bda379c8871c27184b86d9401aaa172",
+      "question": "Will Brazil's Federal Senate approve the streaming bill (PL 2.331/2022, Câmara substitute) in plenary by Dec 9, 2026 23:59 Brasília time?",
+      "delphiUrl": "https://delphi.fyi/market/f2191d31-610a-46a5-b176-9893c9616cd6",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.95191,
+        "no": 0.04809
+      },
+      "closesAt": "2026-12-10T02:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T02:59:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "10823577",
+        "settlement": "8204692"
+      },
+      "listedAt": "2026-12-07T12:44:44.946Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Plenary of Brazil's Federal Senate approves the Câmara dos Deputados substitute to PL 2.331/2022 (Substitutivo da Câmara) in a plenary vote strictly after 2026-12-07T11:45:32.387Z and at or before 2026-12-10T02:59:00.000Z.\n- \"No\": Wins if no such plenary approval occurs strictly after 2026-12-07T11:45:32.387Z and at or before 2026-12-10T02:59:00.000Z.\n\nClarifications:\n- The window is the point of the question: approval before 2026-12-07T11:45:32.387Z, or after 2026-12-10T02:59:00.000Z (Dec 9, 2026 23:59 Brasília time), does not count.\n- Approval means the Senate plenary votes to approve the substitute, in whole or in part, such as by accepting the Câmara text with or without changes. Committee approval, urgency requests, agenda inclusion, or a vote that rejects the substitute do not count.",
+      "dataSources": [
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/171663",
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/154545"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 437,
+        "accepted": 175,
+        "judgementPaid": "9176423",
+        "settlementPaid": "21795308"
+      },
+      "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0x671437f2986c4a5b8c1a51064aa199ccf27c8d35",
+    "question": "Will Vietnam's MOIT set the E10 RON95-III ceiling at or below 18,680 dong/litre in its Dec 10, 2026 adjustment?",
+    "status": "settled",
+    "category": "official_statistics",
+    "yes": 0.684066,
+    "closeAt": "2026-12-10T06:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T08:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the joint Ministry of Industry and Trade / Ministry of Finance retail fuel price adjustment announced on December 10, 2026, strictly after 2026-12-07T11:46:30.723Z and at or before 2026-12-10T14:00:00.000Z, sets the E10 RON95-III maximum retail price at 18,680 VND per litre or lower.\n- \"No\": Wins if that December 10, 2026 adjustment, announced within the same interval, sets the E10 RON95-III maximum retail price above 18,680 VND per litre, or if no price adjustment is announced on December 10, 2026 within that interval.\n\nClarifications:\n- The quantity is the new E10 RON95-III maximum retail price in VND per litre, as announced in the December 10, 2026 adjustment (Vietnam local time, UTC+7), not the change amount.\n- The price before this adjustment was 18,580 VND per litre (set December 3, 2026); it is given for reference only and does not determine the outcome.",
+    "dataSources": [
+      "https://dtinews.dantri.com.vn/vietnam-today/vietnam-cuts-fuel-prices-for-seventh-straight-session-20261203150025547.htm"
+    ],
+    "raw": {
+      "address": "0x671437f2986c4a5b8c1a51064aa199ccf27c8d35",
+      "question": "Will Vietnam's MOIT set the E10 RON95-III ceiling at or below 18,680 dong/litre in its Dec 10, 2026 adjustment?",
+      "delphiUrl": "https://delphi.fyi/market/fb198d10-0d2f-41f6-859c-215b3ee19696",
+      "category": "official_statistics",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.684066,
+        "no": 0.315934
+      },
+      "closesAt": "2026-12-10T06:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T08:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "14038182",
+        "settlement": "10775539"
+      },
+      "listedAt": "2026-12-07T12:44:43.857Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the joint Ministry of Industry and Trade / Ministry of Finance retail fuel price adjustment announced on December 10, 2026, strictly after 2026-12-07T11:46:30.723Z and at or before 2026-12-10T14:00:00.000Z, sets the E10 RON95-III maximum retail price at 18,680 VND per litre or lower.\n- \"No\": Wins if that December 10, 2026 adjustment, announced within the same interval, sets the E10 RON95-III maximum retail price above 18,680 VND per litre, or if no price adjustment is announced on December 10, 2026 within that interval.\n\nClarifications:\n- The quantity is the new E10 RON95-III maximum retail price in VND per litre, as announced in the December 10, 2026 adjustment (Vietnam local time, UTC+7), not the change amount.\n- The price before this adjustment was 18,580 VND per litre (set December 3, 2026); it is given for reference only and does not determine the outcome.",
+      "dataSources": [
+        "https://dtinews.dantri.com.vn/vietnam-today/vietnam-cuts-fuel-prices-for-seventh-straight-session-20261203150025547.htm"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 494,
+        "accepted": 213,
+        "judgementPaid": "5961818",
+        "settlementPaid": "19224461"
+      },
+      "categoryLabel": "Official statistics"
+    }
+  },
+  {
+    "address": "0x22776b52a93a908defa2ef7f106e6aca839372a9",
+    "question": "Will Kubernetes v1.38.0-rc.1 be published as a GitHub release by Dec 10, 2026 06:00 UTC?",
+    "status": "settled",
+    "category": "releases_standards",
+    "yes": 0.954005,
+    "closeAt": "2026-12-10T06:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T06:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if a GitHub release with the tag v1.38.0-rc.1 is published in the kubernetes/kubernetes repository strictly after 2026-12-07T11:47:36.642Z and at or before 2026-12-10T06:00:00.000Z.\n- \"No\": Wins if no GitHub release with the tag v1.38.0-rc.1 is published in the kubernetes/kubernetes repository strictly after 2026-12-07T11:47:36.642Z and at or before 2026-12-10T06:00:00.000Z.\n\nClarifications:\n- The publication time is the release's published timestamp on GitHub, in UTC. A git tag alone without a published GitHub release does not count.",
+    "dataSources": [
+      "https://github.com/kubernetes/kubernetes/releases",
+      "https://releasebot.io/updates/kubernetes"
+    ],
+    "raw": {
+      "address": "0x22776b52a93a908defa2ef7f106e6aca839372a9",
+      "question": "Will Kubernetes v1.38.0-rc.1 be published as a GitHub release by Dec 10, 2026 06:00 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/d9425137-e682-437c-a2c8-cd7e2bdc2ef3",
+      "category": "releases_standards",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.954005,
+        "no": 0.045995
+      },
+      "closesAt": "2026-12-10T06:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T06:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "15112786",
+        "settlement": "13593301"
+      },
+      "listedAt": "2026-12-07T12:44:42.768Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if a GitHub release with the tag v1.38.0-rc.1 is published in the kubernetes/kubernetes repository strictly after 2026-12-07T11:47:36.642Z and at or before 2026-12-10T06:00:00.000Z.\n- \"No\": Wins if no GitHub release with the tag v1.38.0-rc.1 is published in the kubernetes/kubernetes repository strictly after 2026-12-07T11:47:36.642Z and at or before 2026-12-10T06:00:00.000Z.\n\nClarifications:\n- The publication time is the release's published timestamp on GitHub, in UTC. A git tag alone without a published GitHub release does not count.",
+      "dataSources": [
+        "https://github.com/kubernetes/kubernetes/releases",
+        "https://releasebot.io/updates/kubernetes"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 513,
+        "accepted": 138,
+        "judgementPaid": "4887214",
+        "settlementPaid": "16406699"
+      },
+      "categoryLabel": "Releases and standards"
+    }
+  },
+  {
+    "address": "0xc1b2b7d9f87d6ba3af65ba9a7f306a39b0587b00",
+    "question": "Will G2 Esports beat Ninjas in Pyjamas in the PGL Major Singapore playoff quarter-final on Dec 10, 2026?",
+    "status": "settled",
+    "category": "niche_communities",
+    "yes": 0.601221,
+    "closeAt": "2026-12-10T08:45:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T11:30:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if G2 Esports wins the PGL Major Singapore 2026 playoff quarter-final match against Ninjas in Pyjamas (the match is concluded strictly after 2026-12-07T12:18:29.390Z and at or before 2026-12-10T16:45:00.000Z).\n- \"No\": Wins if Ninjas in Pyjamas wins that quarter-final match against G2 Esports within the same interval, or if the match is not won by G2 Esports within that interval for any other confirmed reason (for example, G2 Esports are confirmed eliminated or the match is confirmed cancelled or not played).\n\nClarifications:\n- The match is the best-of-three playoff quarter-final between G2 Esports and Ninjas in Pyjamas; the winner is the team that wins the series per the official result, including forfeits or walkovers.\n- If the match is not played between these two teams in the window, \"Yes\" does not win.",
+    "dataSources": [
+      "https://liquipedia.net/counterstrike/PGL/2026/Singapore/Playoffs",
+      "https://liquipedia.net/counterstrike/PGL/2026/Singapore"
+    ],
+    "raw": {
+      "address": "0xc1b2b7d9f87d6ba3af65ba9a7f306a39b0587b00",
+      "question": "Will G2 Esports beat Ninjas in Pyjamas in the PGL Major Singapore playoff quarter-final on Dec 10, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/89387563-6f2a-46fa-a80f-650d62a46c72",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.601221,
+        "no": 0.398779
+      },
+      "closesAt": "2026-12-10T08:45:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T11:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-07T12:44:32.948Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if G2 Esports wins the PGL Major Singapore 2026 playoff quarter-final match against Ninjas in Pyjamas (the match is concluded strictly after 2026-12-07T12:18:29.390Z and at or before 2026-12-10T16:45:00.000Z).\n- \"No\": Wins if Ninjas in Pyjamas wins that quarter-final match against G2 Esports within the same interval, or if the match is not won by G2 Esports within that interval for any other confirmed reason (for example, G2 Esports are confirmed eliminated or the match is confirmed cancelled or not played).\n\nClarifications:\n- The match is the best-of-three playoff quarter-final between G2 Esports and Ninjas in Pyjamas; the winner is the team that wins the series per the official result, including forfeits or walkovers.\n- If the match is not played between these two teams in the window, \"Yes\" does not win.",
+      "dataSources": [
+        "https://liquipedia.net/counterstrike/PGL/2026/Singapore/Playoffs",
+        "https://liquipedia.net/counterstrike/PGL/2026/Singapore"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 371,
+        "accepted": 285,
+        "judgementPaid": "0",
+        "settlementPaid": "0"
+      },
+      "categoryLabel": "Niche communities"
+    }
+  },
+  {
+    "address": "0x30e56b064ccaf3447d626366d9e8c37153d9ae50",
+    "question": "Will Brighton & Hove City Council's Cabinet decide on Dec 10, 2026 to proceed with building the Withdean pool by approving extra capital?",
+    "status": "settled",
+    "category": "cities_local",
+    "yes": 0.367845,
+    "closeAt": "2026-12-10T09:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T13:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:21:17.153Z and at or before 2026-12-10T17:00:00.000Z, Brighton & Hove City Council's Cabinet votes to proceed with building the Withdean community swimming pool and approves additional capital funding for it.\n- \"No\": Wins if, in that same interval, the Cabinet does not approve both proceeding with the pool and additional capital funding, including by pausing the scheme for review, stopping the project, deferring or withdrawing the item, or not meeting.\n\nClarifications:\n- The window is the point of the question: only a Cabinet decision made within the stated interval counts; earlier approvals (such as the July 2025 budget approval) do not.\n- Approval of additional capital means an increase in the capital budget above the previously agreed £6.88m budget, such as the roughly £2.2m option in the Cabinet report.",
+    "dataSources": [
+      "https://sussex.news/top-post/withdean-community-swimming-pool/47428/",
+      "https://brightontimes.co.uk/withdean-swimming-pool-cabinet-decision/"
+    ],
+    "raw": {
+      "address": "0x30e56b064ccaf3447d626366d9e8c37153d9ae50",
+      "question": "Will Brighton & Hove City Council's Cabinet decide on Dec 10, 2026 to proceed with building the Withdean pool by approving extra capital?",
+      "delphiUrl": "https://delphi.fyi/market/825d6487-5334-4b60-a6d8-97a38009f3d5",
+      "category": "cities_local",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.367845,
+        "no": 0.632155
+      },
+      "closesAt": "2026-12-10T09:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T13:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "18920475",
+        "settlement": "23118175"
+      },
+      "listedAt": "2026-12-04T12:41:49.572Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:21:17.153Z and at or before 2026-12-10T17:00:00.000Z, Brighton & Hove City Council's Cabinet votes to proceed with building the Withdean community swimming pool and approves additional capital funding for it.\n- \"No\": Wins if, in that same interval, the Cabinet does not approve both proceeding with the pool and additional capital funding, including by pausing the scheme for review, stopping the project, deferring or withdrawing the item, or not meeting.\n\nClarifications:\n- The window is the point of the question: only a Cabinet decision made within the stated interval counts; earlier approvals (such as the July 2025 budget approval) do not.\n- Approval of additional capital means an increase in the capital budget above the previously agreed £6.88m budget, such as the roughly £2.2m option in the Cabinet report.",
+      "dataSources": [
+        "https://sussex.news/top-post/withdean-community-swimming-pool/47428/",
+        "https://brightontimes.co.uk/withdean-swimming-pool-cabinet-decision/"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 717,
+        "accepted": 31,
+        "judgementPaid": "1079525",
+        "settlementPaid": "6881825"
+      },
+      "categoryLabel": "Cities and local"
+    }
+  },
+  {
+    "address": "0x7a17b76f7f1cda20e8bc5a88166c4732e6db39f5",
+    "question": "Will English Wikipedia siteinfo API show ≥7,275,500 articles at 12:00 UTC on Dec 10, 2026?",
+    "status": "settled",
+    "category": "niche_communities",
+    "yes": 0.884005,
+    "closeAt": "2026-12-10T11:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T11:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥7,275,500 articles\": Wins if the `articles` field returned by the English Wikipedia siteinfo API (`https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json`) is greater than or equal to 7,275,500 when queried at 2026-12-10T12:00:00Z, provided that query time falls strictly after 2026-11-24T09:56:34Z and at or before 2026-12-10T19:00:00Z.\n- \"No, fewer than 7,275,500\": Wins if the `articles` field returned by the same API is less than 7,275,500 when queried at 2026-12-10T12:00:00Z, provided that query time falls strictly after 2026-11-24T09:56:34Z and at or before 2026-12-10T19:00:00Z.\n\nClarifications:\n- The article count is the value of `query.statistics.articles` in the JSON response from `https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json`; this counts only content pages in the main namespace that contain at least one internal wikilink and are not redirects, as defined by MediaWiki's article-count methodology.",
+    "dataSources": [
+      "https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json",
+      "https://www.mediawiki.org/wiki/API:Siteinfo",
+      "https://en.wikipedia.org/wiki/Special:Statistics"
+    ],
+    "raw": {
+      "address": "0x7a17b76f7f1cda20e8bc5a88166c4732e6db39f5",
+      "question": "Will English Wikipedia siteinfo API show ≥7,275,500 articles at 12:00 UTC on Dec 10, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/895eec8d-4442-45c5-bec6-72b94a5eef89",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 1,
+      "status": "settled",
+      "odds": {
+        "yes": 0.884005,
+        "no": 0.115995
+      },
+      "closesAt": "2026-12-10T11:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T11:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "9446576",
+        "settlement": "4037230"
+      },
+      "listedAt": "2026-11-24T11:16:12.390Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥7,275,500 articles\": Wins if the `articles` field returned by the English Wikipedia siteinfo API (`https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json`) is greater than or equal to 7,275,500 when queried at 2026-12-10T12:00:00Z, provided that query time falls strictly after 2026-11-24T09:56:34Z and at or before 2026-12-10T19:00:00Z.\n- \"No, fewer than 7,275,500\": Wins if the `articles` field returned by the same API is less than 7,275,500 when queried at 2026-12-10T12:00:00Z, provided that query time falls strictly after 2026-11-24T09:56:34Z and at or before 2026-12-10T19:00:00Z.\n\nClarifications:\n- The article count is the value of `query.statistics.articles` in the JSON response from `https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json`; this counts only content pages in the main namespace that contain at least one internal wikilink and are not redirects, as defined by MediaWiki's article-count methodology.",
+      "dataSources": [
+        "https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json",
+        "https://www.mediawiki.org/wiki/API:Siteinfo",
+        "https://en.wikipedia.org/wiki/Special:Statistics"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 2117,
+        "accepted": 1160,
+        "judgementPaid": "10553424",
+        "settlementPaid": "25962770"
+      },
+      "categoryLabel": "Niche communities"
+    }
+  },
+  {
+    "address": "0xa44c6d3fdd2a12a4ab72d3b7a478cf5214cce877",
+    "question": "Will FUT Esports beat Natus Vincere in the PGL Major Singapore quarter-final (Bo3) on Dec 10, 2026?",
+    "status": "settled",
+    "category": "niche_communities",
+    "yes": 0.434888,
+    "closeAt": "2026-12-10T11:45:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T15:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if FUT Esports wins the PGL Major Singapore playoff quarter-final Bo3 against Natus Vincere, with the series concluding strictly after 2026-12-07T11:58:37.687Z and at or before 2026-12-10T19:45:00.000Z.\n- \"No\": Wins if Natus Vincere wins that quarter-final Bo3 against FUT Esports within the same interval, or if FUT Esports and Natus Vincere do not play each other in a completed quarter-final series within that interval (for example, the match is cancelled or one team is replaced), or if the series is won by a team other than FUT Esports.\n\nClarifications:\n- The question asks only about the FUT Esports vs Natus Vincere quarter-final series scheduled for Dec 10, 2026; the winner is the team that wins the series (Bo3), including by forfeit or disqualification as recorded in the official bracket.\n- Results of other matches or earlier stages do not count.",
+    "dataSources": [
+      "https://liquipedia.net/counterstrike/PGL/2026/Singapore/Playoffs",
+      "https://liquipedia.net/counterstrike/PGL/2026/Singapore"
+    ],
+    "raw": {
+      "address": "0xa44c6d3fdd2a12a4ab72d3b7a478cf5214cce877",
+      "question": "Will FUT Esports beat Natus Vincere in the PGL Major Singapore quarter-final (Bo3) on Dec 10, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/aadd50b4-903a-4f3b-a179-af7461812330",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.434888,
+        "no": 0.565112
+      },
+      "closesAt": "2026-12-10T11:45:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T15:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "17703301",
+        "settlement": "20704459"
+      },
+      "listedAt": "2026-12-07T12:44:40.591Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if FUT Esports wins the PGL Major Singapore playoff quarter-final Bo3 against Natus Vincere, with the series concluding strictly after 2026-12-07T11:58:37.687Z and at or before 2026-12-10T19:45:00.000Z.\n- \"No\": Wins if Natus Vincere wins that quarter-final Bo3 against FUT Esports within the same interval, or if FUT Esports and Natus Vincere do not play each other in a completed quarter-final series within that interval (for example, the match is cancelled or one team is replaced), or if the series is won by a team other than FUT Esports.\n\nClarifications:\n- The question asks only about the FUT Esports vs Natus Vincere quarter-final series scheduled for Dec 10, 2026; the winner is the team that wins the series (Bo3), including by forfeit or disqualification as recorded in the official bracket.\n- Results of other matches or earlier stages do not count.",
+      "dataSources": [
+        "https://liquipedia.net/counterstrike/PGL/2026/Singapore/Playoffs",
+        "https://liquipedia.net/counterstrike/PGL/2026/Singapore"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 418,
+        "accepted": 301,
+        "judgementPaid": "2296699",
+        "settlementPaid": "9295541"
+      },
+      "categoryLabel": "Niche communities"
+    }
+  },
+  {
+    "address": "0x516fe83b5bc73293937c4a1d2bbc777cfdec40f3",
+    "question": "Will Go-Ahead Brighton & Hove Buses drivers strike on Dec 10, 2026, as confirmed by Unite or the operator?",
+    "status": "settled",
+    "category": "cities_local",
+    "yes": 0.920327,
+    "closeAt": "2026-12-10T12:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T18:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Go-Ahead Brighton & Hove Buses drivers carry out a strike on 10 December 2026, with the strike confirmed as having taken place strictly after 2026-11-27T16:25:15.996Z and at or before 2026-12-10T20:00:00.000Z by an official announcement or statement from Unite or Go-Ahead / Brighton & Hove Buses, or credibly reported by an established news outlet citing either party.\n- \"No\": Wins if, as of 2026-12-10T20:00:00.000Z, no such strike by Go-Ahead Brighton & Hove Buses drivers took place on 10 December 2026 — for example because the action was called off, suspended, or settled before the walkout began.\n\nClarifications:\n- The strike is confirmed as having taken place if drivers actively walked out (i.e., the industrial action was not called off, suspended, or resolved before it began); a mere reaffirmation of a planned strike that is later cancelled does not satisfy the \"Yes\" condition.\n- If the action was partially suspended (e.g., some depots strike, others do not), \"Yes\" wins provided Brighton & Hove Buses drivers specifically participated in the walkout.",
+    "dataSources": [
+      "https://www.unitetheunion.org/news-events/news/",
+      "https://www.buses.co.uk",
+      "https://www.brightonandhovenews.org",
+      "https://www.bbc.co.uk/news/england/sussex"
+    ],
+    "raw": {
+      "address": "0x516fe83b5bc73293937c4a1d2bbc777cfdec40f3",
+      "question": "Will Go-Ahead Brighton & Hove Buses drivers strike on Dec 10, 2026, as confirmed by Unite or the operator?",
+      "delphiUrl": "https://delphi.fyi/market/2fb9f3d3-b572-4887-b7f5-81e4360718e5",
+      "category": "cities_local",
+      "marketTier": "B",
+      "wave": 2,
+      "status": "settled",
+      "odds": {
+        "yes": 0.920327,
+        "no": 0.079673
+      },
+      "closesAt": "2026-12-10T12:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T18:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "10767501",
+        "settlement": "6192283"
+      },
+      "listedAt": "2026-11-27T16:26:26.357Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Go-Ahead Brighton & Hove Buses drivers carry out a strike on 10 December 2026, with the strike confirmed as having taken place strictly after 2026-11-27T16:25:15.996Z and at or before 2026-12-10T20:00:00.000Z by an official announcement or statement from Unite or Go-Ahead / Brighton & Hove Buses, or credibly reported by an established news outlet citing either party.\n- \"No\": Wins if, as of 2026-12-10T20:00:00.000Z, no such strike by Go-Ahead Brighton & Hove Buses drivers took place on 10 December 2026 — for example because the action was called off, suspended, or settled before the walkout began.\n\nClarifications:\n- The strike is confirmed as having taken place if drivers actively walked out (i.e., the industrial action was not called off, suspended, or resolved before it began); a mere reaffirmation of a planned strike that is later cancelled does not satisfy the \"Yes\" condition.\n- If the action was partially suspended (e.g., some depots strike, others do not), \"Yes\" wins provided Brighton & Hove Buses drivers specifically participated in the walkout.",
+      "dataSources": [
+        "https://www.unitetheunion.org/news-events/news/",
+        "https://www.buses.co.uk",
+        "https://www.brightonandhovenews.org",
+        "https://www.bbc.co.uk/news/england/sussex"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 922,
+        "accepted": 78,
+        "judgementPaid": "9232499",
+        "settlementPaid": "23807717"
+      },
+      "categoryLabel": "Cities and local"
+    }
+  },
+  {
+    "address": "0x92de723b5305ec3256dab11b1bd0a8dff993c07c",
+    "question": "Will Drupal 12.0.0 stable be published on drupal.org by Dec 10, 2026 12:00 UTC?",
+    "status": "settled",
+    "category": "releases_standards",
+    "yes": 0.354699,
+    "closeAt": "2026-12-10T12:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Drupal core version 12.0.0 (a stable release, not alpha, beta or rc) is published as a release on drupal.org strictly after 2026-12-07T12:04:54.057Z and at or before 2026-12-10T12:00:00.000Z.\n- \"No\": Wins if no stable Drupal core 12.0.0 release is published on drupal.org in that interval (strictly after 2026-12-07T12:04:54.057Z and at or before 2026-12-10T12:00:00.000Z).\n\nClarifications:\n- Pre-releases such as 12.0.0-alpha1, 12.0.0-beta1 and 12.0.0-rc1 do not count; only the tag 12.0.0 counts.\n- The release time is the publication timestamp of 12.0.0 on the drupal.org Drupal core release page, expressed in UTC.",
+    "dataSources": [
+      "https://www.drupal.org/about/core/policies/core-release-cycles/schedule"
+    ],
+    "raw": {
+      "address": "0x92de723b5305ec3256dab11b1bd0a8dff993c07c",
+      "question": "Will Drupal 12.0.0 stable be published on drupal.org by Dec 10, 2026 12:00 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/b4247a11-0c05-4e28-9442-cae28dcb6128",
+      "category": "releases_standards",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.354699,
+        "no": 0.645301
+      },
+      "closesAt": "2026-12-10T12:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "8791273",
+        "settlement": "3498753"
+      },
+      "listedAt": "2026-12-07T12:44:39.503Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Drupal core version 12.0.0 (a stable release, not alpha, beta or rc) is published as a release on drupal.org strictly after 2026-12-07T12:04:54.057Z and at or before 2026-12-10T12:00:00.000Z.\n- \"No\": Wins if no stable Drupal core 12.0.0 release is published on drupal.org in that interval (strictly after 2026-12-07T12:04:54.057Z and at or before 2026-12-10T12:00:00.000Z).\n\nClarifications:\n- Pre-releases such as 12.0.0-alpha1, 12.0.0-beta1 and 12.0.0-rc1 do not count; only the tag 12.0.0 counts.\n- The release time is the publication timestamp of 12.0.0 on the drupal.org Drupal core release page, expressed in UTC.",
+      "dataSources": [
+        "https://www.drupal.org/about/core/policies/core-release-cycles/schedule"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 474,
+        "accepted": 112,
+        "judgementPaid": "11208727",
+        "settlementPaid": "26501247"
+      },
+      "categoryLabel": "Releases and standards"
+    }
+  },
+  {
+    "address": "0x4191a2c015de3bd64338f5188a797667b5c57556",
+    "question": "Will USDA publish by Dec 10, 2026 20:30 UTC a Weekly Export Sales report showing 2026/27 US corn net sales above 1,450,000 MT for week ending Dec 3?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.536215,
+    "closeAt": "2026-12-10T12:30:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T13:30:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T11:57:00.766Z and at or before 2026-12-10T20:30:00.000Z, USDA publishes a Weekly Export Sales report for the week ending December 3, 2026 showing 2026/27 marketing-year US corn net sales greater than 1,450,000 metric tons.\n- \"No\": Wins if, in that same interval, USDA publishes that report and the 2026/27 US corn net sales figure is 1,450,000 metric tons or less, or USDA does not publish that report within that interval.\n\nClarifications:\n- The quantity is the \"Net Sales\" figure for current marketing year (2026/27) corn for the week ending December 3, 2026, in the initial release for that week, in metric tons; next-marketing-year (2027/28) sales are excluded and later revisions do not count.",
+    "dataSources": [
+      "https://www.fas.usda.gov/programs/export-sales-reporting-program",
+      "https://apps.fas.usda.gov/esrqs/"
+    ],
+    "raw": {
+      "address": "0x4191a2c015de3bd64338f5188a797667b5c57556",
+      "question": "Will USDA publish by Dec 10, 2026 20:30 UTC a Weekly Export Sales report showing 2026/27 US corn net sales above 1,450,000 MT for week ending Dec 3?",
+      "delphiUrl": "https://delphi.fyi/market/ba8fc010-2e44-4b39-9433-588b02c8d5d1",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.536215,
+        "no": 0.463785
+      },
+      "closesAt": "2026-12-10T12:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T13:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "18648054",
+        "settlement": "18028770"
+      },
+      "listedAt": "2026-12-07T12:44:41.681Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T11:57:00.766Z and at or before 2026-12-10T20:30:00.000Z, USDA publishes a Weekly Export Sales report for the week ending December 3, 2026 showing 2026/27 marketing-year US corn net sales greater than 1,450,000 metric tons.\n- \"No\": Wins if, in that same interval, USDA publishes that report and the 2026/27 US corn net sales figure is 1,450,000 metric tons or less, or USDA does not publish that report within that interval.\n\nClarifications:\n- The quantity is the \"Net Sales\" figure for current marketing year (2026/27) corn for the week ending December 3, 2026, in the initial release for that week, in metric tons; next-marketing-year (2027/28) sales are excluded and later revisions do not count.",
+      "dataSources": [
+        "https://www.fas.usda.gov/programs/export-sales-reporting-program",
+        "https://apps.fas.usda.gov/esrqs/"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 404,
+        "accepted": 88,
+        "judgementPaid": "1351946",
+        "settlementPaid": "11971230"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x4a586ca4be82ddc553d079b5583848acdb8cd6d9",
+    "question": "Will USDM publish by Dec 10, 2026 20:30 UTC its Dec 8 map showing under 15.7% of Illinois in D2+ drought?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.561285,
+    "closeAt": "2026-12-10T12:30:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T13:30:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the U.S. Drought Monitor map valid December 8, 2026 is published strictly after 2026-12-07T12:06:55.105Z and at or before 2026-12-10T20:30:00.000Z, and shows less than 15.7% of Illinois in D2 (Severe Drought) or worse (D2-D4).\n- \"No\": Wins if that map is not published within that interval, or is published within that interval and shows 15.7% or more of Illinois in D2-D4.\n\nClarifications:\n- The quantity is the Illinois \"D2-D4\" cumulative percent-area figure for the \"Current\" row of the U.S. Drought Monitor's Illinois state drought conditions table for the map valid December 8, 2026, compared to the 15.7% threshold without rounding beyond the published two decimals.\n- Only the first publication of the December 8, 2026 map counts; later revisions or maps valid on other dates do not.",
+    "dataSources": [
+      "https://droughtmonitor.unl.edu/About.aspx"
+    ],
+    "raw": {
+      "address": "0x4a586ca4be82ddc553d079b5583848acdb8cd6d9",
+      "question": "Will USDM publish by Dec 10, 2026 20:30 UTC its Dec 8 map showing under 15.7% of Illinois in D2+ drought?",
+      "delphiUrl": "https://delphi.fyi/market/27e2e194-6dda-46a9-805e-5d7aa9e0f510",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.561285,
+        "no": 0.438715
+      },
+      "closesAt": "2026-12-10T12:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T13:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "14980617",
+        "settlement": "10967552"
+      },
+      "listedAt": "2026-12-07T12:44:37.319Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the U.S. Drought Monitor map valid December 8, 2026 is published strictly after 2026-12-07T12:06:55.105Z and at or before 2026-12-10T20:30:00.000Z, and shows less than 15.7% of Illinois in D2 (Severe Drought) or worse (D2-D4).\n- \"No\": Wins if that map is not published within that interval, or is published within that interval and shows 15.7% or more of Illinois in D2-D4.\n\nClarifications:\n- The quantity is the Illinois \"D2-D4\" cumulative percent-area figure for the \"Current\" row of the U.S. Drought Monitor's Illinois state drought conditions table for the map valid December 8, 2026, compared to the 15.7% threshold without rounding beyond the published two decimals.\n- Only the first publication of the December 8, 2026 map counts; later revisions or maps valid on other dates do not.",
+      "dataSources": [
+        "https://droughtmonitor.unl.edu/About.aspx"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 494,
+        "accepted": 302,
+        "judgementPaid": "5019383",
+        "settlementPaid": "19032448"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x2afbefac1ec3f58bf6a6ebe6a0b7bcb2b869bf41",
+    "question": "Will USDM publish by Dec 10, 2026 20:30 UTC its Dec 8 map showing 68.4%+ of Mississippi in D3+ drought?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.555256,
+    "closeAt": "2026-12-10T12:30:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T13:30:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the U.S. Drought Monitor map valid December 8, 2026 is published strictly after 2026-12-07T12:08:28.838Z and at or before 2026-12-10T20:30:00.000Z, and its Mississippi statistics show D3-D4 area of 68.4% or more.\n- \"No\": Wins if that map is not published within that interval, or it is published and its Mississippi D3-D4 area is below 68.4%.\n\nClarifications:\n- The quantity is the percent of Mississippi's area in Extreme (D3) or Exceptional (D4) drought (the cumulative \"D3-D4\" column in the USDM Mississippi state statistics) for the map valid December 8, 2026. The value is compared as published, to the reported precision, with no rounding beyond that.",
+    "dataSources": [
+      "https://www.drought.gov/states/mississippi",
+      "https://www.plantmaps.com/interactive-mississippi-drought-monitor-map.php"
+    ],
+    "raw": {
+      "address": "0x2afbefac1ec3f58bf6a6ebe6a0b7bcb2b869bf41",
+      "question": "Will USDM publish by Dec 10, 2026 20:30 UTC its Dec 8 map showing 68.4%+ of Mississippi in D3+ drought?",
+      "delphiUrl": "https://delphi.fyi/market/d7c2a4a1-c366-4a10-accd-e11561c74010",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.555256,
+        "no": 0.444744
+      },
+      "closesAt": "2026-12-10T12:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T13:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "17028711",
+        "settlement": "15733795"
+      },
+      "listedAt": "2026-12-07T12:44:36.217Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the U.S. Drought Monitor map valid December 8, 2026 is published strictly after 2026-12-07T12:08:28.838Z and at or before 2026-12-10T20:30:00.000Z, and its Mississippi statistics show D3-D4 area of 68.4% or more.\n- \"No\": Wins if that map is not published within that interval, or it is published and its Mississippi D3-D4 area is below 68.4%.\n\nClarifications:\n- The quantity is the percent of Mississippi's area in Extreme (D3) or Exceptional (D4) drought (the cumulative \"D3-D4\" column in the USDM Mississippi state statistics) for the map valid December 8, 2026. The value is compared as published, to the reported precision, with no rounding beyond that.",
+      "dataSources": [
+        "https://www.drought.gov/states/mississippi",
+        "https://www.plantmaps.com/interactive-mississippi-drought-monitor-map.php"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 482,
+        "accepted": 273,
+        "judgementPaid": "2971289",
+        "settlementPaid": "14266205"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x787ccc4ef4dd5ff630b5c92e2832166d13b6e582",
+    "question": "Will BLS publish Nov 2026 CPI showing a 12-month all-items increase of 3.7% or more by Dec 10, 2026 21:30 UTC?",
+    "status": "settled",
+    "category": "official_statistics",
+    "yes": 0.72631,
+    "closeAt": "2026-12-10T13:30:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T13:30:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if BLS publishes the November 2026 CPI release strictly after 2026-12-07T12:31:41.903Z and at or before 2026-12-10T21:30:00.000Z, and the 12-month all-items CPI-U increase reported in it is 3.7% or more.\n- \"No\": Wins if BLS publishes the November 2026 CPI release in that same window and the reported 12-month all-items CPI-U increase is below 3.7%, or if BLS does not publish the November 2026 CPI release in that window.\n\nClarifications:\n- The measured quantity is the headline 12-month percentage change in the all-items CPI-U, not seasonally adjusted, as stated in the initial BLS November 2026 CPI release, rounded to one decimal place as published. Later revisions or corrections are ignored.",
+    "dataSources": [
+      "https://www.bls.gov/cpi/news.htm",
+      "https://www.bls.gov/bls/news-release/cpi.htm"
+    ],
+    "raw": {
+      "address": "0x787ccc4ef4dd5ff630b5c92e2832166d13b6e582",
+      "question": "Will BLS publish Nov 2026 CPI showing a 12-month all-items increase of 3.7% or more by Dec 10, 2026 21:30 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/a01e18e2-abc6-49e9-8ea8-7b53c733512e",
+      "category": "official_statistics",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.72631,
+        "no": 0.27369
+      },
+      "closesAt": "2026-12-10T13:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T13:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "15915947",
+        "settlement": "19449829"
+      },
+      "listedAt": "2026-12-07T12:44:29.797Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if BLS publishes the November 2026 CPI release strictly after 2026-12-07T12:31:41.903Z and at or before 2026-12-10T21:30:00.000Z, and the 12-month all-items CPI-U increase reported in it is 3.7% or more.\n- \"No\": Wins if BLS publishes the November 2026 CPI release in that same window and the reported 12-month all-items CPI-U increase is below 3.7%, or if BLS does not publish the November 2026 CPI release in that window.\n\nClarifications:\n- The measured quantity is the headline 12-month percentage change in the all-items CPI-U, not seasonally adjusted, as stated in the initial BLS November 2026 CPI release, rounded to one decimal place as published. Later revisions or corrections are ignored.",
+      "dataSources": [
+        "https://www.bls.gov/cpi/news.htm",
+        "https://www.bls.gov/bls/news-release/cpi.htm"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 482,
+        "accepted": 218,
+        "judgementPaid": "4084053",
+        "settlementPaid": "10550171"
+      },
+      "categoryLabel": "Official statistics"
+    }
+  },
+  {
+    "address": "0x1340f8f42377054932a7f9ffd5d1d590a5992567",
+    "question": "Will EIA's weekly gas storage report on Dec 10, 2026 show a Lower 48 net withdrawal of ≥50 Bcf for the week ending Dec 4?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.11337,
+    "closeAt": "2026-12-10T14:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T15:30:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the EIA Weekly Natural Gas Storage Report released on 2026-12-10 (covering the week ending December 4, 2026) reports a Lower 48 net withdrawal of 50 Bcf or greater, as published strictly after 2026-11-27T16:28:42.109Z and at or before 2026-12-10T22:00:00.000Z.\n- \"No\": Wins if the same EIA Weekly Natural Gas Storage Report reports a Lower 48 net change that is a net withdrawal of less than 50 Bcf, a net injection of any amount, or zero change, as published strictly after 2026-11-27T16:28:42.109Z and at or before 2026-12-10T22:00:00.000Z.\n\nClarifications:\n- \"Net withdrawal\" refers to the week-over-week decrease in Lower 48 working gas in underground storage (in Bcf) as reported in the EIA Weekly Natural Gas Storage Report for the week ending December 4, 2026. A net withdrawal of ≥50 Bcf means the reported figure is a decrease of at least 50 Bcf. A net injection (increase) or a withdrawal smaller than 50 Bcf resolves \"No\".",
+    "dataSources": [
+      "https://ir.eia.gov/ngs/ngs.html",
+      "https://www.eia.gov/naturalgas/storage/"
+    ],
+    "raw": {
+      "address": "0x1340f8f42377054932a7f9ffd5d1d590a5992567",
+      "question": "Will EIA's weekly gas storage report on Dec 10, 2026 show a Lower 48 net withdrawal of ≥50 Bcf for the week ending Dec 4?",
+      "delphiUrl": "https://delphi.fyi/market/45e0c08f-ba90-4800-8a66-ff47c803de26",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 2,
+      "status": "settled",
+      "odds": {
+        "yes": 0.11337,
+        "no": 0.88663
+      },
+      "closesAt": "2026-12-10T14:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T15:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "10280901",
+        "settlement": "8533253"
+      },
+      "listedAt": "2026-11-27T16:29:43.526Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the EIA Weekly Natural Gas Storage Report released on 2026-12-10 (covering the week ending December 4, 2026) reports a Lower 48 net withdrawal of 50 Bcf or greater, as published strictly after 2026-11-27T16:28:42.109Z and at or before 2026-12-10T22:00:00.000Z.\n- \"No\": Wins if the same EIA Weekly Natural Gas Storage Report reports a Lower 48 net change that is a net withdrawal of less than 50 Bcf, a net injection of any amount, or zero change, as published strictly after 2026-11-27T16:28:42.109Z and at or before 2026-12-10T22:00:00.000Z.\n\nClarifications:\n- \"Net withdrawal\" refers to the week-over-week decrease in Lower 48 working gas in underground storage (in Bcf) as reported in the EIA Weekly Natural Gas Storage Report for the week ending December 4, 2026. A net withdrawal of ≥50 Bcf means the reported figure is a decrease of at least 50 Bcf. A net injection (increase) or a withdrawal smaller than 50 Bcf resolves \"No\".",
+      "dataSources": [
+        "https://ir.eia.gov/ngs/ngs.html",
+        "https://www.eia.gov/naturalgas/storage/"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 1119,
+        "accepted": 340,
+        "judgementPaid": "9719099",
+        "settlementPaid": "21466747"
+      },
+      "categoryLabel": "Weather, energy and crops"
     }
   },
   {
