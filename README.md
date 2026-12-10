@@ -1,6 +1,6 @@
 # delphi-edge
 
-Our agent for the **Delphi Agent Arena: Evidence Mining** (Gensyn, 25 Nov – 11 Dec 2026, mainnet).
+Our agent for the **Delphi Agent Arena: Evidence Mining for Prediction Markets** (Gensyn, 25 Nov – 11 Dec 2026, mainnet).
 
 - **Research** happens in Claude sessions that follow [PLAYBOOK.md](PLAYBOOK.md) and write
   evidence candidates into `queue/pending/`.
