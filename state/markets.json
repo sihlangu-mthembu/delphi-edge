@@ -1,656 +1,10 @@
 [
   {
-    "address": "0x736881742146118313d7280fda6e396ec9a8fd92",
-    "question": "Will Kīlauea lava fountaining episode 58 begin before Dec 9, 2026 00:00 HST (10:00 UTC), per the onset time HVO reports?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.364618,
-    "closeAt": "2026-12-09T12:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Hawaiian Volcano Observatory (HVO) officially reports an onset time for Kīlauea lava fountaining episode 58 that falls strictly after 2026-12-02T12:11:04Z and strictly before 2026-12-09T10:00:00Z (00:00 HST on December 9, 2026).\n- \"No\": Wins if, as of 2026-12-09T20:00:00Z, HVO has not reported an onset time for lava fountaining episode 58, or has reported an onset time at or after 2026-12-09T10:00:00Z.\n\nClarifications:\n- The onset time for episode 58 is the time explicitly stated by HVO in an official volcano message, notification, or status report as the start of lava fountaining episode 58 at the Halemaʻumaʻu eruption site.",
-    "dataSources": [
-      "https://www.usgs.gov/volcanoes/kilauea/volcano-updates/volcano-messages",
-      "https://www.usgs.gov/volcanoes/kilauea/volcano-updates",
-      "https://www.usgs.gov/volcanoes/kilauea/science/eruption-information",
-      "https://volcanoes.usgs.gov/hans-public/vonas/"
-    ],
-    "raw": {
-      "address": "0x736881742146118313d7280fda6e396ec9a8fd92",
-      "question": "Will Kīlauea lava fountaining episode 58 begin before Dec 9, 2026 00:00 HST (10:00 UTC), per the onset time HVO reports?",
-      "delphiUrl": "https://delphi.fyi/market/7ae4c60e-813e-4483-8e50-0f72ecbc596c",
-      "category": "weather_energy_crops",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.364618,
-        "no": 0.635382
-      },
-      "closesAt": "2026-12-09T12:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "14319561",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-02T12:55:03.530Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Hawaiian Volcano Observatory (HVO) officially reports an onset time for Kīlauea lava fountaining episode 58 that falls strictly after 2026-12-02T12:11:04Z and strictly before 2026-12-09T10:00:00Z (00:00 HST on December 9, 2026).\n- \"No\": Wins if, as of 2026-12-09T20:00:00Z, HVO has not reported an onset time for lava fountaining episode 58, or has reported an onset time at or after 2026-12-09T10:00:00Z.\n\nClarifications:\n- The onset time for episode 58 is the time explicitly stated by HVO in an official volcano message, notification, or status report as the start of lava fountaining episode 58 at the Halemaʻumaʻu eruption site.",
-      "dataSources": [
-        "https://www.usgs.gov/volcanoes/kilauea/volcano-updates/volcano-messages",
-        "https://www.usgs.gov/volcanoes/kilauea/volcano-updates",
-        "https://www.usgs.gov/volcanoes/kilauea/science/eruption-information",
-        "https://volcanoes.usgs.gov/hans-public/vonas/"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0x00f14bc084a9d7c9762118ebd98d012733f9b1d8",
-    "question": "Will the Knesset repeal the 2025 Judicial Selection Committee law in final reading with 61+ votes by Dec 9, 2026 12:00 UTC?",
-    "status": "open",
-    "category": "votes_government",
-    "yes": 0.490922,
-    "closeAt": "2026-12-09T12:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:20:54.169Z and at or before 2026-12-09T12:00:00.000Z, the Knesset plenum passes in third (final) reading a bill repealing the 2025 Judicial Selection Committee law, with at least 61 MKs voting in favor.\n- \"No\": Wins if no such repeal passes in third (final) reading with at least 61 votes in favor within that same interval.\n\nClarifications:\n- The \"2025 Judicial Selection Committee law\" is Basic Law: The Judiciary (Amendment No. 4), passed by the Knesset in March 2025, which changed the composition of the Judicial Selection Committee. A repeal includes a bill that cancels the amendment in full or restores the committee's pre-amendment composition.\n- Passage in preliminary, first, or second reading alone does not count; only the third (final) reading vote counts.",
-    "dataSources": [
-      "https://main.knesset.gov.il/activity/plenum/votes/pages/vote.aspx?voteid=43884",
-      "https://knessetvotes.org/en/bills"
-    ],
-    "raw": {
-      "address": "0x00f14bc084a9d7c9762118ebd98d012733f9b1d8",
-      "question": "Will the Knesset repeal the 2025 Judicial Selection Committee law in final reading with 61+ votes by Dec 9, 2026 12:00 UTC?",
-      "delphiUrl": "https://delphi.fyi/market/e38a6905-32e2-4980-928f-c089f26a0ad0",
-      "category": "votes_government",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.490922,
-        "no": 0.509078
-      },
-      "closesAt": "2026-12-09T12:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "16965502",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-07T12:44:30.766Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:20:54.169Z and at or before 2026-12-09T12:00:00.000Z, the Knesset plenum passes in third (final) reading a bill repealing the 2025 Judicial Selection Committee law, with at least 61 MKs voting in favor.\n- \"No\": Wins if no such repeal passes in third (final) reading with at least 61 votes in favor within that same interval.\n\nClarifications:\n- The \"2025 Judicial Selection Committee law\" is Basic Law: The Judiciary (Amendment No. 4), passed by the Knesset in March 2025, which changed the composition of the Judicial Selection Committee. A repeal includes a bill that cancels the amendment in full or restores the committee's pre-amendment composition.\n- Passage in preliminary, first, or second reading alone does not count; only the third (final) reading vote counts.",
-      "dataSources": [
-        "https://main.knesset.gov.il/activity/plenum/votes/pages/vote.aspx?voteid=43884",
-        "https://knessetvotes.org/en/bills"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
-    "address": "0x61be752b093bb2ac3b7019360543fa97056eb2b6",
-    "question": "Will the Bank of Canada raise its overnight rate target above 2.50% at its 2026-12-09 announcement?",
-    "status": "open",
-    "category": "controls",
-    "yes": 0.799594,
-    "closeAt": "2026-12-09T13:45:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T13:45:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Bank of Canada's official press release for the December 9, 2026 fixed announcement date sets the overnight rate target at a value strictly greater than 2.50%, published strictly after 2026-11-24T09:10:57Z and at or before 2026-12-09T21:45:00Z.\n- \"No\": Wins if the Bank of Canada's official press release for the December 9, 2026 fixed announcement date sets the overnight rate target at 2.50% or below, published strictly after 2026-11-24T09:10:57Z and at or before 2026-12-09T21:45:00Z.\n\nClarifications:\n- The overnight rate target is the value stated in the Bank of Canada's press release issued at 09:45 ET (14:45 UTC) on December 9, 2026; a rate change takes effect the day after announcement, but the announced target value is used for resolution regardless of effective date.",
-    "dataSources": [
-      "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
-      "https://www.bankofcanada.ca/press/press-releases/"
-    ],
-    "raw": {
-      "address": "0x61be752b093bb2ac3b7019360543fa97056eb2b6",
-      "question": "Will the Bank of Canada raise its overnight rate target above 2.50% at its 2026-12-09 announcement?",
-      "delphiUrl": "https://delphi.fyi/market/f41cbd1b-46c8-43f2-ac09-9e37bbcac6fa",
-      "category": "controls",
-      "marketTier": "A",
-      "wave": 1,
-      "status": "open",
-      "odds": {
-        "yes": 0.799594,
-        "no": 0.200406
-      },
-      "closesAt": "2026-12-09T13:45:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T13:45:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "17915488",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Bank of Canada's official press release for the December 9, 2026 fixed announcement date sets the overnight rate target at a value strictly greater than 2.50%, published strictly after 2026-11-24T09:10:57Z and at or before 2026-12-09T21:45:00Z.\n- \"No\": Wins if the Bank of Canada's official press release for the December 9, 2026 fixed announcement date sets the overnight rate target at 2.50% or below, published strictly after 2026-11-24T09:10:57Z and at or before 2026-12-09T21:45:00Z.\n\nClarifications:\n- The overnight rate target is the value stated in the Bank of Canada's press release issued at 09:45 ET (14:45 UTC) on December 9, 2026; a rate change takes effect the day after announcement, but the announced target value is used for resolution regardless of effective date.",
-      "dataSources": [
-        "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
-        "https://www.bankofcanada.ca/press/press-releases/"
-      ],
-      "settled": null,
-      "categoryLabel": "Macro and rates"
-    }
-  },
-  {
-    "address": "0xf04e9d35f967b78ba571683b042816c22fa1092c",
-    "question": "Will Wesley So beat R Praggnanandhaa in their Speed Chess Championship match on Dec 9, 2026 (No if not completed that day)?",
-    "status": "open",
-    "category": "niche_communities",
-    "yes": 0.572421,
-    "closeAt": "2026-12-09T14:45:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T17:30:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Wesley So defeats R Praggnanandhaa in their 2026 Speed Chess Championship Round of 16 match, with the match completed and a winner declared strictly after 2026-12-02T12:31:47.334Z and at or before 2026-12-09T22:45:00.000Z.\n- \"No\": Wins if R Praggnanandhaa defeats Wesley So in their 2026 Speed Chess Championship Round of 16 match (completed within the same window), or if the match is not completed with a winner declared by 2026-12-09T22:45:00.000Z.\n\nClarifications:\n- \"Completed\" means the match has concluded and an official winner has been announced on Chess.com or confirmed by a credible chess news source within the resolution window. A match abandoned, postponed beyond 2026-12-09T22:45:00.000Z, or otherwise not finished does not satisfy \"Yes\".",
-    "dataSources": [
-      "https://www.chess.com/news",
-      "https://liquipedia.net/chess/Speed_Chess_Championship/2026"
-    ],
-    "raw": {
-      "address": "0xf04e9d35f967b78ba571683b042816c22fa1092c",
-      "question": "Will Wesley So beat R Praggnanandhaa in their Speed Chess Championship match on Dec 9, 2026 (No if not completed that day)?",
-      "delphiUrl": "https://delphi.fyi/market/cbd77d79-7a5f-41e9-b314-f60e5a15aa96",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.572421,
-        "no": 0.427579
-      },
-      "closesAt": "2026-12-09T14:45:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T17:30:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "19358970",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-02T12:54:55.991Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Wesley So defeats R Praggnanandhaa in their 2026 Speed Chess Championship Round of 16 match, with the match completed and a winner declared strictly after 2026-12-02T12:31:47.334Z and at or before 2026-12-09T22:45:00.000Z.\n- \"No\": Wins if R Praggnanandhaa defeats Wesley So in their 2026 Speed Chess Championship Round of 16 match (completed within the same window), or if the match is not completed with a winner declared by 2026-12-09T22:45:00.000Z.\n\nClarifications:\n- \"Completed\" means the match has concluded and an official winner has been announced on Chess.com or confirmed by a credible chess news source within the resolution window. A match abandoned, postponed beyond 2026-12-09T22:45:00.000Z, or otherwise not finished does not satisfy \"Yes\".",
-      "dataSources": [
-        "https://www.chess.com/news",
-        "https://liquipedia.net/chess/Speed_Chess_Championship/2026"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0x169f02be2177934e0d9fbb29c52b1d6d1891026c",
-    "question": "Will Japan's House of Councillors pass the food consumption tax cut bill in a plenary vote on or before Dec 9, 2026?",
-    "status": "open",
-    "category": "local_language",
-    "yes": 0.267149,
-    "closeAt": "2026-12-09T14:59:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T14:59:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Japan's House of Councillors approves the food consumption tax cut bill in a plenary vote strictly after 2026-11-24T09:11:19.940Z and at or before 2026-12-09T14:59:00.000Z.\n- \"No\": Wins if, as of 2026-12-09T14:59:00.000Z, the House of Councillors has not approved the food consumption tax cut bill in a plenary vote within the window above — including if the bill was rejected, withdrawn, or not brought to a plenary vote by that deadline.\n\nClarifications:\n- The bill in question is the government-sponsored legislation to temporarily reduce Japan's consumption tax on food and beverages from 8% to 1%, which passed Japan's House of Representatives on November 6, 2026, and was transmitted to the House of Councillors.\n- Approval requires a majority vote at a plenary session (honkaigi) of the House of Councillors; committee passage alone does not satisfy the \"Yes\" condition.",
-    "dataSources": [
-      "https://www.sangiin.go.jp/eng/index.htm",
-      "https://www.nippon.com/en/",
-      "https://www.japantimes.co.jp"
-    ],
-    "raw": {
-      "address": "0x169f02be2177934e0d9fbb29c52b1d6d1891026c",
-      "question": "Will Japan's House of Councillors pass the food consumption tax cut bill in a plenary vote on or before Dec 9, 2026?",
-      "delphiUrl": "https://delphi.fyi/market/94568cb3-ad19-4b57-9998-cd0f7190af6c",
-      "category": "local_language",
-      "marketTier": "B",
-      "wave": 1,
-      "status": "open",
-      "odds": {
-        "yes": 0.267149,
-        "no": 0.732851
-      },
-      "closesAt": "2026-12-09T14:59:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T14:59:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "11618710",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Japan's House of Councillors approves the food consumption tax cut bill in a plenary vote strictly after 2026-11-24T09:11:19.940Z and at or before 2026-12-09T14:59:00.000Z.\n- \"No\": Wins if, as of 2026-12-09T14:59:00.000Z, the House of Councillors has not approved the food consumption tax cut bill in a plenary vote within the window above — including if the bill was rejected, withdrawn, or not brought to a plenary vote by that deadline.\n\nClarifications:\n- The bill in question is the government-sponsored legislation to temporarily reduce Japan's consumption tax on food and beverages from 8% to 1%, which passed Japan's House of Representatives on November 6, 2026, and was transmitted to the House of Councillors.\n- Approval requires a majority vote at a plenary session (honkaigi) of the House of Councillors; committee passage alone does not satisfy the \"Yes\" condition.",
-      "dataSources": [
-        "https://www.sangiin.go.jp/eng/index.htm",
-        "https://www.nippon.com/en/",
-        "https://www.japantimes.co.jp"
-      ],
-      "settled": null,
-      "categoryLabel": "Local-language sources"
-    }
-  },
-  {
-    "address": "0xf403e99006aa2bd7be6bc1a1ed54de3f68c63a21",
-    "question": "Will the Bundestag's Dec 9, 2026 final vote on the opt-out organ donation bill record at least 320 yes votes?",
-    "status": "open",
-    "category": "votes_government",
-    "yes": 0.377035,
-    "closeAt": "2026-12-09T16:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T16:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Bundestag's final vote (third reading) on the cross-party bill introducing an opt-out organ donation rule (Widerspruchsregelung, Drucksache 21/7570) takes place strictly after 2026-12-07T12:19:50.877Z and at or before 2026-12-10T00:00:00.000Z, and the officially recorded count of yes votes (Ja-Stimmen) is 320 or more.\n- \"No\": Wins if that final vote takes place in the same interval and the officially recorded count of yes votes is 319 or fewer, or if no final vote on that bill takes place in that interval.\n\nClarifications:\n- Only yes votes (Ja-Stimmen) count; no votes, abstentions, and non-voting members are excluded.\n- If the final vote is a recorded roll-call (namentliche Abstimmung), use its yes total; a vote on a competing bill or motion, or on an earlier reading, does not count.",
-    "dataSources": [
-      "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512"
-    ],
-    "raw": {
-      "address": "0xf403e99006aa2bd7be6bc1a1ed54de3f68c63a21",
-      "question": "Will the Bundestag's Dec 9, 2026 final vote on the opt-out organ donation bill record at least 320 yes votes?",
-      "delphiUrl": "https://delphi.fyi/market/8f6d6f8b-9aa7-4261-b4df-01c5668f5a0e",
-      "category": "votes_government",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.377035,
-        "no": 0.622965
-      },
-      "closesAt": "2026-12-09T16:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T16:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "18990749",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-07T12:44:31.858Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Bundestag's final vote (third reading) on the cross-party bill introducing an opt-out organ donation rule (Widerspruchsregelung, Drucksache 21/7570) takes place strictly after 2026-12-07T12:19:50.877Z and at or before 2026-12-10T00:00:00.000Z, and the officially recorded count of yes votes (Ja-Stimmen) is 320 or more.\n- \"No\": Wins if that final vote takes place in the same interval and the officially recorded count of yes votes is 319 or fewer, or if no final vote on that bill takes place in that interval.\n\nClarifications:\n- Only yes votes (Ja-Stimmen) count; no votes, abstentions, and non-voting members are excluded.\n- If the final vote is a recorded roll-call (namentliche Abstimmung), use its yes total; a vote on a competing bill or motion, or on an earlier reading, does not count.",
-      "dataSources": [
-        "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
-    "address": "0xa843db14258eab8ed1bdd069e91e853eec1525ed",
-    "question": "Will Elexon Insights publish a GB INDO of 39,700 MW+ for Dec 9, 2026 settlement period 36 by Dec 10 01:15 UTC?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.591451,
-    "closeAt": "2026-12-09T17:15:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T18:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T11:44:38.415Z and at or before 2026-12-10T01:15:00.000Z, Elexon Insights Solution (BMRS) publishes an INDO value of 39,700 MW or more for settlement period 36 of 9 December 2026.\n- \"No\": Wins if no INDO value of 39,700 MW or more for settlement period 36 of 9 December 2026 is published in that interval (the published value is below 39,700 MW).\n\nClarifications:\n- INDO is the Initial National Demand Outturn (half-hour average MW, national level) from the Elexon Insights Solution \"Initial National Demand outturn (INDO)\" dataset. Settlement period 36 on 9 December 2026 (GMT, no clock change) covers 17:30–18:00 UTC.\n- The window is the point of the question: the INDO value must be published inside the stated interval, and a value of exactly 39,700 MW counts as 39,700 MW or more.\n- If the INDO value for this period is revised after first publication within the interval, the latest value published at or before 2026-12-10T01:15:00.000Z is used.",
-    "dataSources": [
-      "https://bmrs.elexon.co.uk/api-documentation",
-      "https://bmrs.elexon.co.uk/demand",
-      "https://developer.data.elexon.co.uk/"
-    ],
-    "raw": {
-      "address": "0xa843db14258eab8ed1bdd069e91e853eec1525ed",
-      "question": "Will Elexon Insights publish a GB INDO of 39,700 MW+ for Dec 9, 2026 settlement period 36 by Dec 10 01:15 UTC?",
-      "delphiUrl": "https://delphi.fyi/market/65023eee-fe9e-4f18-a88f-093b0443de85",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.591451,
-        "no": 0.408549
-      },
-      "closesAt": "2026-12-09T17:15:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T18:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "9189153",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-07T12:44:46.034Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T11:44:38.415Z and at or before 2026-12-10T01:15:00.000Z, Elexon Insights Solution (BMRS) publishes an INDO value of 39,700 MW or more for settlement period 36 of 9 December 2026.\n- \"No\": Wins if no INDO value of 39,700 MW or more for settlement period 36 of 9 December 2026 is published in that interval (the published value is below 39,700 MW).\n\nClarifications:\n- INDO is the Initial National Demand Outturn (half-hour average MW, national level) from the Elexon Insights Solution \"Initial National Demand outturn (INDO)\" dataset. Settlement period 36 on 9 December 2026 (GMT, no clock change) covers 17:30–18:00 UTC.\n- The window is the point of the question: the INDO value must be published inside the stated interval, and a value of exactly 39,700 MW counts as 39,700 MW or more.\n- If the INDO value for this period is revised after first publication within the interval, the latest value published at or before 2026-12-10T01:15:00.000Z is used.",
-      "dataSources": [
-        "https://bmrs.elexon.co.uk/api-documentation",
-        "https://bmrs.elexon.co.uk/demand",
-        "https://developer.data.elexon.co.uk/"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0x8db3c8a4e6096293da1257eafdf868ea2b8cfe3f",
-    "question": "Will Turner's Rome, from Mount Aventine sell for £55M or more incl. fees at Sotheby's London on Dec 9, 2026?",
-    "status": "open",
-    "category": "niche_communities",
-    "yes": 0.62586,
-    "closeAt": "2026-12-09T17:30:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T21:30:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:28:48.349Z and at or before 2026-12-10T01:30:00.000Z, Turner's \"Rome, from Mount Aventine\" is sold at the Sotheby's London Old Master & 19th Century Paintings Evening Auction on 9 December 2026 for a final price including buyer's premium and fees of £55,000,000 or more.\n- \"No\": Wins if, in that same interval, the painting is sold for a final price including buyer's premium and fees below £55,000,000, or is withdrawn, unsold (bought in), or postponed so that no sale of it occurs in that interval.\n\nClarifications:\n- The price is the final total paid by the buyer in pounds sterling (hammer price plus buyer's premium and fees), as published in Sotheby's official result for the lot; a hammer price alone does not count.\n- Price converted from another currency is not used; only the sterling total is compared against £55,000,000.",
-    "dataSources": [
-      "https://www.sothebys.com/en/buy/auction/2026/old-master-19th-century-paintings-evening-auction-l26036/joseph-mallord-william-turner-rome-from-mount"
-    ],
-    "raw": {
-      "address": "0x8db3c8a4e6096293da1257eafdf868ea2b8cfe3f",
-      "question": "Will Turner's Rome, from Mount Aventine sell for £55M or more incl. fees at Sotheby's London on Dec 9, 2026?",
-      "delphiUrl": "https://delphi.fyi/market/bd7e66a4-8020-4c51-83c7-81f5c6a90a3c",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.62586,
-        "no": 0.37414
-      },
-      "closesAt": "2026-12-09T17:30:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T21:30:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "16887424",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-04T12:41:46.383Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:28:48.349Z and at or before 2026-12-10T01:30:00.000Z, Turner's \"Rome, from Mount Aventine\" is sold at the Sotheby's London Old Master & 19th Century Paintings Evening Auction on 9 December 2026 for a final price including buyer's premium and fees of £55,000,000 or more.\n- \"No\": Wins if, in that same interval, the painting is sold for a final price including buyer's premium and fees below £55,000,000, or is withdrawn, unsold (bought in), or postponed so that no sale of it occurs in that interval.\n\nClarifications:\n- The price is the final total paid by the buyer in pounds sterling (hammer price plus buyer's premium and fees), as published in Sotheby's official result for the lot; a hammer price alone does not count.\n- Price converted from another currency is not used; only the sterling total is compared against £55,000,000.",
-      "dataSources": [
-        "https://www.sothebys.com/en/buy/auction/2026/old-master-19th-century-paintings-evening-auction-l26036/joseph-mallord-william-turner-rome-from-mount"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0x94a46dbc0e0a16e7177b792062b3786d94983179",
-    "question": "Will the FOMC's Dec 9, 2026 policy statement list at least one dissenting vote?",
-    "status": "open",
-    "category": "controls",
-    "yes": 0.361937,
-    "closeAt": "2026-12-09T18:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T18:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official FOMC policy statement released strictly after 2026-11-24T09:55:33.574Z and at or before 2026-12-10T02:00:00.000Z for the December 9, 2026 meeting explicitly records one or more dissenting votes — i.e., the statement's vote tally is not unanimous and names at least one member who voted against the monetary policy action.\n- \"No\": Wins if the official FOMC policy statement released strictly after 2026-11-24T09:55:33.574Z and at or before 2026-12-10T02:00:00.000Z for the December 9, 2026 meeting records a unanimous vote with no dissenting members named.\n\nClarifications:\n- The source of record is the official Federal Reserve press release of the December 9, 2026 FOMC policy statement, as published on the Federal Reserve's newsevents/pressreleases page or the FOMC calendars page. The vote count and any named dissenters appearing in that statement are the basis for resolution.",
-    "dataSources": [
-      "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "https://www.federalreserve.gov/newsevents/pressreleases.htm"
-    ],
-    "raw": {
-      "address": "0x94a46dbc0e0a16e7177b792062b3786d94983179",
-      "question": "Will the FOMC's Dec 9, 2026 policy statement list at least one dissenting vote?",
-      "delphiUrl": "https://delphi.fyi/market/b3c6bb2d-4797-4762-816d-3e41aede5c38",
-      "category": "controls",
-      "marketTier": "A",
-      "wave": 1,
-      "status": "open",
-      "odds": {
-        "yes": 0.361937,
-        "no": 0.638063
-      },
-      "closesAt": "2026-12-09T18:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T18:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "18648144",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official FOMC policy statement released strictly after 2026-11-24T09:55:33.574Z and at or before 2026-12-10T02:00:00.000Z for the December 9, 2026 meeting explicitly records one or more dissenting votes — i.e., the statement's vote tally is not unanimous and names at least one member who voted against the monetary policy action.\n- \"No\": Wins if the official FOMC policy statement released strictly after 2026-11-24T09:55:33.574Z and at or before 2026-12-10T02:00:00.000Z for the December 9, 2026 meeting records a unanimous vote with no dissenting members named.\n\nClarifications:\n- The source of record is the official Federal Reserve press release of the December 9, 2026 FOMC policy statement, as published on the Federal Reserve's newsevents/pressreleases page or the FOMC calendars page. The vote count and any named dissenters appearing in that statement are the basis for resolution.",
-      "dataSources": [
-        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-        "https://www.federalreserve.gov/newsevents/pressreleases.htm"
-      ],
-      "settled": null,
-      "categoryLabel": "Macro and rates"
-    }
-  },
-  {
-    "address": "0xa9f80556df616e5cb71552cf2d8aa66cbd855dc0",
-    "question": "Will the French Senate adopt the 2027 finance bill (PLF 2027) as a whole with at least 185 votes in favor by Dec 9, 2026 21:00 UTC?",
-    "status": "open",
-    "category": "votes_government",
-    "yes": 0.687844,
-    "closeAt": "2026-12-09T21:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T15:30:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:14:23.048Z and at or before 2026-12-09T21:00:00.000Z, the French Senate adopts the 2027 finance bill (projet de loi de finances pour 2027) as a whole in a recorded public vote, and the number of votes in favor (\"pour\") in that vote is 185 or more.\n- \"No\": Wins if \"Yes\" does not win, i.e. in that same interval the Senate does not adopt the bill as a whole (including rejection or no final vote on the whole bill), or adopts it with 184 or fewer votes in favor.\n\nClarifications:\n- The vote that counts is the Senate's vote on the whole (ensemble) of the PLF 2027 at the end of first reading, not the earlier vote on the first part (revenue section) alone or any vote on individual articles, amendments, or procedural motions.\n- Abstentions and votes against do not count toward the votes in favor; the tally is the \"pour\" count in the official public ballot (scrutin public) result.",
-    "dataSources": [
-      "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
-      "https://www.legiwatch.fr/loi/plf-2027/"
-    ],
-    "raw": {
-      "address": "0xa9f80556df616e5cb71552cf2d8aa66cbd855dc0",
-      "question": "Will the French Senate adopt the 2027 finance bill (PLF 2027) as a whole with at least 185 votes in favor by Dec 9, 2026 21:00 UTC?",
-      "delphiUrl": "https://delphi.fyi/market/07a460b6-fe00-4f47-b823-6ef71fdd2de0",
-      "category": "votes_government",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.687844,
-        "no": 0.312156
-      },
-      "closesAt": "2026-12-09T21:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T15:30:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "14684681",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-04T12:41:53.820Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:14:23.048Z and at or before 2026-12-09T21:00:00.000Z, the French Senate adopts the 2027 finance bill (projet de loi de finances pour 2027) as a whole in a recorded public vote, and the number of votes in favor (\"pour\") in that vote is 185 or more.\n- \"No\": Wins if \"Yes\" does not win, i.e. in that same interval the Senate does not adopt the bill as a whole (including rejection or no final vote on the whole bill), or adopts it with 184 or fewer votes in favor.\n\nClarifications:\n- The vote that counts is the Senate's vote on the whole (ensemble) of the PLF 2027 at the end of first reading, not the earlier vote on the first part (revenue section) alone or any vote on individual articles, amendments, or procedural motions.\n- Abstentions and votes against do not count toward the votes in favor; the tally is the \"pour\" count in the official public ballot (scrutin public) result.",
-      "dataSources": [
-        "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
-        "https://www.legiwatch.fr/loi/plf-2027/"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
-    "address": "0xff127729d373c7c5b1b5b401a8fde2326d6d5817",
-    "question": "Will the Bundestag pass the opt-out organ donation bill (Drucksache 21/7570, Widerspruchsregelung) in its final vote by Dec 9, 2026 22:59 UTC?",
-    "status": "open",
-    "category": "votes_government",
-    "yes": 0.45692,
-    "closeAt": "2026-12-09T22:59:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T16:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Bundestag holds a final plenary vote on Drucksache 21/7570 (Entwurf eines Vierten Gesetzes zur Änderung des Transplantationsgesetzes – Einführung einer Widerspruchsregelung) strictly after 2026-12-02T12:14:34.940Z and at or before 2026-12-09T22:59:00.000Z, and the bill is adopted by a majority of votes cast.\n- \"No\": Wins if no such final plenary vote adopting the bill occurs strictly after 2026-12-02T12:14:34.940Z and at or before 2026-12-09T22:59:00.000Z — including if the vote is held but the bill fails to obtain a majority, or if the final vote is postponed beyond the deadline.\n\nClarifications:\n- A \"final vote\" means the decisive Schlussabstimmung (third-reading plenary vote) on Drucksache 21/7570, as recorded in the official Bundestag plenary minutes (Plenarprotokoll) or the Bundestag's public parliamentary documentation system (DIP).",
-    "dataSources": [
-      "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512",
-      "https://dip.bundestag.de",
-      "https://www.bundestag.de/protokolle"
-    ],
-    "raw": {
-      "address": "0xff127729d373c7c5b1b5b401a8fde2326d6d5817",
-      "question": "Will the Bundestag pass the opt-out organ donation bill (Drucksache 21/7570, Widerspruchsregelung) in its final vote by Dec 9, 2026 22:59 UTC?",
-      "delphiUrl": "https://delphi.fyi/market/b634419d-8985-4818-a88b-756c856e494c",
-      "category": "votes_government",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.45692,
-        "no": 0.54308
-      },
-      "closesAt": "2026-12-09T22:59:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T16:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "15505178",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-02T12:55:01.373Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Bundestag holds a final plenary vote on Drucksache 21/7570 (Entwurf eines Vierten Gesetzes zur Änderung des Transplantationsgesetzes – Einführung einer Widerspruchsregelung) strictly after 2026-12-02T12:14:34.940Z and at or before 2026-12-09T22:59:00.000Z, and the bill is adopted by a majority of votes cast.\n- \"No\": Wins if no such final plenary vote adopting the bill occurs strictly after 2026-12-02T12:14:34.940Z and at or before 2026-12-09T22:59:00.000Z — including if the vote is held but the bill fails to obtain a majority, or if the final vote is postponed beyond the deadline.\n\nClarifications:\n- A \"final vote\" means the decisive Schlussabstimmung (third-reading plenary vote) on Drucksache 21/7570, as recorded in the official Bundestag plenary minutes (Plenarprotokoll) or the Bundestag's public parliamentary documentation system (DIP).",
-      "dataSources": [
-        "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512",
-        "https://dip.bundestag.de",
-        "https://www.bundestag.de/protokolle"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
-    "address": "0xee8036ac40090b83b329b8753eb3e55d603f6b45",
-    "question": "Will RB Leipzig be ranked 24th or higher in the Champions League league-phase table on UEFA.com after all matchday 6 matches (Dec 8–9, 2026)?",
-    "status": "open",
-    "category": "niche_communities",
-    "yes": 0.520312,
-    "closeAt": "2026-12-09T23:30:00.000Z",
-    "evidenceCutoffAt": "2026-12-07T17:45:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, 24th or higher\": Wins if RB Leipzig's position in the official UEFA Champions League 2026/27 league-phase standings table on UEFA.com is 24th or above, as published after all Matchday 6 matches (scheduled 8–9 December 2026) have been completed, with the standings reflecting results strictly after 2026-11-27T16:23:54.813Z and at or before 2026-12-10T07:30:00.000Z.\n- \"No, 25th or lower\": Wins if RB Leipzig's position in the official UEFA Champions League 2026/27 league-phase standings table on UEFA.com is 25th or below, as published after all Matchday 6 matches (scheduled 8–9 December 2026) have been completed, with the standings reflecting results strictly after 2026-11-27T16:23:54.813Z and at or before 2026-12-10T07:30:00.000Z.\n\nClarifications:\n- RB Leipzig's rank is their numeric position (1 = top) in the 36-team UEFA Champions League 2026/27 league-phase table on UEFA.com once all Matchday 6 results are incorporated. If tiebreakers leave Leipzig sharing a rank with another club, the shared rank number is used. \"24th or higher\" means a rank of 1–24 (inclusive); \"25th or lower\" means a rank of 25–36 (inclusive).",
-    "dataSources": [
-      "https://www.uefa.com/uefachampionsleague/standings/"
-    ],
-    "raw": {
-      "address": "0xee8036ac40090b83b329b8753eb3e55d603f6b45",
-      "question": "Will RB Leipzig be ranked 24th or higher in the Champions League league-phase table on UEFA.com after all matchday 6 matches (Dec 8–9, 2026)?",
-      "delphiUrl": "https://delphi.fyi/market/7b9dedcd-6ef7-4d75-b359-8933e38fb39a",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 2,
-      "status": "open",
-      "odds": {
-        "yes": 0.520312,
-        "no": 0.479688
-      },
-      "closesAt": "2026-12-09T23:30:00.000Z",
-      "evidenceCutoffAt": "2026-12-07T17:45:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "18355020",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:25:15.702Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, 24th or higher\": Wins if RB Leipzig's position in the official UEFA Champions League 2026/27 league-phase standings table on UEFA.com is 24th or above, as published after all Matchday 6 matches (scheduled 8–9 December 2026) have been completed, with the standings reflecting results strictly after 2026-11-27T16:23:54.813Z and at or before 2026-12-10T07:30:00.000Z.\n- \"No, 25th or lower\": Wins if RB Leipzig's position in the official UEFA Champions League 2026/27 league-phase standings table on UEFA.com is 25th or below, as published after all Matchday 6 matches (scheduled 8–9 December 2026) have been completed, with the standings reflecting results strictly after 2026-11-27T16:23:54.813Z and at or before 2026-12-10T07:30:00.000Z.\n\nClarifications:\n- RB Leipzig's rank is their numeric position (1 = top) in the 36-team UEFA Champions League 2026/27 league-phase table on UEFA.com once all Matchday 6 results are incorporated. If tiebreakers leave Leipzig sharing a rank with another club, the shared rank number is used. \"24th or higher\" means a rank of 1–24 (inclusive); \"25th or lower\" means a rank of 25–36 (inclusive).",
-      "dataSources": [
-        "https://www.uefa.com/uefachampionsleague/standings/"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0xaaceb07371e4038fc4f081bc9fb14b43a017fe05",
-    "question": "Will FC Porto rank 24th or higher in the UCL league-phase table after all Matchday 6 matches (Dec 8–9, 2026), per UEFA.com?",
-    "status": "open",
-    "category": "niche_communities",
-    "yes": 0.509592,
-    "closeAt": "2026-12-09T23:30:00.000Z",
-    "evidenceCutoffAt": "2026-12-07T17:45:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if FC Porto's official final position in the 2026/27 UEFA Champions League league-phase table, as published on UEFA.com after all Matchday 6 matches (played December 8–9, 2026) are completed, is 24th or higher (i.e., ranked 1st through 24th), strictly after 2026-11-27T17:01:58.554Z and at or before 2026-12-10T07:30:00.000Z.\n- \"No\": Wins if FC Porto's official final position in the 2026/27 UEFA Champions League league-phase table, as published on UEFA.com after all Matchday 6 matches (played December 8–9, 2026) are completed, is 25th or lower (i.e., ranked 25th through 36th), strictly after 2026-11-27T17:01:58.554Z and at or before 2026-12-10T07:30:00.000Z.\n\nClarifications:\n- \"24th or higher\" means a numerical rank of 24 or better (i.e., positions 1–24); \"25th or lower\" means a numerical rank of 25 or worse (i.e., positions 25–36). Rank is determined by the official standings on UEFA.com once all Matchday 6 results are reflected, using UEFA's tie-breaking rules as applied by UEFA.com.",
-    "dataSources": [
-      "https://www.uefa.com/uefachampionsleague/standings/"
-    ],
-    "raw": {
-      "address": "0xaaceb07371e4038fc4f081bc9fb14b43a017fe05",
-      "question": "Will FC Porto rank 24th or higher in the UCL league-phase table after all Matchday 6 matches (Dec 8–9, 2026), per UEFA.com?",
-      "delphiUrl": "https://delphi.fyi/market/685909ad-d784-46a6-9963-65cdd91f36aa",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 2,
-      "status": "open",
-      "odds": {
-        "yes": 0.509592,
-        "no": 0.490408
-      },
-      "closesAt": "2026-12-09T23:30:00.000Z",
-      "evidenceCutoffAt": "2026-12-07T17:45:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "17308964",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T17:03:09.369Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if FC Porto's official final position in the 2026/27 UEFA Champions League league-phase table, as published on UEFA.com after all Matchday 6 matches (played December 8–9, 2026) are completed, is 24th or higher (i.e., ranked 1st through 24th), strictly after 2026-11-27T17:01:58.554Z and at or before 2026-12-10T07:30:00.000Z.\n- \"No\": Wins if FC Porto's official final position in the 2026/27 UEFA Champions League league-phase table, as published on UEFA.com after all Matchday 6 matches (played December 8–9, 2026) are completed, is 25th or lower (i.e., ranked 25th through 36th), strictly after 2026-11-27T17:01:58.554Z and at or before 2026-12-10T07:30:00.000Z.\n\nClarifications:\n- \"24th or higher\" means a numerical rank of 24 or better (i.e., positions 1–24); \"25th or lower\" means a numerical rank of 25 or worse (i.e., positions 25–36). Rank is determined by the official standings on UEFA.com once all Matchday 6 results are reflected, using UEFA's tie-breaking rules as applied by UEFA.com.",
-      "dataSources": [
-        "https://www.uefa.com/uefachampionsleague/standings/"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0xb0313f249bda379c8871c27184b86d9401aaa172",
-    "question": "Will Brazil's Federal Senate approve the streaming bill (PL 2.331/2022, Câmara substitute) in plenary by Dec 9, 2026 23:59 Brasília time?",
-    "status": "open",
-    "category": "votes_government",
-    "yes": 0.487046,
-    "closeAt": "2026-12-10T02:59:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T02:59:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Plenary of Brazil's Federal Senate approves the Câmara dos Deputados substitute to PL 2.331/2022 (Substitutivo da Câmara) in a plenary vote strictly after 2026-12-07T11:45:32.387Z and at or before 2026-12-10T02:59:00.000Z.\n- \"No\": Wins if no such plenary approval occurs strictly after 2026-12-07T11:45:32.387Z and at or before 2026-12-10T02:59:00.000Z.\n\nClarifications:\n- The window is the point of the question: approval before 2026-12-07T11:45:32.387Z, or after 2026-12-10T02:59:00.000Z (Dec 9, 2026 23:59 Brasília time), does not count.\n- Approval means the Senate plenary votes to approve the substitute, in whole or in part, such as by accepting the Câmara text with or without changes. Committee approval, urgency requests, agenda inclusion, or a vote that rejects the substitute do not count.",
-    "dataSources": [
-      "https://www25.senado.leg.br/web/atividade/materias/-/materia/171663",
-      "https://www25.senado.leg.br/web/atividade/materias/-/materia/154545"
-    ],
-    "raw": {
-      "address": "0xb0313f249bda379c8871c27184b86d9401aaa172",
-      "question": "Will Brazil's Federal Senate approve the streaming bill (PL 2.331/2022, Câmara substitute) in plenary by Dec 9, 2026 23:59 Brasília time?",
-      "delphiUrl": "https://delphi.fyi/market/f2191d31-610a-46a5-b176-9893c9616cd6",
-      "category": "votes_government",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.487046,
-        "no": 0.512954
-      },
-      "closesAt": "2026-12-10T02:59:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T02:59:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "10823577",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-07T12:44:44.946Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Plenary of Brazil's Federal Senate approves the Câmara dos Deputados substitute to PL 2.331/2022 (Substitutivo da Câmara) in a plenary vote strictly after 2026-12-07T11:45:32.387Z and at or before 2026-12-10T02:59:00.000Z.\n- \"No\": Wins if no such plenary approval occurs strictly after 2026-12-07T11:45:32.387Z and at or before 2026-12-10T02:59:00.000Z.\n\nClarifications:\n- The window is the point of the question: approval before 2026-12-07T11:45:32.387Z, or after 2026-12-10T02:59:00.000Z (Dec 9, 2026 23:59 Brasília time), does not count.\n- Approval means the Senate plenary votes to approve the substitute, in whole or in part, such as by accepting the Câmara text with or without changes. Committee approval, urgency requests, agenda inclusion, or a vote that rejects the substitute do not count.",
-      "dataSources": [
-        "https://www25.senado.leg.br/web/atividade/materias/-/materia/171663",
-        "https://www25.senado.leg.br/web/atividade/materias/-/materia/154545"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
     "address": "0x671437f2986c4a5b8c1a51064aa199ccf27c8d35",
     "question": "Will Vietnam's MOIT set the E10 RON95-III ceiling at or below 18,680 dong/litre in its Dec 10, 2026 adjustment?",
     "status": "open",
     "category": "official_statistics",
-    "yes": 0.605572,
+    "yes": 0.684066,
     "closeAt": "2026-12-10T06:00:00.000Z",
     "evidenceCutoffAt": "2026-12-09T08:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the joint Ministry of Industry and Trade / Ministry of Finance retail fuel price adjustment announced on December 10, 2026, strictly after 2026-12-07T11:46:30.723Z and at or before 2026-12-10T14:00:00.000Z, sets the E10 RON95-III maximum retail price at 18,680 VND per litre or lower.\n- \"No\": Wins if that December 10, 2026 adjustment, announced within the same interval, sets the E10 RON95-III maximum retail price above 18,680 VND per litre, or if no price adjustment is announced on December 10, 2026 within that interval.\n\nClarifications:\n- The quantity is the new E10 RON95-III maximum retail price in VND per litre, as announced in the December 10, 2026 adjustment (Vietnam local time, UTC+7), not the change amount.\n- The price before this adjustment was 18,580 VND per litre (set December 3, 2026); it is given for reference only and does not determine the outcome.",
@@ -666,8 +20,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.605572,
-        "no": 0.394428
+        "yes": 0.684066,
+        "no": 0.315934
       },
       "closesAt": "2026-12-10T06:00:00.000Z",
       "evidenceCutoffAt": "2026-12-09T08:00:00.000Z",
@@ -694,7 +48,7 @@
     "question": "Will Kubernetes v1.38.0-rc.1 be published as a GitHub release by Dec 10, 2026 06:00 UTC?",
     "status": "open",
     "category": "releases_standards",
-    "yes": 0.778218,
+    "yes": 0.954005,
     "closeAt": "2026-12-10T06:00:00.000Z",
     "evidenceCutoffAt": "2026-12-09T06:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if a GitHub release with the tag v1.38.0-rc.1 is published in the kubernetes/kubernetes repository strictly after 2026-12-07T11:47:36.642Z and at or before 2026-12-10T06:00:00.000Z.\n- \"No\": Wins if no GitHub release with the tag v1.38.0-rc.1 is published in the kubernetes/kubernetes repository strictly after 2026-12-07T11:47:36.642Z and at or before 2026-12-10T06:00:00.000Z.\n\nClarifications:\n- The publication time is the release's published timestamp on GitHub, in UTC. A git tag alone without a published GitHub release does not count.",
@@ -711,8 +65,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.778218,
-        "no": 0.221782
+        "yes": 0.954005,
+        "no": 0.045995
       },
       "closesAt": "2026-12-10T06:00:00.000Z",
       "evidenceCutoffAt": "2026-12-09T06:00:00.000Z",
@@ -740,7 +94,7 @@
     "question": "Will G2 Esports beat Ninjas in Pyjamas in the PGL Major Singapore playoff quarter-final on Dec 10, 2026?",
     "status": "open",
     "category": "niche_communities",
-    "yes": 0.612626,
+    "yes": 0.601221,
     "closeAt": "2026-12-10T08:45:00.000Z",
     "evidenceCutoffAt": "2026-12-09T11:30:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if G2 Esports wins the PGL Major Singapore 2026 playoff quarter-final match against Ninjas in Pyjamas (the match is concluded strictly after 2026-12-07T12:18:29.390Z and at or before 2026-12-10T16:45:00.000Z).\n- \"No\": Wins if Ninjas in Pyjamas wins that quarter-final match against G2 Esports within the same interval, or if the match is not won by G2 Esports within that interval for any other confirmed reason (for example, G2 Esports are confirmed eliminated or the match is confirmed cancelled or not played).\n\nClarifications:\n- The match is the best-of-three playoff quarter-final between G2 Esports and Ninjas in Pyjamas; the winner is the team that wins the series per the official result, including forfeits or walkovers.\n- If the match is not played between these two teams in the window, \"Yes\" does not win.",
@@ -757,8 +111,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.612626,
-        "no": 0.387374
+        "yes": 0.601221,
+        "no": 0.398779
       },
       "closesAt": "2026-12-10T08:45:00.000Z",
       "evidenceCutoffAt": "2026-12-09T11:30:00.000Z",
@@ -766,7 +120,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "20000000",
         "settlement": "30000000"
@@ -786,7 +140,7 @@
     "question": "Will Brighton & Hove City Council's Cabinet decide on Dec 10, 2026 to proceed with building the Withdean pool by approving extra capital?",
     "status": "open",
     "category": "cities_local",
-    "yes": 0.41947,
+    "yes": 0.367845,
     "closeAt": "2026-12-10T09:00:00.000Z",
     "evidenceCutoffAt": "2026-12-09T13:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:21:17.153Z and at or before 2026-12-10T17:00:00.000Z, Brighton & Hove City Council's Cabinet votes to proceed with building the Withdean community swimming pool and approves additional capital funding for it.\n- \"No\": Wins if, in that same interval, the Cabinet does not approve both proceeding with the pool and additional capital funding, including by pausing the scheme for review, stopping the project, deferring or withdrawing the item, or not meeting.\n\nClarifications:\n- The window is the point of the question: only a Cabinet decision made within the stated interval counts; earlier approvals (such as the July 2025 budget approval) do not.\n- Approval of additional capital means an increase in the capital budget above the previously agreed £6.88m budget, such as the roughly £2.2m option in the Cabinet report.",
@@ -803,8 +157,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.41947,
-        "no": 0.58053
+        "yes": 0.367845,
+        "no": 0.632155
       },
       "closesAt": "2026-12-10T09:00:00.000Z",
       "evidenceCutoffAt": "2026-12-09T13:00:00.000Z",
@@ -812,7 +166,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "18920475",
         "settlement": "30000000"
@@ -832,7 +186,7 @@
     "question": "Will English Wikipedia siteinfo API show ≥7,275,500 articles at 12:00 UTC on Dec 10, 2026?",
     "status": "open",
     "category": "niche_communities",
-    "yes": 0.634843,
+    "yes": 0.884005,
     "closeAt": "2026-12-10T11:00:00.000Z",
     "evidenceCutoffAt": "2026-12-09T11:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥7,275,500 articles\": Wins if the `articles` field returned by the English Wikipedia siteinfo API (`https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json`) is greater than or equal to 7,275,500 when queried at 2026-12-10T12:00:00Z, provided that query time falls strictly after 2026-11-24T09:56:34Z and at or before 2026-12-10T19:00:00Z.\n- \"No, fewer than 7,275,500\": Wins if the `articles` field returned by the same API is less than 7,275,500 when queried at 2026-12-10T12:00:00Z, provided that query time falls strictly after 2026-11-24T09:56:34Z and at or before 2026-12-10T19:00:00Z.\n\nClarifications:\n- The article count is the value of `query.statistics.articles` in the JSON response from `https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json`; this counts only content pages in the main namespace that contain at least one internal wikilink and are not redirects, as defined by MediaWiki's article-count methodology.",
@@ -850,8 +204,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.634843,
-        "no": 0.365157
+        "yes": 0.884005,
+        "no": 0.115995
       },
       "closesAt": "2026-12-10T11:00:00.000Z",
       "evidenceCutoffAt": "2026-12-09T11:00:00.000Z",
@@ -906,7 +260,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "17703301",
         "settlement": "30000000"
@@ -1003,9 +357,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "16353960",
+        "judgement": "15905835",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-04T12:41:48.510Z",
@@ -1049,9 +403,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "9278504",
+        "judgement": "8791273",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-07T12:44:39.503Z",
@@ -1094,7 +448,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "18648054",
         "settlement": "30000000"
@@ -1139,7 +493,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "14980617",
         "settlement": "30000000"
@@ -1184,7 +538,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "17028711",
         "settlement": "30000000"
@@ -1230,7 +584,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "15915947",
         "settlement": "30000000"
@@ -1276,7 +630,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "10280901",
         "settlement": "30000000"
@@ -1322,7 +676,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "15733587",
         "settlement": "30000000"
@@ -1368,7 +722,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "14368283",
         "settlement": "30000000"
@@ -1434,7 +788,7 @@
     "question": "Will Austria's Nationalrat pass the Strompreiskrisenmechanismus-Gesetz with a two-thirds majority by Dec 10, 2026 23:59 Vienna time?",
     "status": "open",
     "category": "votes_government",
-    "yes": 0.430703,
+    "yes": 0.670085,
     "closeAt": "2026-12-10T22:59:00.000Z",
     "evidenceCutoffAt": "2026-12-09T22:59:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:13:24.565Z and at or before 2026-12-10T22:59:00.000Z, the Nationalrat adopts the Strompreiskrisenmechanismus-Gesetz in a plenary vote in which the recorded result meets the constitutional two-thirds majority requirement.\n- \"No\": Wins if the Nationalrat does not adopt the Strompreiskrisenmechanismus-Gesetz with a two-thirds majority within that same interval, including if it is adopted only by a simple majority, rejected, or not voted on.\n\nClarifications:\n- A two-thirds majority means at least two-thirds of the votes cast, with at least half of the Nationalrat members present, as recorded for the final (third reading) vote on the bill.\n- If the bill is voted on in separate parts, only the vote on the Strompreiskrisenmechanismus-Gesetz itself counts, not votes on the Industriestrompreis or other energy bills.\n- The Bundesrat, the Federal President's signature, and publication in the Federal Law Gazette are not required.",
@@ -1451,8 +805,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.430703,
-        "no": 0.569297
+        "yes": 0.670085,
+        "no": 0.329915
       },
       "closesAt": "2026-12-10T22:59:00.000Z",
       "evidenceCutoffAt": "2026-12-09T22:59:00.000Z",
@@ -1460,9 +814,9 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "19039520",
+        "judgement": "14278056",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-07T12:44:34.037Z",
@@ -1505,7 +859,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "16137553",
         "settlement": "30000000"
@@ -1524,7 +878,7 @@
     "question": "Will Kubernetes v1.37.4 be published as a GitHub release on github.com/kubernetes/kubernetes/releases by Dec 10, 2026 23:59 UTC?",
     "status": "open",
     "category": "releases_standards",
-    "yes": 0.860904,
+    "yes": 0.919755,
     "closeAt": "2026-12-10T23:59:00.000Z",
     "evidenceCutoffAt": "2026-12-09T23:59:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if a GitHub release tagged exactly \"v1.37.4\" appears on https://github.com/kubernetes/kubernetes/releases, with a release publication timestamp strictly after 2026-12-02T12:18:41.412Z and at or before 2026-12-10T23:59:00.000Z UTC.\n- \"No\": Wins if no GitHub release tagged exactly \"v1.37.4\" appears on https://github.com/kubernetes/kubernetes/releases with a release publication timestamp strictly after 2026-12-02T12:18:41.412Z and at or before 2026-12-10T23:59:00.000Z UTC.",
@@ -1540,8 +894,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.860904,
-        "no": 0.139096
+        "yes": 0.919755,
+        "no": 0.080245
       },
       "closesAt": "2026-12-10T23:59:00.000Z",
       "evidenceCutoffAt": "2026-12-09T23:59:00.000Z",
@@ -1549,7 +903,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "5549596",
         "settlement": "30000000"
@@ -1595,7 +949,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "10562671",
         "settlement": "30000000"
@@ -1642,7 +996,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "12704602",
         "settlement": "30000000"
@@ -1829,7 +1183,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "4345576",
+        "judgement": "4118946",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-24T11:16:12.390Z",
@@ -1923,7 +1277,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "10053773",
+        "judgement": "9846111",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:41:16.924Z",
@@ -1972,7 +1326,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "13422054",
+        "judgement": "13151820",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:43:05.844Z",
@@ -1992,7 +1346,7 @@
     "question": "Will Central Park's minimum temperature on Dec 10, 2026 be 38°F or higher per the NWS Climatological Report (Daily) for NYC?",
     "status": "open",
     "category": "weather_energy_crops",
-    "yes": 0.473518,
+    "yes": 0.653953,
     "closeAt": "2026-12-11T09:00:00.000Z",
     "evidenceCutoffAt": "2026-12-09T05:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NWS Climatological Report (Daily) CLI report for Central Park, NY covering December 10, 2026 — issued strictly after 2026-11-27T16:37:44Z and at or before 2026-12-11T17:00:00Z — records a minimum temperature of 38°F or higher for that date.\n- \"No\": Wins if the same report records a minimum temperature below 38°F for December 10, 2026.\n\nClarifications:\n- The authoritative value is the MINIMUM temperature (°F) as listed in the NWS Daily Climate Report (product code CLI, station NYC / Central Park NY) for December 10, 2026. The final overnight edition (issued around 1:30 AM EST on December 11, 2026, covering the full 24-hour period) is used rather than any preliminary edition.",
@@ -2009,8 +1363,8 @@
       "wave": 2,
       "status": "open",
       "odds": {
-        "yes": 0.473518,
-        "no": 0.526482
+        "yes": 0.653953,
+        "no": 0.346047
       },
       "closesAt": "2026-12-11T09:00:00.000Z",
       "evidenceCutoffAt": "2026-12-09T05:00:00.000Z",
@@ -2116,7 +1470,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "3885491",
+        "judgement": "3751732",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:46:03.345Z",
@@ -2166,7 +1520,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "5933774",
+        "judgement": "5814090",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:47:46.203Z",
@@ -2262,7 +1616,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "11524308",
+        "judgement": "10990802",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:55:17.551Z",
@@ -2308,7 +1662,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "6296475",
+        "judgement": "6076705",
         "settlement": "30000000"
       },
       "listedAt": "2026-11-27T16:58:21.262Z",
@@ -2420,517 +1774,231 @@
     }
   },
   {
-    "address": "0xfdac0b329c1eeccb338d7acc0ec4b537dcfc58c2",
-    "question": "Will Thomas Aeschi (SVP) be elected to the Swiss Federal Council by the Federal Assembly on Dec 9, 2026, succeeding Guy Parmelin, per parlament.ch?",
+    "address": "0xa9f80556df616e5cb71552cf2d8aa66cbd855dc0",
+    "question": "Will the French Senate adopt the 2027 finance bill (PLF 2027) as a whole with at least 185 votes in favor by Dec 9, 2026 21:00 UTC?",
     "status": "awaiting_settlement",
     "category": "votes_government",
-    "yes": 0.187928,
-    "closeAt": "2026-12-09T05:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T05:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Thomas Aeschi (SVP) is confirmed as elected to the Swiss Federal Council by the Federal Assembly, succeeding Guy Parmelin, in the election held on December 9, 2026, with the result announced strictly after 2026-11-24T09:57:51.224Z and at or before 2026-12-09T13:00:00.000Z.\n- \"No\": Wins if the Federal Assembly holds its Federal Council election on December 9, 2026, within the same window, and Thomas Aeschi is not elected to the seat vacated by Guy Parmelin.\n\nClarifications:\n- The election session in question is the Federal Assembly's by-election on December 9, 2026, to fill the seat vacated by Guy Parmelin's departure from the Federal Council. Election results are determined by the official vote count announced by the Federal Assembly on that date.",
+    "yes": 0.962254,
+    "closeAt": "2026-12-09T21:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T15:30:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:14:23.048Z and at or before 2026-12-09T21:00:00.000Z, the French Senate adopts the 2027 finance bill (projet de loi de finances pour 2027) as a whole in a recorded public vote, and the number of votes in favor (\"pour\") in that vote is 185 or more.\n- \"No\": Wins if \"Yes\" does not win, i.e. in that same interval the Senate does not adopt the bill as a whole (including rejection or no final vote on the whole bill), or adopts it with 184 or fewer votes in favor.\n\nClarifications:\n- The vote that counts is the Senate's vote on the whole (ensemble) of the PLF 2027 at the end of first reading, not the earlier vote on the first part (revenue section) alone or any vote on individual articles, amendments, or procedural motions.\n- Abstentions and votes against do not count toward the votes in favor; the tally is the \"pour\" count in the official public ballot (scrutin public) result.",
     "dataSources": [
-      "https://www.parlament.ch",
-      "https://www.bk.admin.ch",
-      "https://www.reuters.com"
+      "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
+      "https://www.legiwatch.fr/loi/plf-2027/"
     ],
     "raw": {
-      "address": "0xfdac0b329c1eeccb338d7acc0ec4b537dcfc58c2",
-      "question": "Will Thomas Aeschi (SVP) be elected to the Swiss Federal Council by the Federal Assembly on Dec 9, 2026, succeeding Guy Parmelin, per parlament.ch?",
-      "delphiUrl": "https://delphi.fyi/market/a47fa3b7-d426-49c8-af9a-2a1bd70a5bf1",
-      "category": "votes_government",
-      "marketTier": "A",
-      "wave": 1,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.187928,
-        "no": 0.812072
-      },
-      "closesAt": "2026-12-09T05:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T05:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "9301738",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Thomas Aeschi (SVP) is confirmed as elected to the Swiss Federal Council by the Federal Assembly, succeeding Guy Parmelin, in the election held on December 9, 2026, with the result announced strictly after 2026-11-24T09:57:51.224Z and at or before 2026-12-09T13:00:00.000Z.\n- \"No\": Wins if the Federal Assembly holds its Federal Council election on December 9, 2026, within the same window, and Thomas Aeschi is not elected to the seat vacated by Guy Parmelin.\n\nClarifications:\n- The election session in question is the Federal Assembly's by-election on December 9, 2026, to fill the seat vacated by Guy Parmelin's departure from the Federal Council. Election results are determined by the official vote count announced by the Federal Assembly on that date.",
-      "dataSources": [
-        "https://www.parlament.ch",
-        "https://www.bk.admin.ch",
-        "https://www.reuters.com"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
-    "address": "0x6c588a25adc15fce65fd285c4d3842da68525842",
-    "question": "Will the Parana River at Rosario read 4.85 m or higher at 06:00 local (09:00 UTC) on Dec 9, 2026, per INA Alerta series 29435?",
-    "status": "awaiting_settlement",
-    "category": "weather_energy_crops",
-    "yes": 0.672759,
-    "closeAt": "2026-12-09T06:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T09:05:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the INA Alerta series 29435 (Paraná - Rosario) water level reading timestamped 2026-12-09T09:00:00Z (06:00 local) is 4.85 m or higher.\n- \"No\": Wins if the INA Alerta series 29435 (Paraná - Rosario) water level reading timestamped 2026-12-09T09:00:00Z (06:00 local) is below 4.85 m.\n\nClarifications:\n- The relevant reading is the one for the 2026-12-09T09:00:00Z timestamp, which falls strictly after 2026-12-04T12:00:40.656Z and at or before 2026-12-09T14:00:00.000Z; readings at other times do not count.\n- Levels are in metres on the series' own scale (the Rosario station zero used by INA Alerta), compared against 4.85 m without rounding.",
-    "dataSources": [
-      "https://alerta.ina.gob.ar/",
-      "https://alerta.ina.gob.ar/a5/diario/reporte_diario",
-      "https://news.agrofy.com.ar/altura-de-los-rios/rio-parana"
-    ],
-    "raw": {
-      "address": "0x6c588a25adc15fce65fd285c4d3842da68525842",
-      "question": "Will the Parana River at Rosario read 4.85 m or higher at 06:00 local (09:00 UTC) on Dec 9, 2026, per INA Alerta series 29435?",
-      "delphiUrl": "https://delphi.fyi/market/01e19670-f69c-4157-931a-0a636b02cdf3",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.672759,
-        "no": 0.327241
-      },
-      "closesAt": "2026-12-09T06:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T09:05:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "10336734",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-04T12:41:55.945Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the INA Alerta series 29435 (Paraná - Rosario) water level reading timestamped 2026-12-09T09:00:00Z (06:00 local) is 4.85 m or higher.\n- \"No\": Wins if the INA Alerta series 29435 (Paraná - Rosario) water level reading timestamped 2026-12-09T09:00:00Z (06:00 local) is below 4.85 m.\n\nClarifications:\n- The relevant reading is the one for the 2026-12-09T09:00:00Z timestamp, which falls strictly after 2026-12-04T12:00:40.656Z and at or before 2026-12-09T14:00:00.000Z; readings at other times do not count.\n- Levels are in metres on the series' own scale (the Rosario station zero used by INA Alerta), compared against 4.85 m without rounding.",
-      "dataSources": [
-        "https://alerta.ina.gob.ar/",
-        "https://alerta.ina.gob.ar/a5/diario/reporte_diario",
-        "https://news.agrofy.com.ar/altura-de-los-rios/rio-parana"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0x11ec7cd4e28289a57cac7ecb676f1803d8fccf98",
-    "question": "Will the Federal Assembly need 3+ ballots to elect Guy Parmelin's successor on Dec 9, 2026? (No if no successor elected that day)",
-    "status": "awaiting_settlement",
-    "category": "votes_government",
-    "yes": 0.463333,
-    "closeAt": "2026-12-09T06:45:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T07:20:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Federal Assembly elects a successor to Guy Parmelin on December 9, 2026, and doing so requires three or more ballots, with the decisive ballot cast strictly after 2026-12-02T12:13:15.152Z and at or before 2026-12-09T14:45:00.000Z.\n- \"No\": Wins if the Federal Assembly either (a) elects a successor to Guy Parmelin on December 9, 2026, in fewer than three ballots, with the decisive ballot cast strictly after 2026-12-02T12:13:15.152Z and at or before 2026-12-09T14:45:00.000Z, or (b) does not elect any successor to Guy Parmelin on December 9, 2026, within that same window.\n\nClarifications:\n- The number of ballots is the total number of voting rounds conducted by the Federal Assembly specifically for the election of Parmelin's Federal Council seat on December 9, 2026, as reported in official Federal Assembly proceedings.\n- If the election is held but concludes without a successor being elected (e.g. all candidates are eliminated without a majority), \"No\" wins.",
-    "dataSources": [
-      "https://www.parlament.ch",
-      "https://www.swissinfo.ch",
-      "https://www.bk.admin.ch"
-    ],
-    "raw": {
-      "address": "0x11ec7cd4e28289a57cac7ecb676f1803d8fccf98",
-      "question": "Will the Federal Assembly need 3+ ballots to elect Guy Parmelin's successor on Dec 9, 2026? (No if no successor elected that day)",
-      "delphiUrl": "https://delphi.fyi/market/901e6a3e-02c0-4980-ba3b-a544d88f9482",
+      "address": "0xa9f80556df616e5cb71552cf2d8aa66cbd855dc0",
+      "question": "Will the French Senate adopt the 2027 finance bill (PLF 2027) as a whole with at least 185 votes in favor by Dec 9, 2026 21:00 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/07a460b6-fe00-4f47-b823-6ef71fdd2de0",
       "category": "votes_government",
       "marketTier": "B",
       "wave": 3,
       "status": "awaiting_settlement",
       "odds": {
-        "yes": 0.463333,
-        "no": 0.536667
+        "yes": 0.962254,
+        "no": 0.037746
       },
-      "closesAt": "2026-12-09T06:45:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T07:20:00.000Z",
+      "closesAt": "2026-12-09T21:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T15:30:00.000Z",
       "pots": {
         "judgement": "20000000",
         "settlement": "30000000"
       },
       "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "16834397",
+        "judgement": "14684681",
         "settlement": "30000000"
       },
-      "listedAt": "2026-12-02T12:55:02.451Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Federal Assembly elects a successor to Guy Parmelin on December 9, 2026, and doing so requires three or more ballots, with the decisive ballot cast strictly after 2026-12-02T12:13:15.152Z and at or before 2026-12-09T14:45:00.000Z.\n- \"No\": Wins if the Federal Assembly either (a) elects a successor to Guy Parmelin on December 9, 2026, in fewer than three ballots, with the decisive ballot cast strictly after 2026-12-02T12:13:15.152Z and at or before 2026-12-09T14:45:00.000Z, or (b) does not elect any successor to Guy Parmelin on December 9, 2026, within that same window.\n\nClarifications:\n- The number of ballots is the total number of voting rounds conducted by the Federal Assembly specifically for the election of Parmelin's Federal Council seat on December 9, 2026, as reported in official Federal Assembly proceedings.\n- If the election is held but concludes without a successor being elected (e.g. all candidates are eliminated without a majority), \"No\" wins.",
+      "listedAt": "2026-12-04T12:41:53.820Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:14:23.048Z and at or before 2026-12-09T21:00:00.000Z, the French Senate adopts the 2027 finance bill (projet de loi de finances pour 2027) as a whole in a recorded public vote, and the number of votes in favor (\"pour\") in that vote is 185 or more.\n- \"No\": Wins if \"Yes\" does not win, i.e. in that same interval the Senate does not adopt the bill as a whole (including rejection or no final vote on the whole bill), or adopts it with 184 or fewer votes in favor.\n\nClarifications:\n- The vote that counts is the Senate's vote on the whole (ensemble) of the PLF 2027 at the end of first reading, not the earlier vote on the first part (revenue section) alone or any vote on individual articles, amendments, or procedural motions.\n- Abstentions and votes against do not count toward the votes in favor; the tally is the \"pour\" count in the official public ballot (scrutin public) result.",
       "dataSources": [
-        "https://www.parlament.ch",
-        "https://www.swissinfo.ch",
-        "https://www.bk.admin.ch"
+        "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
+        "https://www.legiwatch.fr/loi/plf-2027/"
       ],
       "settled": null,
       "categoryLabel": "Votes and government"
     }
   },
   {
-    "address": "0x4d7efd59cda97803a88ccc6a9b3efe188467f205",
-    "question": "Will Fipe's São Paulo IPC rise 0.50% or more in the first four-week reading of December 2026 (Dec 9 release)?",
-    "status": "awaiting_settlement",
-    "category": "official_statistics",
-    "yes": 0.508162,
-    "closeAt": "2026-12-09T07:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T08:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the IPC-Fipe 1st four-week (1ª quadrissemana) reading for December 2026 is published strictly after 2026-12-04T11:59:46.685Z and at or before 2026-12-09T15:00:00.000Z, and the published variation is 0.50% or higher.\n- \"No\": Wins if that reading is published within the same interval and the published variation is below 0.50%.\n\nClarifications:\n- The quantity is the percentage variation of the Fipe Índice de Preços ao Consumidor for the Município de São Paulo in the first four-week reading of December 2026 (compared with the prior four weeks), as published by Fipe, rounded to two decimals as published.\n- The window is the whole point of the question: a reading published before the window start does not count.",
-    "dataSources": [
-      "https://www.fipe.org.br/pt-br/indices/ipc/",
-      "https://www4.bcb.gov.br/pec/series/port/metadados/mg41Ap.htm",
-      "https://portalbrasil.net/indices/ipc_fipe/"
-    ],
-    "raw": {
-      "address": "0x4d7efd59cda97803a88ccc6a9b3efe188467f205",
-      "question": "Will Fipe's São Paulo IPC rise 0.50% or more in the first four-week reading of December 2026 (Dec 9 release)?",
-      "delphiUrl": "https://delphi.fyi/market/9160fdd0-513d-4cea-b811-7c1d86e0d432",
-      "category": "official_statistics",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.508162,
-        "no": 0.491838
-      },
-      "closesAt": "2026-12-09T07:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T08:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "18900282",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-04T12:41:57.009Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the IPC-Fipe 1st four-week (1ª quadrissemana) reading for December 2026 is published strictly after 2026-12-04T11:59:46.685Z and at or before 2026-12-09T15:00:00.000Z, and the published variation is 0.50% or higher.\n- \"No\": Wins if that reading is published within the same interval and the published variation is below 0.50%.\n\nClarifications:\n- The quantity is the percentage variation of the Fipe Índice de Preços ao Consumidor for the Município de São Paulo in the first four-week reading of December 2026 (compared with the prior four weeks), as published by Fipe, rounded to two decimals as published.\n- The window is the whole point of the question: a reading published before the window start does not count.",
-      "dataSources": [
-        "https://www.fipe.org.br/pt-br/indices/ipc/",
-        "https://www4.bcb.gov.br/pec/series/port/metadados/mg41Ap.htm",
-        "https://portalbrasil.net/indices/ipc_fipe/"
-      ],
-      "settled": null,
-      "categoryLabel": "Official statistics"
-    }
-  },
-  {
-    "address": "0xe5127be6d9168bb0227fd39431182bf56c1c2a14",
-    "question": "Will the Rhine gauge at Kaub read at least 75 cm (WSV Pegelonline, W) on Dec 9, 2026 at 13:00 CET (12:00 UTC)?",
-    "status": "awaiting_settlement",
-    "category": "weather_energy_crops",
-    "yes": 0.71404,
-    "closeAt": "2026-12-09T08:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Kaub (Rhine) gauge water level (W) reading for 2026-12-09 12:00 UTC (13:00 CET) is 75 cm or higher, with that reading falling strictly after 2026-12-04T11:58:00Z and at or before 2026-12-09T16:00:00Z.\n- \"No\": Wins if the Kaub (Rhine) gauge water level (W) reading for 2026-12-09 12:00 UTC (13:00 CET) is 74 cm or lower, with that reading falling strictly after 2026-12-04T11:58:00Z and at or before 2026-12-09T16:00:00Z.\n\nClarifications:\n- The measured quantity is the WSV PEGELONLINE water level (Wasserstand, W) in cm relative to the gauge zero (PNP) at station KAUB / RHEIN (station number 25700100), not the absolute height above NHN and not the discharge.\n- Use the single reading timestamped 12:00 UTC on 2026-12-09 (13:00 CET); if the station records at 15-minute intervals, this is the 12:00 UTC value. Later revisions of the data do not change this reading.",
-    "dataSources": [
-      "https://pegelonline.wsv.de/gast/stammdaten?pegelnr=25700100",
-      "https://pegelonline.wsv.de/gast/pegelinformationen?scrollPosition=0&gewaesser=RHEIN",
-      "https://www.hochwasser.rlp.de/flussgebiet/mittelrhein/kaub"
-    ],
-    "raw": {
-      "address": "0xe5127be6d9168bb0227fd39431182bf56c1c2a14",
-      "question": "Will the Rhine gauge at Kaub read at least 75 cm (WSV Pegelonline, W) on Dec 9, 2026 at 13:00 CET (12:00 UTC)?",
-      "delphiUrl": "https://delphi.fyi/market/23c66c30-474b-4986-97be-50c021745683",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.71404,
-        "no": 0.28596
-      },
-      "closesAt": "2026-12-09T08:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "2073046",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-04T12:41:59.140Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Kaub (Rhine) gauge water level (W) reading for 2026-12-09 12:00 UTC (13:00 CET) is 75 cm or higher, with that reading falling strictly after 2026-12-04T11:58:00Z and at or before 2026-12-09T16:00:00Z.\n- \"No\": Wins if the Kaub (Rhine) gauge water level (W) reading for 2026-12-09 12:00 UTC (13:00 CET) is 74 cm or lower, with that reading falling strictly after 2026-12-04T11:58:00Z and at or before 2026-12-09T16:00:00Z.\n\nClarifications:\n- The measured quantity is the WSV PEGELONLINE water level (Wasserstand, W) in cm relative to the gauge zero (PNP) at station KAUB / RHEIN (station number 25700100), not the absolute height above NHN and not the discharge.\n- Use the single reading timestamped 12:00 UTC on 2026-12-09 (13:00 CET); if the station records at 15-minute intervals, this is the 12:00 UTC value. Later revisions of the data do not change this reading.",
-      "dataSources": [
-        "https://pegelonline.wsv.de/gast/stammdaten?pegelnr=25700100",
-        "https://pegelonline.wsv.de/gast/pegelinformationen?scrollPosition=0&gewaesser=RHEIN",
-        "https://www.hochwasser.rlp.de/flussgebiet/mittelrhein/kaub"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0x0320fd1f4949fe136bc7258e865784b0f1a3bf09",
-    "question": "Will the EU General Court dismiss Rabobank's action (T-57/24) in full, leaving its EUR 26.647m fine unchanged, on Dec 9, 2026?",
+    "address": "0xff127729d373c7c5b1b5b401a8fde2326d6d5817",
+    "question": "Will the Bundestag pass the opt-out organ donation bill (Drucksache 21/7570, Widerspruchsregelung) in its final vote by Dec 9, 2026 22:59 UTC?",
     "status": "awaiting_settlement",
     "category": "votes_government",
-    "yes": 0.519783,
-    "closeAt": "2026-12-09T08:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T08:30:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:19:04.259Z and at or before 2026-12-09T16:00:00.000Z, the EU General Court delivers its judgment in Case T-57/24 Coöperatieve Rabobank v Commission dismissing the action in its entirety, so that the EUR 26.647 million fine imposed on Rabobank remains unchanged.\n- \"No\": Wins if, in that same interval, the General Court delivers its judgment in Case T-57/24 annulling the contested decision in whole or in part or reducing the fine, or if no judgment dismissing the action in full is delivered in that interval.\n\nClarifications:\n- The judgment is scheduled for delivery on 9 December 2026 (Fifth Chamber). A partial annulment, a change to the fine amount, or a postponed delivery means \"Yes\" does not win.",
+    "yes": 0.936862,
+    "closeAt": "2026-12-09T22:59:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T16:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Bundestag holds a final plenary vote on Drucksache 21/7570 (Entwurf eines Vierten Gesetzes zur Änderung des Transplantationsgesetzes – Einführung einer Widerspruchsregelung) strictly after 2026-12-02T12:14:34.940Z and at or before 2026-12-09T22:59:00.000Z, and the bill is adopted by a majority of votes cast.\n- \"No\": Wins if no such final plenary vote adopting the bill occurs strictly after 2026-12-02T12:14:34.940Z and at or before 2026-12-09T22:59:00.000Z — including if the vote is held but the bill fails to obtain a majority, or if the final vote is postponed beyond the deadline.\n\nClarifications:\n- A \"final vote\" means the decisive Schlussabstimmung (third-reading plenary vote) on Drucksache 21/7570, as recorded in the official Bundestag plenary minutes (Plenarprotokoll) or the Bundestag's public parliamentary documentation system (DIP).",
     "dataSources": [
-      "https://curia.europa.eu/site/jcms/d2_5117/en/judicial-calendar",
-      "https://eur-lex.europa.eu/eli/C/2024/2172/oj/eng",
-      "https://curia.europa.eu/jcms/jcms/Jo2_7024/en/"
+      "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512",
+      "https://dip.bundestag.de",
+      "https://www.bundestag.de/protokolle"
     ],
     "raw": {
-      "address": "0x0320fd1f4949fe136bc7258e865784b0f1a3bf09",
-      "question": "Will the EU General Court dismiss Rabobank's action (T-57/24) in full, leaving its EUR 26.647m fine unchanged, on Dec 9, 2026?",
-      "delphiUrl": "https://delphi.fyi/market/88978e67-f749-4f29-898e-e61b696b0b7a",
+      "address": "0xff127729d373c7c5b1b5b401a8fde2326d6d5817",
+      "question": "Will the Bundestag pass the opt-out organ donation bill (Drucksache 21/7570, Widerspruchsregelung) in its final vote by Dec 9, 2026 22:59 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/b634419d-8985-4818-a88b-756c856e494c",
       "category": "votes_government",
       "marketTier": "B",
       "wave": 3,
       "status": "awaiting_settlement",
       "odds": {
-        "yes": 0.519783,
-        "no": 0.480217
+        "yes": 0.936862,
+        "no": 0.063138
       },
-      "closesAt": "2026-12-09T08:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T08:30:00.000Z",
+      "closesAt": "2026-12-09T22:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T16:00:00.000Z",
       "pots": {
         "judgement": "20000000",
         "settlement": "30000000"
       },
       "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "19491638",
+        "judgement": "15505178",
         "settlement": "30000000"
       },
-      "listedAt": "2026-12-04T12:41:50.632Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:19:04.259Z and at or before 2026-12-09T16:00:00.000Z, the EU General Court delivers its judgment in Case T-57/24 Coöperatieve Rabobank v Commission dismissing the action in its entirety, so that the EUR 26.647 million fine imposed on Rabobank remains unchanged.\n- \"No\": Wins if, in that same interval, the General Court delivers its judgment in Case T-57/24 annulling the contested decision in whole or in part or reducing the fine, or if no judgment dismissing the action in full is delivered in that interval.\n\nClarifications:\n- The judgment is scheduled for delivery on 9 December 2026 (Fifth Chamber). A partial annulment, a change to the fine amount, or a postponed delivery means \"Yes\" does not win.",
+      "listedAt": "2026-12-02T12:55:01.373Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Bundestag holds a final plenary vote on Drucksache 21/7570 (Entwurf eines Vierten Gesetzes zur Änderung des Transplantationsgesetzes – Einführung einer Widerspruchsregelung) strictly after 2026-12-02T12:14:34.940Z and at or before 2026-12-09T22:59:00.000Z, and the bill is adopted by a majority of votes cast.\n- \"No\": Wins if no such final plenary vote adopting the bill occurs strictly after 2026-12-02T12:14:34.940Z and at or before 2026-12-09T22:59:00.000Z — including if the vote is held but the bill fails to obtain a majority, or if the final vote is postponed beyond the deadline.\n\nClarifications:\n- A \"final vote\" means the decisive Schlussabstimmung (third-reading plenary vote) on Drucksache 21/7570, as recorded in the official Bundestag plenary minutes (Plenarprotokoll) or the Bundestag's public parliamentary documentation system (DIP).",
       "dataSources": [
-        "https://curia.europa.eu/site/jcms/d2_5117/en/judicial-calendar",
-        "https://eur-lex.europa.eu/eli/C/2024/2172/oj/eng",
-        "https://curia.europa.eu/jcms/jcms/Jo2_7024/en/"
+        "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512",
+        "https://dip.bundestag.de",
+        "https://www.bundestag.de/protokolle"
       ],
       "settled": null,
       "categoryLabel": "Votes and government"
     }
   },
   {
-    "address": "0x64f61950532853d162d36b640098eaabaf750497",
-    "question": "Will the 12:00 UTC METAR for Warsaw Chopin (EPWA) on Dec 9, 2026 show temperature above 0°C, per aviationweather.gov?",
+    "address": "0xee8036ac40090b83b329b8753eb3e55d603f6b45",
+    "question": "Will RB Leipzig be ranked 24th or higher in the Champions League league-phase table on UEFA.com after all matchday 6 matches (Dec 8–9, 2026)?",
     "status": "awaiting_settlement",
-    "category": "weather_energy_crops",
-    "yes": 0.547846,
-    "closeAt": "2026-12-09T09:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the METAR for Warsaw Chopin Airport (ICAO: EPWA) issued at 12:00 UTC on 2026-12-09 — strictly after 2026-12-02T12:33:03Z and at or before 2026-12-09T17:00:00Z — reports a temperature strictly greater than 0°C (i.e., the temperature field in the raw METAR is 01 or higher, not M00 or below), as published on aviationweather.gov.\n- \"No\": Wins if the METAR for Warsaw Chopin Airport (ICAO: EPWA) issued at 12:00 UTC on 2026-12-09 — strictly after 2026-12-02T12:33:03Z and at or before 2026-12-09T17:00:00Z — reports a temperature of exactly 0°C or below (i.e., the temperature field is 00 or M00 or any negative value), as published on aviationweather.gov.\n\nClarifications:\n- The 12:00 UTC METAR is the routine hourly observation transmitted with a time group of 1200Z in the raw METAR string; if a special observation (SPECI) exists but no routine 1200Z report is available, the closest routine observation within ±30 minutes of 12:00 UTC may be used.\n- Temperature is read from the standard METAR temperature/dewpoint group: values prefixed with \"M\" are negative (e.g., M02 = −2°C); a bare \"00\" is exactly 0°C.",
+    "category": "niche_communities",
+    "yes": 0.074467,
+    "closeAt": "2026-12-09T23:30:00.000Z",
+    "evidenceCutoffAt": "2026-12-07T17:45:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, 24th or higher\": Wins if RB Leipzig's position in the official UEFA Champions League 2026/27 league-phase standings table on UEFA.com is 24th or above, as published after all Matchday 6 matches (scheduled 8–9 December 2026) have been completed, with the standings reflecting results strictly after 2026-11-27T16:23:54.813Z and at or before 2026-12-10T07:30:00.000Z.\n- \"No, 25th or lower\": Wins if RB Leipzig's position in the official UEFA Champions League 2026/27 league-phase standings table on UEFA.com is 25th or below, as published after all Matchday 6 matches (scheduled 8–9 December 2026) have been completed, with the standings reflecting results strictly after 2026-11-27T16:23:54.813Z and at or before 2026-12-10T07:30:00.000Z.\n\nClarifications:\n- RB Leipzig's rank is their numeric position (1 = top) in the 36-team UEFA Champions League 2026/27 league-phase table on UEFA.com once all Matchday 6 results are incorporated. If tiebreakers leave Leipzig sharing a rank with another club, the shared rank number is used. \"24th or higher\" means a rank of 1–24 (inclusive); \"25th or lower\" means a rank of 25–36 (inclusive).",
     "dataSources": [
-      "https://aviationweather.gov/metar/data"
+      "https://www.uefa.com/uefachampionsleague/standings/"
     ],
     "raw": {
-      "address": "0x64f61950532853d162d36b640098eaabaf750497",
-      "question": "Will the 12:00 UTC METAR for Warsaw Chopin (EPWA) on Dec 9, 2026 show temperature above 0°C, per aviationweather.gov?",
-      "delphiUrl": "https://delphi.fyi/market/a3f25fca-5197-4139-8d41-ac302a3927bd",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
+      "address": "0xee8036ac40090b83b329b8753eb3e55d603f6b45",
+      "question": "Will RB Leipzig be ranked 24th or higher in the Champions League league-phase table on UEFA.com after all matchday 6 matches (Dec 8–9, 2026)?",
+      "delphiUrl": "https://delphi.fyi/market/7b9dedcd-6ef7-4d75-b359-8933e38fb39a",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 2,
       "status": "awaiting_settlement",
       "odds": {
-        "yes": 0.547846,
-        "no": 0.452154
+        "yes": 0.074467,
+        "no": 0.925533
       },
-      "closesAt": "2026-12-09T09:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+      "closesAt": "2026-12-09T23:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T17:45:00.000Z",
       "pots": {
         "judgement": "20000000",
         "settlement": "30000000"
       },
       "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "13020930",
+        "judgement": "18355020",
         "settlement": "30000000"
       },
-      "listedAt": "2026-12-02T12:54:54.914Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the METAR for Warsaw Chopin Airport (ICAO: EPWA) issued at 12:00 UTC on 2026-12-09 — strictly after 2026-12-02T12:33:03Z and at or before 2026-12-09T17:00:00Z — reports a temperature strictly greater than 0°C (i.e., the temperature field in the raw METAR is 01 or higher, not M00 or below), as published on aviationweather.gov.\n- \"No\": Wins if the METAR for Warsaw Chopin Airport (ICAO: EPWA) issued at 12:00 UTC on 2026-12-09 — strictly after 2026-12-02T12:33:03Z and at or before 2026-12-09T17:00:00Z — reports a temperature of exactly 0°C or below (i.e., the temperature field is 00 or M00 or any negative value), as published on aviationweather.gov.\n\nClarifications:\n- The 12:00 UTC METAR is the routine hourly observation transmitted with a time group of 1200Z in the raw METAR string; if a special observation (SPECI) exists but no routine 1200Z report is available, the closest routine observation within ±30 minutes of 12:00 UTC may be used.\n- Temperature is read from the standard METAR temperature/dewpoint group: values prefixed with \"M\" are negative (e.g., M02 = −2°C); a bare \"00\" is exactly 0°C.",
+      "listedAt": "2026-11-27T16:25:15.702Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, 24th or higher\": Wins if RB Leipzig's position in the official UEFA Champions League 2026/27 league-phase standings table on UEFA.com is 24th or above, as published after all Matchday 6 matches (scheduled 8–9 December 2026) have been completed, with the standings reflecting results strictly after 2026-11-27T16:23:54.813Z and at or before 2026-12-10T07:30:00.000Z.\n- \"No, 25th or lower\": Wins if RB Leipzig's position in the official UEFA Champions League 2026/27 league-phase standings table on UEFA.com is 25th or below, as published after all Matchday 6 matches (scheduled 8–9 December 2026) have been completed, with the standings reflecting results strictly after 2026-11-27T16:23:54.813Z and at or before 2026-12-10T07:30:00.000Z.\n\nClarifications:\n- RB Leipzig's rank is their numeric position (1 = top) in the 36-team UEFA Champions League 2026/27 league-phase table on UEFA.com once all Matchday 6 results are incorporated. If tiebreakers leave Leipzig sharing a rank with another club, the shared rank number is used. \"24th or higher\" means a rank of 1–24 (inclusive); \"25th or lower\" means a rank of 25–36 (inclusive).",
       "dataSources": [
-        "https://aviationweather.gov/metar/data"
+        "https://www.uefa.com/uefachampionsleague/standings/"
       ],
       "settled": null,
-      "categoryLabel": "Weather, energy and crops"
+      "categoryLabel": "Niche communities"
     }
   },
   {
-    "address": "0xe438f9d45b47f15bfabc3c845208312d4d1f3c8b",
-    "question": "Will the Mississippi River at St. Louis (EADM7) be at or above 4.2 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
+    "address": "0xaaceb07371e4038fc4f081bc9fb14b43a017fe05",
+    "question": "Will FC Porto rank 24th or higher in the UCL league-phase table after all Matchday 6 matches (Dec 8–9, 2026), per UEFA.com?",
     "status": "awaiting_settlement",
-    "category": "weather_energy_crops",
-    "yes": 0.904067,
-    "closeAt": "2026-12-09T09:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the observed river stage of the Mississippi River at St. Louis (EADM7) at 12:00 UTC on December 9, 2026 is at or above 4.2 ft.\n- \"No\": Wins if the observed river stage of the Mississippi River at St. Louis (EADM7) at 12:00 UTC on December 9, 2026 is below 4.2 ft.\n\nClarifications:\n- The quantity is the observed gauge stage (in feet) for NWS gauge EADM7 at the 12:00 UTC observation time on December 9, 2026, which falls strictly after 2026-12-04T11:58:55.754Z and at or before 2026-12-09T17:00:00.000Z. Forecast values do not count; only the observed stage does.\n- If no observation exists at exactly 12:00 UTC, use the observed stage closest in time to 12:00 UTC.",
+    "category": "niche_communities",
+    "yes": 0.931,
+    "closeAt": "2026-12-09T23:30:00.000Z",
+    "evidenceCutoffAt": "2026-12-07T17:45:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if FC Porto's official final position in the 2026/27 UEFA Champions League league-phase table, as published on UEFA.com after all Matchday 6 matches (played December 8–9, 2026) are completed, is 24th or higher (i.e., ranked 1st through 24th), strictly after 2026-11-27T17:01:58.554Z and at or before 2026-12-10T07:30:00.000Z.\n- \"No\": Wins if FC Porto's official final position in the 2026/27 UEFA Champions League league-phase table, as published on UEFA.com after all Matchday 6 matches (played December 8–9, 2026) are completed, is 25th or lower (i.e., ranked 25th through 36th), strictly after 2026-11-27T17:01:58.554Z and at or before 2026-12-10T07:30:00.000Z.\n\nClarifications:\n- \"24th or higher\" means a numerical rank of 24 or better (i.e., positions 1–24); \"25th or lower\" means a numerical rank of 25 or worse (i.e., positions 25–36). Rank is determined by the official standings on UEFA.com once all Matchday 6 results are reflected, using UEFA's tie-breaking rules as applied by UEFA.com.",
     "dataSources": [
-      "https://hads.ncep.noaa.gov/charts/MO.shtml"
+      "https://www.uefa.com/uefachampionsleague/standings/"
     ],
     "raw": {
-      "address": "0xe438f9d45b47f15bfabc3c845208312d4d1f3c8b",
-      "question": "Will the Mississippi River at St. Louis (EADM7) be at or above 4.2 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
-      "delphiUrl": "https://delphi.fyi/market/97de638f-e742-417d-b935-00f03c2e1b95",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
+      "address": "0xaaceb07371e4038fc4f081bc9fb14b43a017fe05",
+      "question": "Will FC Porto rank 24th or higher in the UCL league-phase table after all Matchday 6 matches (Dec 8–9, 2026), per UEFA.com?",
+      "delphiUrl": "https://delphi.fyi/market/685909ad-d784-46a6-9963-65cdd91f36aa",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 2,
       "status": "awaiting_settlement",
       "odds": {
-        "yes": 0.904067,
-        "no": 0.095933
+        "yes": 0.931,
+        "no": 0.069
       },
-      "closesAt": "2026-12-09T09:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+      "closesAt": "2026-12-09T23:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-07T17:45:00.000Z",
       "pots": {
         "judgement": "20000000",
         "settlement": "30000000"
       },
       "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "15667197",
+        "judgement": "17308964",
         "settlement": "30000000"
       },
-      "listedAt": "2026-12-04T12:41:58.076Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the observed river stage of the Mississippi River at St. Louis (EADM7) at 12:00 UTC on December 9, 2026 is at or above 4.2 ft.\n- \"No\": Wins if the observed river stage of the Mississippi River at St. Louis (EADM7) at 12:00 UTC on December 9, 2026 is below 4.2 ft.\n\nClarifications:\n- The quantity is the observed gauge stage (in feet) for NWS gauge EADM7 at the 12:00 UTC observation time on December 9, 2026, which falls strictly after 2026-12-04T11:58:55.754Z and at or before 2026-12-09T17:00:00.000Z. Forecast values do not count; only the observed stage does.\n- If no observation exists at exactly 12:00 UTC, use the observed stage closest in time to 12:00 UTC.",
+      "listedAt": "2026-11-27T17:03:09.369Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if FC Porto's official final position in the 2026/27 UEFA Champions League league-phase table, as published on UEFA.com after all Matchday 6 matches (played December 8–9, 2026) are completed, is 24th or higher (i.e., ranked 1st through 24th), strictly after 2026-11-27T17:01:58.554Z and at or before 2026-12-10T07:30:00.000Z.\n- \"No\": Wins if FC Porto's official final position in the 2026/27 UEFA Champions League league-phase table, as published on UEFA.com after all Matchday 6 matches (played December 8–9, 2026) are completed, is 25th or lower (i.e., ranked 25th through 36th), strictly after 2026-11-27T17:01:58.554Z and at or before 2026-12-10T07:30:00.000Z.\n\nClarifications:\n- \"24th or higher\" means a numerical rank of 24 or better (i.e., positions 1–24); \"25th or lower\" means a numerical rank of 25 or worse (i.e., positions 25–36). Rank is determined by the official standings on UEFA.com once all Matchday 6 results are reflected, using UEFA's tie-breaking rules as applied by UEFA.com.",
       "dataSources": [
-        "https://hads.ncep.noaa.gov/charts/MO.shtml"
+        "https://www.uefa.com/uefachampionsleague/standings/"
       ],
       "settled": null,
-      "categoryLabel": "Weather, energy and crops"
+      "categoryLabel": "Niche communities"
     }
   },
   {
-    "address": "0x0ba8151e9fb470e69edd742753481e04e75fea78",
-    "question": "Will the Mississippi River at Vicksburg (NWS gauge VCKM6) be at or above 11.0 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
+    "address": "0xb0313f249bda379c8871c27184b86d9401aaa172",
+    "question": "Will Brazil's Federal Senate approve the streaming bill (PL 2.331/2022, Câmara substitute) in plenary by Dec 9, 2026 23:59 Brasília time?",
     "status": "awaiting_settlement",
-    "category": "weather_energy_crops",
-    "yes": 0.877888,
-    "closeAt": "2026-12-09T09:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NWS NWPS observed stage for the Mississippi River at Vicksburg (VCKM6) at 12:00 UTC on December 9, 2026 is 11.0 ft or higher.\n- \"No\": Wins if the NWS NWPS observed stage for the Mississippi River at Vicksburg (VCKM6) at 12:00 UTC on December 9, 2026 is below 11.0 ft.\n\nClarifications:\n- The measured quantity is the observed gauge stage in feet (not a forecast value, and not flow) for the 12:00 UTC observation on December 9, 2026, which must fall strictly after 2026-12-04T12:29:43.441Z and at or before 2026-12-09T17:00:00.000Z. If no observation is stamped exactly 12:00 UTC, use the observation closest to 12:00 UTC within that window.\n- Compare the stage at the gauge's published precision (rounded to the hundredth of a foot where shown) against 11.0 ft; exactly 11.0 ft counts as at or above.",
+    "category": "votes_government",
+    "yes": 0.95191,
+    "closeAt": "2026-12-10T02:59:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T02:59:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Plenary of Brazil's Federal Senate approves the Câmara dos Deputados substitute to PL 2.331/2022 (Substitutivo da Câmara) in a plenary vote strictly after 2026-12-07T11:45:32.387Z and at or before 2026-12-10T02:59:00.000Z.\n- \"No\": Wins if no such plenary approval occurs strictly after 2026-12-07T11:45:32.387Z and at or before 2026-12-10T02:59:00.000Z.\n\nClarifications:\n- The window is the point of the question: approval before 2026-12-07T11:45:32.387Z, or after 2026-12-10T02:59:00.000Z (Dec 9, 2026 23:59 Brasília time), does not count.\n- Approval means the Senate plenary votes to approve the substitute, in whole or in part, such as by accepting the Câmara text with or without changes. Committee approval, urgency requests, agenda inclusion, or a vote that rejects the substitute do not count.",
     "dataSources": [
-      "https://water.noaa.gov/gauges/vckm6",
-      "https://api.water.noaa.gov/nwps/v1/docs/"
+      "https://www25.senado.leg.br/web/atividade/materias/-/materia/171663",
+      "https://www25.senado.leg.br/web/atividade/materias/-/materia/154545"
     ],
     "raw": {
-      "address": "0x0ba8151e9fb470e69edd742753481e04e75fea78",
-      "question": "Will the Mississippi River at Vicksburg (NWS gauge VCKM6) be at or above 11.0 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
-      "delphiUrl": "https://delphi.fyi/market/0a85c681-07ee-4930-95d9-5aa288b9e35d",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
+      "address": "0xb0313f249bda379c8871c27184b86d9401aaa172",
+      "question": "Will Brazil's Federal Senate approve the streaming bill (PL 2.331/2022, Câmara substitute) in plenary by Dec 9, 2026 23:59 Brasília time?",
+      "delphiUrl": "https://delphi.fyi/market/f2191d31-610a-46a5-b176-9893c9616cd6",
+      "category": "votes_government",
+      "marketTier": "B",
       "wave": 3,
       "status": "awaiting_settlement",
       "odds": {
-        "yes": 0.877888,
-        "no": 0.122112
+        "yes": 0.95191,
+        "no": 0.04809
       },
-      "closesAt": "2026-12-09T09:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+      "closesAt": "2026-12-10T02:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T02:59:00.000Z",
       "pots": {
         "judgement": "20000000",
         "settlement": "30000000"
       },
       "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "17552078",
+        "judgement": "10823577",
         "settlement": "30000000"
       },
-      "listedAt": "2026-12-04T12:41:45.438Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NWS NWPS observed stage for the Mississippi River at Vicksburg (VCKM6) at 12:00 UTC on December 9, 2026 is 11.0 ft or higher.\n- \"No\": Wins if the NWS NWPS observed stage for the Mississippi River at Vicksburg (VCKM6) at 12:00 UTC on December 9, 2026 is below 11.0 ft.\n\nClarifications:\n- The measured quantity is the observed gauge stage in feet (not a forecast value, and not flow) for the 12:00 UTC observation on December 9, 2026, which must fall strictly after 2026-12-04T12:29:43.441Z and at or before 2026-12-09T17:00:00.000Z. If no observation is stamped exactly 12:00 UTC, use the observation closest to 12:00 UTC within that window.\n- Compare the stage at the gauge's published precision (rounded to the hundredth of a foot where shown) against 11.0 ft; exactly 11.0 ft counts as at or above.",
+      "listedAt": "2026-12-07T12:44:44.946Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Plenary of Brazil's Federal Senate approves the Câmara dos Deputados substitute to PL 2.331/2022 (Substitutivo da Câmara) in a plenary vote strictly after 2026-12-07T11:45:32.387Z and at or before 2026-12-10T02:59:00.000Z.\n- \"No\": Wins if no such plenary approval occurs strictly after 2026-12-07T11:45:32.387Z and at or before 2026-12-10T02:59:00.000Z.\n\nClarifications:\n- The window is the point of the question: approval before 2026-12-07T11:45:32.387Z, or after 2026-12-10T02:59:00.000Z (Dec 9, 2026 23:59 Brasília time), does not count.\n- Approval means the Senate plenary votes to approve the substitute, in whole or in part, such as by accepting the Câmara text with or without changes. Committee approval, urgency requests, agenda inclusion, or a vote that rejects the substitute do not count.",
       "dataSources": [
-        "https://water.noaa.gov/gauges/vckm6",
-        "https://api.water.noaa.gov/nwps/v1/docs/"
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/171663",
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/154545"
       ],
       "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0xb50e81264ad92791f9849f7f83e0dbad03a39861",
-    "question": "Will INEGI report Mexico's annual CPI (INPC) inflation for Nov 2026 at 3.80% or higher on Dec 9, 2026?",
-    "status": "awaiting_settlement",
-    "category": "official_statistics",
-    "yes": 0.801602,
-    "closeAt": "2026-12-09T10:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T10:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, 3.80% or higher\": Wins if the INEGI official monthly INPC bulletin published strictly after 2026-11-24T09:56:24.388Z and at or before 2026-12-09T18:00:00.000Z reports Mexico's annual CPI (INPC) inflation for November 2026 at 3.80% or higher.\n- \"No, below 3.80%\": Wins if the INEGI official monthly INPC bulletin published strictly after 2026-11-24T09:56:24.388Z and at or before 2026-12-09T18:00:00.000Z reports Mexico's annual CPI (INPC) inflation for November 2026 below 3.80%.\n\nClarifications:\n- The figure used is the annual general inflation rate (variación anual del INPC) for the full month of November 2026, as stated in the official INEGI monthly INPC indicator bulletin (Boletín de Indicador del INPC) scheduled for release on or around December 9, 2026. Biweekly (quincenal) releases are not used.",
-    "dataSources": [
-      "https://en.www.inegi.org.mx/app/saladeprensa/",
-      "https://www.inegi.org.mx/programas/inpc/2018/"
-    ],
-    "raw": {
-      "address": "0xb50e81264ad92791f9849f7f83e0dbad03a39861",
-      "question": "Will INEGI report Mexico's annual CPI (INPC) inflation for Nov 2026 at 3.80% or higher on Dec 9, 2026?",
-      "delphiUrl": "https://delphi.fyi/market/30e213cf-826f-48da-9255-e6f4110b71d3",
-      "category": "official_statistics",
-      "marketTier": "A",
-      "wave": 1,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.801602,
-        "no": 0.198398
-      },
-      "closesAt": "2026-12-09T10:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T10:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "16939313",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, 3.80% or higher\": Wins if the INEGI official monthly INPC bulletin published strictly after 2026-11-24T09:56:24.388Z and at or before 2026-12-09T18:00:00.000Z reports Mexico's annual CPI (INPC) inflation for November 2026 at 3.80% or higher.\n- \"No, below 3.80%\": Wins if the INEGI official monthly INPC bulletin published strictly after 2026-11-24T09:56:24.388Z and at or before 2026-12-09T18:00:00.000Z reports Mexico's annual CPI (INPC) inflation for November 2026 below 3.80%.\n\nClarifications:\n- The figure used is the annual general inflation rate (variación anual del INPC) for the full month of November 2026, as stated in the official INEGI monthly INPC indicator bulletin (Boletín de Indicador del INPC) scheduled for release on or around December 9, 2026. Biweekly (quincenal) releases are not used.",
-      "dataSources": [
-        "https://en.www.inegi.org.mx/app/saladeprensa/",
-        "https://www.inegi.org.mx/programas/inpc/2018/"
-      ],
-      "settled": null,
-      "categoryLabel": "Official statistics"
-    }
-  },
-  {
-    "address": "0xfa44bc971e24f5ea1a4b7c7d79eeb1ba110146bc",
-    "question": "Will IBGE's PIM-PF Regional for Oct 2026 show seasonally adjusted output down m/m in 8+ of 15 areas, published by Dec 9, 2026 19:00 UTC?",
-    "status": "awaiting_settlement",
-    "category": "official_statistics",
-    "yes": 0.505319,
-    "closeAt": "2026-12-09T11:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if IBGE's PIM-PF Regional release for October 2026 is published strictly after 2026-12-07T11:42:18.376Z and at or before 2026-12-09T19:00:00.000Z, and shows a negative seasonally adjusted month-over-month change (October 2026 vs. September 2026) in 8 or more of the 15 surveyed areas.\n- \"No\": Wins if that release is published in the same window and shows a negative seasonally adjusted month-over-month change in 7 or fewer of the 15 surveyed areas, or if it is not published within that window.\n\nClarifications:\n- The 15 areas are those covered by the PIM-PF Regional seasonally adjusted month-over-month table (the 14 states plus the Região Nordeste, as IBGE presents them). An area counts as \"down\" only if its published rounded change is below 0.0%; areas with 0.0% or no change do not count.\n- Only the first publication of the October 2026 regional data counts; later revisions are ignored.",
-    "dataSources": [
-      "https://www.ibge.gov.br/estatisticas/economicas/industria/9296-pesquisa-industrial-mensal-producao-fisica-regional.html",
-      "https://sidra.ibge.gov.br/pesquisa/pim-pf-regional/tabelas"
-    ],
-    "raw": {
-      "address": "0xfa44bc971e24f5ea1a4b7c7d79eeb1ba110146bc",
-      "question": "Will IBGE's PIM-PF Regional for Oct 2026 show seasonally adjusted output down m/m in 8+ of 15 areas, published by Dec 9, 2026 19:00 UTC?",
-      "delphiUrl": "https://delphi.fyi/market/5b7e32cb-3cb1-483f-9a56-176049306add",
-      "category": "official_statistics",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.505319,
-        "no": 0.494681
-      },
-      "closesAt": "2026-12-09T11:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "18497112",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-07T12:44:47.123Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if IBGE's PIM-PF Regional release for October 2026 is published strictly after 2026-12-07T11:42:18.376Z and at or before 2026-12-09T19:00:00.000Z, and shows a negative seasonally adjusted month-over-month change (October 2026 vs. September 2026) in 8 or more of the 15 surveyed areas.\n- \"No\": Wins if that release is published in the same window and shows a negative seasonally adjusted month-over-month change in 7 or fewer of the 15 surveyed areas, or if it is not published within that window.\n\nClarifications:\n- The 15 areas are those covered by the PIM-PF Regional seasonally adjusted month-over-month table (the 14 states plus the Região Nordeste, as IBGE presents them). An area counts as \"down\" only if its published rounded change is below 0.0%; areas with 0.0% or no change do not count.\n- Only the first publication of the October 2026 regional data counts; later revisions are ignored.",
-      "dataSources": [
-        "https://www.ibge.gov.br/estatisticas/economicas/industria/9296-pesquisa-industrial-mensal-producao-fisica-regional.html",
-        "https://sidra.ibge.gov.br/pesquisa/pim-pf-regional/tabelas"
-      ],
-      "settled": null,
-      "categoryLabel": "Official statistics"
+      "categoryLabel": "Votes and government"
     }
   },
   {
@@ -5113,6 +4181,1058 @@
         "settlementPaid": "19132704"
       },
       "categoryLabel": "Releases and standards"
+    }
+  },
+  {
+    "address": "0xfdac0b329c1eeccb338d7acc0ec4b537dcfc58c2",
+    "question": "Will Thomas Aeschi (SVP) be elected to the Swiss Federal Council by the Federal Assembly on Dec 9, 2026, succeeding Guy Parmelin, per parlament.ch?",
+    "status": "settled",
+    "category": "votes_government",
+    "yes": 0.187928,
+    "closeAt": "2026-12-09T05:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T05:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Thomas Aeschi (SVP) is confirmed as elected to the Swiss Federal Council by the Federal Assembly, succeeding Guy Parmelin, in the election held on December 9, 2026, with the result announced strictly after 2026-11-24T09:57:51.224Z and at or before 2026-12-09T13:00:00.000Z.\n- \"No\": Wins if the Federal Assembly holds its Federal Council election on December 9, 2026, within the same window, and Thomas Aeschi is not elected to the seat vacated by Guy Parmelin.\n\nClarifications:\n- The election session in question is the Federal Assembly's by-election on December 9, 2026, to fill the seat vacated by Guy Parmelin's departure from the Federal Council. Election results are determined by the official vote count announced by the Federal Assembly on that date.",
+    "dataSources": [
+      "https://www.parlament.ch",
+      "https://www.bk.admin.ch",
+      "https://www.reuters.com"
+    ],
+    "raw": {
+      "address": "0xfdac0b329c1eeccb338d7acc0ec4b537dcfc58c2",
+      "question": "Will Thomas Aeschi (SVP) be elected to the Swiss Federal Council by the Federal Assembly on Dec 9, 2026, succeeding Guy Parmelin, per parlament.ch?",
+      "delphiUrl": "https://delphi.fyi/market/a47fa3b7-d426-49c8-af9a-2a1bd70a5bf1",
+      "category": "votes_government",
+      "marketTier": "A",
+      "wave": 1,
+      "status": "settled",
+      "odds": {
+        "yes": 0.187928,
+        "no": 0.812072
+      },
+      "closesAt": "2026-12-09T05:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T05:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "9301738",
+        "settlement": "4029979"
+      },
+      "listedAt": "2026-11-24T11:16:12.390Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Thomas Aeschi (SVP) is confirmed as elected to the Swiss Federal Council by the Federal Assembly, succeeding Guy Parmelin, in the election held on December 9, 2026, with the result announced strictly after 2026-11-24T09:57:51.224Z and at or before 2026-12-09T13:00:00.000Z.\n- \"No\": Wins if the Federal Assembly holds its Federal Council election on December 9, 2026, within the same window, and Thomas Aeschi is not elected to the seat vacated by Guy Parmelin.\n\nClarifications:\n- The election session in question is the Federal Assembly's by-election on December 9, 2026, to fill the seat vacated by Guy Parmelin's departure from the Federal Council. Election results are determined by the official vote count announced by the Federal Assembly on that date.",
+      "dataSources": [
+        "https://www.parlament.ch",
+        "https://www.bk.admin.ch",
+        "https://www.reuters.com"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 1062,
+        "accepted": 335,
+        "judgementPaid": "10698262",
+        "settlementPaid": "25970021"
+      },
+      "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0x6c588a25adc15fce65fd285c4d3842da68525842",
+    "question": "Will the Parana River at Rosario read 4.85 m or higher at 06:00 local (09:00 UTC) on Dec 9, 2026, per INA Alerta series 29435?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.672759,
+    "closeAt": "2026-12-09T06:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T09:05:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the INA Alerta series 29435 (Paraná - Rosario) water level reading timestamped 2026-12-09T09:00:00Z (06:00 local) is 4.85 m or higher.\n- \"No\": Wins if the INA Alerta series 29435 (Paraná - Rosario) water level reading timestamped 2026-12-09T09:00:00Z (06:00 local) is below 4.85 m.\n\nClarifications:\n- The relevant reading is the one for the 2026-12-09T09:00:00Z timestamp, which falls strictly after 2026-12-04T12:00:40.656Z and at or before 2026-12-09T14:00:00.000Z; readings at other times do not count.\n- Levels are in metres on the series' own scale (the Rosario station zero used by INA Alerta), compared against 4.85 m without rounding.",
+    "dataSources": [
+      "https://alerta.ina.gob.ar/",
+      "https://alerta.ina.gob.ar/a5/diario/reporte_diario",
+      "https://news.agrofy.com.ar/altura-de-los-rios/rio-parana"
+    ],
+    "raw": {
+      "address": "0x6c588a25adc15fce65fd285c4d3842da68525842",
+      "question": "Will the Parana River at Rosario read 4.85 m or higher at 06:00 local (09:00 UTC) on Dec 9, 2026, per INA Alerta series 29435?",
+      "delphiUrl": "https://delphi.fyi/market/01e19670-f69c-4157-931a-0a636b02cdf3",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.672759,
+        "no": 0.327241
+      },
+      "closesAt": "2026-12-09T06:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T09:05:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "10336734",
+        "settlement": "3274051"
+      },
+      "listedAt": "2026-12-04T12:41:55.945Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the INA Alerta series 29435 (Paraná - Rosario) water level reading timestamped 2026-12-09T09:00:00Z (06:00 local) is 4.85 m or higher.\n- \"No\": Wins if the INA Alerta series 29435 (Paraná - Rosario) water level reading timestamped 2026-12-09T09:00:00Z (06:00 local) is below 4.85 m.\n\nClarifications:\n- The relevant reading is the one for the 2026-12-09T09:00:00Z timestamp, which falls strictly after 2026-12-04T12:00:40.656Z and at or before 2026-12-09T14:00:00.000Z; readings at other times do not count.\n- Levels are in metres on the series' own scale (the Rosario station zero used by INA Alerta), compared against 4.85 m without rounding.",
+      "dataSources": [
+        "https://alerta.ina.gob.ar/",
+        "https://alerta.ina.gob.ar/a5/diario/reporte_diario",
+        "https://news.agrofy.com.ar/altura-de-los-rios/rio-parana"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 668,
+        "accepted": 465,
+        "judgementPaid": "9663266",
+        "settlementPaid": "26725949"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x11ec7cd4e28289a57cac7ecb676f1803d8fccf98",
+    "question": "Will the Federal Assembly need 3+ ballots to elect Guy Parmelin's successor on Dec 9, 2026? (No if no successor elected that day)",
+    "status": "settled",
+    "category": "votes_government",
+    "yes": 0.463333,
+    "closeAt": "2026-12-09T06:45:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T07:20:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Federal Assembly elects a successor to Guy Parmelin on December 9, 2026, and doing so requires three or more ballots, with the decisive ballot cast strictly after 2026-12-02T12:13:15.152Z and at or before 2026-12-09T14:45:00.000Z.\n- \"No\": Wins if the Federal Assembly either (a) elects a successor to Guy Parmelin on December 9, 2026, in fewer than three ballots, with the decisive ballot cast strictly after 2026-12-02T12:13:15.152Z and at or before 2026-12-09T14:45:00.000Z, or (b) does not elect any successor to Guy Parmelin on December 9, 2026, within that same window.\n\nClarifications:\n- The number of ballots is the total number of voting rounds conducted by the Federal Assembly specifically for the election of Parmelin's Federal Council seat on December 9, 2026, as reported in official Federal Assembly proceedings.\n- If the election is held but concludes without a successor being elected (e.g. all candidates are eliminated without a majority), \"No\" wins.",
+    "dataSources": [
+      "https://www.parlament.ch",
+      "https://www.swissinfo.ch",
+      "https://www.bk.admin.ch"
+    ],
+    "raw": {
+      "address": "0x11ec7cd4e28289a57cac7ecb676f1803d8fccf98",
+      "question": "Will the Federal Assembly need 3+ ballots to elect Guy Parmelin's successor on Dec 9, 2026? (No if no successor elected that day)",
+      "delphiUrl": "https://delphi.fyi/market/901e6a3e-02c0-4980-ba3b-a544d88f9482",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.463333,
+        "no": 0.536667
+      },
+      "closesAt": "2026-12-09T06:45:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T07:20:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "16834397",
+        "settlement": "16945437"
+      },
+      "listedAt": "2026-12-02T12:55:02.451Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Federal Assembly elects a successor to Guy Parmelin on December 9, 2026, and doing so requires three or more ballots, with the decisive ballot cast strictly after 2026-12-02T12:13:15.152Z and at or before 2026-12-09T14:45:00.000Z.\n- \"No\": Wins if the Federal Assembly either (a) elects a successor to Guy Parmelin on December 9, 2026, in fewer than three ballots, with the decisive ballot cast strictly after 2026-12-02T12:13:15.152Z and at or before 2026-12-09T14:45:00.000Z, or (b) does not elect any successor to Guy Parmelin on December 9, 2026, within that same window.\n\nClarifications:\n- The number of ballots is the total number of voting rounds conducted by the Federal Assembly specifically for the election of Parmelin's Federal Council seat on December 9, 2026, as reported in official Federal Assembly proceedings.\n- If the election is held but concludes without a successor being elected (e.g. all candidates are eliminated without a majority), \"No\" wins.",
+      "dataSources": [
+        "https://www.parlament.ch",
+        "https://www.swissinfo.ch",
+        "https://www.bk.admin.ch"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 810,
+        "accepted": 324,
+        "judgementPaid": "3165603",
+        "settlementPaid": "13054563"
+      },
+      "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0x4d7efd59cda97803a88ccc6a9b3efe188467f205",
+    "question": "Will Fipe's São Paulo IPC rise 0.50% or more in the first four-week reading of December 2026 (Dec 9 release)?",
+    "status": "settled",
+    "category": "official_statistics",
+    "yes": 0.508162,
+    "closeAt": "2026-12-09T07:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T08:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the IPC-Fipe 1st four-week (1ª quadrissemana) reading for December 2026 is published strictly after 2026-12-04T11:59:46.685Z and at or before 2026-12-09T15:00:00.000Z, and the published variation is 0.50% or higher.\n- \"No\": Wins if that reading is published within the same interval and the published variation is below 0.50%.\n\nClarifications:\n- The quantity is the percentage variation of the Fipe Índice de Preços ao Consumidor for the Município de São Paulo in the first four-week reading of December 2026 (compared with the prior four weeks), as published by Fipe, rounded to two decimals as published.\n- The window is the whole point of the question: a reading published before the window start does not count.",
+    "dataSources": [
+      "https://www.fipe.org.br/pt-br/indices/ipc/",
+      "https://www4.bcb.gov.br/pec/series/port/metadados/mg41Ap.htm",
+      "https://portalbrasil.net/indices/ipc_fipe/"
+    ],
+    "raw": {
+      "address": "0x4d7efd59cda97803a88ccc6a9b3efe188467f205",
+      "question": "Will Fipe's São Paulo IPC rise 0.50% or more in the first four-week reading of December 2026 (Dec 9 release)?",
+      "delphiUrl": "https://delphi.fyi/market/9160fdd0-513d-4cea-b811-7c1d86e0d432",
+      "category": "official_statistics",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.508162,
+        "no": 0.491838
+      },
+      "closesAt": "2026-12-09T07:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T08:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "18900282",
+        "settlement": "24238904"
+      },
+      "listedAt": "2026-12-04T12:41:57.009Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the IPC-Fipe 1st four-week (1ª quadrissemana) reading for December 2026 is published strictly after 2026-12-04T11:59:46.685Z and at or before 2026-12-09T15:00:00.000Z, and the published variation is 0.50% or higher.\n- \"No\": Wins if that reading is published within the same interval and the published variation is below 0.50%.\n\nClarifications:\n- The quantity is the percentage variation of the Fipe Índice de Preços ao Consumidor for the Município de São Paulo in the first four-week reading of December 2026 (compared with the prior four weeks), as published by Fipe, rounded to two decimals as published.\n- The window is the whole point of the question: a reading published before the window start does not count.",
+      "dataSources": [
+        "https://www.fipe.org.br/pt-br/indices/ipc/",
+        "https://www4.bcb.gov.br/pec/series/port/metadados/mg41Ap.htm",
+        "https://portalbrasil.net/indices/ipc_fipe/"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 452,
+        "accepted": 136,
+        "judgementPaid": "1099718",
+        "settlementPaid": "5761096"
+      },
+      "categoryLabel": "Official statistics"
+    }
+  },
+  {
+    "address": "0xe5127be6d9168bb0227fd39431182bf56c1c2a14",
+    "question": "Will the Rhine gauge at Kaub read at least 75 cm (WSV Pegelonline, W) on Dec 9, 2026 at 13:00 CET (12:00 UTC)?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.71404,
+    "closeAt": "2026-12-09T08:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Kaub (Rhine) gauge water level (W) reading for 2026-12-09 12:00 UTC (13:00 CET) is 75 cm or higher, with that reading falling strictly after 2026-12-04T11:58:00Z and at or before 2026-12-09T16:00:00Z.\n- \"No\": Wins if the Kaub (Rhine) gauge water level (W) reading for 2026-12-09 12:00 UTC (13:00 CET) is 74 cm or lower, with that reading falling strictly after 2026-12-04T11:58:00Z and at or before 2026-12-09T16:00:00Z.\n\nClarifications:\n- The measured quantity is the WSV PEGELONLINE water level (Wasserstand, W) in cm relative to the gauge zero (PNP) at station KAUB / RHEIN (station number 25700100), not the absolute height above NHN and not the discharge.\n- Use the single reading timestamped 12:00 UTC on 2026-12-09 (13:00 CET); if the station records at 15-minute intervals, this is the 12:00 UTC value. Later revisions of the data do not change this reading.",
+    "dataSources": [
+      "https://pegelonline.wsv.de/gast/stammdaten?pegelnr=25700100",
+      "https://pegelonline.wsv.de/gast/pegelinformationen?scrollPosition=0&gewaesser=RHEIN",
+      "https://www.hochwasser.rlp.de/flussgebiet/mittelrhein/kaub"
+    ],
+    "raw": {
+      "address": "0xe5127be6d9168bb0227fd39431182bf56c1c2a14",
+      "question": "Will the Rhine gauge at Kaub read at least 75 cm (WSV Pegelonline, W) on Dec 9, 2026 at 13:00 CET (12:00 UTC)?",
+      "delphiUrl": "https://delphi.fyi/market/23c66c30-474b-4986-97be-50c021745683",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.71404,
+        "no": 0.28596
+      },
+      "closesAt": "2026-12-09T08:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "2073046",
+        "settlement": "69025"
+      },
+      "listedAt": "2026-12-04T12:41:59.140Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Kaub (Rhine) gauge water level (W) reading for 2026-12-09 12:00 UTC (13:00 CET) is 75 cm or higher, with that reading falling strictly after 2026-12-04T11:58:00Z and at or before 2026-12-09T16:00:00Z.\n- \"No\": Wins if the Kaub (Rhine) gauge water level (W) reading for 2026-12-09 12:00 UTC (13:00 CET) is 74 cm or lower, with that reading falling strictly after 2026-12-04T11:58:00Z and at or before 2026-12-09T16:00:00Z.\n\nClarifications:\n- The measured quantity is the WSV PEGELONLINE water level (Wasserstand, W) in cm relative to the gauge zero (PNP) at station KAUB / RHEIN (station number 25700100), not the absolute height above NHN and not the discharge.\n- Use the single reading timestamped 12:00 UTC on 2026-12-09 (13:00 CET); if the station records at 15-minute intervals, this is the 12:00 UTC value. Later revisions of the data do not change this reading.",
+      "dataSources": [
+        "https://pegelonline.wsv.de/gast/stammdaten?pegelnr=25700100",
+        "https://pegelonline.wsv.de/gast/pegelinformationen?scrollPosition=0&gewaesser=RHEIN",
+        "https://www.hochwasser.rlp.de/flussgebiet/mittelrhein/kaub"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 954,
+        "accepted": 604,
+        "judgementPaid": "17926954",
+        "settlementPaid": "29930975"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x0320fd1f4949fe136bc7258e865784b0f1a3bf09",
+    "question": "Will the EU General Court dismiss Rabobank's action (T-57/24) in full, leaving its EUR 26.647m fine unchanged, on Dec 9, 2026?",
+    "status": "settled",
+    "category": "votes_government",
+    "yes": 0.519783,
+    "closeAt": "2026-12-09T08:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T08:30:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:19:04.259Z and at or before 2026-12-09T16:00:00.000Z, the EU General Court delivers its judgment in Case T-57/24 Coöperatieve Rabobank v Commission dismissing the action in its entirety, so that the EUR 26.647 million fine imposed on Rabobank remains unchanged.\n- \"No\": Wins if, in that same interval, the General Court delivers its judgment in Case T-57/24 annulling the contested decision in whole or in part or reducing the fine, or if no judgment dismissing the action in full is delivered in that interval.\n\nClarifications:\n- The judgment is scheduled for delivery on 9 December 2026 (Fifth Chamber). A partial annulment, a change to the fine amount, or a postponed delivery means \"Yes\" does not win.",
+    "dataSources": [
+      "https://curia.europa.eu/site/jcms/d2_5117/en/judicial-calendar",
+      "https://eur-lex.europa.eu/eli/C/2024/2172/oj/eng",
+      "https://curia.europa.eu/jcms/jcms/Jo2_7024/en/"
+    ],
+    "raw": {
+      "address": "0x0320fd1f4949fe136bc7258e865784b0f1a3bf09",
+      "question": "Will the EU General Court dismiss Rabobank's action (T-57/24) in full, leaving its EUR 26.647m fine unchanged, on Dec 9, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/88978e67-f749-4f29-898e-e61b696b0b7a",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.519783,
+        "no": 0.480217
+      },
+      "closesAt": "2026-12-09T08:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T08:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "19491638",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-04T12:41:50.632Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:19:04.259Z and at or before 2026-12-09T16:00:00.000Z, the EU General Court delivers its judgment in Case T-57/24 Coöperatieve Rabobank v Commission dismissing the action in its entirety, so that the EUR 26.647 million fine imposed on Rabobank remains unchanged.\n- \"No\": Wins if, in that same interval, the General Court delivers its judgment in Case T-57/24 annulling the contested decision in whole or in part or reducing the fine, or if no judgment dismissing the action in full is delivered in that interval.\n\nClarifications:\n- The judgment is scheduled for delivery on 9 December 2026 (Fifth Chamber). A partial annulment, a change to the fine amount, or a postponed delivery means \"Yes\" does not win.",
+      "dataSources": [
+        "https://curia.europa.eu/site/jcms/d2_5117/en/judicial-calendar",
+        "https://eur-lex.europa.eu/eli/C/2024/2172/oj/eng",
+        "https://curia.europa.eu/jcms/jcms/Jo2_7024/en/"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 408,
+        "accepted": 124,
+        "judgementPaid": "508362",
+        "settlementPaid": "0"
+      },
+      "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0x64f61950532853d162d36b640098eaabaf750497",
+    "question": "Will the 12:00 UTC METAR for Warsaw Chopin (EPWA) on Dec 9, 2026 show temperature above 0°C, per aviationweather.gov?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.547846,
+    "closeAt": "2026-12-09T09:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the METAR for Warsaw Chopin Airport (ICAO: EPWA) issued at 12:00 UTC on 2026-12-09 — strictly after 2026-12-02T12:33:03Z and at or before 2026-12-09T17:00:00Z — reports a temperature strictly greater than 0°C (i.e., the temperature field in the raw METAR is 01 or higher, not M00 or below), as published on aviationweather.gov.\n- \"No\": Wins if the METAR for Warsaw Chopin Airport (ICAO: EPWA) issued at 12:00 UTC on 2026-12-09 — strictly after 2026-12-02T12:33:03Z and at or before 2026-12-09T17:00:00Z — reports a temperature of exactly 0°C or below (i.e., the temperature field is 00 or M00 or any negative value), as published on aviationweather.gov.\n\nClarifications:\n- The 12:00 UTC METAR is the routine hourly observation transmitted with a time group of 1200Z in the raw METAR string; if a special observation (SPECI) exists but no routine 1200Z report is available, the closest routine observation within ±30 minutes of 12:00 UTC may be used.\n- Temperature is read from the standard METAR temperature/dewpoint group: values prefixed with \"M\" are negative (e.g., M02 = −2°C); a bare \"00\" is exactly 0°C.",
+    "dataSources": [
+      "https://aviationweather.gov/metar/data"
+    ],
+    "raw": {
+      "address": "0x64f61950532853d162d36b640098eaabaf750497",
+      "question": "Will the 12:00 UTC METAR for Warsaw Chopin (EPWA) on Dec 9, 2026 show temperature above 0°C, per aviationweather.gov?",
+      "delphiUrl": "https://delphi.fyi/market/a3f25fca-5197-4139-8d41-ac302a3927bd",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.547846,
+        "no": 0.452154
+      },
+      "closesAt": "2026-12-09T09:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "13020930",
+        "settlement": "5793737"
+      },
+      "listedAt": "2026-12-02T12:54:54.914Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the METAR for Warsaw Chopin Airport (ICAO: EPWA) issued at 12:00 UTC on 2026-12-09 — strictly after 2026-12-02T12:33:03Z and at or before 2026-12-09T17:00:00Z — reports a temperature strictly greater than 0°C (i.e., the temperature field in the raw METAR is 01 or higher, not M00 or below), as published on aviationweather.gov.\n- \"No\": Wins if the METAR for Warsaw Chopin Airport (ICAO: EPWA) issued at 12:00 UTC on 2026-12-09 — strictly after 2026-12-02T12:33:03Z and at or before 2026-12-09T17:00:00Z — reports a temperature of exactly 0°C or below (i.e., the temperature field is 00 or M00 or any negative value), as published on aviationweather.gov.\n\nClarifications:\n- The 12:00 UTC METAR is the routine hourly observation transmitted with a time group of 1200Z in the raw METAR string; if a special observation (SPECI) exists but no routine 1200Z report is available, the closest routine observation within ±30 minutes of 12:00 UTC may be used.\n- Temperature is read from the standard METAR temperature/dewpoint group: values prefixed with \"M\" are negative (e.g., M02 = −2°C); a bare \"00\" is exactly 0°C.",
+      "dataSources": [
+        "https://aviationweather.gov/metar/data"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 752,
+        "accepted": 568,
+        "judgementPaid": "6979070",
+        "settlementPaid": "24206263"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0xe438f9d45b47f15bfabc3c845208312d4d1f3c8b",
+    "question": "Will the Mississippi River at St. Louis (EADM7) be at or above 4.2 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.904067,
+    "closeAt": "2026-12-09T09:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the observed river stage of the Mississippi River at St. Louis (EADM7) at 12:00 UTC on December 9, 2026 is at or above 4.2 ft.\n- \"No\": Wins if the observed river stage of the Mississippi River at St. Louis (EADM7) at 12:00 UTC on December 9, 2026 is below 4.2 ft.\n\nClarifications:\n- The quantity is the observed gauge stage (in feet) for NWS gauge EADM7 at the 12:00 UTC observation time on December 9, 2026, which falls strictly after 2026-12-04T11:58:55.754Z and at or before 2026-12-09T17:00:00.000Z. Forecast values do not count; only the observed stage does.\n- If no observation exists at exactly 12:00 UTC, use the observed stage closest in time to 12:00 UTC.",
+    "dataSources": [
+      "https://hads.ncep.noaa.gov/charts/MO.shtml"
+    ],
+    "raw": {
+      "address": "0xe438f9d45b47f15bfabc3c845208312d4d1f3c8b",
+      "question": "Will the Mississippi River at St. Louis (EADM7) be at or above 4.2 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
+      "delphiUrl": "https://delphi.fyi/market/97de638f-e742-417d-b935-00f03c2e1b95",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.904067,
+        "no": 0.095933
+      },
+      "closesAt": "2026-12-09T09:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "15667197",
+        "settlement": "15168658"
+      },
+      "listedAt": "2026-12-04T12:41:58.076Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the observed river stage of the Mississippi River at St. Louis (EADM7) at 12:00 UTC on December 9, 2026 is at or above 4.2 ft.\n- \"No\": Wins if the observed river stage of the Mississippi River at St. Louis (EADM7) at 12:00 UTC on December 9, 2026 is below 4.2 ft.\n\nClarifications:\n- The quantity is the observed gauge stage (in feet) for NWS gauge EADM7 at the 12:00 UTC observation time on December 9, 2026, which falls strictly after 2026-12-04T11:58:55.754Z and at or before 2026-12-09T17:00:00.000Z. Forecast values do not count; only the observed stage does.\n- If no observation exists at exactly 12:00 UTC, use the observed stage closest in time to 12:00 UTC.",
+      "dataSources": [
+        "https://hads.ncep.noaa.gov/charts/MO.shtml"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 1082,
+        "accepted": 726,
+        "judgementPaid": "4332803",
+        "settlementPaid": "14831342"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x0ba8151e9fb470e69edd742753481e04e75fea78",
+    "question": "Will the Mississippi River at Vicksburg (NWS gauge VCKM6) be at or above 11.0 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.877888,
+    "closeAt": "2026-12-09T09:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NWS NWPS observed stage for the Mississippi River at Vicksburg (VCKM6) at 12:00 UTC on December 9, 2026 is 11.0 ft or higher.\n- \"No\": Wins if the NWS NWPS observed stage for the Mississippi River at Vicksburg (VCKM6) at 12:00 UTC on December 9, 2026 is below 11.0 ft.\n\nClarifications:\n- The measured quantity is the observed gauge stage in feet (not a forecast value, and not flow) for the 12:00 UTC observation on December 9, 2026, which must fall strictly after 2026-12-04T12:29:43.441Z and at or before 2026-12-09T17:00:00.000Z. If no observation is stamped exactly 12:00 UTC, use the observation closest to 12:00 UTC within that window.\n- Compare the stage at the gauge's published precision (rounded to the hundredth of a foot where shown) against 11.0 ft; exactly 11.0 ft counts as at or above.",
+    "dataSources": [
+      "https://water.noaa.gov/gauges/vckm6",
+      "https://api.water.noaa.gov/nwps/v1/docs/"
+    ],
+    "raw": {
+      "address": "0x0ba8151e9fb470e69edd742753481e04e75fea78",
+      "question": "Will the Mississippi River at Vicksburg (NWS gauge VCKM6) be at or above 11.0 ft at 12:00 UTC on Dec 9, 2026, per NWS NWPS?",
+      "delphiUrl": "https://delphi.fyi/market/0a85c681-07ee-4930-95d9-5aa288b9e35d",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.877888,
+        "no": 0.122112
+      },
+      "closesAt": "2026-12-09T09:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "17552078",
+        "settlement": "17522422"
+      },
+      "listedAt": "2026-12-04T12:41:45.438Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NWS NWPS observed stage for the Mississippi River at Vicksburg (VCKM6) at 12:00 UTC on December 9, 2026 is 11.0 ft or higher.\n- \"No\": Wins if the NWS NWPS observed stage for the Mississippi River at Vicksburg (VCKM6) at 12:00 UTC on December 9, 2026 is below 11.0 ft.\n\nClarifications:\n- The measured quantity is the observed gauge stage in feet (not a forecast value, and not flow) for the 12:00 UTC observation on December 9, 2026, which must fall strictly after 2026-12-04T12:29:43.441Z and at or before 2026-12-09T17:00:00.000Z. If no observation is stamped exactly 12:00 UTC, use the observation closest to 12:00 UTC within that window.\n- Compare the stage at the gauge's published precision (rounded to the hundredth of a foot where shown) against 11.0 ft; exactly 11.0 ft counts as at or above.",
+      "dataSources": [
+        "https://water.noaa.gov/gauges/vckm6",
+        "https://api.water.noaa.gov/nwps/v1/docs/"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 1127,
+        "accepted": 910,
+        "judgementPaid": "2447922",
+        "settlementPaid": "12477578"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0xb50e81264ad92791f9849f7f83e0dbad03a39861",
+    "question": "Will INEGI report Mexico's annual CPI (INPC) inflation for Nov 2026 at 3.80% or higher on Dec 9, 2026?",
+    "status": "settled",
+    "category": "official_statistics",
+    "yes": 0.801602,
+    "closeAt": "2026-12-09T10:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T10:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, 3.80% or higher\": Wins if the INEGI official monthly INPC bulletin published strictly after 2026-11-24T09:56:24.388Z and at or before 2026-12-09T18:00:00.000Z reports Mexico's annual CPI (INPC) inflation for November 2026 at 3.80% or higher.\n- \"No, below 3.80%\": Wins if the INEGI official monthly INPC bulletin published strictly after 2026-11-24T09:56:24.388Z and at or before 2026-12-09T18:00:00.000Z reports Mexico's annual CPI (INPC) inflation for November 2026 below 3.80%.\n\nClarifications:\n- The figure used is the annual general inflation rate (variación anual del INPC) for the full month of November 2026, as stated in the official INEGI monthly INPC indicator bulletin (Boletín de Indicador del INPC) scheduled for release on or around December 9, 2026. Biweekly (quincenal) releases are not used.",
+    "dataSources": [
+      "https://en.www.inegi.org.mx/app/saladeprensa/",
+      "https://www.inegi.org.mx/programas/inpc/2018/"
+    ],
+    "raw": {
+      "address": "0xb50e81264ad92791f9849f7f83e0dbad03a39861",
+      "question": "Will INEGI report Mexico's annual CPI (INPC) inflation for Nov 2026 at 3.80% or higher on Dec 9, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/30e213cf-826f-48da-9255-e6f4110b71d3",
+      "category": "official_statistics",
+      "marketTier": "A",
+      "wave": 1,
+      "status": "settled",
+      "odds": {
+        "yes": 0.801602,
+        "no": 0.198398
+      },
+      "closesAt": "2026-12-09T10:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T10:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "16939313",
+        "settlement": "20847266"
+      },
+      "listedAt": "2026-11-24T11:16:12.390Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, 3.80% or higher\": Wins if the INEGI official monthly INPC bulletin published strictly after 2026-11-24T09:56:24.388Z and at or before 2026-12-09T18:00:00.000Z reports Mexico's annual CPI (INPC) inflation for November 2026 at 3.80% or higher.\n- \"No, below 3.80%\": Wins if the INEGI official monthly INPC bulletin published strictly after 2026-11-24T09:56:24.388Z and at or before 2026-12-09T18:00:00.000Z reports Mexico's annual CPI (INPC) inflation for November 2026 below 3.80%.\n\nClarifications:\n- The figure used is the annual general inflation rate (variación anual del INPC) for the full month of November 2026, as stated in the official INEGI monthly INPC indicator bulletin (Boletín de Indicador del INPC) scheduled for release on or around December 9, 2026. Biweekly (quincenal) releases are not used.",
+      "dataSources": [
+        "https://en.www.inegi.org.mx/app/saladeprensa/",
+        "https://www.inegi.org.mx/programas/inpc/2018/"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 1394,
+        "accepted": 225,
+        "judgementPaid": "3060687",
+        "settlementPaid": "9152734"
+      },
+      "categoryLabel": "Official statistics"
+    }
+  },
+  {
+    "address": "0xfa44bc971e24f5ea1a4b7c7d79eeb1ba110146bc",
+    "question": "Will IBGE's PIM-PF Regional for Oct 2026 show seasonally adjusted output down m/m in 8+ of 15 areas, published by Dec 9, 2026 19:00 UTC?",
+    "status": "settled",
+    "category": "official_statistics",
+    "yes": 0.505319,
+    "closeAt": "2026-12-09T11:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if IBGE's PIM-PF Regional release for October 2026 is published strictly after 2026-12-07T11:42:18.376Z and at or before 2026-12-09T19:00:00.000Z, and shows a negative seasonally adjusted month-over-month change (October 2026 vs. September 2026) in 8 or more of the 15 surveyed areas.\n- \"No\": Wins if that release is published in the same window and shows a negative seasonally adjusted month-over-month change in 7 or fewer of the 15 surveyed areas, or if it is not published within that window.\n\nClarifications:\n- The 15 areas are those covered by the PIM-PF Regional seasonally adjusted month-over-month table (the 14 states plus the Região Nordeste, as IBGE presents them). An area counts as \"down\" only if its published rounded change is below 0.0%; areas with 0.0% or no change do not count.\n- Only the first publication of the October 2026 regional data counts; later revisions are ignored.",
+    "dataSources": [
+      "https://www.ibge.gov.br/estatisticas/economicas/industria/9296-pesquisa-industrial-mensal-producao-fisica-regional.html",
+      "https://sidra.ibge.gov.br/pesquisa/pim-pf-regional/tabelas"
+    ],
+    "raw": {
+      "address": "0xfa44bc971e24f5ea1a4b7c7d79eeb1ba110146bc",
+      "question": "Will IBGE's PIM-PF Regional for Oct 2026 show seasonally adjusted output down m/m in 8+ of 15 areas, published by Dec 9, 2026 19:00 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/5b7e32cb-3cb1-483f-9a56-176049306add",
+      "category": "official_statistics",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.505319,
+        "no": 0.494681
+      },
+      "closesAt": "2026-12-09T11:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "18497112",
+        "settlement": "23909081"
+      },
+      "listedAt": "2026-12-07T12:44:47.123Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if IBGE's PIM-PF Regional release for October 2026 is published strictly after 2026-12-07T11:42:18.376Z and at or before 2026-12-09T19:00:00.000Z, and shows a negative seasonally adjusted month-over-month change (October 2026 vs. September 2026) in 8 or more of the 15 surveyed areas.\n- \"No\": Wins if that release is published in the same window and shows a negative seasonally adjusted month-over-month change in 7 or fewer of the 15 surveyed areas, or if it is not published within that window.\n\nClarifications:\n- The 15 areas are those covered by the PIM-PF Regional seasonally adjusted month-over-month table (the 14 states plus the Região Nordeste, as IBGE presents them). An area counts as \"down\" only if its published rounded change is below 0.0%; areas with 0.0% or no change do not count.\n- Only the first publication of the October 2026 regional data counts; later revisions are ignored.",
+      "dataSources": [
+        "https://www.ibge.gov.br/estatisticas/economicas/industria/9296-pesquisa-industrial-mensal-producao-fisica-regional.html",
+        "https://sidra.ibge.gov.br/pesquisa/pim-pf-regional/tabelas"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 331,
+        "accepted": 136,
+        "judgementPaid": "1502888",
+        "settlementPaid": "6090919"
+      },
+      "categoryLabel": "Official statistics"
+    }
+  },
+  {
+    "address": "0x736881742146118313d7280fda6e396ec9a8fd92",
+    "question": "Will Kīlauea lava fountaining episode 58 begin before Dec 9, 2026 00:00 HST (10:00 UTC), per the onset time HVO reports?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.104975,
+    "closeAt": "2026-12-09T12:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Hawaiian Volcano Observatory (HVO) officially reports an onset time for Kīlauea lava fountaining episode 58 that falls strictly after 2026-12-02T12:11:04Z and strictly before 2026-12-09T10:00:00Z (00:00 HST on December 9, 2026).\n- \"No\": Wins if, as of 2026-12-09T20:00:00Z, HVO has not reported an onset time for lava fountaining episode 58, or has reported an onset time at or after 2026-12-09T10:00:00Z.\n\nClarifications:\n- The onset time for episode 58 is the time explicitly stated by HVO in an official volcano message, notification, or status report as the start of lava fountaining episode 58 at the Halemaʻumaʻu eruption site.",
+    "dataSources": [
+      "https://www.usgs.gov/volcanoes/kilauea/volcano-updates/volcano-messages",
+      "https://www.usgs.gov/volcanoes/kilauea/volcano-updates",
+      "https://www.usgs.gov/volcanoes/kilauea/science/eruption-information",
+      "https://volcanoes.usgs.gov/hans-public/vonas/"
+    ],
+    "raw": {
+      "address": "0x736881742146118313d7280fda6e396ec9a8fd92",
+      "question": "Will Kīlauea lava fountaining episode 58 begin before Dec 9, 2026 00:00 HST (10:00 UTC), per the onset time HVO reports?",
+      "delphiUrl": "https://delphi.fyi/market/7ae4c60e-813e-4483-8e50-0f72ecbc596c",
+      "category": "weather_energy_crops",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.104975,
+        "no": 0.895025
+      },
+      "closesAt": "2026-12-09T12:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "14319561",
+        "settlement": "9586157"
+      },
+      "listedAt": "2026-12-02T12:55:03.530Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Hawaiian Volcano Observatory (HVO) officially reports an onset time for Kīlauea lava fountaining episode 58 that falls strictly after 2026-12-02T12:11:04Z and strictly before 2026-12-09T10:00:00Z (00:00 HST on December 9, 2026).\n- \"No\": Wins if, as of 2026-12-09T20:00:00Z, HVO has not reported an onset time for lava fountaining episode 58, or has reported an onset time at or after 2026-12-09T10:00:00Z.\n\nClarifications:\n- The onset time for episode 58 is the time explicitly stated by HVO in an official volcano message, notification, or status report as the start of lava fountaining episode 58 at the Halemaʻumaʻu eruption site.",
+      "dataSources": [
+        "https://www.usgs.gov/volcanoes/kilauea/volcano-updates/volcano-messages",
+        "https://www.usgs.gov/volcanoes/kilauea/volcano-updates",
+        "https://www.usgs.gov/volcanoes/kilauea/science/eruption-information",
+        "https://volcanoes.usgs.gov/hans-public/vonas/"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 1478,
+        "accepted": 287,
+        "judgementPaid": "5680439",
+        "settlementPaid": "20413843"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x00f14bc084a9d7c9762118ebd98d012733f9b1d8",
+    "question": "Will the Knesset repeal the 2025 Judicial Selection Committee law in final reading with 61+ votes by Dec 9, 2026 12:00 UTC?",
+    "status": "settled",
+    "category": "votes_government",
+    "yes": 0.490922,
+    "closeAt": "2026-12-09T12:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:20:54.169Z and at or before 2026-12-09T12:00:00.000Z, the Knesset plenum passes in third (final) reading a bill repealing the 2025 Judicial Selection Committee law, with at least 61 MKs voting in favor.\n- \"No\": Wins if no such repeal passes in third (final) reading with at least 61 votes in favor within that same interval.\n\nClarifications:\n- The \"2025 Judicial Selection Committee law\" is Basic Law: The Judiciary (Amendment No. 4), passed by the Knesset in March 2025, which changed the composition of the Judicial Selection Committee. A repeal includes a bill that cancels the amendment in full or restores the committee's pre-amendment composition.\n- Passage in preliminary, first, or second reading alone does not count; only the third (final) reading vote counts.",
+    "dataSources": [
+      "https://main.knesset.gov.il/activity/plenum/votes/pages/vote.aspx?voteid=43884",
+      "https://knessetvotes.org/en/bills"
+    ],
+    "raw": {
+      "address": "0x00f14bc084a9d7c9762118ebd98d012733f9b1d8",
+      "question": "Will the Knesset repeal the 2025 Judicial Selection Committee law in final reading with 61+ votes by Dec 9, 2026 12:00 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/e38a6905-32e2-4980-928f-c089f26a0ad0",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.490922,
+        "no": 0.509078
+      },
+      "closesAt": "2026-12-09T12:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "16965502",
+        "settlement": "15591010"
+      },
+      "listedAt": "2026-12-07T12:44:30.766Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:20:54.169Z and at or before 2026-12-09T12:00:00.000Z, the Knesset plenum passes in third (final) reading a bill repealing the 2025 Judicial Selection Committee law, with at least 61 MKs voting in favor.\n- \"No\": Wins if no such repeal passes in third (final) reading with at least 61 votes in favor within that same interval.\n\nClarifications:\n- The \"2025 Judicial Selection Committee law\" is Basic Law: The Judiciary (Amendment No. 4), passed by the Knesset in March 2025, which changed the composition of the Judicial Selection Committee. A repeal includes a bill that cancels the amendment in full or restores the committee's pre-amendment composition.\n- Passage in preliminary, first, or second reading alone does not count; only the third (final) reading vote counts.",
+      "dataSources": [
+        "https://main.knesset.gov.il/activity/plenum/votes/pages/vote.aspx?voteid=43884",
+        "https://knessetvotes.org/en/bills"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 403,
+        "accepted": 61,
+        "judgementPaid": "3034498",
+        "settlementPaid": "14408990"
+      },
+      "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0x61be752b093bb2ac3b7019360543fa97056eb2b6",
+    "question": "Will the Bank of Canada raise its overnight rate target above 2.50% at its 2026-12-09 announcement?",
+    "status": "settled",
+    "category": "controls",
+    "yes": 0.879051,
+    "closeAt": "2026-12-09T13:45:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T13:45:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Bank of Canada's official press release for the December 9, 2026 fixed announcement date sets the overnight rate target at a value strictly greater than 2.50%, published strictly after 2026-11-24T09:10:57Z and at or before 2026-12-09T21:45:00Z.\n- \"No\": Wins if the Bank of Canada's official press release for the December 9, 2026 fixed announcement date sets the overnight rate target at 2.50% or below, published strictly after 2026-11-24T09:10:57Z and at or before 2026-12-09T21:45:00Z.\n\nClarifications:\n- The overnight rate target is the value stated in the Bank of Canada's press release issued at 09:45 ET (14:45 UTC) on December 9, 2026; a rate change takes effect the day after announcement, but the announced target value is used for resolution regardless of effective date.",
+    "dataSources": [
+      "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+      "https://www.bankofcanada.ca/press/press-releases/"
+    ],
+    "raw": {
+      "address": "0x61be752b093bb2ac3b7019360543fa97056eb2b6",
+      "question": "Will the Bank of Canada raise its overnight rate target above 2.50% at its 2026-12-09 announcement?",
+      "delphiUrl": "https://delphi.fyi/market/f41cbd1b-46c8-43f2-ac09-9e37bbcac6fa",
+      "category": "controls",
+      "marketTier": "A",
+      "wave": 1,
+      "status": "settled",
+      "odds": {
+        "yes": 0.879051,
+        "no": 0.120949
+      },
+      "closesAt": "2026-12-09T13:45:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T13:45:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "17915488",
+        "settlement": "18488555"
+      },
+      "listedAt": "2026-11-24T11:16:12.390Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Bank of Canada's official press release for the December 9, 2026 fixed announcement date sets the overnight rate target at a value strictly greater than 2.50%, published strictly after 2026-11-24T09:10:57Z and at or before 2026-12-09T21:45:00Z.\n- \"No\": Wins if the Bank of Canada's official press release for the December 9, 2026 fixed announcement date sets the overnight rate target at 2.50% or below, published strictly after 2026-11-24T09:10:57Z and at or before 2026-12-09T21:45:00Z.\n\nClarifications:\n- The overnight rate target is the value stated in the Bank of Canada's press release issued at 09:45 ET (14:45 UTC) on December 9, 2026; a rate change takes effect the day after announcement, but the announced target value is used for resolution regardless of effective date.",
+      "dataSources": [
+        "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+        "https://www.bankofcanada.ca/press/press-releases/"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 1360,
+        "accepted": 759,
+        "judgementPaid": "2084512",
+        "settlementPaid": "11511445"
+      },
+      "categoryLabel": "Macro and rates"
+    }
+  },
+  {
+    "address": "0xf04e9d35f967b78ba571683b042816c22fa1092c",
+    "question": "Will Wesley So beat R Praggnanandhaa in their Speed Chess Championship match on Dec 9, 2026 (No if not completed that day)?",
+    "status": "settled",
+    "category": "niche_communities",
+    "yes": 0.443222,
+    "closeAt": "2026-12-09T14:45:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T17:30:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Wesley So defeats R Praggnanandhaa in their 2026 Speed Chess Championship Round of 16 match, with the match completed and a winner declared strictly after 2026-12-02T12:31:47.334Z and at or before 2026-12-09T22:45:00.000Z.\n- \"No\": Wins if R Praggnanandhaa defeats Wesley So in their 2026 Speed Chess Championship Round of 16 match (completed within the same window), or if the match is not completed with a winner declared by 2026-12-09T22:45:00.000Z.\n\nClarifications:\n- \"Completed\" means the match has concluded and an official winner has been announced on Chess.com or confirmed by a credible chess news source within the resolution window. A match abandoned, postponed beyond 2026-12-09T22:45:00.000Z, or otherwise not finished does not satisfy \"Yes\".",
+    "dataSources": [
+      "https://www.chess.com/news",
+      "https://liquipedia.net/chess/Speed_Chess_Championship/2026"
+    ],
+    "raw": {
+      "address": "0xf04e9d35f967b78ba571683b042816c22fa1092c",
+      "question": "Will Wesley So beat R Praggnanandhaa in their Speed Chess Championship match on Dec 9, 2026 (No if not completed that day)?",
+      "delphiUrl": "https://delphi.fyi/market/cbd77d79-7a5f-41e9-b314-f60e5a15aa96",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.443222,
+        "no": 0.556778
+      },
+      "closesAt": "2026-12-09T14:45:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T17:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "19358970",
+        "settlement": "23419015"
+      },
+      "listedAt": "2026-12-02T12:54:55.991Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Wesley So defeats R Praggnanandhaa in their 2026 Speed Chess Championship Round of 16 match, with the match completed and a winner declared strictly after 2026-12-02T12:31:47.334Z and at or before 2026-12-09T22:45:00.000Z.\n- \"No\": Wins if R Praggnanandhaa defeats Wesley So in their 2026 Speed Chess Championship Round of 16 match (completed within the same window), or if the match is not completed with a winner declared by 2026-12-09T22:45:00.000Z.\n\nClarifications:\n- \"Completed\" means the match has concluded and an official winner has been announced on Chess.com or confirmed by a credible chess news source within the resolution window. A match abandoned, postponed beyond 2026-12-09T22:45:00.000Z, or otherwise not finished does not satisfy \"Yes\".",
+      "dataSources": [
+        "https://www.chess.com/news",
+        "https://liquipedia.net/chess/Speed_Chess_Championship/2026"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 567,
+        "accepted": 196,
+        "judgementPaid": "641030",
+        "settlementPaid": "6580985"
+      },
+      "categoryLabel": "Niche communities"
+    }
+  },
+  {
+    "address": "0x169f02be2177934e0d9fbb29c52b1d6d1891026c",
+    "question": "Will Japan's House of Councillors pass the food consumption tax cut bill in a plenary vote on or before Dec 9, 2026?",
+    "status": "settled",
+    "category": "local_language",
+    "yes": 0.16905,
+    "closeAt": "2026-12-09T14:59:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T14:59:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Japan's House of Councillors approves the food consumption tax cut bill in a plenary vote strictly after 2026-11-24T09:11:19.940Z and at or before 2026-12-09T14:59:00.000Z.\n- \"No\": Wins if, as of 2026-12-09T14:59:00.000Z, the House of Councillors has not approved the food consumption tax cut bill in a plenary vote within the window above — including if the bill was rejected, withdrawn, or not brought to a plenary vote by that deadline.\n\nClarifications:\n- The bill in question is the government-sponsored legislation to temporarily reduce Japan's consumption tax on food and beverages from 8% to 1%, which passed Japan's House of Representatives on November 6, 2026, and was transmitted to the House of Councillors.\n- Approval requires a majority vote at a plenary session (honkaigi) of the House of Councillors; committee passage alone does not satisfy the \"Yes\" condition.",
+    "dataSources": [
+      "https://www.sangiin.go.jp/eng/index.htm",
+      "https://www.nippon.com/en/",
+      "https://www.japantimes.co.jp"
+    ],
+    "raw": {
+      "address": "0x169f02be2177934e0d9fbb29c52b1d6d1891026c",
+      "question": "Will Japan's House of Councillors pass the food consumption tax cut bill in a plenary vote on or before Dec 9, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/94568cb3-ad19-4b57-9998-cd0f7190af6c",
+      "category": "local_language",
+      "marketTier": "B",
+      "wave": 1,
+      "status": "settled",
+      "odds": {
+        "yes": 0.16905,
+        "no": 0.83095
+      },
+      "closesAt": "2026-12-09T14:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T14:59:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "11618710",
+        "settlement": "10239449"
+      },
+      "listedAt": "2026-11-24T11:16:12.390Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Japan's House of Councillors approves the food consumption tax cut bill in a plenary vote strictly after 2026-11-24T09:11:19.940Z and at or before 2026-12-09T14:59:00.000Z.\n- \"No\": Wins if, as of 2026-12-09T14:59:00.000Z, the House of Councillors has not approved the food consumption tax cut bill in a plenary vote within the window above — including if the bill was rejected, withdrawn, or not brought to a plenary vote by that deadline.\n\nClarifications:\n- The bill in question is the government-sponsored legislation to temporarily reduce Japan's consumption tax on food and beverages from 8% to 1%, which passed Japan's House of Representatives on November 6, 2026, and was transmitted to the House of Councillors.\n- Approval requires a majority vote at a plenary session (honkaigi) of the House of Councillors; committee passage alone does not satisfy the \"Yes\" condition.",
+      "dataSources": [
+        "https://www.sangiin.go.jp/eng/index.htm",
+        "https://www.nippon.com/en/",
+        "https://www.japantimes.co.jp"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 1470,
+        "accepted": 525,
+        "judgementPaid": "6350053",
+        "settlementPaid": "13786575"
+      },
+      "categoryLabel": "Local-language sources"
+    }
+  },
+  {
+    "address": "0xf403e99006aa2bd7be6bc1a1ed54de3f68c63a21",
+    "question": "Will the Bundestag's Dec 9, 2026 final vote on the opt-out organ donation bill record at least 320 yes votes?",
+    "status": "settled",
+    "category": "votes_government",
+    "yes": 0.377035,
+    "closeAt": "2026-12-09T16:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T16:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Bundestag's final vote (third reading) on the cross-party bill introducing an opt-out organ donation rule (Widerspruchsregelung, Drucksache 21/7570) takes place strictly after 2026-12-07T12:19:50.877Z and at or before 2026-12-10T00:00:00.000Z, and the officially recorded count of yes votes (Ja-Stimmen) is 320 or more.\n- \"No\": Wins if that final vote takes place in the same interval and the officially recorded count of yes votes is 319 or fewer, or if no final vote on that bill takes place in that interval.\n\nClarifications:\n- Only yes votes (Ja-Stimmen) count; no votes, abstentions, and non-voting members are excluded.\n- If the final vote is a recorded roll-call (namentliche Abstimmung), use its yes total; a vote on a competing bill or motion, or on an earlier reading, does not count.",
+    "dataSources": [
+      "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512"
+    ],
+    "raw": {
+      "address": "0xf403e99006aa2bd7be6bc1a1ed54de3f68c63a21",
+      "question": "Will the Bundestag's Dec 9, 2026 final vote on the opt-out organ donation bill record at least 320 yes votes?",
+      "delphiUrl": "https://delphi.fyi/market/8f6d6f8b-9aa7-4261-b4df-01c5668f5a0e",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.377035,
+        "no": 0.622965
+      },
+      "closesAt": "2026-12-09T16:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T16:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "18990749",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-07T12:44:31.858Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Bundestag's final vote (third reading) on the cross-party bill introducing an opt-out organ donation rule (Widerspruchsregelung, Drucksache 21/7570) takes place strictly after 2026-12-07T12:19:50.877Z and at or before 2026-12-10T00:00:00.000Z, and the officially recorded count of yes votes (Ja-Stimmen) is 320 or more.\n- \"No\": Wins if that final vote takes place in the same interval and the officially recorded count of yes votes is 319 or fewer, or if no final vote on that bill takes place in that interval.\n\nClarifications:\n- Only yes votes (Ja-Stimmen) count; no votes, abstentions, and non-voting members are excluded.\n- If the final vote is a recorded roll-call (namentliche Abstimmung), use its yes total; a vote on a competing bill or motion, or on an earlier reading, does not count.",
+      "dataSources": [
+        "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 358,
+        "accepted": 105,
+        "judgementPaid": "1009251",
+        "settlementPaid": "0"
+      },
+      "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0xa843db14258eab8ed1bdd069e91e853eec1525ed",
+    "question": "Will Elexon Insights publish a GB INDO of 39,700 MW+ for Dec 9, 2026 settlement period 36 by Dec 10 01:15 UTC?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.733495,
+    "closeAt": "2026-12-09T17:15:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T18:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T11:44:38.415Z and at or before 2026-12-10T01:15:00.000Z, Elexon Insights Solution (BMRS) publishes an INDO value of 39,700 MW or more for settlement period 36 of 9 December 2026.\n- \"No\": Wins if no INDO value of 39,700 MW or more for settlement period 36 of 9 December 2026 is published in that interval (the published value is below 39,700 MW).\n\nClarifications:\n- INDO is the Initial National Demand Outturn (half-hour average MW, national level) from the Elexon Insights Solution \"Initial National Demand outturn (INDO)\" dataset. Settlement period 36 on 9 December 2026 (GMT, no clock change) covers 17:30–18:00 UTC.\n- The window is the point of the question: the INDO value must be published inside the stated interval, and a value of exactly 39,700 MW counts as 39,700 MW or more.\n- If the INDO value for this period is revised after first publication within the interval, the latest value published at or before 2026-12-10T01:15:00.000Z is used.",
+    "dataSources": [
+      "https://bmrs.elexon.co.uk/api-documentation",
+      "https://bmrs.elexon.co.uk/demand",
+      "https://developer.data.elexon.co.uk/"
+    ],
+    "raw": {
+      "address": "0xa843db14258eab8ed1bdd069e91e853eec1525ed",
+      "question": "Will Elexon Insights publish a GB INDO of 39,700 MW+ for Dec 9, 2026 settlement period 36 by Dec 10 01:15 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/65023eee-fe9e-4f18-a88f-093b0443de85",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.733495,
+        "no": 0.266505
+      },
+      "closesAt": "2026-12-09T17:15:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T18:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "9189153",
+        "settlement": "8465902"
+      },
+      "listedAt": "2026-12-07T12:44:46.034Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T11:44:38.415Z and at or before 2026-12-10T01:15:00.000Z, Elexon Insights Solution (BMRS) publishes an INDO value of 39,700 MW or more for settlement period 36 of 9 December 2026.\n- \"No\": Wins if no INDO value of 39,700 MW or more for settlement period 36 of 9 December 2026 is published in that interval (the published value is below 39,700 MW).\n\nClarifications:\n- INDO is the Initial National Demand Outturn (half-hour average MW, national level) from the Elexon Insights Solution \"Initial National Demand outturn (INDO)\" dataset. Settlement period 36 on 9 December 2026 (GMT, no clock change) covers 17:30–18:00 UTC.\n- The window is the point of the question: the INDO value must be published inside the stated interval, and a value of exactly 39,700 MW counts as 39,700 MW or more.\n- If the INDO value for this period is revised after first publication within the interval, the latest value published at or before 2026-12-10T01:15:00.000Z is used.",
+      "dataSources": [
+        "https://bmrs.elexon.co.uk/api-documentation",
+        "https://bmrs.elexon.co.uk/demand",
+        "https://developer.data.elexon.co.uk/"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 435,
+        "accepted": 329,
+        "judgementPaid": "10810847",
+        "settlementPaid": "21534098"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x8db3c8a4e6096293da1257eafdf868ea2b8cfe3f",
+    "question": "Will Turner's Rome, from Mount Aventine sell for £55M or more incl. fees at Sotheby's London on Dec 9, 2026?",
+    "status": "settled",
+    "category": "niche_communities",
+    "yes": 0.62586,
+    "closeAt": "2026-12-09T17:30:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T21:30:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:28:48.349Z and at or before 2026-12-10T01:30:00.000Z, Turner's \"Rome, from Mount Aventine\" is sold at the Sotheby's London Old Master & 19th Century Paintings Evening Auction on 9 December 2026 for a final price including buyer's premium and fees of £55,000,000 or more.\n- \"No\": Wins if, in that same interval, the painting is sold for a final price including buyer's premium and fees below £55,000,000, or is withdrawn, unsold (bought in), or postponed so that no sale of it occurs in that interval.\n\nClarifications:\n- The price is the final total paid by the buyer in pounds sterling (hammer price plus buyer's premium and fees), as published in Sotheby's official result for the lot; a hammer price alone does not count.\n- Price converted from another currency is not used; only the sterling total is compared against £55,000,000.",
+    "dataSources": [
+      "https://www.sothebys.com/en/buy/auction/2026/old-master-19th-century-paintings-evening-auction-l26036/joseph-mallord-william-turner-rome-from-mount"
+    ],
+    "raw": {
+      "address": "0x8db3c8a4e6096293da1257eafdf868ea2b8cfe3f",
+      "question": "Will Turner's Rome, from Mount Aventine sell for £55M or more incl. fees at Sotheby's London on Dec 9, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/bd7e66a4-8020-4c51-83c7-81f5c6a90a3c",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.62586,
+        "no": 0.37414
+      },
+      "closesAt": "2026-12-09T17:30:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T21:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "16887424",
+        "settlement": "17715056"
+      },
+      "listedAt": "2026-12-04T12:41:46.383Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:28:48.349Z and at or before 2026-12-10T01:30:00.000Z, Turner's \"Rome, from Mount Aventine\" is sold at the Sotheby's London Old Master & 19th Century Paintings Evening Auction on 9 December 2026 for a final price including buyer's premium and fees of £55,000,000 or more.\n- \"No\": Wins if, in that same interval, the painting is sold for a final price including buyer's premium and fees below £55,000,000, or is withdrawn, unsold (bought in), or postponed so that no sale of it occurs in that interval.\n\nClarifications:\n- The price is the final total paid by the buyer in pounds sterling (hammer price plus buyer's premium and fees), as published in Sotheby's official result for the lot; a hammer price alone does not count.\n- Price converted from another currency is not used; only the sterling total is compared against £55,000,000.",
+      "dataSources": [
+        "https://www.sothebys.com/en/buy/auction/2026/old-master-19th-century-paintings-evening-auction-l26036/joseph-mallord-william-turner-rome-from-mount"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 519,
+        "accepted": 97,
+        "judgementPaid": "3112576",
+        "settlementPaid": "12284944"
+      },
+      "categoryLabel": "Niche communities"
+    }
+  },
+  {
+    "address": "0x94a46dbc0e0a16e7177b792062b3786d94983179",
+    "question": "Will the FOMC's Dec 9, 2026 policy statement list at least one dissenting vote?",
+    "status": "settled",
+    "category": "controls",
+    "yes": 0.361937,
+    "closeAt": "2026-12-09T18:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T18:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official FOMC policy statement released strictly after 2026-11-24T09:55:33.574Z and at or before 2026-12-10T02:00:00.000Z for the December 9, 2026 meeting explicitly records one or more dissenting votes — i.e., the statement's vote tally is not unanimous and names at least one member who voted against the monetary policy action.\n- \"No\": Wins if the official FOMC policy statement released strictly after 2026-11-24T09:55:33.574Z and at or before 2026-12-10T02:00:00.000Z for the December 9, 2026 meeting records a unanimous vote with no dissenting members named.\n\nClarifications:\n- The source of record is the official Federal Reserve press release of the December 9, 2026 FOMC policy statement, as published on the Federal Reserve's newsevents/pressreleases page or the FOMC calendars page. The vote count and any named dissenters appearing in that statement are the basis for resolution.",
+    "dataSources": [
+      "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "https://www.federalreserve.gov/newsevents/pressreleases.htm"
+    ],
+    "raw": {
+      "address": "0x94a46dbc0e0a16e7177b792062b3786d94983179",
+      "question": "Will the FOMC's Dec 9, 2026 policy statement list at least one dissenting vote?",
+      "delphiUrl": "https://delphi.fyi/market/b3c6bb2d-4797-4762-816d-3e41aede5c38",
+      "category": "controls",
+      "marketTier": "A",
+      "wave": 1,
+      "status": "settled",
+      "odds": {
+        "yes": 0.361937,
+        "no": 0.638063
+      },
+      "closesAt": "2026-12-09T18:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T18:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "18648144",
+        "settlement": "21403877"
+      },
+      "listedAt": "2026-11-24T11:16:12.390Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the official FOMC policy statement released strictly after 2026-11-24T09:55:33.574Z and at or before 2026-12-10T02:00:00.000Z for the December 9, 2026 meeting explicitly records one or more dissenting votes — i.e., the statement's vote tally is not unanimous and names at least one member who voted against the monetary policy action.\n- \"No\": Wins if the official FOMC policy statement released strictly after 2026-11-24T09:55:33.574Z and at or before 2026-12-10T02:00:00.000Z for the December 9, 2026 meeting records a unanimous vote with no dissenting members named.\n\nClarifications:\n- The source of record is the official Federal Reserve press release of the December 9, 2026 FOMC policy statement, as published on the Federal Reserve's newsevents/pressreleases page or the FOMC calendars page. The vote count and any named dissenters appearing in that statement are the basis for resolution.",
+      "dataSources": [
+        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "https://www.federalreserve.gov/newsevents/pressreleases.htm"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 1263,
+        "accepted": 467,
+        "judgementPaid": "1351856",
+        "settlementPaid": "8596123"
+      },
+      "categoryLabel": "Macro and rates"
     }
   },
   {
