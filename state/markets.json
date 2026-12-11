@@ -1,856 +1,10 @@
 [
   {
-    "address": "0xdc9fd89e18bfd15d182173c2b65a31e598b52ebb",
-    "question": "Will Austria's Nationalrat pass the Strompreiskrisenmechanismus-Gesetz with a two-thirds majority by Dec 10, 2026 23:59 Vienna time?",
-    "status": "open",
-    "category": "votes_government",
-    "yes": 0.87001,
-    "closeAt": "2026-12-10T22:59:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T22:59:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:13:24.565Z and at or before 2026-12-10T22:59:00.000Z, the Nationalrat adopts the Strompreiskrisenmechanismus-Gesetz in a plenary vote in which the recorded result meets the constitutional two-thirds majority requirement.\n- \"No\": Wins if the Nationalrat does not adopt the Strompreiskrisenmechanismus-Gesetz with a two-thirds majority within that same interval, including if it is adopted only by a simple majority, rejected, or not voted on.\n\nClarifications:\n- A two-thirds majority means at least two-thirds of the votes cast, with at least half of the Nationalrat members present, as recorded for the final (third reading) vote on the bill.\n- If the bill is voted on in separate parts, only the vote on the Strompreiskrisenmechanismus-Gesetz itself counts, not votes on the Industriestrompreis or other energy bills.\n- The Bundesrat, the Federal President's signature, and publication in the Federal Law Gazette are not required.",
-    "dataSources": [
-      "https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk1201",
-      "https://www.parlament.gv.at/aktuelles"
-    ],
-    "raw": {
-      "address": "0xdc9fd89e18bfd15d182173c2b65a31e598b52ebb",
-      "question": "Will Austria's Nationalrat pass the Strompreiskrisenmechanismus-Gesetz with a two-thirds majority by Dec 10, 2026 23:59 Vienna time?",
-      "delphiUrl": "https://delphi.fyi/market/8f653e77-6799-40cc-9dd2-7bcf282c209d",
-      "category": "votes_government",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.87001,
-        "no": 0.12999
-      },
-      "closesAt": "2026-12-10T22:59:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T22:59:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "14278056",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-07T12:44:34.037Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:13:24.565Z and at or before 2026-12-10T22:59:00.000Z, the Nationalrat adopts the Strompreiskrisenmechanismus-Gesetz in a plenary vote in which the recorded result meets the constitutional two-thirds majority requirement.\n- \"No\": Wins if the Nationalrat does not adopt the Strompreiskrisenmechanismus-Gesetz with a two-thirds majority within that same interval, including if it is adopted only by a simple majority, rejected, or not voted on.\n\nClarifications:\n- A two-thirds majority means at least two-thirds of the votes cast, with at least half of the Nationalrat members present, as recorded for the final (third reading) vote on the bill.\n- If the bill is voted on in separate parts, only the vote on the Strompreiskrisenmechanismus-Gesetz itself counts, not votes on the Industriestrompreis or other energy bills.\n- The Bundesrat, the Federal President's signature, and publication in the Federal Law Gazette are not required.",
-      "dataSources": [
-        "https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk1201",
-        "https://www.parlament.gv.at/aktuelles"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
-    "address": "0xd72c4bb648e881c2b5fe17f55db0c7caaa0a0bfd",
-    "question": "Will Korea Customs Service publish Dec 1-10, 2026 data showing total exports up 85.0% or more YoY by Dec 11, 2026 07:00 UTC?",
-    "status": "open",
-    "category": "official_statistics",
-    "yes": 0.667485,
-    "closeAt": "2026-12-10T23:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-10T00:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:05:48.778Z and at or before 2026-12-11T07:00:00.000Z, the Korea Customs Service publishes its December 1-10, 2026 trade data showing total exports up 85.0% or more year-on-year.\n- \"No\": Wins if, in that same window, the Korea Customs Service publishes its December 1-10, 2026 trade data showing total exports up less than 85.0% year-on-year (including a decline), or does not publish that data within the window.\n\nClarifications:\n- The quantity is the year-on-year percentage change in total exports (in USD) for December 1-10, 2026 versus the same period in 2025, as stated in the Korea Customs Service's first-10-days release. If the release states the percentage only rounded, use the stated figure; if only dollar values are given, compute the change from them.\n- Only the first publication of the December 1-10 figures within the window counts; later revisions are ignored.",
-    "dataSources": [
-      "https://www.ceicdata.com/en/korea/trade-statistics-first-10-days"
-    ],
-    "raw": {
-      "address": "0xd72c4bb648e881c2b5fe17f55db0c7caaa0a0bfd",
-      "question": "Will Korea Customs Service publish Dec 1-10, 2026 data showing total exports up 85.0% or more YoY by Dec 11, 2026 07:00 UTC?",
-      "delphiUrl": "https://delphi.fyi/market/f8c5ffb6-6968-45c4-b821-70da86068887",
-      "category": "official_statistics",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.667485,
-        "no": 0.332515
-      },
-      "closesAt": "2026-12-10T23:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-10T00:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "16137553",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-07T12:44:38.411Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:05:48.778Z and at or before 2026-12-11T07:00:00.000Z, the Korea Customs Service publishes its December 1-10, 2026 trade data showing total exports up 85.0% or more year-on-year.\n- \"No\": Wins if, in that same window, the Korea Customs Service publishes its December 1-10, 2026 trade data showing total exports up less than 85.0% year-on-year (including a decline), or does not publish that data within the window.\n\nClarifications:\n- The quantity is the year-on-year percentage change in total exports (in USD) for December 1-10, 2026 versus the same period in 2025, as stated in the Korea Customs Service's first-10-days release. If the release states the percentage only rounded, use the stated figure; if only dollar values are given, compute the change from them.\n- Only the first publication of the December 1-10 figures within the window counts; later revisions are ignored.",
-      "dataSources": [
-        "https://www.ceicdata.com/en/korea/trade-statistics-first-10-days"
-      ],
-      "settled": null,
-      "categoryLabel": "Official statistics"
-    }
-  },
-  {
-    "address": "0x58bda109e93d175fb31a70af639fce2336e58503",
-    "question": "Will Kubernetes v1.37.4 be published as a GitHub release on github.com/kubernetes/kubernetes/releases by Dec 10, 2026 23:59 UTC?",
-    "status": "open",
-    "category": "releases_standards",
-    "yes": 0.934021,
-    "closeAt": "2026-12-10T23:59:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T23:59:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if a GitHub release tagged exactly \"v1.37.4\" appears on https://github.com/kubernetes/kubernetes/releases, with a release publication timestamp strictly after 2026-12-02T12:18:41.412Z and at or before 2026-12-10T23:59:00.000Z UTC.\n- \"No\": Wins if no GitHub release tagged exactly \"v1.37.4\" appears on https://github.com/kubernetes/kubernetes/releases with a release publication timestamp strictly after 2026-12-02T12:18:41.412Z and at or before 2026-12-10T23:59:00.000Z UTC.",
-    "dataSources": [
-      "https://github.com/kubernetes/kubernetes/releases"
-    ],
-    "raw": {
-      "address": "0x58bda109e93d175fb31a70af639fce2336e58503",
-      "question": "Will Kubernetes v1.37.4 be published as a GitHub release on github.com/kubernetes/kubernetes/releases by Dec 10, 2026 23:59 UTC?",
-      "delphiUrl": "https://delphi.fyi/market/f37395ba-60b3-4ef5-8354-b80b70bc8da3",
-      "category": "releases_standards",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.934021,
-        "no": 0.065979
-      },
-      "closesAt": "2026-12-10T23:59:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T23:59:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "5549596",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-02T12:54:58.144Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if a GitHub release tagged exactly \"v1.37.4\" appears on https://github.com/kubernetes/kubernetes/releases, with a release publication timestamp strictly after 2026-12-02T12:18:41.412Z and at or before 2026-12-10T23:59:00.000Z UTC.\n- \"No\": Wins if no GitHub release tagged exactly \"v1.37.4\" appears on https://github.com/kubernetes/kubernetes/releases with a release publication timestamp strictly after 2026-12-02T12:18:41.412Z and at or before 2026-12-10T23:59:00.000Z UTC.",
-      "dataSources": [
-        "https://github.com/kubernetes/kubernetes/releases"
-      ],
-      "settled": null,
-      "categoryLabel": "Releases and standards"
-    }
-  },
-  {
-    "address": "0x753cfef1272067f5acf9c49945e01f8a6a9a3dcf",
-    "question": "Will NOAA SWPC's planetary K-index reach 5.00 or higher in any 3-hour period from Dec 5 to Dec 10, 2026 UTC?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.066018,
-    "closeAt": "2026-12-10T23:59:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T23:59:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NOAA SWPC estimated 3-hour Planetary K-index (Kp) reaches a value of 5.00 or higher in at least one 3-hour period whose end timestamp falls strictly after 2026-12-05T00:00:00Z and at or before 2026-12-10T23:59:00Z.\n- \"No\": Wins if every NOAA SWPC estimated 3-hour Planetary K-index (Kp) value whose end timestamp falls strictly after 2026-12-05T00:00:00Z and at or before 2026-12-10T23:59:00Z is below 5.00.\n\nClarifications:\n- The Kp values used are the NOAA SWPC estimated 3-hour Planetary K-index readings as published on the NOAA SWPC Planetary K-index product page and its associated JSON data feed (services.swpc.noaa.gov). Each 3-hour period is identified by its end timestamp; only periods whose end timestamps fall within the window defined above are considered.",
-    "dataSources": [
-      "https://www.swpc.noaa.gov/products/planetary-k-index",
-      "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
-      "https://www.swpc.noaa.gov/products/station-k-and-indices"
-    ],
-    "raw": {
-      "address": "0x753cfef1272067f5acf9c49945e01f8a6a9a3dcf",
-      "question": "Will NOAA SWPC's planetary K-index reach 5.00 or higher in any 3-hour period from Dec 5 to Dec 10, 2026 UTC?",
-      "delphiUrl": "https://delphi.fyi/market/b984c38a-95eb-4f1a-89a5-549d1e0945ff",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.066018,
-        "no": 0.933982
-      },
-      "closesAt": "2026-12-10T23:59:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T23:59:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "10562671",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-02T12:54:57.068Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NOAA SWPC estimated 3-hour Planetary K-index (Kp) reaches a value of 5.00 or higher in at least one 3-hour period whose end timestamp falls strictly after 2026-12-05T00:00:00Z and at or before 2026-12-10T23:59:00Z.\n- \"No\": Wins if every NOAA SWPC estimated 3-hour Planetary K-index (Kp) value whose end timestamp falls strictly after 2026-12-05T00:00:00Z and at or before 2026-12-10T23:59:00Z is below 5.00.\n\nClarifications:\n- The Kp values used are the NOAA SWPC estimated 3-hour Planetary K-index readings as published on the NOAA SWPC Planetary K-index product page and its associated JSON data feed (services.swpc.noaa.gov). Each 3-hour period is identified by its end timestamp; only periods whose end timestamps fall within the window defined above are considered.",
-      "dataSources": [
-        "https://www.swpc.noaa.gov/products/planetary-k-index",
-        "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
-        "https://www.swpc.noaa.gov/products/station-k-and-indices"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0x921e39354e4bfc18251ad1b1c80eec1a3940ab82",
-    "question": "Will oven-sh/bun publish a GitHub release tagged bun-v1.4.6 or later between Nov 28 and Dec 11, 2026 (UTC)?",
-    "status": "open",
-    "category": "releases_standards",
-    "yes": 0.145274,
-    "closeAt": "2026-12-11T00:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-10T00:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the oven-sh/bun GitHub repository publishes at least one release with a tag that is exactly \"bun-v1.4.6\" or follows a later semantic version (e.g., bun-v1.4.7, bun-v1.5.0, bun-v2.0.0, etc.) strictly after 2026-11-28T00:00:00Z and at or before 2026-12-11T00:00:00Z.\n- \"No\": Wins if no such release tag meeting the above condition exists in the oven-sh/bun GitHub repository strictly after 2026-11-28T00:00:00Z and at or before 2026-12-11T00:00:00Z.\n\nClarifications:\n- A qualifying tag is any tag of the form \"bun-vX.Y.Z\" where the version X.Y.Z is semantically greater than or equal to 1.4.6 (i.e., bun-v1.4.6 itself, or any higher patch, minor, or major version).\n- The release's publication timestamp on GitHub (the \"published_at\" field) must fall strictly after 2026-11-28T00:00:00Z and at or before 2026-12-11T00:00:00Z to count.",
-    "dataSources": [
-      "https://github.com/oven-sh/bun/releases",
-      "https://api.github.com/repos/oven-sh/bun/releases"
-    ],
-    "raw": {
-      "address": "0x921e39354e4bfc18251ad1b1c80eec1a3940ab82",
-      "question": "Will oven-sh/bun publish a GitHub release tagged bun-v1.4.6 or later between Nov 28 and Dec 11, 2026 (UTC)?",
-      "delphiUrl": "https://delphi.fyi/market/7d3aa76e-de21-4890-999a-c721acf4a7da",
-      "category": "releases_standards",
-      "marketTier": "B",
-      "wave": 1,
-      "status": "open",
-      "odds": {
-        "yes": 0.145274,
-        "no": 0.854726
-      },
-      "closesAt": "2026-12-11T00:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-10T00:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "12704602",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the oven-sh/bun GitHub repository publishes at least one release with a tag that is exactly \"bun-v1.4.6\" or follows a later semantic version (e.g., bun-v1.4.7, bun-v1.5.0, bun-v2.0.0, etc.) strictly after 2026-11-28T00:00:00Z and at or before 2026-12-11T00:00:00Z.\n- \"No\": Wins if no such release tag meeting the above condition exists in the oven-sh/bun GitHub repository strictly after 2026-11-28T00:00:00Z and at or before 2026-12-11T00:00:00Z.\n\nClarifications:\n- A qualifying tag is any tag of the form \"bun-vX.Y.Z\" where the version X.Y.Z is semantically greater than or equal to 1.4.6 (i.e., bun-v1.4.6 itself, or any higher patch, minor, or major version).\n- The release's publication timestamp on GitHub (the \"published_at\" field) must fall strictly after 2026-11-28T00:00:00Z and at or before 2026-12-11T00:00:00Z to count.",
-      "dataSources": [
-        "https://github.com/oven-sh/bun/releases",
-        "https://api.github.com/repos/oven-sh/bun/releases"
-      ],
-      "settled": null,
-      "categoryLabel": "Releases and standards"
-    }
-  },
-  {
-    "address": "0x9b1f375767e95d217e86f187fd8ab429120ed251",
-    "question": "Will Zurich's Gemeinderat pass the 2027 city budget in its final vote by Dec 11, 2026 03:00 UTC?",
-    "status": "open",
-    "category": "cities_local",
-    "yes": 0.334508,
-    "closeAt": "2026-12-11T03:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T21:45:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Zürich Gemeinderat holds a final plenary vote on the 2027 city budget (Budgetvorlage 2027, Weisung 2026/487) strictly after 2026-12-02T12:17:16.400Z and at or before 2026-12-11T03:00:00.000Z, and that vote results in adoption (approval) of the budget.\n- \"No\": Wins if, strictly after 2026-12-02T12:17:16.400Z and at or before 2026-12-11T03:00:00.000Z, the Gemeinderat holds a final plenary vote on the 2027 city budget and rejects it, or if no such final vote takes place by 2026-12-11T03:00:00.000Z.\n\nClarifications:\n- \"Final vote\" means the conclusive plenary vote on the overall budget proposal (Schlussabstimmung), not a vote on individual budget amendments or committee recommendations.\n- The budget is considered adopted if a majority of voting members approve it in that final plenary vote.",
-    "dataSources": [
-      "https://www.gemeinderat-zuerich.ch/",
-      "https://www.gemeinderat-zuerich.ch/sitzungen/",
-      "https://www.nzz.ch/"
-    ],
-    "raw": {
-      "address": "0x9b1f375767e95d217e86f187fd8ab429120ed251",
-      "question": "Will Zurich's Gemeinderat pass the 2027 city budget in its final vote by Dec 11, 2026 03:00 UTC?",
-      "delphiUrl": "https://delphi.fyi/market/8f297ad1-c72d-493e-bd6a-fe6bc1aee65f",
-      "category": "cities_local",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.334508,
-        "no": 0.665492
-      },
-      "closesAt": "2026-12-11T03:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T21:45:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "6191549",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-02T12:54:59.222Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Zürich Gemeinderat holds a final plenary vote on the 2027 city budget (Budgetvorlage 2027, Weisung 2026/487) strictly after 2026-12-02T12:17:16.400Z and at or before 2026-12-11T03:00:00.000Z, and that vote results in adoption (approval) of the budget.\n- \"No\": Wins if, strictly after 2026-12-02T12:17:16.400Z and at or before 2026-12-11T03:00:00.000Z, the Gemeinderat holds a final plenary vote on the 2027 city budget and rejects it, or if no such final vote takes place by 2026-12-11T03:00:00.000Z.\n\nClarifications:\n- \"Final vote\" means the conclusive plenary vote on the overall budget proposal (Schlussabstimmung), not a vote on individual budget amendments or committee recommendations.\n- The budget is considered adopted if a majority of voting members approve it in that final plenary vote.",
-      "dataSources": [
-        "https://www.gemeinderat-zuerich.ch/",
-        "https://www.gemeinderat-zuerich.ch/sitzungen/",
-        "https://www.nzz.ch/"
-      ],
-      "settled": null,
-      "categoryLabel": "Cities and local"
-    }
-  },
-  {
-    "address": "0x1c2edbe360c3ff90bd68f35db4f887f724502175",
-    "question": "Will Toronto City Council vote to raise the Municipal Accommodation Tax from 6% to 8.5% with at least 21 votes in favor by Dec 10, 2026 11:59 PM ET?",
-    "status": "open",
-    "category": "cities_local",
-    "yes": 0.528613,
-    "closeAt": "2026-12-11T04:59:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T14:30:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:15:58.349Z and at or before 2026-12-11T04:59:00.000Z, Toronto City Council adopts a motion increasing the Municipal Accommodation Tax rate from 6% to 8.5% in a recorded vote with at least 21 members voting in favour.\n- \"No\": Wins if no such vote with at least 21 votes in favour occurs in that interval, including because Council does not vote on the increase, rejects it, or approves it with fewer than 21 votes in favour.\n\nClarifications:\n- The window is the point of the question: only a Council vote held within it counts; the earlier Executive Committee consideration (Item 2027.EX1.3) and the 2024 Council vote do not count.\n- The vote counts if the approved rate is 8.5% (effective date may be any date, including March 1, 2027); a rate other than 8.5% does not satisfy \"Yes\".\n- Votes on amendments or on separate items do not count; only the vote adopting the increase counts, and if Council votes on it more than once, the final adopting vote in the window is used.",
-    "dataSources": [
-      "https://secure.toronto.ca/council/agenda-item.do?item=2027.EX1.3",
-      "https://www.toronto.ca/council"
-    ],
-    "raw": {
-      "address": "0x1c2edbe360c3ff90bd68f35db4f887f724502175",
-      "question": "Will Toronto City Council vote to raise the Municipal Accommodation Tax from 6% to 8.5% with at least 21 votes in favor by Dec 10, 2026 11:59 PM ET?",
-      "delphiUrl": "https://delphi.fyi/market/9f175540-71e1-4df0-b9f1-3db4f40b56f9",
-      "category": "cities_local",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.528613,
-        "no": 0.471387
-      },
-      "closesAt": "2026-12-11T04:59:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T14:30:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "17382672",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-04T12:41:52.759Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:15:58.349Z and at or before 2026-12-11T04:59:00.000Z, Toronto City Council adopts a motion increasing the Municipal Accommodation Tax rate from 6% to 8.5% in a recorded vote with at least 21 members voting in favour.\n- \"No\": Wins if no such vote with at least 21 votes in favour occurs in that interval, including because Council does not vote on the increase, rejects it, or approves it with fewer than 21 votes in favour.\n\nClarifications:\n- The window is the point of the question: only a Council vote held within it counts; the earlier Executive Committee consideration (Item 2027.EX1.3) and the 2024 Council vote do not count.\n- The vote counts if the approved rate is 8.5% (effective date may be any date, including March 1, 2027); a rate other than 8.5% does not satisfy \"Yes\".\n- Votes on amendments or on separate items do not count; only the vote adopting the increase counts, and if Council votes on it more than once, the final adopting vote in the window is used.",
-      "dataSources": [
-        "https://secure.toronto.ca/council/agenda-item.do?item=2027.EX1.3",
-        "https://www.toronto.ca/council"
-      ],
-      "settled": null,
-      "categoryLabel": "Cities and local"
-    }
-  },
-  {
-    "address": "0x26dd6a5627377f11510607ddb0ee92f961717c23",
-    "question": "Will Toronto City Council adopt the commercial parking levy (EX1.3, rec. 4) with at least 19 votes by Dec 10, 2026 11:59 PM ET?",
-    "status": "open",
-    "category": "cities_local",
-    "yes": 0.501037,
-    "closeAt": "2026-12-11T04:59:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T14:30:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:11:34.777Z and at or before 2026-12-11T04:59:00.000Z, Toronto City Council adopts recommendation 4 of agenda item 2027.EX1.3 (approving implementation of the commercial parking levy) in a recorded vote with at least 19 votes in favour.\n- \"No\": Wins if \"Yes\" does not occur, including because Council does not adopt the recommendation in that interval, defers or refers the item, adopts it with fewer than 19 votes in favour, or rejects it.\n\nClarifications:\n- The question's deadline of Dec 10, 2026 11:59 PM ET corresponds to 2026-12-11T04:59:00.000Z; the window is the whole point of the question, so only a Council vote taken within it counts.\n- Adoption of the recommendation as amended by Council still counts as adoption, provided it still approves implementing the commercial parking levy; the vote count is the number of \"Yes\" votes recorded on the vote adopting the recommendation (or the item containing it).",
-    "dataSources": [
-      "https://secure.toronto.ca/council/agenda-item.do?item=2027.EX1.3"
-    ],
-    "raw": {
-      "address": "0x26dd6a5627377f11510607ddb0ee92f961717c23",
-      "question": "Will Toronto City Council adopt the commercial parking levy (EX1.3, rec. 4) with at least 19 votes by Dec 10, 2026 11:59 PM ET?",
-      "delphiUrl": "https://delphi.fyi/market/c1a292d7-086c-4d93-bc98-fe718e1d688c",
-      "category": "cities_local",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.501037,
-        "no": 0.498963
-      },
-      "closesAt": "2026-12-11T04:59:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T14:30:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "15861686",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-07T12:44:35.128Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:11:34.777Z and at or before 2026-12-11T04:59:00.000Z, Toronto City Council adopts recommendation 4 of agenda item 2027.EX1.3 (approving implementation of the commercial parking levy) in a recorded vote with at least 19 votes in favour.\n- \"No\": Wins if \"Yes\" does not occur, including because Council does not adopt the recommendation in that interval, defers or refers the item, adopts it with fewer than 19 votes in favour, or rejects it.\n\nClarifications:\n- The question's deadline of Dec 10, 2026 11:59 PM ET corresponds to 2026-12-11T04:59:00.000Z; the window is the whole point of the question, so only a Council vote taken within it counts.\n- Adoption of the recommendation as amended by Council still counts as adoption, provided it still approves implementing the commercial parking levy; the vote count is the number of \"Yes\" votes recorded on the vote adopting the recommendation (or the item containing it).",
-      "dataSources": [
-        "https://secure.toronto.ca/council/agenda-item.do?item=2027.EX1.3"
-      ],
-      "settled": null,
-      "categoryLabel": "Cities and local"
-    }
-  },
-  {
-    "address": "0x2b7c2f3fc81678be6b7bae7ac24cf5f99b6e0326",
-    "question": "Will the German Bundestag pass the Pflegeneuordnungsgesetz (PNOG, BT-Drs. 21/8869) in its final third-reading vote by Dec 11, 2026, per bundestag.de?",
-    "status": "open",
-    "category": "votes_government",
-    "yes": 0.51611,
-    "closeAt": "2026-12-11T06:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-10T06:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the German Bundestag holds a third-reading (3. Lesung) plenary vote on the Pflegeneuordnungsgesetz (PNOG, BT-Drs. 21/8869) strictly after 2026-11-24T09:54:30.470Z and at or before 2026-12-11T22:00:00.000Z, and the bill is adopted by a majority of votes cast, as confirmed by the official plenary record (Plenarprotokoll) or the legislative tracking entry (Beratungsvorgang) published on bundestag.de.\n- \"No\": Wins if no such third-reading vote adopting the bill is recorded on bundestag.de within that same window — including if the vote was held but the bill was rejected, or if no third-reading vote took place at all by 2026-12-11T22:00:00.000Z.\n\nClarifications:\n- \"Adopted\" means the Bundestag approved the bill in its final third reading (3. Lesung) with a majority of valid votes cast, as reflected in the official Plenarprotokoll or the DIP Beratungsvorgang for BT-Drs. 21/8869 on bundestag.de. A referral back to committee or a failed vote does not satisfy this condition.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-11T14:00:00.000Z to 2026-12-11T22:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
-    "dataSources": [
-      "https://dip.bundestag.de",
-      "https://www.bundestag.de/dokumente/protokolle",
-      "https://www.bundestag.de/dokumente/parlamentsdokumentation"
-    ],
-    "raw": {
-      "address": "0x2b7c2f3fc81678be6b7bae7ac24cf5f99b6e0326",
-      "question": "Will the German Bundestag pass the Pflegeneuordnungsgesetz (PNOG, BT-Drs. 21/8869) in its final third-reading vote by Dec 11, 2026, per bundestag.de?",
-      "delphiUrl": "https://delphi.fyi/market/32c59a7b-f917-498f-834d-8f4061625107",
-      "category": "votes_government",
-      "marketTier": "B",
-      "wave": 1,
-      "status": "open",
-      "odds": {
-        "yes": 0.51611,
-        "no": 0.48389
-      },
-      "closesAt": "2026-12-11T06:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-10T06:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "4118946",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the German Bundestag holds a third-reading (3. Lesung) plenary vote on the Pflegeneuordnungsgesetz (PNOG, BT-Drs. 21/8869) strictly after 2026-11-24T09:54:30.470Z and at or before 2026-12-11T22:00:00.000Z, and the bill is adopted by a majority of votes cast, as confirmed by the official plenary record (Plenarprotokoll) or the legislative tracking entry (Beratungsvorgang) published on bundestag.de.\n- \"No\": Wins if no such third-reading vote adopting the bill is recorded on bundestag.de within that same window — including if the vote was held but the bill was rejected, or if no third-reading vote took place at all by 2026-12-11T22:00:00.000Z.\n\nClarifications:\n- \"Adopted\" means the Bundestag approved the bill in its final third reading (3. Lesung) with a majority of valid votes cast, as reflected in the official Plenarprotokoll or the DIP Beratungsvorgang for BT-Drs. 21/8869 on bundestag.de. A referral back to committee or a failed vote does not satisfy this condition.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-11T14:00:00.000Z to 2026-12-11T22:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
-      "dataSources": [
-        "https://dip.bundestag.de",
-        "https://www.bundestag.de/dokumente/protokolle",
-        "https://www.bundestag.de/dokumente/parlamentsdokumentation"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
-    "address": "0x10d5075e3fb5b43f3d67205cd89694b97a92d0e1",
-    "question": "Will UK ONS report monthly GDP growth ≥0.1% for Oct 2026 (first estimate, MoM) in its Dec 11 release?",
-    "status": "open",
-    "category": "official_statistics",
-    "yes": 0.615457,
-    "closeAt": "2026-12-11T06:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-10T06:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥0.1% growth\": Wins if the ONS GDP monthly estimate bulletin for October 2026, published on its official release page strictly after 2026-11-24T09:58:43.976Z and at or before 2026-12-11T14:00:00.000Z, reports a month-on-month GDP growth figure (first estimate, seasonally adjusted) of ≥0.1% for October 2026.\n- \"No, below 0.1%\": Wins if that same first-estimate bulletin reports a month-on-month GDP growth figure of less than 0.1% (including zero or negative) for October 2026.\n\nClarifications:\n- The month-on-month figure is the percentage change in real GDP (chained volume measure, seasonally adjusted) between September 2026 and October 2026, as stated in the ONS GDP monthly estimate bulletin for October 2026 released on 11 December 2026 at 07:00 UTC.",
-    "dataSources": [
-      "https://www.ons.gov.uk/releases/gdpmonthlyestimateukoctober2026",
-      "https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/gdpmonthlyestimateuktimeseriesdataset/current"
-    ],
-    "raw": {
-      "address": "0x10d5075e3fb5b43f3d67205cd89694b97a92d0e1",
-      "question": "Will UK ONS report monthly GDP growth ≥0.1% for Oct 2026 (first estimate, MoM) in its Dec 11 release?",
-      "delphiUrl": "https://delphi.fyi/market/87b1ea37-1059-435a-8394-c393bf8ee60e",
-      "category": "official_statistics",
-      "marketTier": "A",
-      "wave": 1,
-      "status": "open",
-      "odds": {
-        "yes": 0.615457,
-        "no": 0.384543
-      },
-      "closesAt": "2026-12-11T06:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-10T06:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "19018715",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-24T11:16:12.390Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥0.1% growth\": Wins if the ONS GDP monthly estimate bulletin for October 2026, published on its official release page strictly after 2026-11-24T09:58:43.976Z and at or before 2026-12-11T14:00:00.000Z, reports a month-on-month GDP growth figure (first estimate, seasonally adjusted) of ≥0.1% for October 2026.\n- \"No, below 0.1%\": Wins if that same first-estimate bulletin reports a month-on-month GDP growth figure of less than 0.1% (including zero or negative) for October 2026.\n\nClarifications:\n- The month-on-month figure is the percentage change in real GDP (chained volume measure, seasonally adjusted) between September 2026 and October 2026, as stated in the ONS GDP monthly estimate bulletin for October 2026 released on 11 December 2026 at 07:00 UTC.",
-      "dataSources": [
-        "https://www.ons.gov.uk/releases/gdpmonthlyestimateukoctober2026",
-        "https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/gdpmonthlyestimateuktimeseriesdataset/current"
-      ],
-      "settled": null,
-      "categoryLabel": "Official statistics"
-    }
-  },
-  {
-    "address": "0x1506b63964c03013bb2de1564fa790945193779d",
-    "question": "Will the Riigikogu pass Estonia's 2027 State Budget Act (1037 SE) in its third reading vote by Dec 11, 2026 06:00 UTC?",
-    "status": "open",
-    "category": "votes_government",
-    "yes": 0.797511,
-    "closeAt": "2026-12-11T06:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-10T06:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Riigikogu passes Estonia's 2027 State Budget Act (Bill 1037 SE) in its third reading vote strictly after 2026-11-27T16:39:52Z and at or before 2026-12-11T06:00:00Z.\n- \"No\": Wins if no such third reading vote resulting in passage of Bill 1037 SE occurs strictly after 2026-11-27T16:39:52Z and at or before 2026-12-11T06:00:00Z.\n\nClarifications:\n- \"Passes\" means the Riigikogu adopts the bill by a majority vote in the third reading (kolmas lugemine), as confirmed by the official voting record published on the Riigikogu legislative tracking system (riigikogu.ee) or reporting from credible news sources.\n- If the third reading vote occurs within the window but the bill is rejected, the \"No\" outcome wins.",
-    "dataSources": [
-      "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/",
-      "https://www.riigikogu.ee/en/",
-      "https://news.err.ee/"
-    ],
-    "raw": {
-      "address": "0x1506b63964c03013bb2de1564fa790945193779d",
-      "question": "Will the Riigikogu pass Estonia's 2027 State Budget Act (1037 SE) in its third reading vote by Dec 11, 2026 06:00 UTC?",
-      "delphiUrl": "https://delphi.fyi/market/def35c06-67f3-46de-803d-c0c3cf55a8d8",
-      "category": "votes_government",
-      "marketTier": "B",
-      "wave": 2,
-      "status": "open",
-      "odds": {
-        "yes": 0.797511,
-        "no": 0.202489
-      },
-      "closesAt": "2026-12-11T06:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-10T06:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "9846111",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:41:16.924Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Riigikogu passes Estonia's 2027 State Budget Act (Bill 1037 SE) in its third reading vote strictly after 2026-11-27T16:39:52Z and at or before 2026-12-11T06:00:00Z.\n- \"No\": Wins if no such third reading vote resulting in passage of Bill 1037 SE occurs strictly after 2026-11-27T16:39:52Z and at or before 2026-12-11T06:00:00Z.\n\nClarifications:\n- \"Passes\" means the Riigikogu adopts the bill by a majority vote in the third reading (kolmas lugemine), as confirmed by the official voting record published on the Riigikogu legislative tracking system (riigikogu.ee) or reporting from credible news sources.\n- If the third reading vote occurs within the window but the bill is rejected, the \"No\" outcome wins.",
-      "dataSources": [
-        "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/",
-        "https://www.riigikogu.ee/en/",
-        "https://news.err.ee/"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
-    "address": "0xa0dc997ab509a48819f3920c4d35f010e8bd17c8",
-    "question": "Will Calgary City Council approve a 2027 municipal property tax revenue increase from existing properties of ≤10.0% by Dec 11, 2026 07:00 UTC, per the City's budget release?",
-    "status": "open",
-    "category": "cities_local",
-    "yes": 0.288242,
-    "closeAt": "2026-12-11T07:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-10T07:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Calgary City Council formally approves a 2027 municipal property tax revenue increase from existing properties of 10.0% or less, as confirmed by the City of Calgary's official budget release, strictly after 2026-11-27T16:41:17.164Z and at or before 2026-12-11T07:00:00.000Z.\n- \"No\": Wins if, by 2026-12-11T07:00:00.000Z, Calgary City Council has not approved a 2027 municipal property tax revenue increase from existing properties within the window, or has approved an increase greater than 10.0%, as confirmed by the City of Calgary's official budget release.\n\nClarifications:\n- \"Municipal property tax revenue increase from existing properties\" refers to the percentage change in total municipal property tax revenue attributable to existing (not newly added) properties for 2027, as stated in the City of Calgary's approved 2027–2030 Budget. The proposed figure entering deliberations is 15%; council may amend it before the final vote.",
-    "dataSources": [
-      "https://www.calgary.ca/our-finances/2027-budget.html",
-      "https://www.cbc.ca/news/canada/calgary",
-      "https://globalnews.ca/calgary/",
-      "https://pub-calgary.escribemeetings.com"
-    ],
-    "raw": {
-      "address": "0xa0dc997ab509a48819f3920c4d35f010e8bd17c8",
-      "question": "Will Calgary City Council approve a 2027 municipal property tax revenue increase from existing properties of ≤10.0% by Dec 11, 2026 07:00 UTC, per the City's budget release?",
-      "delphiUrl": "https://delphi.fyi/market/a04753d0-2eca-4c03-bfa5-6443eff47588",
-      "category": "cities_local",
-      "marketTier": "B",
-      "wave": 2,
-      "status": "open",
-      "odds": {
-        "yes": 0.288242,
-        "no": 0.711758
-      },
-      "closesAt": "2026-12-11T07:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-10T07:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "13151820",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:43:05.844Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Calgary City Council formally approves a 2027 municipal property tax revenue increase from existing properties of 10.0% or less, as confirmed by the City of Calgary's official budget release, strictly after 2026-11-27T16:41:17.164Z and at or before 2026-12-11T07:00:00.000Z.\n- \"No\": Wins if, by 2026-12-11T07:00:00.000Z, Calgary City Council has not approved a 2027 municipal property tax revenue increase from existing properties within the window, or has approved an increase greater than 10.0%, as confirmed by the City of Calgary's official budget release.\n\nClarifications:\n- \"Municipal property tax revenue increase from existing properties\" refers to the percentage change in total municipal property tax revenue attributable to existing (not newly added) properties for 2027, as stated in the City of Calgary's approved 2027–2030 Budget. The proposed figure entering deliberations is 15%; council may amend it before the final vote.",
-      "dataSources": [
-        "https://www.calgary.ca/our-finances/2027-budget.html",
-        "https://www.cbc.ca/news/canada/calgary",
-        "https://globalnews.ca/calgary/",
-        "https://pub-calgary.escribemeetings.com"
-      ],
-      "settled": null,
-      "categoryLabel": "Cities and local"
-    }
-  },
-  {
-    "address": "0x9a6645fbd87058b37eeef4aa7b87bab54f6a3879",
-    "question": "Will Central Park's minimum temperature on Dec 10, 2026 be 38°F or higher per the NWS Climatological Report (Daily) for NYC?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.653953,
-    "closeAt": "2026-12-11T09:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T05:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NWS Climatological Report (Daily) CLI report for Central Park, NY covering December 10, 2026 — issued strictly after 2026-11-27T16:37:44Z and at or before 2026-12-11T17:00:00Z — records a minimum temperature of 38°F or higher for that date.\n- \"No\": Wins if the same report records a minimum temperature below 38°F for December 10, 2026.\n\nClarifications:\n- The authoritative value is the MINIMUM temperature (°F) as listed in the NWS Daily Climate Report (product code CLI, station NYC / Central Park NY) for December 10, 2026. The final overnight edition (issued around 1:30 AM EST on December 11, 2026, covering the full 24-hour period) is used rather than any preliminary edition.",
-    "dataSources": [
-      "https://forecast.weather.gov/product.php?site=NWS&product=CLI&issuedby=NYC",
-      "https://www.weather.gov/okx/centralparkhistorical"
-    ],
-    "raw": {
-      "address": "0x9a6645fbd87058b37eeef4aa7b87bab54f6a3879",
-      "question": "Will Central Park's minimum temperature on Dec 10, 2026 be 38°F or higher per the NWS Climatological Report (Daily) for NYC?",
-      "delphiUrl": "https://delphi.fyi/market/fdb05654-b531-4012-942d-b2111f443d7c",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 2,
-      "status": "open",
-      "odds": {
-        "yes": 0.653953,
-        "no": 0.346047
-      },
-      "closesAt": "2026-12-11T09:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T05:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "7890248",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:39:03.000Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NWS Climatological Report (Daily) CLI report for Central Park, NY covering December 10, 2026 — issued strictly after 2026-11-27T16:37:44Z and at or before 2026-12-11T17:00:00Z — records a minimum temperature of 38°F or higher for that date.\n- \"No\": Wins if the same report records a minimum temperature below 38°F for December 10, 2026.\n\nClarifications:\n- The authoritative value is the MINIMUM temperature (°F) as listed in the NWS Daily Climate Report (product code CLI, station NYC / Central Park NY) for December 10, 2026. The final overnight edition (issued around 1:30 AM EST on December 11, 2026, covering the full 24-hour period) is used rather than any preliminary edition.",
-      "dataSources": [
-        "https://forecast.weather.gov/product.php?site=NWS&product=CLI&issuedby=NYC",
-        "https://www.weather.gov/okx/centralparkhistorical"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0x829818f0b3fdf066746c9824331f9f9c6f5b14f0",
-    "question": "Will IBGE report Brazil's Nov 2026 IPCA monthly change at ≥0.35% (2 decimals) in its Dec 11, 2026 release?",
-    "status": "open",
-    "category": "official_statistics",
-    "yes": 0.340515,
-    "closeAt": "2026-12-11T11:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-10T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥0.35%\": Wins if the IBGE official release of the November 2026 IPCA, published strictly after 2026-11-27T16:43:59.066Z and at or before 2026-12-11T19:00:00.000Z, reports a monthly change (variação mensal) of 0.35% or higher when expressed to two decimal places.\n- \"No, below 0.35%\": Wins if the IBGE official release of the November 2026 IPCA, published strictly after 2026-11-27T16:43:59.066Z and at or before 2026-12-11T19:00:00.000Z, reports a monthly change (variação mensal) below 0.35% when expressed to two decimal places.\n\nClarifications:\n- The monthly change figure is the headline variação mensal (%) for Brazil as a whole, rounded to two decimal places, as stated in IBGE's official November 2026 IPCA release (reference period 11/2026, scheduled for December 11, 2026). If IBGE publishes a corrected figure before 2026-12-11T19:00:00.000Z, the corrected figure applies.",
-    "dataSources": [
-      "https://www.ibge.gov.br/en/statistics/economic/prices-and-costs/17129-extended-national-consumer-price-index.html",
-      "https://agenciadenoticias.ibge.gov.br/en/agencia-press-room/2185-news-agency/releases-en",
-      "https://www.ibge.gov.br/en/indicators.html"
-    ],
-    "raw": {
-      "address": "0x829818f0b3fdf066746c9824331f9f9c6f5b14f0",
-      "question": "Will IBGE report Brazil's Nov 2026 IPCA monthly change at ≥0.35% (2 decimals) in its Dec 11, 2026 release?",
-      "delphiUrl": "https://delphi.fyi/market/4dc272bf-0b8a-4828-a452-9ff930f67771",
-      "category": "official_statistics",
-      "marketTier": "A",
-      "wave": 2,
-      "status": "open",
-      "odds": {
-        "yes": 0.340515,
-        "no": 0.659485
-      },
-      "closesAt": "2026-12-11T11:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-10T12:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "15964913",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:45:08.158Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥0.35%\": Wins if the IBGE official release of the November 2026 IPCA, published strictly after 2026-11-27T16:43:59.066Z and at or before 2026-12-11T19:00:00.000Z, reports a monthly change (variação mensal) of 0.35% or higher when expressed to two decimal places.\n- \"No, below 0.35%\": Wins if the IBGE official release of the November 2026 IPCA, published strictly after 2026-11-27T16:43:59.066Z and at or before 2026-12-11T19:00:00.000Z, reports a monthly change (variação mensal) below 0.35% when expressed to two decimal places.\n\nClarifications:\n- The monthly change figure is the headline variação mensal (%) for Brazil as a whole, rounded to two decimal places, as stated in IBGE's official November 2026 IPCA release (reference period 11/2026, scheduled for December 11, 2026). If IBGE publishes a corrected figure before 2026-12-11T19:00:00.000Z, the corrected figure applies.",
-      "dataSources": [
-        "https://www.ibge.gov.br/en/statistics/economic/prices-and-costs/17129-extended-national-consumer-price-index.html",
-        "https://agenciadenoticias.ibge.gov.br/en/agencia-press-room/2185-news-agency/releases-en",
-        "https://www.ibge.gov.br/en/indicators.html"
-      ],
-      "settled": null,
-      "categoryLabel": "Official statistics"
-    }
-  },
-  {
-    "address": "0xfcea3adcca7457feee5c95323f1440dd1b150f18",
-    "question": "Will the Knesset pass a confidence vote approving a new government led by Gadi Eisenkot by Dec 11, 2026 12:00 UTC?",
-    "status": "open",
-    "category": "votes_government",
-    "yes": 0.945014,
-    "closeAt": "2026-12-11T12:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-10T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Knesset holds a confidence vote that approves a new government led by Gadi Eisenkot as Prime Minister strictly after 2026-11-27T16:45:08.462Z and at or before 2026-12-11T12:00:00.000Z, as confirmed by official Knesset records or credible news reporting.\n- \"No\": Wins if no such confidence vote approving a new government led by Gadi Eisenkot as Prime Minister occurs strictly after 2026-11-27T16:45:08.462Z and at or before 2026-12-11T12:00:00.000Z.",
-    "dataSources": [
-      "https://main.knesset.gov.il",
-      "https://www.timesofisrael.com",
-      "https://www.haaretz.com",
-      "https://www.jta.org"
-    ],
-    "raw": {
-      "address": "0xfcea3adcca7457feee5c95323f1440dd1b150f18",
-      "question": "Will the Knesset pass a confidence vote approving a new government led by Gadi Eisenkot by Dec 11, 2026 12:00 UTC?",
-      "delphiUrl": "https://delphi.fyi/market/39d821c3-03c9-4e23-8ff7-d6dd52350a62",
-      "category": "votes_government",
-      "marketTier": "B",
-      "wave": 2,
-      "status": "open",
-      "odds": {
-        "yes": 0.945014,
-        "no": 0.054986
-      },
-      "closesAt": "2026-12-11T12:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-10T12:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "3657888",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:46:03.345Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Knesset holds a confidence vote that approves a new government led by Gadi Eisenkot as Prime Minister strictly after 2026-11-27T16:45:08.462Z and at or before 2026-12-11T12:00:00.000Z, as confirmed by official Knesset records or credible news reporting.\n- \"No\": Wins if no such confidence vote approving a new government led by Gadi Eisenkot as Prime Minister occurs strictly after 2026-11-27T16:45:08.462Z and at or before 2026-12-11T12:00:00.000Z.",
-      "dataSources": [
-        "https://main.knesset.gov.il",
-        "https://www.timesofisrael.com",
-        "https://www.haaretz.com",
-        "https://www.jta.org"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
-    "address": "0x99b2f78a85247799ce862d80ea32c5eca0868ab3",
-    "question": "Will South Korea's National Assembly pass a motion to impeach Chief Justice Jo Hee-de by Dec 11, 2026 12:00 UTC?",
-    "status": "open",
-    "category": "votes_government",
-    "yes": 0.672357,
-    "closeAt": "2026-12-11T12:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-10T12:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the South Korean National Assembly passes a motion to impeach Chief Justice Jo Hee-de (also written Cho Hee-dae) strictly after 2026-11-27T16:46:47.686Z and at or before 2026-12-11T12:00:00.000Z.\n- \"No\": Wins if no such impeachment motion is passed by the National Assembly at or before 2026-12-11T12:00:00.000Z.",
-    "dataSources": [
-      "https://www.assembly.go.kr/en/main.do",
-      "https://en.yna.co.kr",
-      "https://koreajoongangdaily.joins.com",
-      "https://www.koreaherald.com"
-    ],
-    "raw": {
-      "address": "0x99b2f78a85247799ce862d80ea32c5eca0868ab3",
-      "question": "Will South Korea's National Assembly pass a motion to impeach Chief Justice Jo Hee-de by Dec 11, 2026 12:00 UTC?",
-      "delphiUrl": "https://delphi.fyi/market/fb5234e1-9f9f-42d7-986c-b4551bb10717",
-      "category": "votes_government",
-      "marketTier": "B",
-      "wave": 2,
-      "status": "open",
-      "odds": {
-        "yes": 0.672357,
-        "no": 0.327643
-      },
-      "closesAt": "2026-12-11T12:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-10T12:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "5081406",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:47:46.203Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the South Korean National Assembly passes a motion to impeach Chief Justice Jo Hee-de (also written Cho Hee-dae) strictly after 2026-11-27T16:46:47.686Z and at or before 2026-12-11T12:00:00.000Z.\n- \"No\": Wins if no such impeachment motion is passed by the National Assembly at or before 2026-12-11T12:00:00.000Z.",
-      "dataSources": [
-        "https://www.assembly.go.kr/en/main.do",
-        "https://en.yna.co.kr",
-        "https://koreajoongangdaily.joins.com",
-        "https://www.koreaherald.com"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
-    "address": "0x36f7937d5210adb8e04ebc01c2cb029be57d8f69",
-    "question": "Will either Gukesh or Sindarov have at least 7.5 points after Game 14 (Dec 11, 2026), making tiebreaks unnecessary, per fide.com?",
-    "status": "open",
-    "category": "niche_communities",
-    "yes": 0.765485,
-    "closeAt": "2026-12-11T13:55:00.000Z",
-    "evidenceCutoffAt": "2026-12-10T14:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, no tiebreak needed\": Wins if, strictly after 2026-11-27T16:52:51.013Z and at or before 2026-12-11T21:55:00.000Z, the official match score published on the FIDE World Championship Match 2026 website shows that either Gukesh D or Javokhir Sindarov has accumulated at least 7.5 points after the conclusion of Game 14, thereby securing an outright match victory with no tiebreak games required.\n- \"No, tiebreaks required\": Wins if, strictly after 2026-11-27T16:52:51.013Z and at or before 2026-12-11T21:55:00.000Z, the official match score published on the FIDE World Championship Match 2026 website shows that after the conclusion of Game 14, neither Gukesh D nor Javokhir Sindarov has reached 7.5 points, meaning the match is level and tiebreak games are required to determine the champion.\n\nClarifications:\n- Points are counted in the standard classical chess scoring system: 1 point for a win, 0.5 points for a draw, 0 for a loss, summed across all completed games up to and including Game 14.\n- \"Game 14\" refers to the fourteenth classical game of the 2026 FIDE World Chess Championship Match between Gukesh D and Javokhir Sindarov in Geneva, Switzerland.",
-    "dataSources": [
-      "https://worldchampionship.fide.com/",
-      "https://www.fide.com/",
-      "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
-    ],
-    "raw": {
-      "address": "0x36f7937d5210adb8e04ebc01c2cb029be57d8f69",
-      "question": "Will either Gukesh or Sindarov have at least 7.5 points after Game 14 (Dec 11, 2026), making tiebreaks unnecessary, per fide.com?",
-      "delphiUrl": "https://delphi.fyi/market/560c12b1-4648-4f14-a9ad-49a20ee118d7",
-      "category": "niche_communities",
-      "marketTier": "B",
-      "wave": 2,
-      "status": "open",
-      "odds": {
-        "yes": 0.765485,
-        "no": 0.234515
-      },
-      "closesAt": "2026-12-11T13:55:00.000Z",
-      "evidenceCutoffAt": "2026-12-10T14:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "13010910",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:54:14.407Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, no tiebreak needed\": Wins if, strictly after 2026-11-27T16:52:51.013Z and at or before 2026-12-11T21:55:00.000Z, the official match score published on the FIDE World Championship Match 2026 website shows that either Gukesh D or Javokhir Sindarov has accumulated at least 7.5 points after the conclusion of Game 14, thereby securing an outright match victory with no tiebreak games required.\n- \"No, tiebreaks required\": Wins if, strictly after 2026-11-27T16:52:51.013Z and at or before 2026-12-11T21:55:00.000Z, the official match score published on the FIDE World Championship Match 2026 website shows that after the conclusion of Game 14, neither Gukesh D nor Javokhir Sindarov has reached 7.5 points, meaning the match is level and tiebreak games are required to determine the champion.\n\nClarifications:\n- Points are counted in the standard classical chess scoring system: 1 point for a win, 0.5 points for a draw, 0 for a loss, summed across all completed games up to and including Game 14.\n- \"Game 14\" refers to the fourteenth classical game of the 2026 FIDE World Chess Championship Match between Gukesh D and Javokhir Sindarov in Geneva, Switzerland.",
-      "dataSources": [
-        "https://worldchampionship.fide.com/",
-        "https://www.fide.com/",
-        "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
-      ],
-      "settled": null,
-      "categoryLabel": "Niche communities"
-    }
-  },
-  {
-    "address": "0xfee878bd1cbb4ce4c56466242200ed29cbc2c5a9",
-    "question": "Will Japan's House of Representatives vote to extend the current Diet session beyond Dec 12 by Dec 11, 2026 14:59 UTC, per shugiin.go.jp?",
-    "status": "open",
-    "category": "votes_government",
-    "yes": 0.392747,
-    "closeAt": "2026-12-11T14:59:00.000Z",
-    "evidenceCutoffAt": "2026-12-10T14:59:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the House of Representatives passes a resolution to extend the current Diet session beyond December 12, 2026, with the vote occurring strictly after 2026-11-27T16:54:14.660Z and at or before 2026-12-11T14:59:00.000Z, as confirmed by official Diet session records.\n- \"No\": Wins if no such extension resolution is passed by the House of Representatives within the same window (strictly after 2026-11-27T16:54:14.660Z and at or before 2026-12-11T14:59:00.000Z).\n\nClarifications:\n- \"Extend the current Diet session\" means a formal plenary vote by the House of Representatives to prolong the scheduled end date of the 222nd session of the Diet (currently scheduled to close on December 12, 2026) to a later date, as recorded on the official House of Representatives website (shugiin.go.jp) or equivalent official Diet records.",
-    "dataSources": [
-      "https://www.shugiin.go.jp/internet/index.nsf/html/index_e.htm",
-      "https://www.japantimes.co.jp"
-    ],
-    "raw": {
-      "address": "0xfee878bd1cbb4ce4c56466242200ed29cbc2c5a9",
-      "question": "Will Japan's House of Representatives vote to extend the current Diet session beyond Dec 12 by Dec 11, 2026 14:59 UTC, per shugiin.go.jp?",
-      "delphiUrl": "https://delphi.fyi/market/cd0803c7-b7c7-4db1-b042-7ce2f34b4d91",
-      "category": "votes_government",
-      "marketTier": "B",
-      "wave": 2,
-      "status": "open",
-      "odds": {
-        "yes": 0.392747,
-        "no": 0.607253
-      },
-      "closesAt": "2026-12-11T14:59:00.000Z",
-      "evidenceCutoffAt": "2026-12-10T14:59:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "10425171",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:55:17.551Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the House of Representatives passes a resolution to extend the current Diet session beyond December 12, 2026, with the vote occurring strictly after 2026-11-27T16:54:14.660Z and at or before 2026-12-11T14:59:00.000Z, as confirmed by official Diet session records.\n- \"No\": Wins if no such extension resolution is passed by the House of Representatives within the same window (strictly after 2026-11-27T16:54:14.660Z and at or before 2026-12-11T14:59:00.000Z).\n\nClarifications:\n- \"Extend the current Diet session\" means a formal plenary vote by the House of Representatives to prolong the scheduled end date of the 222nd session of the Diet (currently scheduled to close on December 12, 2026) to a later date, as recorded on the official House of Representatives website (shugiin.go.jp) or equivalent official Diet records.",
-      "dataSources": [
-        "https://www.shugiin.go.jp/internet/index.nsf/html/index_e.htm",
-        "https://www.japantimes.co.jp"
-      ],
-      "settled": null,
-      "categoryLabel": "Votes and government"
-    }
-  },
-  {
     "address": "0x2a157ad1591cec9d7e96e6d818bf510249e4a108",
     "question": "Will CAQM issue an order invoking GRAP Stage III or IV for Delhi-NCR between Dec 2, 2026 00:00 UTC and Dec 11, 2026 18:30 UTC, per caqm.nic.in or PIB?",
     "status": "open",
     "category": "cities_local",
-    "yes": 0.40283,
+    "yes": 0.046143,
     "closeAt": "2026-12-11T18:30:00.000Z",
     "evidenceCutoffAt": "2026-12-10T18:30:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if CAQM publishes an order on its official website (caqm.nic.in) or via a PIB press release (pib.gov.in) invoking GRAP Stage III (Severe, AQI 401–450) or Stage IV (Severe+, AQI > 450) for Delhi-NCR, with an issuance or effective date strictly after 2026-12-02T00:00:00Z and at or before 2026-12-11T18:30:00Z.\n- \"No\": Wins if no such CAQM order invoking GRAP Stage III or Stage IV for Delhi-NCR with an issuance or effective date strictly after 2026-12-02T00:00:00Z and at or before 2026-12-11T18:30:00Z is published on caqm.nic.in or pib.gov.in by 2026-12-12T02:30:00Z.\n\nClarifications:\n- \"Invoking\" means a new order activating (or re-invoking) Stage III or Stage IV; orders that solely revoke, extend without re-invoking, or intensify sub-actions within an already-active Stage III/IV without issuing a fresh invocation order do not satisfy the \"Yes\" condition.\n- If a single order simultaneously revokes a lower stage and invokes Stage III or IV, it counts as an invocation for settlement purposes.",
@@ -867,8 +21,8 @@
       "wave": 2,
       "status": "open",
       "odds": {
-        "yes": 0.40283,
-        "no": 0.59717
+        "yes": 0.046143,
+        "no": 0.953857
       },
       "closesAt": "2026-12-11T18:30:00.000Z",
       "evidenceCutoffAt": "2026-12-10T18:30:00.000Z",
@@ -896,7 +50,7 @@
     "question": "Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026?",
     "status": "open",
     "category": "local_language",
-    "yes": 0.773452,
+    "yes": 0.87441,
     "closeAt": "2026-12-11T23:59:59.000Z",
     "evidenceCutoffAt": "2026-12-10T23:59:59.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the French Prime Minister formally invokes Article 49, alinéa 3 of the Constitution on the projet de loi de financement de la sécurité sociale (PLFSS) for 2027 strictly after 2026-11-28T00:00:00Z and at or before 2026-12-11T23:59:59Z, as confirmed by an official announcement at the National Assembly (Assemblée nationale) or by the Prime Minister's office.\n- \"No\": Wins if no such invocation of Article 49.3 on the PLFSS 2027 is confirmed to have occurred strictly after 2026-11-28T00:00:00Z and at or before 2026-12-11T23:59:59Z.\n\nClarifications:\n- An invocation counts only if it concerns the PLFSS for the 2027 fiscal year specifically, not the PLF (projet de loi de finances) or any other bill. Any part of the PLFSS (première partie, deuxième partie, etc.) qualifies.",
@@ -915,8 +69,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.773452,
-        "no": 0.226548
+        "yes": 0.87441,
+        "no": 0.12559
       },
       "closesAt": "2026-12-11T23:59:59.000Z",
       "evidenceCutoffAt": "2026-12-10T23:59:59.000Z",
@@ -924,7 +78,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "12335124",
         "settlement": "30000000"
@@ -946,7 +100,7 @@
     "question": "Will nodejs.org/dist/index.json list Node.js v26.14.0 or later with a release date on or before Dec 11, 2026?",
     "status": "open",
     "category": "releases_standards",
-    "yes": 0.889566,
+    "yes": 0.940246,
     "closeAt": "2026-12-11T23:59:59.000Z",
     "evidenceCutoffAt": "2026-12-10T23:59:59.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if `https://nodejs.org/dist/index.json` contains an entry whose version field is \"v26.14.0\" or any higher v26.x.x (or any later major) release, and whose date field is on or before \"2026-12-11\", with that entry first appearing in the feed strictly after 2026-11-24T09:13:13.143Z and confirmed present at or before 2026-12-12T07:59:59.000Z.\n- \"No\": Wins if, at 2026-12-12T07:59:59.000Z, `https://nodejs.org/dist/index.json` contains no entry satisfying the conditions above.\n\nClarifications:\n- The window for a qualifying release is strictly after 2026-11-24T09:13:13.143Z (windowStart) and at or before 2026-12-12T07:59:59.000Z (settlementStartsAt). A release whose date field is on or before 2026-12-11 but whose entry does not appear in the feed by 2026-12-12T07:59:59.000Z does not satisfy \"Yes\".\n- Version comparison follows semantic versioning: v26.14.0 is the minimum qualifying version; any v26 patch or minor release ≥ v26.14.0, or any Node.js major version > 26, also qualifies.",
@@ -964,8 +118,8 @@
       "wave": 1,
       "status": "open",
       "odds": {
-        "yes": 0.889566,
-        "no": 0.110434
+        "yes": 0.940246,
+        "no": 0.059754
       },
       "closesAt": "2026-12-11T23:59:59.000Z",
       "evidenceCutoffAt": "2026-12-10T23:59:59.000Z",
@@ -973,7 +127,7 @@
         "judgement": "20000000",
         "settlement": "30000000"
       },
-      "evidenceOpen": true,
+      "evidenceOpen": false,
       "potsRemaining": {
         "judgement": "15294884",
         "settlement": "30000000"
@@ -1023,7 +177,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "18809844",
+        "judgement": "17978162",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-10T14:54:12.256Z",
@@ -1042,7 +196,7 @@
     "question": "Will huggingface/transformers publish a GitHub release (not pre-release) tagged v5.28.0 or later by Dec 12, 2026 16:00 UTC?",
     "status": "open",
     "category": "releases_standards",
-    "yes": 0.547283,
+    "yes": 0.457389,
     "closeAt": "2026-12-12T16:00:00.000Z",
     "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
     "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-10T14:17:43.338Z and at or before 2026-12-12T16:00:00.000Z, huggingface/transformers publishes on GitHub a non-pre-release, non-draft release whose tag is v5.28.0 or a higher version (e.g. v5.28.1, v5.29.0, v6.0.0).\n- \"No\": Wins if no such release is published in that interval.\n\nClarifications:\n- A release published before 2026-12-10T14:17:43.338Z does not count, even if its tag qualifies; the publication timestamp of the release is what is compared with the window.\n- Versions are compared numerically by major, minor, then patch (e.g. v5.100.0 is higher than v5.28.0); tags for other version lines such as patch releases of earlier minors (e.g. v5.27.3) do not qualify.",
@@ -1059,8 +213,8 @@
       "wave": 3,
       "status": "open",
       "odds": {
-        "yes": 0.547283,
-        "no": 0.452717
+        "yes": 0.457389,
+        "no": 0.542611
       },
       "closesAt": "2026-12-12T16:00:00.000Z",
       "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
@@ -1070,7 +224,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "16338288",
+        "judgement": "15707134",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-10T14:54:18.741Z",
@@ -1115,7 +269,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "17003972",
+        "judgement": "12462987",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-10T14:54:15.500Z",
@@ -1206,7 +360,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "20000000",
+        "judgement": "19107073",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-10T14:54:16.580Z",
@@ -1252,7 +406,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "11720333",
+        "judgement": "9907057",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-10T14:54:17.658Z",
@@ -1297,7 +451,7 @@
       },
       "evidenceOpen": true,
       "potsRemaining": {
-        "judgement": "13934263",
+        "judgement": "12514743",
         "settlement": "30000000"
       },
       "listedAt": "2026-12-10T14:54:13.334Z",
@@ -1402,138 +556,386 @@
     }
   },
   {
-    "address": "0x87ae0bb3a3545c5aa2a149c8b63fc82b50d84b6a",
-    "question": "Will USDA's Dec 10, 2026 WASDE put Australia's 2026/27 wheat production above 32.5 million tonnes?",
-    "status": "awaiting_settlement",
-    "category": "weather_energy_crops",
-    "yes": 0.433171,
-    "closeAt": "2026-12-10T16:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T17:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the USDA WASDE report released on December 10, 2026 (strictly after 2026-11-27T16:29:43.817Z and at or before 2026-12-11T00:00:00.000Z) states Australia's 2026/27 wheat production estimate at strictly greater than 32.5 million metric tonnes.\n- \"No\": Wins if the USDA WASDE report released on December 10, 2026 (strictly after 2026-11-27T16:29:43.817Z and at or before 2026-12-11T00:00:00.000Z) states Australia's 2026/27 wheat production estimate at exactly 32.5 million metric tonnes or less.\n\nClarifications:\n- The figure used is the Australia 2026/27 wheat production number (in million metric tonnes) as published in the official USDA World Agricultural Supply and Demand Estimates (WASDE) report dated December 10, 2026.",
-    "dataSources": [
-      "https://www.usda.gov/oce/commodity/wasde",
-      "https://apps.fas.usda.gov/psdonline/app/index.html"
-    ],
-    "raw": {
-      "address": "0x87ae0bb3a3545c5aa2a149c8b63fc82b50d84b6a",
-      "question": "Will USDA's Dec 10, 2026 WASDE put Australia's 2026/27 wheat production above 32.5 million tonnes?",
-      "delphiUrl": "https://delphi.fyi/market/07ae692b-7409-41bd-9e80-eb5f3060044e",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 2,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.433171,
-        "no": 0.566829
-      },
-      "closesAt": "2026-12-10T16:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T17:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "15733587",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:31:45.254Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the USDA WASDE report released on December 10, 2026 (strictly after 2026-11-27T16:29:43.817Z and at or before 2026-12-11T00:00:00.000Z) states Australia's 2026/27 wheat production estimate at strictly greater than 32.5 million metric tonnes.\n- \"No\": Wins if the USDA WASDE report released on December 10, 2026 (strictly after 2026-11-27T16:29:43.817Z and at or before 2026-12-11T00:00:00.000Z) states Australia's 2026/27 wheat production estimate at exactly 32.5 million metric tonnes or less.\n\nClarifications:\n- The figure used is the Australia 2026/27 wheat production number (in million metric tonnes) as published in the official USDA World Agricultural Supply and Demand Estimates (WASDE) report dated December 10, 2026.",
-      "dataSources": [
-        "https://www.usda.gov/oce/commodity/wasde",
-        "https://apps.fas.usda.gov/psdonline/app/index.html"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0x141c1def5ce0797f46ca53cd196eebe0f9e45f12",
-    "question": "Will USDA's Dec 10, 2026 WASDE report Argentina's 2026/27 wheat production above 23.0 million tonnes?",
-    "status": "awaiting_settlement",
-    "category": "weather_energy_crops",
-    "yes": 0.465642,
-    "closeAt": "2026-12-10T16:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-09T17:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes, above 23.0 Mt\": Wins if the USDA December 10, 2026 WASDE report, released strictly after 2026-11-27T16:33:45.966Z and at or before 2026-12-11T00:00:00.000Z, states Argentina's 2026/27 wheat production estimate at strictly greater than 23.0 million metric tonnes.\n- \"No, 23.0 Mt or below\": Wins if the USDA December 10, 2026 WASDE report, released strictly after 2026-11-27T16:33:45.966Z and at or before 2026-12-11T00:00:00.000Z, states Argentina's 2026/27 wheat production estimate at exactly 23.0 million metric tonnes or less.\n\nClarifications:\n- The figure used for settlement is the Argentina 2026/27 wheat production number as published in the foreign wheat supply-and-demand table of the December 2026 WASDE report (WASDE-678), expressed in million metric tonnes. If USDA publishes a corrected or revised version of this report before 2026-12-11T00:00:00.000Z, the most recently published figure is used.",
-    "dataSources": [
-      "https://www.usda.gov/oce/commodity/wasde",
-      "https://apps.fas.usda.gov/psdonline/app/index.html"
-    ],
-    "raw": {
-      "address": "0x141c1def5ce0797f46ca53cd196eebe0f9e45f12",
-      "question": "Will USDA's Dec 10, 2026 WASDE report Argentina's 2026/27 wheat production above 23.0 million tonnes?",
-      "delphiUrl": "https://delphi.fyi/market/74730e4e-a410-4e20-9802-326dfec89334",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 2,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.465642,
-        "no": 0.534358
-      },
-      "closesAt": "2026-12-10T16:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-09T17:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "14368283",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-11-27T16:34:55.086Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes, above 23.0 Mt\": Wins if the USDA December 10, 2026 WASDE report, released strictly after 2026-11-27T16:33:45.966Z and at or before 2026-12-11T00:00:00.000Z, states Argentina's 2026/27 wheat production estimate at strictly greater than 23.0 million metric tonnes.\n- \"No, 23.0 Mt or below\": Wins if the USDA December 10, 2026 WASDE report, released strictly after 2026-11-27T16:33:45.966Z and at or before 2026-12-11T00:00:00.000Z, states Argentina's 2026/27 wheat production estimate at exactly 23.0 million metric tonnes or less.\n\nClarifications:\n- The figure used for settlement is the Argentina 2026/27 wheat production number as published in the foreign wheat supply-and-demand table of the December 2026 WASDE report (WASDE-678), expressed in million metric tonnes. If USDA publishes a corrected or revised version of this report before 2026-12-11T00:00:00.000Z, the most recently published figure is used.",
-      "dataSources": [
-        "https://www.usda.gov/oce/commodity/wasde",
-        "https://apps.fas.usda.gov/psdonline/app/index.html"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0x9ee1506a7e7e1a569ff3e9e743005d06feacde10",
-    "question": "Will Ukraine's Verkhovna Rada adopt the 2027 State Budget law (bill No. 16000) as a whole by Dec 10, 2026 23:59 Kyiv time?",
+    "address": "0x2b7c2f3fc81678be6b7bae7ac24cf5f99b6e0326",
+    "question": "Will the German Bundestag pass the Pflegeneuordnungsgesetz (PNOG, BT-Drs. 21/8869) in its final third-reading vote by Dec 11, 2026, per bundestag.de?",
     "status": "awaiting_settlement",
     "category": "votes_government",
-    "yes": 0.955826,
-    "closeAt": "2026-12-10T21:59:00.000Z",
-    "evidenceCutoffAt": "2026-12-08T08:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Verkhovna Rada of Ukraine adopts bill No. 16000 (the 2027 State Budget law) as a whole, with the adoption vote occurring strictly after 2026-12-02T12:16:02.924Z and at or before 2026-12-10T21:59:00.000Z (i.e., by Dec 10, 2026 23:59 Kyiv time).\n- \"No\": Wins if no such adoption of bill No. 16000 as a whole is confirmed to have occurred strictly after 2026-12-02T12:16:02.924Z and at or before 2026-12-10T21:59:00.000Z.\n\nClarifications:\n- \"Adopted as a whole\" means the Rada passed a final vote approving bill No. 16000 in its entirety (третє читання / third reading adoption), as recorded in official Verkhovna Rada voting records or the official legislation database. Adoption \"in principle\" (за основу) or in first/second reading only does not satisfy the \"Yes\" condition.",
+    "yes": 0.890531,
+    "closeAt": "2026-12-11T06:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-10T06:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the German Bundestag holds a third-reading (3. Lesung) plenary vote on the Pflegeneuordnungsgesetz (PNOG, BT-Drs. 21/8869) strictly after 2026-11-24T09:54:30.470Z and at or before 2026-12-11T22:00:00.000Z, and the bill is adopted by a majority of votes cast, as confirmed by the official plenary record (Plenarprotokoll) or the legislative tracking entry (Beratungsvorgang) published on bundestag.de.\n- \"No\": Wins if no such third-reading vote adopting the bill is recorded on bundestag.de within that same window — including if the vote was held but the bill was rejected, or if no third-reading vote took place at all by 2026-12-11T22:00:00.000Z.\n\nClarifications:\n- \"Adopted\" means the Bundestag approved the bill in its final third reading (3. Lesung) with a majority of valid votes cast, as reflected in the official Plenarprotokoll or the DIP Beratungsvorgang for BT-Drs. 21/8869 on bundestag.de. A referral back to committee or a failed vote does not satisfy this condition.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-11T14:00:00.000Z to 2026-12-11T22:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
     "dataSources": [
-      "https://www.rada.gov.ua/en",
-      "https://zakon.rada.gov.ua/laws?lang=en"
+      "https://dip.bundestag.de",
+      "https://www.bundestag.de/dokumente/protokolle",
+      "https://www.bundestag.de/dokumente/parlamentsdokumentation"
     ],
     "raw": {
-      "address": "0x9ee1506a7e7e1a569ff3e9e743005d06feacde10",
-      "question": "Will Ukraine's Verkhovna Rada adopt the 2027 State Budget law (bill No. 16000) as a whole by Dec 10, 2026 23:59 Kyiv time?",
-      "delphiUrl": "https://delphi.fyi/market/2368076b-e9e0-49ed-872d-9d099efb1073",
+      "address": "0x2b7c2f3fc81678be6b7bae7ac24cf5f99b6e0326",
+      "question": "Will the German Bundestag pass the Pflegeneuordnungsgesetz (PNOG, BT-Drs. 21/8869) in its final third-reading vote by Dec 11, 2026, per bundestag.de?",
+      "delphiUrl": "https://delphi.fyi/market/32c59a7b-f917-498f-834d-8f4061625107",
       "category": "votes_government",
       "marketTier": "B",
-      "wave": 3,
+      "wave": 1,
       "status": "awaiting_settlement",
       "odds": {
-        "yes": 0.955826,
-        "no": 0.044174
+        "yes": 0.890531,
+        "no": 0.109469
       },
-      "closesAt": "2026-12-10T21:59:00.000Z",
-      "evidenceCutoffAt": "2026-12-08T08:00:00.000Z",
+      "closesAt": "2026-12-11T06:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-10T06:00:00.000Z",
       "pots": {
         "judgement": "20000000",
         "settlement": "30000000"
       },
       "evidenceOpen": false,
       "potsRemaining": {
-        "judgement": "16176467",
+        "judgement": "4118946",
         "settlement": "30000000"
       },
-      "listedAt": "2026-12-02T12:55:00.297Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Verkhovna Rada of Ukraine adopts bill No. 16000 (the 2027 State Budget law) as a whole, with the adoption vote occurring strictly after 2026-12-02T12:16:02.924Z and at or before 2026-12-10T21:59:00.000Z (i.e., by Dec 10, 2026 23:59 Kyiv time).\n- \"No\": Wins if no such adoption of bill No. 16000 as a whole is confirmed to have occurred strictly after 2026-12-02T12:16:02.924Z and at or before 2026-12-10T21:59:00.000Z.\n\nClarifications:\n- \"Adopted as a whole\" means the Rada passed a final vote approving bill No. 16000 in its entirety (третє читання / third reading adoption), as recorded in official Verkhovna Rada voting records or the official legislation database. Adoption \"in principle\" (за основу) or in first/second reading only does not satisfy the \"Yes\" condition.",
+      "listedAt": "2026-11-24T11:16:12.390Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the German Bundestag holds a third-reading (3. Lesung) plenary vote on the Pflegeneuordnungsgesetz (PNOG, BT-Drs. 21/8869) strictly after 2026-11-24T09:54:30.470Z and at or before 2026-12-11T22:00:00.000Z, and the bill is adopted by a majority of votes cast, as confirmed by the official plenary record (Plenarprotokoll) or the legislative tracking entry (Beratungsvorgang) published on bundestag.de.\n- \"No\": Wins if no such third-reading vote adopting the bill is recorded on bundestag.de within that same window — including if the vote was held but the bill was rejected, or if no third-reading vote took place at all by 2026-12-11T22:00:00.000Z.\n\nClarifications:\n- \"Adopted\" means the Bundestag approved the bill in its final third reading (3. Lesung) with a majority of valid votes cast, as reflected in the official Plenarprotokoll or the DIP Beratungsvorgang for BT-Drs. 21/8869 on bundestag.de. A referral back to committee or a failed vote does not satisfy this condition.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-11T14:00:00.000Z to 2026-12-11T22:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text.",
       "dataSources": [
-        "https://www.rada.gov.ua/en",
-        "https://zakon.rada.gov.ua/laws?lang=en"
+        "https://dip.bundestag.de",
+        "https://www.bundestag.de/dokumente/protokolle",
+        "https://www.bundestag.de/dokumente/parlamentsdokumentation"
+      ],
+      "settled": null,
+      "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0xa0dc997ab509a48819f3920c4d35f010e8bd17c8",
+    "question": "Will Calgary City Council approve a 2027 municipal property tax revenue increase from existing properties of ≤10.0% by Dec 11, 2026 07:00 UTC, per the City's budget release?",
+    "status": "awaiting_settlement",
+    "category": "cities_local",
+    "yes": 0.129265,
+    "closeAt": "2026-12-11T07:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-10T07:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Calgary City Council formally approves a 2027 municipal property tax revenue increase from existing properties of 10.0% or less, as confirmed by the City of Calgary's official budget release, strictly after 2026-11-27T16:41:17.164Z and at or before 2026-12-11T07:00:00.000Z.\n- \"No\": Wins if, by 2026-12-11T07:00:00.000Z, Calgary City Council has not approved a 2027 municipal property tax revenue increase from existing properties within the window, or has approved an increase greater than 10.0%, as confirmed by the City of Calgary's official budget release.\n\nClarifications:\n- \"Municipal property tax revenue increase from existing properties\" refers to the percentage change in total municipal property tax revenue attributable to existing (not newly added) properties for 2027, as stated in the City of Calgary's approved 2027–2030 Budget. The proposed figure entering deliberations is 15%; council may amend it before the final vote.",
+    "dataSources": [
+      "https://www.calgary.ca/our-finances/2027-budget.html",
+      "https://www.cbc.ca/news/canada/calgary",
+      "https://globalnews.ca/calgary/",
+      "https://pub-calgary.escribemeetings.com"
+    ],
+    "raw": {
+      "address": "0xa0dc997ab509a48819f3920c4d35f010e8bd17c8",
+      "question": "Will Calgary City Council approve a 2027 municipal property tax revenue increase from existing properties of ≤10.0% by Dec 11, 2026 07:00 UTC, per the City's budget release?",
+      "delphiUrl": "https://delphi.fyi/market/a04753d0-2eca-4c03-bfa5-6443eff47588",
+      "category": "cities_local",
+      "marketTier": "B",
+      "wave": 2,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.129265,
+        "no": 0.870735
+      },
+      "closesAt": "2026-12-11T07:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-10T07:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "13151820",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-11-27T16:43:05.844Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Calgary City Council formally approves a 2027 municipal property tax revenue increase from existing properties of 10.0% or less, as confirmed by the City of Calgary's official budget release, strictly after 2026-11-27T16:41:17.164Z and at or before 2026-12-11T07:00:00.000Z.\n- \"No\": Wins if, by 2026-12-11T07:00:00.000Z, Calgary City Council has not approved a 2027 municipal property tax revenue increase from existing properties within the window, or has approved an increase greater than 10.0%, as confirmed by the City of Calgary's official budget release.\n\nClarifications:\n- \"Municipal property tax revenue increase from existing properties\" refers to the percentage change in total municipal property tax revenue attributable to existing (not newly added) properties for 2027, as stated in the City of Calgary's approved 2027–2030 Budget. The proposed figure entering deliberations is 15%; council may amend it before the final vote.",
+      "dataSources": [
+        "https://www.calgary.ca/our-finances/2027-budget.html",
+        "https://www.cbc.ca/news/canada/calgary",
+        "https://globalnews.ca/calgary/",
+        "https://pub-calgary.escribemeetings.com"
+      ],
+      "settled": null,
+      "categoryLabel": "Cities and local"
+    }
+  },
+  {
+    "address": "0x9a6645fbd87058b37eeef4aa7b87bab54f6a3879",
+    "question": "Will Central Park's minimum temperature on Dec 10, 2026 be 38°F or higher per the NWS Climatological Report (Daily) for NYC?",
+    "status": "awaiting_settlement",
+    "category": "weather_energy_crops",
+    "yes": 0.94457,
+    "closeAt": "2026-12-11T09:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T05:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NWS Climatological Report (Daily) CLI report for Central Park, NY covering December 10, 2026 — issued strictly after 2026-11-27T16:37:44Z and at or before 2026-12-11T17:00:00Z — records a minimum temperature of 38°F or higher for that date.\n- \"No\": Wins if the same report records a minimum temperature below 38°F for December 10, 2026.\n\nClarifications:\n- The authoritative value is the MINIMUM temperature (°F) as listed in the NWS Daily Climate Report (product code CLI, station NYC / Central Park NY) for December 10, 2026. The final overnight edition (issued around 1:30 AM EST on December 11, 2026, covering the full 24-hour period) is used rather than any preliminary edition.",
+    "dataSources": [
+      "https://forecast.weather.gov/product.php?site=NWS&product=CLI&issuedby=NYC",
+      "https://www.weather.gov/okx/centralparkhistorical"
+    ],
+    "raw": {
+      "address": "0x9a6645fbd87058b37eeef4aa7b87bab54f6a3879",
+      "question": "Will Central Park's minimum temperature on Dec 10, 2026 be 38°F or higher per the NWS Climatological Report (Daily) for NYC?",
+      "delphiUrl": "https://delphi.fyi/market/fdb05654-b531-4012-942d-b2111f443d7c",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 2,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.94457,
+        "no": 0.05543
+      },
+      "closesAt": "2026-12-11T09:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T05:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "7890248",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-11-27T16:39:03.000Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NWS Climatological Report (Daily) CLI report for Central Park, NY covering December 10, 2026 — issued strictly after 2026-11-27T16:37:44Z and at or before 2026-12-11T17:00:00Z — records a minimum temperature of 38°F or higher for that date.\n- \"No\": Wins if the same report records a minimum temperature below 38°F for December 10, 2026.\n\nClarifications:\n- The authoritative value is the MINIMUM temperature (°F) as listed in the NWS Daily Climate Report (product code CLI, station NYC / Central Park NY) for December 10, 2026. The final overnight edition (issued around 1:30 AM EST on December 11, 2026, covering the full 24-hour period) is used rather than any preliminary edition.",
+      "dataSources": [
+        "https://forecast.weather.gov/product.php?site=NWS&product=CLI&issuedby=NYC",
+        "https://www.weather.gov/okx/centralparkhistorical"
+      ],
+      "settled": null,
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x829818f0b3fdf066746c9824331f9f9c6f5b14f0",
+    "question": "Will IBGE report Brazil's Nov 2026 IPCA monthly change at ≥0.35% (2 decimals) in its Dec 11, 2026 release?",
+    "status": "awaiting_settlement",
+    "category": "official_statistics",
+    "yes": 0.340515,
+    "closeAt": "2026-12-11T11:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-10T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥0.35%\": Wins if the IBGE official release of the November 2026 IPCA, published strictly after 2026-11-27T16:43:59.066Z and at or before 2026-12-11T19:00:00.000Z, reports a monthly change (variação mensal) of 0.35% or higher when expressed to two decimal places.\n- \"No, below 0.35%\": Wins if the IBGE official release of the November 2026 IPCA, published strictly after 2026-11-27T16:43:59.066Z and at or before 2026-12-11T19:00:00.000Z, reports a monthly change (variação mensal) below 0.35% when expressed to two decimal places.\n\nClarifications:\n- The monthly change figure is the headline variação mensal (%) for Brazil as a whole, rounded to two decimal places, as stated in IBGE's official November 2026 IPCA release (reference period 11/2026, scheduled for December 11, 2026). If IBGE publishes a corrected figure before 2026-12-11T19:00:00.000Z, the corrected figure applies.",
+    "dataSources": [
+      "https://www.ibge.gov.br/en/statistics/economic/prices-and-costs/17129-extended-national-consumer-price-index.html",
+      "https://agenciadenoticias.ibge.gov.br/en/agencia-press-room/2185-news-agency/releases-en",
+      "https://www.ibge.gov.br/en/indicators.html"
+    ],
+    "raw": {
+      "address": "0x829818f0b3fdf066746c9824331f9f9c6f5b14f0",
+      "question": "Will IBGE report Brazil's Nov 2026 IPCA monthly change at ≥0.35% (2 decimals) in its Dec 11, 2026 release?",
+      "delphiUrl": "https://delphi.fyi/market/4dc272bf-0b8a-4828-a452-9ff930f67771",
+      "category": "official_statistics",
+      "marketTier": "A",
+      "wave": 2,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.340515,
+        "no": 0.659485
+      },
+      "closesAt": "2026-12-11T11:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-10T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "15964913",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-11-27T16:45:08.158Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥0.35%\": Wins if the IBGE official release of the November 2026 IPCA, published strictly after 2026-11-27T16:43:59.066Z and at or before 2026-12-11T19:00:00.000Z, reports a monthly change (variação mensal) of 0.35% or higher when expressed to two decimal places.\n- \"No, below 0.35%\": Wins if the IBGE official release of the November 2026 IPCA, published strictly after 2026-11-27T16:43:59.066Z and at or before 2026-12-11T19:00:00.000Z, reports a monthly change (variação mensal) below 0.35% when expressed to two decimal places.\n\nClarifications:\n- The monthly change figure is the headline variação mensal (%) for Brazil as a whole, rounded to two decimal places, as stated in IBGE's official November 2026 IPCA release (reference period 11/2026, scheduled for December 11, 2026). If IBGE publishes a corrected figure before 2026-12-11T19:00:00.000Z, the corrected figure applies.",
+      "dataSources": [
+        "https://www.ibge.gov.br/en/statistics/economic/prices-and-costs/17129-extended-national-consumer-price-index.html",
+        "https://agenciadenoticias.ibge.gov.br/en/agencia-press-room/2185-news-agency/releases-en",
+        "https://www.ibge.gov.br/en/indicators.html"
+      ],
+      "settled": null,
+      "categoryLabel": "Official statistics"
+    }
+  },
+  {
+    "address": "0xfcea3adcca7457feee5c95323f1440dd1b150f18",
+    "question": "Will the Knesset pass a confidence vote approving a new government led by Gadi Eisenkot by Dec 11, 2026 12:00 UTC?",
+    "status": "awaiting_settlement",
+    "category": "votes_government",
+    "yes": 0.961118,
+    "closeAt": "2026-12-11T12:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-10T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Knesset holds a confidence vote that approves a new government led by Gadi Eisenkot as Prime Minister strictly after 2026-11-27T16:45:08.462Z and at or before 2026-12-11T12:00:00.000Z, as confirmed by official Knesset records or credible news reporting.\n- \"No\": Wins if no such confidence vote approving a new government led by Gadi Eisenkot as Prime Minister occurs strictly after 2026-11-27T16:45:08.462Z and at or before 2026-12-11T12:00:00.000Z.",
+    "dataSources": [
+      "https://main.knesset.gov.il",
+      "https://www.timesofisrael.com",
+      "https://www.haaretz.com",
+      "https://www.jta.org"
+    ],
+    "raw": {
+      "address": "0xfcea3adcca7457feee5c95323f1440dd1b150f18",
+      "question": "Will the Knesset pass a confidence vote approving a new government led by Gadi Eisenkot by Dec 11, 2026 12:00 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/39d821c3-03c9-4e23-8ff7-d6dd52350a62",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 2,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.961118,
+        "no": 0.038882
+      },
+      "closesAt": "2026-12-11T12:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-10T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "3657888",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-11-27T16:46:03.345Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Knesset holds a confidence vote that approves a new government led by Gadi Eisenkot as Prime Minister strictly after 2026-11-27T16:45:08.462Z and at or before 2026-12-11T12:00:00.000Z, as confirmed by official Knesset records or credible news reporting.\n- \"No\": Wins if no such confidence vote approving a new government led by Gadi Eisenkot as Prime Minister occurs strictly after 2026-11-27T16:45:08.462Z and at or before 2026-12-11T12:00:00.000Z.",
+      "dataSources": [
+        "https://main.knesset.gov.il",
+        "https://www.timesofisrael.com",
+        "https://www.haaretz.com",
+        "https://www.jta.org"
+      ],
+      "settled": null,
+      "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0x99b2f78a85247799ce862d80ea32c5eca0868ab3",
+    "question": "Will South Korea's National Assembly pass a motion to impeach Chief Justice Jo Hee-de by Dec 11, 2026 12:00 UTC?",
+    "status": "awaiting_settlement",
+    "category": "votes_government",
+    "yes": 0.965245,
+    "closeAt": "2026-12-11T12:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-10T12:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the South Korean National Assembly passes a motion to impeach Chief Justice Jo Hee-de (also written Cho Hee-dae) strictly after 2026-11-27T16:46:47.686Z and at or before 2026-12-11T12:00:00.000Z.\n- \"No\": Wins if no such impeachment motion is passed by the National Assembly at or before 2026-12-11T12:00:00.000Z.",
+    "dataSources": [
+      "https://www.assembly.go.kr/en/main.do",
+      "https://en.yna.co.kr",
+      "https://koreajoongangdaily.joins.com",
+      "https://www.koreaherald.com"
+    ],
+    "raw": {
+      "address": "0x99b2f78a85247799ce862d80ea32c5eca0868ab3",
+      "question": "Will South Korea's National Assembly pass a motion to impeach Chief Justice Jo Hee-de by Dec 11, 2026 12:00 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/fb5234e1-9f9f-42d7-986c-b4551bb10717",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 2,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.965245,
+        "no": 0.034755
+      },
+      "closesAt": "2026-12-11T12:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-10T12:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "5081406",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-11-27T16:47:46.203Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the South Korean National Assembly passes a motion to impeach Chief Justice Jo Hee-de (also written Cho Hee-dae) strictly after 2026-11-27T16:46:47.686Z and at or before 2026-12-11T12:00:00.000Z.\n- \"No\": Wins if no such impeachment motion is passed by the National Assembly at or before 2026-12-11T12:00:00.000Z.",
+      "dataSources": [
+        "https://www.assembly.go.kr/en/main.do",
+        "https://en.yna.co.kr",
+        "https://koreajoongangdaily.joins.com",
+        "https://www.koreaherald.com"
+      ],
+      "settled": null,
+      "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0x36f7937d5210adb8e04ebc01c2cb029be57d8f69",
+    "question": "Will either Gukesh or Sindarov have at least 7.5 points after Game 14 (Dec 11, 2026), making tiebreaks unnecessary, per fide.com?",
+    "status": "awaiting_settlement",
+    "category": "niche_communities",
+    "yes": 0.850501,
+    "closeAt": "2026-12-11T13:55:00.000Z",
+    "evidenceCutoffAt": "2026-12-10T14:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, no tiebreak needed\": Wins if, strictly after 2026-11-27T16:52:51.013Z and at or before 2026-12-11T21:55:00.000Z, the official match score published on the FIDE World Championship Match 2026 website shows that either Gukesh D or Javokhir Sindarov has accumulated at least 7.5 points after the conclusion of Game 14, thereby securing an outright match victory with no tiebreak games required.\n- \"No, tiebreaks required\": Wins if, strictly after 2026-11-27T16:52:51.013Z and at or before 2026-12-11T21:55:00.000Z, the official match score published on the FIDE World Championship Match 2026 website shows that after the conclusion of Game 14, neither Gukesh D nor Javokhir Sindarov has reached 7.5 points, meaning the match is level and tiebreak games are required to determine the champion.\n\nClarifications:\n- Points are counted in the standard classical chess scoring system: 1 point for a win, 0.5 points for a draw, 0 for a loss, summed across all completed games up to and including Game 14.\n- \"Game 14\" refers to the fourteenth classical game of the 2026 FIDE World Chess Championship Match between Gukesh D and Javokhir Sindarov in Geneva, Switzerland.",
+    "dataSources": [
+      "https://worldchampionship.fide.com/",
+      "https://www.fide.com/",
+      "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+    ],
+    "raw": {
+      "address": "0x36f7937d5210adb8e04ebc01c2cb029be57d8f69",
+      "question": "Will either Gukesh or Sindarov have at least 7.5 points after Game 14 (Dec 11, 2026), making tiebreaks unnecessary, per fide.com?",
+      "delphiUrl": "https://delphi.fyi/market/560c12b1-4648-4f14-a9ad-49a20ee118d7",
+      "category": "niche_communities",
+      "marketTier": "B",
+      "wave": 2,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.850501,
+        "no": 0.149499
+      },
+      "closesAt": "2026-12-11T13:55:00.000Z",
+      "evidenceCutoffAt": "2026-12-10T14:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "13010910",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-11-27T16:54:14.407Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, no tiebreak needed\": Wins if, strictly after 2026-11-27T16:52:51.013Z and at or before 2026-12-11T21:55:00.000Z, the official match score published on the FIDE World Championship Match 2026 website shows that either Gukesh D or Javokhir Sindarov has accumulated at least 7.5 points after the conclusion of Game 14, thereby securing an outright match victory with no tiebreak games required.\n- \"No, tiebreaks required\": Wins if, strictly after 2026-11-27T16:52:51.013Z and at or before 2026-12-11T21:55:00.000Z, the official match score published on the FIDE World Championship Match 2026 website shows that after the conclusion of Game 14, neither Gukesh D nor Javokhir Sindarov has reached 7.5 points, meaning the match is level and tiebreak games are required to determine the champion.\n\nClarifications:\n- Points are counted in the standard classical chess scoring system: 1 point for a win, 0.5 points for a draw, 0 for a loss, summed across all completed games up to and including Game 14.\n- \"Game 14\" refers to the fourteenth classical game of the 2026 FIDE World Chess Championship Match between Gukesh D and Javokhir Sindarov in Geneva, Switzerland.",
+      "dataSources": [
+        "https://worldchampionship.fide.com/",
+        "https://www.fide.com/",
+        "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+      ],
+      "settled": null,
+      "categoryLabel": "Niche communities"
+    }
+  },
+  {
+    "address": "0xfee878bd1cbb4ce4c56466242200ed29cbc2c5a9",
+    "question": "Will Japan's House of Representatives vote to extend the current Diet session beyond Dec 12 by Dec 11, 2026 14:59 UTC, per shugiin.go.jp?",
+    "status": "awaiting_settlement",
+    "category": "votes_government",
+    "yes": 0.948714,
+    "closeAt": "2026-12-11T14:59:00.000Z",
+    "evidenceCutoffAt": "2026-12-10T14:59:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the House of Representatives passes a resolution to extend the current Diet session beyond December 12, 2026, with the vote occurring strictly after 2026-11-27T16:54:14.660Z and at or before 2026-12-11T14:59:00.000Z, as confirmed by official Diet session records.\n- \"No\": Wins if no such extension resolution is passed by the House of Representatives within the same window (strictly after 2026-11-27T16:54:14.660Z and at or before 2026-12-11T14:59:00.000Z).\n\nClarifications:\n- \"Extend the current Diet session\" means a formal plenary vote by the House of Representatives to prolong the scheduled end date of the 222nd session of the Diet (currently scheduled to close on December 12, 2026) to a later date, as recorded on the official House of Representatives website (shugiin.go.jp) or equivalent official Diet records.",
+    "dataSources": [
+      "https://www.shugiin.go.jp/internet/index.nsf/html/index_e.htm",
+      "https://www.japantimes.co.jp"
+    ],
+    "raw": {
+      "address": "0xfee878bd1cbb4ce4c56466242200ed29cbc2c5a9",
+      "question": "Will Japan's House of Representatives vote to extend the current Diet session beyond Dec 12 by Dec 11, 2026 14:59 UTC, per shugiin.go.jp?",
+      "delphiUrl": "https://delphi.fyi/market/cd0803c7-b7c7-4db1-b042-7ce2f34b4d91",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 2,
+      "status": "awaiting_settlement",
+      "odds": {
+        "yes": 0.948714,
+        "no": 0.051286
+      },
+      "closesAt": "2026-12-11T14:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-10T14:59:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "10425171",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-11-27T16:55:17.551Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the House of Representatives passes a resolution to extend the current Diet session beyond December 12, 2026, with the vote occurring strictly after 2026-11-27T16:54:14.660Z and at or before 2026-12-11T14:59:00.000Z, as confirmed by official Diet session records.\n- \"No\": Wins if no such extension resolution is passed by the House of Representatives within the same window (strictly after 2026-11-27T16:54:14.660Z and at or before 2026-12-11T14:59:00.000Z).\n\nClarifications:\n- \"Extend the current Diet session\" means a formal plenary vote by the House of Representatives to prolong the scheduled end date of the 222nd session of the Diet (currently scheduled to close on December 12, 2026) to a later date, as recorded on the official House of Representatives website (shugiin.go.jp) or equivalent official Diet records.",
+      "dataSources": [
+        "https://www.shugiin.go.jp/internet/index.nsf/html/index_e.htm",
+        "https://www.japantimes.co.jp"
       ],
       "settled": null,
       "categoryLabel": "Votes and government"
@@ -5705,6 +5107,682 @@
         "settlementPaid": "21466747"
       },
       "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x87ae0bb3a3545c5aa2a149c8b63fc82b50d84b6a",
+    "question": "Will USDA's Dec 10, 2026 WASDE put Australia's 2026/27 wheat production above 32.5 million tonnes?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.433171,
+    "closeAt": "2026-12-10T16:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T17:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the USDA WASDE report released on December 10, 2026 (strictly after 2026-11-27T16:29:43.817Z and at or before 2026-12-11T00:00:00.000Z) states Australia's 2026/27 wheat production estimate at strictly greater than 32.5 million metric tonnes.\n- \"No\": Wins if the USDA WASDE report released on December 10, 2026 (strictly after 2026-11-27T16:29:43.817Z and at or before 2026-12-11T00:00:00.000Z) states Australia's 2026/27 wheat production estimate at exactly 32.5 million metric tonnes or less.\n\nClarifications:\n- The figure used is the Australia 2026/27 wheat production number (in million metric tonnes) as published in the official USDA World Agricultural Supply and Demand Estimates (WASDE) report dated December 10, 2026.",
+    "dataSources": [
+      "https://www.usda.gov/oce/commodity/wasde",
+      "https://apps.fas.usda.gov/psdonline/app/index.html"
+    ],
+    "raw": {
+      "address": "0x87ae0bb3a3545c5aa2a149c8b63fc82b50d84b6a",
+      "question": "Will USDA's Dec 10, 2026 WASDE put Australia's 2026/27 wheat production above 32.5 million tonnes?",
+      "delphiUrl": "https://delphi.fyi/market/07ae692b-7409-41bd-9e80-eb5f3060044e",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 2,
+      "status": "settled",
+      "odds": {
+        "yes": 0.433171,
+        "no": 0.566829
+      },
+      "closesAt": "2026-12-10T16:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T17:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "15733587",
+        "settlement": "13249431"
+      },
+      "listedAt": "2026-11-27T16:31:45.254Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the USDA WASDE report released on December 10, 2026 (strictly after 2026-11-27T16:29:43.817Z and at or before 2026-12-11T00:00:00.000Z) states Australia's 2026/27 wheat production estimate at strictly greater than 32.5 million metric tonnes.\n- \"No\": Wins if the USDA WASDE report released on December 10, 2026 (strictly after 2026-11-27T16:29:43.817Z and at or before 2026-12-11T00:00:00.000Z) states Australia's 2026/27 wheat production estimate at exactly 32.5 million metric tonnes or less.\n\nClarifications:\n- The figure used is the Australia 2026/27 wheat production number (in million metric tonnes) as published in the official USDA World Agricultural Supply and Demand Estimates (WASDE) report dated December 10, 2026.",
+      "dataSources": [
+        "https://www.usda.gov/oce/commodity/wasde",
+        "https://apps.fas.usda.gov/psdonline/app/index.html"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 1177,
+        "accepted": 245,
+        "judgementPaid": "4266413",
+        "settlementPaid": "16750569"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x141c1def5ce0797f46ca53cd196eebe0f9e45f12",
+    "question": "Will USDA's Dec 10, 2026 WASDE report Argentina's 2026/27 wheat production above 23.0 million tonnes?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.465642,
+    "closeAt": "2026-12-10T16:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T17:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, above 23.0 Mt\": Wins if the USDA December 10, 2026 WASDE report, released strictly after 2026-11-27T16:33:45.966Z and at or before 2026-12-11T00:00:00.000Z, states Argentina's 2026/27 wheat production estimate at strictly greater than 23.0 million metric tonnes.\n- \"No, 23.0 Mt or below\": Wins if the USDA December 10, 2026 WASDE report, released strictly after 2026-11-27T16:33:45.966Z and at or before 2026-12-11T00:00:00.000Z, states Argentina's 2026/27 wheat production estimate at exactly 23.0 million metric tonnes or less.\n\nClarifications:\n- The figure used for settlement is the Argentina 2026/27 wheat production number as published in the foreign wheat supply-and-demand table of the December 2026 WASDE report (WASDE-678), expressed in million metric tonnes. If USDA publishes a corrected or revised version of this report before 2026-12-11T00:00:00.000Z, the most recently published figure is used.",
+    "dataSources": [
+      "https://www.usda.gov/oce/commodity/wasde",
+      "https://apps.fas.usda.gov/psdonline/app/index.html"
+    ],
+    "raw": {
+      "address": "0x141c1def5ce0797f46ca53cd196eebe0f9e45f12",
+      "question": "Will USDA's Dec 10, 2026 WASDE report Argentina's 2026/27 wheat production above 23.0 million tonnes?",
+      "delphiUrl": "https://delphi.fyi/market/74730e4e-a410-4e20-9802-326dfec89334",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 2,
+      "status": "settled",
+      "odds": {
+        "yes": 0.465642,
+        "no": 0.534358
+      },
+      "closesAt": "2026-12-10T16:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T17:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "14368283",
+        "settlement": "10082558"
+      },
+      "listedAt": "2026-11-27T16:34:55.086Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, above 23.0 Mt\": Wins if the USDA December 10, 2026 WASDE report, released strictly after 2026-11-27T16:33:45.966Z and at or before 2026-12-11T00:00:00.000Z, states Argentina's 2026/27 wheat production estimate at strictly greater than 23.0 million metric tonnes.\n- \"No, 23.0 Mt or below\": Wins if the USDA December 10, 2026 WASDE report, released strictly after 2026-11-27T16:33:45.966Z and at or before 2026-12-11T00:00:00.000Z, states Argentina's 2026/27 wheat production estimate at exactly 23.0 million metric tonnes or less.\n\nClarifications:\n- The figure used for settlement is the Argentina 2026/27 wheat production number as published in the foreign wheat supply-and-demand table of the December 2026 WASDE report (WASDE-678), expressed in million metric tonnes. If USDA publishes a corrected or revised version of this report before 2026-12-11T00:00:00.000Z, the most recently published figure is used.",
+      "dataSources": [
+        "https://www.usda.gov/oce/commodity/wasde",
+        "https://apps.fas.usda.gov/psdonline/app/index.html"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 1238,
+        "accepted": 173,
+        "judgementPaid": "5631717",
+        "settlementPaid": "19917442"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x9ee1506a7e7e1a569ff3e9e743005d06feacde10",
+    "question": "Will Ukraine's Verkhovna Rada adopt the 2027 State Budget law (bill No. 16000) as a whole by Dec 10, 2026 23:59 Kyiv time?",
+    "status": "settled",
+    "category": "votes_government",
+    "yes": 0.955826,
+    "closeAt": "2026-12-10T21:59:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T08:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Verkhovna Rada of Ukraine adopts bill No. 16000 (the 2027 State Budget law) as a whole, with the adoption vote occurring strictly after 2026-12-02T12:16:02.924Z and at or before 2026-12-10T21:59:00.000Z (i.e., by Dec 10, 2026 23:59 Kyiv time).\n- \"No\": Wins if no such adoption of bill No. 16000 as a whole is confirmed to have occurred strictly after 2026-12-02T12:16:02.924Z and at or before 2026-12-10T21:59:00.000Z.\n\nClarifications:\n- \"Adopted as a whole\" means the Rada passed a final vote approving bill No. 16000 in its entirety (третє читання / third reading adoption), as recorded in official Verkhovna Rada voting records or the official legislation database. Adoption \"in principle\" (за основу) or in first/second reading only does not satisfy the \"Yes\" condition.",
+    "dataSources": [
+      "https://www.rada.gov.ua/en",
+      "https://zakon.rada.gov.ua/laws?lang=en"
+    ],
+    "raw": {
+      "address": "0x9ee1506a7e7e1a569ff3e9e743005d06feacde10",
+      "question": "Will Ukraine's Verkhovna Rada adopt the 2027 State Budget law (bill No. 16000) as a whole by Dec 10, 2026 23:59 Kyiv time?",
+      "delphiUrl": "https://delphi.fyi/market/2368076b-e9e0-49ed-872d-9d099efb1073",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.955826,
+        "no": 0.044174
+      },
+      "closesAt": "2026-12-10T21:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T08:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "16176467",
+        "settlement": "13492853"
+      },
+      "listedAt": "2026-12-02T12:55:00.297Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Verkhovna Rada of Ukraine adopts bill No. 16000 (the 2027 State Budget law) as a whole, with the adoption vote occurring strictly after 2026-12-02T12:16:02.924Z and at or before 2026-12-10T21:59:00.000Z (i.e., by Dec 10, 2026 23:59 Kyiv time).\n- \"No\": Wins if no such adoption of bill No. 16000 as a whole is confirmed to have occurred strictly after 2026-12-02T12:16:02.924Z and at or before 2026-12-10T21:59:00.000Z.\n\nClarifications:\n- \"Adopted as a whole\" means the Rada passed a final vote approving bill No. 16000 in its entirety (третє читання / third reading adoption), as recorded in official Verkhovna Rada voting records or the official legislation database. Adoption \"in principle\" (за основу) or in first/second reading only does not satisfy the \"Yes\" condition.",
+      "dataSources": [
+        "https://www.rada.gov.ua/en",
+        "https://zakon.rada.gov.ua/laws?lang=en"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 632,
+        "accepted": 139,
+        "judgementPaid": "2774650",
+        "settlementPaid": "9874559"
+      },
+      "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0xdc9fd89e18bfd15d182173c2b65a31e598b52ebb",
+    "question": "Will Austria's Nationalrat pass the Strompreiskrisenmechanismus-Gesetz with a two-thirds majority by Dec 10, 2026 23:59 Vienna time?",
+    "status": "settled",
+    "category": "votes_government",
+    "yes": 0.87001,
+    "closeAt": "2026-12-10T22:59:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T22:59:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:13:24.565Z and at or before 2026-12-10T22:59:00.000Z, the Nationalrat adopts the Strompreiskrisenmechanismus-Gesetz in a plenary vote in which the recorded result meets the constitutional two-thirds majority requirement.\n- \"No\": Wins if the Nationalrat does not adopt the Strompreiskrisenmechanismus-Gesetz with a two-thirds majority within that same interval, including if it is adopted only by a simple majority, rejected, or not voted on.\n\nClarifications:\n- A two-thirds majority means at least two-thirds of the votes cast, with at least half of the Nationalrat members present, as recorded for the final (third reading) vote on the bill.\n- If the bill is voted on in separate parts, only the vote on the Strompreiskrisenmechanismus-Gesetz itself counts, not votes on the Industriestrompreis or other energy bills.\n- The Bundesrat, the Federal President's signature, and publication in the Federal Law Gazette are not required.",
+    "dataSources": [
+      "https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk1201",
+      "https://www.parlament.gv.at/aktuelles"
+    ],
+    "raw": {
+      "address": "0xdc9fd89e18bfd15d182173c2b65a31e598b52ebb",
+      "question": "Will Austria's Nationalrat pass the Strompreiskrisenmechanismus-Gesetz with a two-thirds majority by Dec 10, 2026 23:59 Vienna time?",
+      "delphiUrl": "https://delphi.fyi/market/8f653e77-6799-40cc-9dd2-7bcf282c209d",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.87001,
+        "no": 0.12999
+      },
+      "closesAt": "2026-12-10T22:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T22:59:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "14278056",
+        "settlement": "18254304"
+      },
+      "listedAt": "2026-12-07T12:44:34.037Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:13:24.565Z and at or before 2026-12-10T22:59:00.000Z, the Nationalrat adopts the Strompreiskrisenmechanismus-Gesetz in a plenary vote in which the recorded result meets the constitutional two-thirds majority requirement.\n- \"No\": Wins if the Nationalrat does not adopt the Strompreiskrisenmechanismus-Gesetz with a two-thirds majority within that same interval, including if it is adopted only by a simple majority, rejected, or not voted on.\n\nClarifications:\n- A two-thirds majority means at least two-thirds of the votes cast, with at least half of the Nationalrat members present, as recorded for the final (third reading) vote on the bill.\n- If the bill is voted on in separate parts, only the vote on the Strompreiskrisenmechanismus-Gesetz itself counts, not votes on the Industriestrompreis or other energy bills.\n- The Bundesrat, the Federal President's signature, and publication in the Federal Law Gazette are not required.",
+      "dataSources": [
+        "https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk1201",
+        "https://www.parlament.gv.at/aktuelles"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 699,
+        "accepted": 222,
+        "judgementPaid": "5721944",
+        "settlementPaid": "11745696"
+      },
+      "categoryLabel": "Votes and government"
+    }
+  },
+  {
+    "address": "0xd72c4bb648e881c2b5fe17f55db0c7caaa0a0bfd",
+    "question": "Will Korea Customs Service publish Dec 1-10, 2026 data showing total exports up 85.0% or more YoY by Dec 11, 2026 07:00 UTC?",
+    "status": "settled",
+    "category": "official_statistics",
+    "yes": 0.667485,
+    "closeAt": "2026-12-10T23:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-10T00:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:05:48.778Z and at or before 2026-12-11T07:00:00.000Z, the Korea Customs Service publishes its December 1-10, 2026 trade data showing total exports up 85.0% or more year-on-year.\n- \"No\": Wins if, in that same window, the Korea Customs Service publishes its December 1-10, 2026 trade data showing total exports up less than 85.0% year-on-year (including a decline), or does not publish that data within the window.\n\nClarifications:\n- The quantity is the year-on-year percentage change in total exports (in USD) for December 1-10, 2026 versus the same period in 2025, as stated in the Korea Customs Service's first-10-days release. If the release states the percentage only rounded, use the stated figure; if only dollar values are given, compute the change from them.\n- Only the first publication of the December 1-10 figures within the window counts; later revisions are ignored.",
+    "dataSources": [
+      "https://www.ceicdata.com/en/korea/trade-statistics-first-10-days"
+    ],
+    "raw": {
+      "address": "0xd72c4bb648e881c2b5fe17f55db0c7caaa0a0bfd",
+      "question": "Will Korea Customs Service publish Dec 1-10, 2026 data showing total exports up 85.0% or more YoY by Dec 11, 2026 07:00 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/f8c5ffb6-6968-45c4-b821-70da86068887",
+      "category": "official_statistics",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.667485,
+        "no": 0.332515
+      },
+      "closesAt": "2026-12-10T23:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-10T00:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "16137553",
+        "settlement": "13977832"
+      },
+      "listedAt": "2026-12-07T12:44:38.411Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:05:48.778Z and at or before 2026-12-11T07:00:00.000Z, the Korea Customs Service publishes its December 1-10, 2026 trade data showing total exports up 85.0% or more year-on-year.\n- \"No\": Wins if, in that same window, the Korea Customs Service publishes its December 1-10, 2026 trade data showing total exports up less than 85.0% year-on-year (including a decline), or does not publish that data within the window.\n\nClarifications:\n- The quantity is the year-on-year percentage change in total exports (in USD) for December 1-10, 2026 versus the same period in 2025, as stated in the Korea Customs Service's first-10-days release. If the release states the percentage only rounded, use the stated figure; if only dollar values are given, compute the change from them.\n- Only the first publication of the December 1-10 figures within the window counts; later revisions are ignored.",
+      "dataSources": [
+        "https://www.ceicdata.com/en/korea/trade-statistics-first-10-days"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 493,
+        "accepted": 153,
+        "judgementPaid": "3862447",
+        "settlementPaid": "16022168"
+      },
+      "categoryLabel": "Official statistics"
+    }
+  },
+  {
+    "address": "0x58bda109e93d175fb31a70af639fce2336e58503",
+    "question": "Will Kubernetes v1.37.4 be published as a GitHub release on github.com/kubernetes/kubernetes/releases by Dec 10, 2026 23:59 UTC?",
+    "status": "settled",
+    "category": "releases_standards",
+    "yes": 0.968262,
+    "closeAt": "2026-12-10T23:59:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T23:59:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if a GitHub release tagged exactly \"v1.37.4\" appears on https://github.com/kubernetes/kubernetes/releases, with a release publication timestamp strictly after 2026-12-02T12:18:41.412Z and at or before 2026-12-10T23:59:00.000Z UTC.\n- \"No\": Wins if no GitHub release tagged exactly \"v1.37.4\" appears on https://github.com/kubernetes/kubernetes/releases with a release publication timestamp strictly after 2026-12-02T12:18:41.412Z and at or before 2026-12-10T23:59:00.000Z UTC.",
+    "dataSources": [
+      "https://github.com/kubernetes/kubernetes/releases"
+    ],
+    "raw": {
+      "address": "0x58bda109e93d175fb31a70af639fce2336e58503",
+      "question": "Will Kubernetes v1.37.4 be published as a GitHub release on github.com/kubernetes/kubernetes/releases by Dec 10, 2026 23:59 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/f37395ba-60b3-4ef5-8354-b80b70bc8da3",
+      "category": "releases_standards",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.968262,
+        "no": 0.031738
+      },
+      "closesAt": "2026-12-10T23:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T23:59:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "5549596",
+        "settlement": "2491158"
+      },
+      "listedAt": "2026-12-02T12:54:58.144Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if a GitHub release tagged exactly \"v1.37.4\" appears on https://github.com/kubernetes/kubernetes/releases, with a release publication timestamp strictly after 2026-12-02T12:18:41.412Z and at or before 2026-12-10T23:59:00.000Z UTC.\n- \"No\": Wins if no GitHub release tagged exactly \"v1.37.4\" appears on https://github.com/kubernetes/kubernetes/releases with a release publication timestamp strictly after 2026-12-02T12:18:41.412Z and at or before 2026-12-10T23:59:00.000Z UTC.",
+      "dataSources": [
+        "https://github.com/kubernetes/kubernetes/releases"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 1243,
+        "accepted": 479,
+        "judgementPaid": "14450404",
+        "settlementPaid": "27508842"
+      },
+      "categoryLabel": "Releases and standards"
+    }
+  },
+  {
+    "address": "0x753cfef1272067f5acf9c49945e01f8a6a9a3dcf",
+    "question": "Will NOAA SWPC's planetary K-index reach 5.00 or higher in any 3-hour period from Dec 5 to Dec 10, 2026 UTC?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.066018,
+    "closeAt": "2026-12-10T23:59:00.000Z",
+    "evidenceCutoffAt": "2026-12-09T23:59:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NOAA SWPC estimated 3-hour Planetary K-index (Kp) reaches a value of 5.00 or higher in at least one 3-hour period whose end timestamp falls strictly after 2026-12-05T00:00:00Z and at or before 2026-12-10T23:59:00Z.\n- \"No\": Wins if every NOAA SWPC estimated 3-hour Planetary K-index (Kp) value whose end timestamp falls strictly after 2026-12-05T00:00:00Z and at or before 2026-12-10T23:59:00Z is below 5.00.\n\nClarifications:\n- The Kp values used are the NOAA SWPC estimated 3-hour Planetary K-index readings as published on the NOAA SWPC Planetary K-index product page and its associated JSON data feed (services.swpc.noaa.gov). Each 3-hour period is identified by its end timestamp; only periods whose end timestamps fall within the window defined above are considered.",
+    "dataSources": [
+      "https://www.swpc.noaa.gov/products/planetary-k-index",
+      "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+      "https://www.swpc.noaa.gov/products/station-k-and-indices"
+    ],
+    "raw": {
+      "address": "0x753cfef1272067f5acf9c49945e01f8a6a9a3dcf",
+      "question": "Will NOAA SWPC's planetary K-index reach 5.00 or higher in any 3-hour period from Dec 5 to Dec 10, 2026 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/b984c38a-95eb-4f1a-89a5-549d1e0945ff",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.066018,
+        "no": 0.933982
+      },
+      "closesAt": "2026-12-10T23:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-09T23:59:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "10562671",
+        "settlement": "4269508"
+      },
+      "listedAt": "2026-12-02T12:54:57.068Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the NOAA SWPC estimated 3-hour Planetary K-index (Kp) reaches a value of 5.00 or higher in at least one 3-hour period whose end timestamp falls strictly after 2026-12-05T00:00:00Z and at or before 2026-12-10T23:59:00Z.\n- \"No\": Wins if every NOAA SWPC estimated 3-hour Planetary K-index (Kp) value whose end timestamp falls strictly after 2026-12-05T00:00:00Z and at or before 2026-12-10T23:59:00Z is below 5.00.\n\nClarifications:\n- The Kp values used are the NOAA SWPC estimated 3-hour Planetary K-index readings as published on the NOAA SWPC Planetary K-index product page and its associated JSON data feed (services.swpc.noaa.gov). Each 3-hour period is identified by its end timestamp; only periods whose end timestamps fall within the window defined above are considered.",
+      "dataSources": [
+        "https://www.swpc.noaa.gov/products/planetary-k-index",
+        "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+        "https://www.swpc.noaa.gov/products/station-k-and-indices"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 1241,
+        "accepted": 742,
+        "judgementPaid": "9437329",
+        "settlementPaid": "25730492"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x921e39354e4bfc18251ad1b1c80eec1a3940ab82",
+    "question": "Will oven-sh/bun publish a GitHub release tagged bun-v1.4.6 or later between Nov 28 and Dec 11, 2026 (UTC)?",
+    "status": "settled",
+    "category": "releases_standards",
+    "yes": 0.145274,
+    "closeAt": "2026-12-11T00:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-10T00:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the oven-sh/bun GitHub repository publishes at least one release with a tag that is exactly \"bun-v1.4.6\" or follows a later semantic version (e.g., bun-v1.4.7, bun-v1.5.0, bun-v2.0.0, etc.) strictly after 2026-11-28T00:00:00Z and at or before 2026-12-11T00:00:00Z.\n- \"No\": Wins if no such release tag meeting the above condition exists in the oven-sh/bun GitHub repository strictly after 2026-11-28T00:00:00Z and at or before 2026-12-11T00:00:00Z.\n\nClarifications:\n- A qualifying tag is any tag of the form \"bun-vX.Y.Z\" where the version X.Y.Z is semantically greater than or equal to 1.4.6 (i.e., bun-v1.4.6 itself, or any higher patch, minor, or major version).\n- The release's publication timestamp on GitHub (the \"published_at\" field) must fall strictly after 2026-11-28T00:00:00Z and at or before 2026-12-11T00:00:00Z to count.",
+    "dataSources": [
+      "https://github.com/oven-sh/bun/releases",
+      "https://api.github.com/repos/oven-sh/bun/releases"
+    ],
+    "raw": {
+      "address": "0x921e39354e4bfc18251ad1b1c80eec1a3940ab82",
+      "question": "Will oven-sh/bun publish a GitHub release tagged bun-v1.4.6 or later between Nov 28 and Dec 11, 2026 (UTC)?",
+      "delphiUrl": "https://delphi.fyi/market/7d3aa76e-de21-4890-999a-c721acf4a7da",
+      "category": "releases_standards",
+      "marketTier": "B",
+      "wave": 1,
+      "status": "settled",
+      "odds": {
+        "yes": 0.145274,
+        "no": 0.854726
+      },
+      "closesAt": "2026-12-11T00:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-10T00:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "12704602",
+        "settlement": "14816912"
+      },
+      "listedAt": "2026-11-24T11:16:12.390Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the oven-sh/bun GitHub repository publishes at least one release with a tag that is exactly \"bun-v1.4.6\" or follows a later semantic version (e.g., bun-v1.4.7, bun-v1.5.0, bun-v2.0.0, etc.) strictly after 2026-11-28T00:00:00Z and at or before 2026-12-11T00:00:00Z.\n- \"No\": Wins if no such release tag meeting the above condition exists in the oven-sh/bun GitHub repository strictly after 2026-11-28T00:00:00Z and at or before 2026-12-11T00:00:00Z.\n\nClarifications:\n- A qualifying tag is any tag of the form \"bun-vX.Y.Z\" where the version X.Y.Z is semantically greater than or equal to 1.4.6 (i.e., bun-v1.4.6 itself, or any higher patch, minor, or major version).\n- The release's publication timestamp on GitHub (the \"published_at\" field) must fall strictly after 2026-11-28T00:00:00Z and at or before 2026-12-11T00:00:00Z to count.",
+      "dataSources": [
+        "https://github.com/oven-sh/bun/releases",
+        "https://api.github.com/repos/oven-sh/bun/releases"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 1106,
+        "accepted": 316,
+        "judgementPaid": "7295398",
+        "settlementPaid": "15183088"
+      },
+      "categoryLabel": "Releases and standards"
+    }
+  },
+  {
+    "address": "0x9b1f375767e95d217e86f187fd8ab429120ed251",
+    "question": "Will Zurich's Gemeinderat pass the 2027 city budget in its final vote by Dec 11, 2026 03:00 UTC?",
+    "status": "settled",
+    "category": "cities_local",
+    "yes": 0.125811,
+    "closeAt": "2026-12-11T03:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T21:45:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Zürich Gemeinderat holds a final plenary vote on the 2027 city budget (Budgetvorlage 2027, Weisung 2026/487) strictly after 2026-12-02T12:17:16.400Z and at or before 2026-12-11T03:00:00.000Z, and that vote results in adoption (approval) of the budget.\n- \"No\": Wins if, strictly after 2026-12-02T12:17:16.400Z and at or before 2026-12-11T03:00:00.000Z, the Gemeinderat holds a final plenary vote on the 2027 city budget and rejects it, or if no such final vote takes place by 2026-12-11T03:00:00.000Z.\n\nClarifications:\n- \"Final vote\" means the conclusive plenary vote on the overall budget proposal (Schlussabstimmung), not a vote on individual budget amendments or committee recommendations.\n- The budget is considered adopted if a majority of voting members approve it in that final plenary vote.",
+    "dataSources": [
+      "https://www.gemeinderat-zuerich.ch/",
+      "https://www.gemeinderat-zuerich.ch/sitzungen/",
+      "https://www.nzz.ch/"
+    ],
+    "raw": {
+      "address": "0x9b1f375767e95d217e86f187fd8ab429120ed251",
+      "question": "Will Zurich's Gemeinderat pass the 2027 city budget in its final vote by Dec 11, 2026 03:00 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/8f297ad1-c72d-493e-bd6a-fe6bc1aee65f",
+      "category": "cities_local",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.125811,
+        "no": 0.874189
+      },
+      "closesAt": "2026-12-11T03:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T21:45:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "6191549",
+        "settlement": "8624437"
+      },
+      "listedAt": "2026-12-02T12:54:59.222Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Zürich Gemeinderat holds a final plenary vote on the 2027 city budget (Budgetvorlage 2027, Weisung 2026/487) strictly after 2026-12-02T12:17:16.400Z and at or before 2026-12-11T03:00:00.000Z, and that vote results in adoption (approval) of the budget.\n- \"No\": Wins if, strictly after 2026-12-02T12:17:16.400Z and at or before 2026-12-11T03:00:00.000Z, the Gemeinderat holds a final plenary vote on the 2027 city budget and rejects it, or if no such final vote takes place by 2026-12-11T03:00:00.000Z.\n\nClarifications:\n- \"Final vote\" means the conclusive plenary vote on the overall budget proposal (Schlussabstimmung), not a vote on individual budget amendments or committee recommendations.\n- The budget is considered adopted if a majority of voting members approve it in that final plenary vote.",
+      "dataSources": [
+        "https://www.gemeinderat-zuerich.ch/",
+        "https://www.gemeinderat-zuerich.ch/sitzungen/",
+        "https://www.nzz.ch/"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 489,
+        "accepted": 94,
+        "judgementPaid": "13808451",
+        "settlementPaid": "21375563"
+      },
+      "categoryLabel": "Cities and local"
+    }
+  },
+  {
+    "address": "0x1c2edbe360c3ff90bd68f35db4f887f724502175",
+    "question": "Will Toronto City Council vote to raise the Municipal Accommodation Tax from 6% to 8.5% with at least 21 votes in favor by Dec 10, 2026 11:59 PM ET?",
+    "status": "settled",
+    "category": "cities_local",
+    "yes": 0.067599,
+    "closeAt": "2026-12-11T04:59:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T14:30:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:15:58.349Z and at or before 2026-12-11T04:59:00.000Z, Toronto City Council adopts a motion increasing the Municipal Accommodation Tax rate from 6% to 8.5% in a recorded vote with at least 21 members voting in favour.\n- \"No\": Wins if no such vote with at least 21 votes in favour occurs in that interval, including because Council does not vote on the increase, rejects it, or approves it with fewer than 21 votes in favour.\n\nClarifications:\n- The window is the point of the question: only a Council vote held within it counts; the earlier Executive Committee consideration (Item 2027.EX1.3) and the 2024 Council vote do not count.\n- The vote counts if the approved rate is 8.5% (effective date may be any date, including March 1, 2027); a rate other than 8.5% does not satisfy \"Yes\".\n- Votes on amendments or on separate items do not count; only the vote adopting the increase counts, and if Council votes on it more than once, the final adopting vote in the window is used.",
+    "dataSources": [
+      "https://secure.toronto.ca/council/agenda-item.do?item=2027.EX1.3",
+      "https://www.toronto.ca/council"
+    ],
+    "raw": {
+      "address": "0x1c2edbe360c3ff90bd68f35db4f887f724502175",
+      "question": "Will Toronto City Council vote to raise the Municipal Accommodation Tax from 6% to 8.5% with at least 21 votes in favor by Dec 10, 2026 11:59 PM ET?",
+      "delphiUrl": "https://delphi.fyi/market/9f175540-71e1-4df0-b9f1-3db4f40b56f9",
+      "category": "cities_local",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.067599,
+        "no": 0.932401
+      },
+      "closesAt": "2026-12-11T04:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T14:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "17382672",
+        "settlement": "16513143"
+      },
+      "listedAt": "2026-12-04T12:41:52.759Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-04T12:15:58.349Z and at or before 2026-12-11T04:59:00.000Z, Toronto City Council adopts a motion increasing the Municipal Accommodation Tax rate from 6% to 8.5% in a recorded vote with at least 21 members voting in favour.\n- \"No\": Wins if no such vote with at least 21 votes in favour occurs in that interval, including because Council does not vote on the increase, rejects it, or approves it with fewer than 21 votes in favour.\n\nClarifications:\n- The window is the point of the question: only a Council vote held within it counts; the earlier Executive Committee consideration (Item 2027.EX1.3) and the 2024 Council vote do not count.\n- The vote counts if the approved rate is 8.5% (effective date may be any date, including March 1, 2027); a rate other than 8.5% does not satisfy \"Yes\".\n- Votes on amendments or on separate items do not count; only the vote adopting the increase counts, and if Council votes on it more than once, the final adopting vote in the window is used.",
+      "dataSources": [
+        "https://secure.toronto.ca/council/agenda-item.do?item=2027.EX1.3",
+        "https://www.toronto.ca/council"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 496,
+        "accepted": 69,
+        "judgementPaid": "2617328",
+        "settlementPaid": "13486857"
+      },
+      "categoryLabel": "Cities and local"
+    }
+  },
+  {
+    "address": "0x26dd6a5627377f11510607ddb0ee92f961717c23",
+    "question": "Will Toronto City Council adopt the commercial parking levy (EX1.3, rec. 4) with at least 19 votes by Dec 10, 2026 11:59 PM ET?",
+    "status": "settled",
+    "category": "cities_local",
+    "yes": 0.102653,
+    "closeAt": "2026-12-11T04:59:00.000Z",
+    "evidenceCutoffAt": "2026-12-08T14:30:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:11:34.777Z and at or before 2026-12-11T04:59:00.000Z, Toronto City Council adopts recommendation 4 of agenda item 2027.EX1.3 (approving implementation of the commercial parking levy) in a recorded vote with at least 19 votes in favour.\n- \"No\": Wins if \"Yes\" does not occur, including because Council does not adopt the recommendation in that interval, defers or refers the item, adopts it with fewer than 19 votes in favour, or rejects it.\n\nClarifications:\n- The question's deadline of Dec 10, 2026 11:59 PM ET corresponds to 2026-12-11T04:59:00.000Z; the window is the whole point of the question, so only a Council vote taken within it counts.\n- Adoption of the recommendation as amended by Council still counts as adoption, provided it still approves implementing the commercial parking levy; the vote count is the number of \"Yes\" votes recorded on the vote adopting the recommendation (or the item containing it).",
+    "dataSources": [
+      "https://secure.toronto.ca/council/agenda-item.do?item=2027.EX1.3"
+    ],
+    "raw": {
+      "address": "0x26dd6a5627377f11510607ddb0ee92f961717c23",
+      "question": "Will Toronto City Council adopt the commercial parking levy (EX1.3, rec. 4) with at least 19 votes by Dec 10, 2026 11:59 PM ET?",
+      "delphiUrl": "https://delphi.fyi/market/c1a292d7-086c-4d93-bc98-fe718e1d688c",
+      "category": "cities_local",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.102653,
+        "no": 0.897347
+      },
+      "closesAt": "2026-12-11T04:59:00.000Z",
+      "evidenceCutoffAt": "2026-12-08T14:30:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "15861686",
+        "settlement": "11511119"
+      },
+      "listedAt": "2026-12-07T12:44:35.128Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if, strictly after 2026-12-07T12:11:34.777Z and at or before 2026-12-11T04:59:00.000Z, Toronto City Council adopts recommendation 4 of agenda item 2027.EX1.3 (approving implementation of the commercial parking levy) in a recorded vote with at least 19 votes in favour.\n- \"No\": Wins if \"Yes\" does not occur, including because Council does not adopt the recommendation in that interval, defers or refers the item, adopts it with fewer than 19 votes in favour, or rejects it.\n\nClarifications:\n- The question's deadline of Dec 10, 2026 11:59 PM ET corresponds to 2026-12-11T04:59:00.000Z; the window is the whole point of the question, so only a Council vote taken within it counts.\n- Adoption of the recommendation as amended by Council still counts as adoption, provided it still approves implementing the commercial parking levy; the vote count is the number of \"Yes\" votes recorded on the vote adopting the recommendation (or the item containing it).",
+      "dataSources": [
+        "https://secure.toronto.ca/council/agenda-item.do?item=2027.EX1.3"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 262,
+        "accepted": 102,
+        "judgementPaid": "4138314",
+        "settlementPaid": "18488881"
+      },
+      "categoryLabel": "Cities and local"
+    }
+  },
+  {
+    "address": "0x10d5075e3fb5b43f3d67205cd89694b97a92d0e1",
+    "question": "Will UK ONS report monthly GDP growth ≥0.1% for Oct 2026 (first estimate, MoM) in its Dec 11 release?",
+    "status": "settled",
+    "category": "official_statistics",
+    "yes": 0.645336,
+    "closeAt": "2026-12-11T06:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-10T06:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥0.1% growth\": Wins if the ONS GDP monthly estimate bulletin for October 2026, published on its official release page strictly after 2026-11-24T09:58:43.976Z and at or before 2026-12-11T14:00:00.000Z, reports a month-on-month GDP growth figure (first estimate, seasonally adjusted) of ≥0.1% for October 2026.\n- \"No, below 0.1%\": Wins if that same first-estimate bulletin reports a month-on-month GDP growth figure of less than 0.1% (including zero or negative) for October 2026.\n\nClarifications:\n- The month-on-month figure is the percentage change in real GDP (chained volume measure, seasonally adjusted) between September 2026 and October 2026, as stated in the ONS GDP monthly estimate bulletin for October 2026 released on 11 December 2026 at 07:00 UTC.",
+    "dataSources": [
+      "https://www.ons.gov.uk/releases/gdpmonthlyestimateukoctober2026",
+      "https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/gdpmonthlyestimateuktimeseriesdataset/current"
+    ],
+    "raw": {
+      "address": "0x10d5075e3fb5b43f3d67205cd89694b97a92d0e1",
+      "question": "Will UK ONS report monthly GDP growth ≥0.1% for Oct 2026 (first estimate, MoM) in its Dec 11 release?",
+      "delphiUrl": "https://delphi.fyi/market/87b1ea37-1059-435a-8394-c393bf8ee60e",
+      "category": "official_statistics",
+      "marketTier": "A",
+      "wave": 1,
+      "status": "settled",
+      "odds": {
+        "yes": 0.645336,
+        "no": 0.354664
+      },
+      "closesAt": "2026-12-11T06:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-10T06:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "19018715",
+        "settlement": "23323184"
+      },
+      "listedAt": "2026-11-24T11:16:12.390Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes, ≥0.1% growth\": Wins if the ONS GDP monthly estimate bulletin for October 2026, published on its official release page strictly after 2026-11-24T09:58:43.976Z and at or before 2026-12-11T14:00:00.000Z, reports a month-on-month GDP growth figure (first estimate, seasonally adjusted) of ≥0.1% for October 2026.\n- \"No, below 0.1%\": Wins if that same first-estimate bulletin reports a month-on-month GDP growth figure of less than 0.1% (including zero or negative) for October 2026.\n\nClarifications:\n- The month-on-month figure is the percentage change in real GDP (chained volume measure, seasonally adjusted) between September 2026 and October 2026, as stated in the ONS GDP monthly estimate bulletin for October 2026 released on 11 December 2026 at 07:00 UTC.",
+      "dataSources": [
+        "https://www.ons.gov.uk/releases/gdpmonthlyestimateukoctober2026",
+        "https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/gdpmonthlyestimateuktimeseriesdataset/current"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 1097,
+        "accepted": 581,
+        "judgementPaid": "981285",
+        "settlementPaid": "6676816"
+      },
+      "categoryLabel": "Official statistics"
+    }
+  },
+  {
+    "address": "0x1506b63964c03013bb2de1564fa790945193779d",
+    "question": "Will the Riigikogu pass Estonia's 2027 State Budget Act (1037 SE) in its third reading vote by Dec 11, 2026 06:00 UTC?",
+    "status": "settled",
+    "category": "votes_government",
+    "yes": 0.932795,
+    "closeAt": "2026-12-11T06:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-10T06:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Riigikogu passes Estonia's 2027 State Budget Act (Bill 1037 SE) in its third reading vote strictly after 2026-11-27T16:39:52Z and at or before 2026-12-11T06:00:00Z.\n- \"No\": Wins if no such third reading vote resulting in passage of Bill 1037 SE occurs strictly after 2026-11-27T16:39:52Z and at or before 2026-12-11T06:00:00Z.\n\nClarifications:\n- \"Passes\" means the Riigikogu adopts the bill by a majority vote in the third reading (kolmas lugemine), as confirmed by the official voting record published on the Riigikogu legislative tracking system (riigikogu.ee) or reporting from credible news sources.\n- If the third reading vote occurs within the window but the bill is rejected, the \"No\" outcome wins.",
+    "dataSources": [
+      "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/",
+      "https://www.riigikogu.ee/en/",
+      "https://news.err.ee/"
+    ],
+    "raw": {
+      "address": "0x1506b63964c03013bb2de1564fa790945193779d",
+      "question": "Will the Riigikogu pass Estonia's 2027 State Budget Act (1037 SE) in its third reading vote by Dec 11, 2026 06:00 UTC?",
+      "delphiUrl": "https://delphi.fyi/market/def35c06-67f3-46de-803d-c0c3cf55a8d8",
+      "category": "votes_government",
+      "marketTier": "B",
+      "wave": 2,
+      "status": "settled",
+      "odds": {
+        "yes": 0.932795,
+        "no": 0.067205
+      },
+      "closesAt": "2026-12-11T06:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-10T06:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "9846111",
+        "settlement": "4252507"
+      },
+      "listedAt": "2026-11-27T16:41:16.924Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Riigikogu passes Estonia's 2027 State Budget Act (Bill 1037 SE) in its third reading vote strictly after 2026-11-27T16:39:52Z and at or before 2026-12-11T06:00:00Z.\n- \"No\": Wins if no such third reading vote resulting in passage of Bill 1037 SE occurs strictly after 2026-11-27T16:39:52Z and at or before 2026-12-11T06:00:00Z.\n\nClarifications:\n- \"Passes\" means the Riigikogu adopts the bill by a majority vote in the third reading (kolmas lugemine), as confirmed by the official voting record published on the Riigikogu legislative tracking system (riigikogu.ee) or reporting from credible news sources.\n- If the third reading vote occurs within the window but the bill is rejected, the \"No\" outcome wins.",
+      "dataSources": [
+        "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/",
+        "https://www.riigikogu.ee/en/",
+        "https://news.err.ee/"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 1349,
+        "accepted": 252,
+        "judgementPaid": "10153889",
+        "settlementPaid": "25747493"
+      },
+      "categoryLabel": "Votes and government"
     }
   },
   {
