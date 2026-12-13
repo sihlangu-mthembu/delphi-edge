@@ -1,190 +1,8 @@
 [
   {
-    "address": "0xb0a0ed092c667bb15c8ed07e99bdc52e6810aae9",
-    "question": "Will Mitsubishi Sagamihara DynaBoars beat Yokohama Canon Eagles in Japan Rugby League One on Dec 13, 2026?",
-    "status": "open",
-    "category": "sport",
-    "yes": 0.369953,
-    "closeAt": "2026-12-13T04:35:00.000Z",
-    "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Mitsubishi Heavy Industries Sagamihara DynaBoars are the official winner (more points at full-time, including any extra time played) of their Japan Rugby League One match against Yokohama Canon Eagles, with the match concluding strictly after 2026-12-10T14:22:35.109Z and at or before 2026-12-13T12:35:00.000Z.\n- \"No\": Wins if Yokohama Canon Eagles win that match, the match ends in a draw, or the match is officially cancelled, within the same interval (strictly after 2026-12-10T14:22:35.109Z and at or before 2026-12-13T12:35:00.000Z).\n\nClarifications:\n- The match is the single Japan Rugby League One fixture between these two teams scheduled for December 13, 2026; the result is the official final score.",
-    "dataSources": [
-      "https://league-one.jp/en/schedule/",
-      "https://league-one.jp/en/news/match/"
-    ],
-    "raw": {
-      "address": "0xb0a0ed092c667bb15c8ed07e99bdc52e6810aae9",
-      "question": "Will Mitsubishi Sagamihara DynaBoars beat Yokohama Canon Eagles in Japan Rugby League One on Dec 13, 2026?",
-      "delphiUrl": "https://delphi.fyi/market/cea6b318-67af-411a-9124-28fd14c13bc2",
-      "category": "sport",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.369953,
-        "no": 0.630047
-      },
-      "closesAt": "2026-12-13T04:35:00.000Z",
-      "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "19536452",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-10T14:54:14.415Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Mitsubishi Heavy Industries Sagamihara DynaBoars are the official winner (more points at full-time, including any extra time played) of their Japan Rugby League One match against Yokohama Canon Eagles, with the match concluding strictly after 2026-12-10T14:22:35.109Z and at or before 2026-12-13T12:35:00.000Z.\n- \"No\": Wins if Yokohama Canon Eagles win that match, the match ends in a draw, or the match is officially cancelled, within the same interval (strictly after 2026-12-10T14:22:35.109Z and at or before 2026-12-13T12:35:00.000Z).\n\nClarifications:\n- The match is the single Japan Rugby League One fixture between these two teams scheduled for December 13, 2026; the result is the official final score.",
-      "dataSources": [
-        "https://league-one.jp/en/schedule/",
-        "https://league-one.jp/en/news/match/"
-      ],
-      "settled": null,
-      "categoryLabel": "sport"
-    }
-  },
-  {
-    "address": "0x93f26ea6aee35f953e1a64956c6073740bce67a5",
-    "question": "Will GT Maika or Pulvinar win the Hanshin Juvenile Fillies at Hanshin on Dec 13, 2026?",
-    "status": "open",
-    "category": "sport",
-    "yes": 0.556505,
-    "closeAt": "2026-12-13T06:35:00.000Z",
-    "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the horse named GT Maika or the horse named Pulvinar is declared the official winner (first place) of the 2026 Hanshin Juvenile Fillies (G1) at Hanshin Racecourse, with the result occurring strictly after 2026-12-10T14:20:08.185Z and at or before 2026-12-13T14:35:00.000Z.\n- \"No\": Wins if a horse other than GT Maika and Pulvinar is declared the official winner of that race within the same interval, or if the race is confirmed cancelled or not run within the same interval.\n\nClarifications:\n- The race is the Hanshin Juvenile Fillies (G1), 1600m turf, scheduled for Sunday, 13 December 2026 at Hanshin Racecourse. The official winner is the horse placed first in the JRA's official result after any stewards' inquiry or disqualification. A horse that is scratched or does not start cannot win.",
-    "dataSources": [
-      "https://japanracing.jp/en/racing/schedule/graded/list/2026/1213juvenile.html",
-      "https://en.netkeiba.com/"
-    ],
-    "raw": {
-      "address": "0x93f26ea6aee35f953e1a64956c6073740bce67a5",
-      "question": "Will GT Maika or Pulvinar win the Hanshin Juvenile Fillies at Hanshin on Dec 13, 2026?",
-      "delphiUrl": "https://delphi.fyi/market/152b9586-bc15-429f-b149-75c309973680",
-      "category": "sport",
-      "marketTier": "B",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.556505,
-        "no": 0.443495
-      },
-      "closesAt": "2026-12-13T06:35:00.000Z",
-      "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "19107073",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-10T14:54:16.580Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the horse named GT Maika or the horse named Pulvinar is declared the official winner (first place) of the 2026 Hanshin Juvenile Fillies (G1) at Hanshin Racecourse, with the result occurring strictly after 2026-12-10T14:20:08.185Z and at or before 2026-12-13T14:35:00.000Z.\n- \"No\": Wins if a horse other than GT Maika and Pulvinar is declared the official winner of that race within the same interval, or if the race is confirmed cancelled or not run within the same interval.\n\nClarifications:\n- The race is the Hanshin Juvenile Fillies (G1), 1600m turf, scheduled for Sunday, 13 December 2026 at Hanshin Racecourse. The official winner is the horse placed first in the JRA's official result after any stewards' inquiry or disqualification. A horse that is scratched or does not start cannot win.",
-      "dataSources": [
-        "https://japanracing.jp/en/racing/schedule/graded/list/2026/1213juvenile.html",
-        "https://en.netkeiba.com/"
-      ],
-      "settled": null,
-      "categoryLabel": "sport"
-    }
-  },
-  {
-    "address": "0xdf81387495ee2f1b6983d9b5e8869dddc584a150",
-    "question": "Will the 12:00 UTC METAR for Chicago O'Hare (KORD) on Dec 13, 2026 report a temperature of 2°C or higher?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.257549,
-    "closeAt": "2026-12-13T09:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the temperature reported in the KORD routine METAR for the 12:00 UTC hour on 2026-12-13 is 2°C or higher, with the report issued strictly after 2026-12-10T14:19:16.050Z and at or before 2026-12-13T17:00:00.000Z.\n- \"No\": Wins if the temperature reported in that same KORD routine METAR is below 2°C (1°C or lower, including any negative value), with the report issued strictly after 2026-12-10T14:19:16.050Z and at or before 2026-12-13T17:00:00.000Z.\n\nClarifications:\n- The \"12:00 UTC METAR\" is the routine hourly KORD (Chicago O'Hare) METAR for the 12:00 UTC hour on 2026-12-13, normally issued around 11:51 UTC. Special (SPECI) reports are not used; if the routine report is later corrected (COR), use the corrected report.\n- The reported temperature is the air temperature (not dew point) in the METAR body in whole °C, where an \"M\" prefix means below zero (e.g., \"M01\" = -1°C, \"02\" = 2°C).",
-    "dataSources": [
-      "https://aviationweather.gov/metar/data?ids=KORD&format=decoded&date=&hours=0&taf=on",
-      "https://aviationweather.gov/"
-    ],
-    "raw": {
-      "address": "0xdf81387495ee2f1b6983d9b5e8869dddc584a150",
-      "question": "Will the 12:00 UTC METAR for Chicago O'Hare (KORD) on Dec 13, 2026 report a temperature of 2°C or higher?",
-      "delphiUrl": "https://delphi.fyi/market/eae7f2eb-c856-4e51-a083-f4643092bcc4",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.257549,
-        "no": 0.742451
-      },
-      "closesAt": "2026-12-13T09:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "9907057",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-10T14:54:17.658Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the temperature reported in the KORD routine METAR for the 12:00 UTC hour on 2026-12-13 is 2°C or higher, with the report issued strictly after 2026-12-10T14:19:16.050Z and at or before 2026-12-13T17:00:00.000Z.\n- \"No\": Wins if the temperature reported in that same KORD routine METAR is below 2°C (1°C or lower, including any negative value), with the report issued strictly after 2026-12-10T14:19:16.050Z and at or before 2026-12-13T17:00:00.000Z.\n\nClarifications:\n- The \"12:00 UTC METAR\" is the routine hourly KORD (Chicago O'Hare) METAR for the 12:00 UTC hour on 2026-12-13, normally issued around 11:51 UTC. Special (SPECI) reports are not used; if the routine report is later corrected (COR), use the corrected report.\n- The reported temperature is the air temperature (not dew point) in the METAR body in whole °C, where an \"M\" prefix means below zero (e.g., \"M01\" = -1°C, \"02\" = 2°C).",
-      "dataSources": [
-        "https://aviationweather.gov/metar/data?ids=KORD&format=decoded&date=&hours=0&taf=on",
-        "https://aviationweather.gov/"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
-    "address": "0x378dab7916c2b99098772d904e9abb795493939a",
-    "question": "Will the KDEN METAR timed 12:00 UTC on Dec 13, 2026 report a temperature of -8°C or lower?",
-    "status": "open",
-    "category": "weather_energy_crops",
-    "yes": 0.577737,
-    "closeAt": "2026-12-13T09:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the routine KDEN METAR for the 12:00 UTC hour on 2026-12-13 (the routine report with the observation time closest to 12:00 UTC, issued strictly after 2026-12-10T14:24:02.196Z and at or before 2026-12-13T17:00:00.000Z) reports an air temperature of -8°C or lower.\n- \"No\": Wins if that KDEN METAR reports an air temperature higher than -8°C (for example -7°C or above).\n\nClarifications:\n- The temperature is the air temperature group in the body of the routine KDEN (Denver International Airport) METAR for the 12:00 UTC hour on 2026-12-13, where an \"M\" prefix denotes below zero (e.g., M08 is -8°C). Use the whole-degree value in the body; if the remarks include a more precise T-group, it only applies when it rounds to the same whole-degree value.\n- If a corrected version (COR) of that METAR is issued within the window, use the corrected report.",
-    "dataSources": [
-      "https://aviationweather.gov/data/api/"
-    ],
-    "raw": {
-      "address": "0x378dab7916c2b99098772d904e9abb795493939a",
-      "question": "Will the KDEN METAR timed 12:00 UTC on Dec 13, 2026 report a temperature of -8°C or lower?",
-      "delphiUrl": "https://delphi.fyi/market/afdb01b8-9c7c-4298-86c0-d91dea03e981",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "open",
-      "odds": {
-        "yes": 0.577737,
-        "no": 0.422263
-      },
-      "closesAt": "2026-12-13T09:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "12514743",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-10T14:54:13.334Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the routine KDEN METAR for the 12:00 UTC hour on 2026-12-13 (the routine report with the observation time closest to 12:00 UTC, issued strictly after 2026-12-10T14:24:02.196Z and at or before 2026-12-13T17:00:00.000Z) reports an air temperature of -8°C or lower.\n- \"No\": Wins if that KDEN METAR reports an air temperature higher than -8°C (for example -7°C or above).\n\nClarifications:\n- The temperature is the air temperature group in the body of the routine KDEN (Denver International Airport) METAR for the 12:00 UTC hour on 2026-12-13, where an \"M\" prefix denotes below zero (e.g., M08 is -8°C). Use the whole-degree value in the body; if the remarks include a more precise T-group, it only applies when it rounds to the same whole-degree value.\n- If a corrected version (COR) of that METAR is issued within the window, use the corrected report.",
-      "dataSources": [
-        "https://aviationweather.gov/data/api/"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
-    }
-  },
-  {
     "address": "0x3f0041d3ae9ff2bfe792aa5e2ac8d93faadedc3d",
     "question": "Will a Norwegian athlete win the men's 15 km mass start at Le Grand-Bornand World Cup on Dec 13, 2026?",
-    "status": "open",
+    "status": "awaiting_settlement",
     "category": "sport",
     "yes": 0.379638,
     "closeAt": "2026-12-13T13:45:00.000Z",
@@ -200,7 +18,7 @@
       "category": "sport",
       "marketTier": "B",
       "wave": 3,
-      "status": "open",
+      "status": "awaiting_settlement",
       "odds": {
         "yes": 0.379638,
         "no": 0.620362
@@ -223,50 +41,6 @@
       ],
       "settled": null,
       "categoryLabel": "sport"
-    }
-  },
-  {
-    "address": "0xd373c7b5ca850f5411146d394e777558c2167695",
-    "question": "Will the Tokyo Haneda (RJTT) METAR timed 03:00 UTC on Dec 13, 2026 report a temperature of 11°C or higher?",
-    "status": "awaiting_settlement",
-    "category": "weather_energy_crops",
-    "yes": 0.543512,
-    "closeAt": "2026-12-13T00:00:00.000Z",
-    "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
-    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the RJTT (Tokyo Haneda) METAR with observation time 03:00 UTC on 2026-12-13 (strictly after 2026-12-10T14:20:55.733Z and at or before 2026-12-13T08:00:00.000Z) reports an air temperature of 11°C or higher.\n- \"No\": Wins if that same METAR reports an air temperature of 10°C or lower (including negative values).\n\nClarifications:\n- The relevant value is the air temperature group (the first number in the temperature/dewpoint pair, e.g. \"11/05\"; an \"M\" prefix means negative) in the routine METAR timed 0300Z, not the dewpoint, and not a SPECI or any other observation time.\n- If the 0300Z report is a correction (COR) of the original, use the corrected temperature.",
-    "dataSources": [
-      "https://aviationweather.gov/data/metar/?decoded=1&ids=RJTT"
-    ],
-    "raw": {
-      "address": "0xd373c7b5ca850f5411146d394e777558c2167695",
-      "question": "Will the Tokyo Haneda (RJTT) METAR timed 03:00 UTC on Dec 13, 2026 report a temperature of 11°C or higher?",
-      "delphiUrl": "https://delphi.fyi/market/03c9fa84-09ee-4d5f-8b50-555927f439a7",
-      "category": "weather_energy_crops",
-      "marketTier": "A",
-      "wave": 3,
-      "status": "awaiting_settlement",
-      "odds": {
-        "yes": 0.543512,
-        "no": 0.456488
-      },
-      "closesAt": "2026-12-13T00:00:00.000Z",
-      "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
-      "pots": {
-        "judgement": "20000000",
-        "settlement": "30000000"
-      },
-      "evidenceOpen": false,
-      "potsRemaining": {
-        "judgement": "12462987",
-        "settlement": "30000000"
-      },
-      "listedAt": "2026-12-10T14:54:15.500Z",
-      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the RJTT (Tokyo Haneda) METAR with observation time 03:00 UTC on 2026-12-13 (strictly after 2026-12-10T14:20:55.733Z and at or before 2026-12-13T08:00:00.000Z) reports an air temperature of 11°C or higher.\n- \"No\": Wins if that same METAR reports an air temperature of 10°C or lower (including negative values).\n\nClarifications:\n- The relevant value is the air temperature group (the first number in the temperature/dewpoint pair, e.g. \"11/05\"; an \"M\" prefix means negative) in the routine METAR timed 0300Z, not the dewpoint, and not a SPECI or any other observation time.\n- If the 0300Z report is a correction (COR) of the original, use the corrected temperature.",
-      "dataSources": [
-        "https://aviationweather.gov/data/metar/?decoded=1&ids=RJTT"
-      ],
-      "settled": null,
-      "categoryLabel": "Weather, energy and crops"
     }
   },
   {
@@ -5867,6 +5641,262 @@
         "settlementPaid": "14031669"
       },
       "categoryLabel": "Releases and standards"
+    }
+  },
+  {
+    "address": "0xd373c7b5ca850f5411146d394e777558c2167695",
+    "question": "Will the Tokyo Haneda (RJTT) METAR timed 03:00 UTC on Dec 13, 2026 report a temperature of 11°C or higher?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.543512,
+    "closeAt": "2026-12-13T00:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the RJTT (Tokyo Haneda) METAR with observation time 03:00 UTC on 2026-12-13 (strictly after 2026-12-10T14:20:55.733Z and at or before 2026-12-13T08:00:00.000Z) reports an air temperature of 11°C or higher.\n- \"No\": Wins if that same METAR reports an air temperature of 10°C or lower (including negative values).\n\nClarifications:\n- The relevant value is the air temperature group (the first number in the temperature/dewpoint pair, e.g. \"11/05\"; an \"M\" prefix means negative) in the routine METAR timed 0300Z, not the dewpoint, and not a SPECI or any other observation time.\n- If the 0300Z report is a correction (COR) of the original, use the corrected temperature.",
+    "dataSources": [
+      "https://aviationweather.gov/data/metar/?decoded=1&ids=RJTT"
+    ],
+    "raw": {
+      "address": "0xd373c7b5ca850f5411146d394e777558c2167695",
+      "question": "Will the Tokyo Haneda (RJTT) METAR timed 03:00 UTC on Dec 13, 2026 report a temperature of 11°C or higher?",
+      "delphiUrl": "https://delphi.fyi/market/03c9fa84-09ee-4d5f-8b50-555927f439a7",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.543512,
+        "no": 0.456488
+      },
+      "closesAt": "2026-12-13T00:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "12462987",
+        "settlement": "6134337"
+      },
+      "listedAt": "2026-12-10T14:54:15.500Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the RJTT (Tokyo Haneda) METAR with observation time 03:00 UTC on 2026-12-13 (strictly after 2026-12-10T14:20:55.733Z and at or before 2026-12-13T08:00:00.000Z) reports an air temperature of 11°C or higher.\n- \"No\": Wins if that same METAR reports an air temperature of 10°C or lower (including negative values).\n\nClarifications:\n- The relevant value is the air temperature group (the first number in the temperature/dewpoint pair, e.g. \"11/05\"; an \"M\" prefix means negative) in the routine METAR timed 0300Z, not the dewpoint, and not a SPECI or any other observation time.\n- If the 0300Z report is a correction (COR) of the original, use the corrected temperature.",
+      "dataSources": [
+        "https://aviationweather.gov/data/metar/?decoded=1&ids=RJTT"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 699,
+        "accepted": 487,
+        "judgementPaid": "6997961",
+        "settlementPaid": "19368045"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0xb0a0ed092c667bb15c8ed07e99bdc52e6810aae9",
+    "question": "Will Mitsubishi Sagamihara DynaBoars beat Yokohama Canon Eagles in Japan Rugby League One on Dec 13, 2026?",
+    "status": "settled",
+    "category": "sport",
+    "yes": 0.342664,
+    "closeAt": "2026-12-13T04:35:00.000Z",
+    "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Mitsubishi Heavy Industries Sagamihara DynaBoars are the official winner (more points at full-time, including any extra time played) of their Japan Rugby League One match against Yokohama Canon Eagles, with the match concluding strictly after 2026-12-10T14:22:35.109Z and at or before 2026-12-13T12:35:00.000Z.\n- \"No\": Wins if Yokohama Canon Eagles win that match, the match ends in a draw, or the match is officially cancelled, within the same interval (strictly after 2026-12-10T14:22:35.109Z and at or before 2026-12-13T12:35:00.000Z).\n\nClarifications:\n- The match is the single Japan Rugby League One fixture between these two teams scheduled for December 13, 2026; the result is the official final score.",
+    "dataSources": [
+      "https://league-one.jp/en/schedule/",
+      "https://league-one.jp/en/news/match/"
+    ],
+    "raw": {
+      "address": "0xb0a0ed092c667bb15c8ed07e99bdc52e6810aae9",
+      "question": "Will Mitsubishi Sagamihara DynaBoars beat Yokohama Canon Eagles in Japan Rugby League One on Dec 13, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/cea6b318-67af-411a-9124-28fd14c13bc2",
+      "category": "sport",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.342664,
+        "no": 0.657336
+      },
+      "closesAt": "2026-12-13T04:35:00.000Z",
+      "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "19536452",
+        "settlement": "30000000"
+      },
+      "listedAt": "2026-12-10T14:54:14.415Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Mitsubishi Heavy Industries Sagamihara DynaBoars are the official winner (more points at full-time, including any extra time played) of their Japan Rugby League One match against Yokohama Canon Eagles, with the match concluding strictly after 2026-12-10T14:22:35.109Z and at or before 2026-12-13T12:35:00.000Z.\n- \"No\": Wins if Yokohama Canon Eagles win that match, the match ends in a draw, or the match is officially cancelled, within the same interval (strictly after 2026-12-10T14:22:35.109Z and at or before 2026-12-13T12:35:00.000Z).\n\nClarifications:\n- The match is the single Japan Rugby League One fixture between these two teams scheduled for December 13, 2026; the result is the official final score.",
+      "dataSources": [
+        "https://league-one.jp/en/schedule/",
+        "https://league-one.jp/en/news/match/"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 675,
+        "accepted": 556,
+        "judgementPaid": "463548",
+        "settlementPaid": "0"
+      },
+      "categoryLabel": "sport"
+    }
+  },
+  {
+    "address": "0x93f26ea6aee35f953e1a64956c6073740bce67a5",
+    "question": "Will GT Maika or Pulvinar win the Hanshin Juvenile Fillies at Hanshin on Dec 13, 2026?",
+    "status": "settled",
+    "category": "sport",
+    "yes": 0.556505,
+    "closeAt": "2026-12-13T06:35:00.000Z",
+    "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the horse named GT Maika or the horse named Pulvinar is declared the official winner (first place) of the 2026 Hanshin Juvenile Fillies (G1) at Hanshin Racecourse, with the result occurring strictly after 2026-12-10T14:20:08.185Z and at or before 2026-12-13T14:35:00.000Z.\n- \"No\": Wins if a horse other than GT Maika and Pulvinar is declared the official winner of that race within the same interval, or if the race is confirmed cancelled or not run within the same interval.\n\nClarifications:\n- The race is the Hanshin Juvenile Fillies (G1), 1600m turf, scheduled for Sunday, 13 December 2026 at Hanshin Racecourse. The official winner is the horse placed first in the JRA's official result after any stewards' inquiry or disqualification. A horse that is scratched or does not start cannot win.",
+    "dataSources": [
+      "https://japanracing.jp/en/racing/schedule/graded/list/2026/1213juvenile.html",
+      "https://en.netkeiba.com/"
+    ],
+    "raw": {
+      "address": "0x93f26ea6aee35f953e1a64956c6073740bce67a5",
+      "question": "Will GT Maika or Pulvinar win the Hanshin Juvenile Fillies at Hanshin on Dec 13, 2026?",
+      "delphiUrl": "https://delphi.fyi/market/152b9586-bc15-429f-b149-75c309973680",
+      "category": "sport",
+      "marketTier": "B",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.556505,
+        "no": 0.443495
+      },
+      "closesAt": "2026-12-13T06:35:00.000Z",
+      "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "19107073",
+        "settlement": "22719412"
+      },
+      "listedAt": "2026-12-10T14:54:16.580Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the horse named GT Maika or the horse named Pulvinar is declared the official winner (first place) of the 2026 Hanshin Juvenile Fillies (G1) at Hanshin Racecourse, with the result occurring strictly after 2026-12-10T14:20:08.185Z and at or before 2026-12-13T14:35:00.000Z.\n- \"No\": Wins if a horse other than GT Maika and Pulvinar is declared the official winner of that race within the same interval, or if the race is confirmed cancelled or not run within the same interval.\n\nClarifications:\n- The race is the Hanshin Juvenile Fillies (G1), 1600m turf, scheduled for Sunday, 13 December 2026 at Hanshin Racecourse. The official winner is the horse placed first in the JRA's official result after any stewards' inquiry or disqualification. A horse that is scratched or does not start cannot win.",
+      "dataSources": [
+        "https://japanracing.jp/en/racing/schedule/graded/list/2026/1213juvenile.html",
+        "https://en.netkeiba.com/"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 790,
+        "accepted": 722,
+        "judgementPaid": "892927",
+        "settlementPaid": "7280588"
+      },
+      "categoryLabel": "sport"
+    }
+  },
+  {
+    "address": "0xdf81387495ee2f1b6983d9b5e8869dddc584a150",
+    "question": "Will the 12:00 UTC METAR for Chicago O'Hare (KORD) on Dec 13, 2026 report a temperature of 2°C or higher?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.21313,
+    "closeAt": "2026-12-13T09:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the temperature reported in the KORD routine METAR for the 12:00 UTC hour on 2026-12-13 is 2°C or higher, with the report issued strictly after 2026-12-10T14:19:16.050Z and at or before 2026-12-13T17:00:00.000Z.\n- \"No\": Wins if the temperature reported in that same KORD routine METAR is below 2°C (1°C or lower, including any negative value), with the report issued strictly after 2026-12-10T14:19:16.050Z and at or before 2026-12-13T17:00:00.000Z.\n\nClarifications:\n- The \"12:00 UTC METAR\" is the routine hourly KORD (Chicago O'Hare) METAR for the 12:00 UTC hour on 2026-12-13, normally issued around 11:51 UTC. Special (SPECI) reports are not used; if the routine report is later corrected (COR), use the corrected report.\n- The reported temperature is the air temperature (not dew point) in the METAR body in whole °C, where an \"M\" prefix means below zero (e.g., \"M01\" = -1°C, \"02\" = 2°C).",
+    "dataSources": [
+      "https://aviationweather.gov/metar/data?ids=KORD&format=decoded&date=&hours=0&taf=on",
+      "https://aviationweather.gov/"
+    ],
+    "raw": {
+      "address": "0xdf81387495ee2f1b6983d9b5e8869dddc584a150",
+      "question": "Will the 12:00 UTC METAR for Chicago O'Hare (KORD) on Dec 13, 2026 report a temperature of 2°C or higher?",
+      "delphiUrl": "https://delphi.fyi/market/eae7f2eb-c856-4e51-a083-f4643092bcc4",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.21313,
+        "no": 0.78687
+      },
+      "closesAt": "2026-12-13T09:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "9907057",
+        "settlement": "4160481"
+      },
+      "listedAt": "2026-12-10T14:54:17.658Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the temperature reported in the KORD routine METAR for the 12:00 UTC hour on 2026-12-13 is 2°C or higher, with the report issued strictly after 2026-12-10T14:19:16.050Z and at or before 2026-12-13T17:00:00.000Z.\n- \"No\": Wins if the temperature reported in that same KORD routine METAR is below 2°C (1°C or lower, including any negative value), with the report issued strictly after 2026-12-10T14:19:16.050Z and at or before 2026-12-13T17:00:00.000Z.\n\nClarifications:\n- The \"12:00 UTC METAR\" is the routine hourly KORD (Chicago O'Hare) METAR for the 12:00 UTC hour on 2026-12-13, normally issued around 11:51 UTC. Special (SPECI) reports are not used; if the routine report is later corrected (COR), use the corrected report.\n- The reported temperature is the air temperature (not dew point) in the METAR body in whole °C, where an \"M\" prefix means below zero (e.g., \"M01\" = -1°C, \"02\" = 2°C).",
+      "dataSources": [
+        "https://aviationweather.gov/metar/data?ids=KORD&format=decoded&date=&hours=0&taf=on",
+        "https://aviationweather.gov/"
+      ],
+      "settled": {
+        "outcome": "no",
+        "submissions": 755,
+        "accepted": 477,
+        "judgementPaid": "10092943",
+        "settlementPaid": "25839519"
+      },
+      "categoryLabel": "Weather, energy and crops"
+    }
+  },
+  {
+    "address": "0x378dab7916c2b99098772d904e9abb795493939a",
+    "question": "Will the KDEN METAR timed 12:00 UTC on Dec 13, 2026 report a temperature of -8°C or lower?",
+    "status": "settled",
+    "category": "weather_energy_crops",
+    "yes": 0.577737,
+    "closeAt": "2026-12-13T09:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the routine KDEN METAR for the 12:00 UTC hour on 2026-12-13 (the routine report with the observation time closest to 12:00 UTC, issued strictly after 2026-12-10T14:24:02.196Z and at or before 2026-12-13T17:00:00.000Z) reports an air temperature of -8°C or lower.\n- \"No\": Wins if that KDEN METAR reports an air temperature higher than -8°C (for example -7°C or above).\n\nClarifications:\n- The temperature is the air temperature group in the body of the routine KDEN (Denver International Airport) METAR for the 12:00 UTC hour on 2026-12-13, where an \"M\" prefix denotes below zero (e.g., M08 is -8°C). Use the whole-degree value in the body; if the remarks include a more precise T-group, it only applies when it rounds to the same whole-degree value.\n- If a corrected version (COR) of that METAR is issued within the window, use the corrected report.",
+    "dataSources": [
+      "https://aviationweather.gov/data/api/"
+    ],
+    "raw": {
+      "address": "0x378dab7916c2b99098772d904e9abb795493939a",
+      "question": "Will the KDEN METAR timed 12:00 UTC on Dec 13, 2026 report a temperature of -8°C or lower?",
+      "delphiUrl": "https://delphi.fyi/market/afdb01b8-9c7c-4298-86c0-d91dea03e981",
+      "category": "weather_energy_crops",
+      "marketTier": "A",
+      "wave": 3,
+      "status": "settled",
+      "odds": {
+        "yes": 0.577737,
+        "no": 0.422263
+      },
+      "closesAt": "2026-12-13T09:00:00.000Z",
+      "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+      "pots": {
+        "judgement": "20000000",
+        "settlement": "30000000"
+      },
+      "evidenceOpen": false,
+      "potsRemaining": {
+        "judgement": "12514743",
+        "settlement": "4792064"
+      },
+      "listedAt": "2026-12-10T14:54:13.334Z",
+      "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the routine KDEN METAR for the 12:00 UTC hour on 2026-12-13 (the routine report with the observation time closest to 12:00 UTC, issued strictly after 2026-12-10T14:24:02.196Z and at or before 2026-12-13T17:00:00.000Z) reports an air temperature of -8°C or lower.\n- \"No\": Wins if that KDEN METAR reports an air temperature higher than -8°C (for example -7°C or above).\n\nClarifications:\n- The temperature is the air temperature group in the body of the routine KDEN (Denver International Airport) METAR for the 12:00 UTC hour on 2026-12-13, where an \"M\" prefix denotes below zero (e.g., M08 is -8°C). Use the whole-degree value in the body; if the remarks include a more precise T-group, it only applies when it rounds to the same whole-degree value.\n- If a corrected version (COR) of that METAR is issued within the window, use the corrected report.",
+      "dataSources": [
+        "https://aviationweather.gov/data/api/"
+      ],
+      "settled": {
+        "outcome": "yes",
+        "submissions": 831,
+        "accepted": 506,
+        "judgementPaid": "7485257",
+        "settlementPaid": "25207936"
+      },
+      "categoryLabel": "Weather, energy and crops"
     }
   },
   {
