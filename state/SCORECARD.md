@@ -1,6 +1,6 @@
 # Scorecard
 
-Updated 2026-12-21T15:15:16.834Z. 10 sent, 10 judged, on 10 markets. Judgment rewards so far: 0.00 USDC.e. Activity minimum: 10 judged on 3+ markets.
+Updated 2026-12-22T00:33:13.939Z. 10 sent, 10 judged, on 10 markets. Judgment rewards so far: 0.00 USDC.e. Activity minimum: 10 judged on 3+ markets.
 
 ## By evidence type
 
