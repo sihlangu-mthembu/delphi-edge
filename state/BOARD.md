@@ -1,6 +1,6 @@
 # Research board
 
-Updated 2026-12-31T06:17:09.176Z. 0 markets open to us, best first.
+Updated 2026-12-31T14:40:46.623Z. 0 markets open to us, best first.
 
 | # | score | yes | cutoff (UTC) | our side | left | judgment pot | pot activity | next event | card | question | market |
 |---|---|---|---|---|---|---|---|---|---|---|---|
